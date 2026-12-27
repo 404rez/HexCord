@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-// Adapted for PrismDock from Endcord by 404rez with Codex.
+// Adapted for HexCord from Endcord by 404rez with Codex.
 import { addMessageAccessory, removeMessageAccessory } from "@api/MessageAccessories";
 import definePlugin from "@utils/types";
 import { Text } from "@components/Text";
@@ -28,7 +28,7 @@ function WordCount({ messageContent }: { messageContent: string; }) {
 
 export default definePlugin({
     name: "WordCount",
-    description: "PrismDock · Counts words and Unicode code points on messages over five words",
+    description: "HexCord · Counts words and Unicode code points on messages over five words",
     tags: ["Chat", "Utility"],
     authors: [{ name: "rootpoi, kraethis and ewlle", id: 0n }],
     dependencies: ["MessageAccessoriesAPI"],

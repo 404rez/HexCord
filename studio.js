@@ -32,8 +32,8 @@ byId("reset").onclick=()=>{enabled.clear();defaults.forEach(id=>enabled.add(id))
 byId("clear").onclick=()=>{enabled.clear();update();};
 byId("download").onclick=()=>{
     const link=document.createElement("a");
-    link.download="PrismDock.css";
-    link.href=URL.createObjectURL(new Blob(["/* PrismDock · OpenCord / MallCord contributors · GPL-3.0 */\n",update()],{type:"text/css"}));
+    link.download="HexCord.css";
+    link.href=URL.createObjectURL(new Blob(["/* HexCord · OpenCord / MallCord contributors · GPL-3.0 */\n",update()],{type:"text/css"}));
     link.click();
     setTimeout(()=>URL.revokeObjectURL(link.href),1000);
 };

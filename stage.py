@@ -1,4 +1,5 @@
 """Install the PrismDock overlay in a dedicated checkout of the pinned host."""
+import base64
 import hashlib
 import json
 from pathlib import Path
@@ -106,9 +107,26 @@ def stage(base):
             file = "PrismPanel."+ext
             if (base/tab/file).exists():
                 raise FileExistsError(file)
-            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_GROUPS */ {}",json.dumps(groups))
+            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
         path = "src/plugins/_core/settings.tsx"
-        files[path] = files[path].replace('title: "Plugins"', 'title: "Plugin library"').replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "PrismDock"')
+        files[path] = files[path].replace('title: "Plugins"', 'title: "Plugin library"').replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
+        files[path] = (files[path].replace('title: "Vencord"', 'title: "General"')
+                       .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
+                       .replace('Vencord $', 'HexCord 0.4 $')
+                       .replace('the Vencord settings', 'the HexCord settings')
+                       .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
+        tabdir = "src/components/settings/tabs/vencord/"
+        path = tabdir+"index.tsx"
+        body = files[path]
+        body = body[:body.index("const DEFAULT_DONATE_IMAGE")] + body[body.index("type KeysOfType"):]
+        body = body[:body.index("    const donateImage")] + "    return (\n        <SettingsTab>\n" + body[body.index("            <section>",body.index("    const donateImage")):]
+        body = re.sub(r'^import \{ (SpecialCard|openContributorModal|gitRemote|isPluginDev|DonateButtonComponent, isDonor) \} from .*\n', '',body,flags=re.M)
+        files[path] = (body.replace('React, useMemo, UserStore', 'React')
+                       .replace('"https://github.com/" + gitRemote','"https://github.com/404rez/PrismDock"')
+                       .replace('supported by Vencord','supported by HexCord')
+                       .replace('"Vencord Settings"', '"HexCord Settings"'))
+        path = tabdir+"NotificationSettings.tsx"
+        files[path] = files[path].replace("by Vencord.", "by HexCord.").replace("Vencord Notifications","HexCord Notifications").replace("use Vencord notifications","use HexCord notifications")
         path = "src/main/utils/constants.ts"
         body = files[path]
         files[path] = (body[:body.index("export const DATA_DIR")] +
@@ -121,9 +139,10 @@ def stage(base):
                                           'join(app.getPath("appData"), "PrismDock")')
         path = "src/api/Settings.ts"
         files[path] = files[path].replace("autoUpdate: true,", "autoUpdate: false,")
+        shutil.copyfile(OVERLAY/"icon.png",base/"browser/icon.png")
         for filename in ["browser/manifest.json","browser/manifestv2.json"]:
             manifest = json.loads(files[filename])
-            manifest.update(name="PrismDock for Discord",description=f"Vencord with {len(groups)} optional PrismDock plugins.",author="404rez and upstream contributors")
+            manifest.update(homepage_url="https://github.com/404rez/PrismDock",name="HexCord for Discord",description=f"HexCord with {len(groups)} optional plugins.",author="404rez and upstream contributors")
             files[filename] = json.dumps(manifest,indent=4)+"\n"
         for name,text in files.items():
             (base/name).write_text(text,encoding="utf-8")

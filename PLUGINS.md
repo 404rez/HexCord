@@ -1,8 +1,8 @@
 # Plugin selection
 
-50 PrismDock additions and 168 upstream groups are present in source. 949 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+100 HexCord additions and 168 upstream groups are present in source. 899 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
-The original nine additions are described in the README. The rest implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
+The original nine additions are described in the README. Patch entries adapt upstream code with attribution in each file and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
 All additions start off on a fresh profile. All enabled extensions share the host's capabilities. The labels describe the intended behavior of these implementations and do not enforce permissions.
 
@@ -18,28 +18,42 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
+| BetterTimeMention | `/readtime` · Read a Discord timestamp in UTC. | Equicord |
 | Calculator | `/calc` · Evaluate arithmetic, e.g. (18 + 4) * 2. Local result. | Endcord |
 | Calendar | `/pdmonth` · Display a Monday-first calendar for YYYY-MM. Local result. | evencord |
+| CleanChannelName | `/channelname` · Preview a lowercase channel slug. | Equicord |
 | DecodeBase64 | `/unpack64` · Decode UTF-8 base64 as inert text. Local result. | Equicord |
+| DeepLinks | `/deeplink` · Turn a Discord channel URL into a desktop link. | Kittycord |
+| FileConverter | `/filesize` · Display a byte count in KiB and MiB. | TestCord |
 | GoogleThat | `/googlethat` · Prepare a Google search URL without making a request. Local result. | Equicord |
 | NormalizeMessageLinks | `/fixlinks` · Convert PTB and Canary message links to standard URLs. Local result. | Equicord |
+| SafeNumbers | `/digits` · Group long digit strings without losing precision. | TestCord |
+| SplitLargeMessages | `/splittext` · Preview chunks of up to 500 code points. Never sends automatically. | Equicord |
+| TimestampMaker | `/timestamp` · Build a relative Discord timestamp from Unix seconds. | OpenCord |
 | Timezones | `/pdtime` · Look up the current time in a zone such as Asia/Tokyo. Local result. | Equicord |
 | UnitConverter | `/convert` · Convert distance, mass, time or temperature. Try 5 mi to km. Local result. | Equicord |
+| WikiLookup | `/wiki` · Make a Wikipedia search link without contacting the site. | evencord |
 | ZeroWidthSanitizer | `/cleantext` · Remove zero-width spaces, word joiners and BOM. Local result. | evencord |
 
 ## Sends
 
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
+| AbbreviationExpander | `/expand` · Expand common chat abbreviations. | Argon |
+| BetterFormattingRedux | `/escapeformat` · Escape common Markdown characters for literal display. | TestCord |
 | BoldText | /bold · Send Unicode bold text. | evencord |
 | ClapText | `/clap` · Send your words separated by clapping hands. | evencord |
 | ColorText | `/pdcolor` · Send a colored ANSI block, e.g. cyan Hello. Rendering varies by device. | Endcord |
+| DoubleEmoji | `/doubleemoji` · Repeat emoji graphemes twice. | Kittycord |
+| LeetText | `/leet` · Convert letters to leetspeak. | evencord |
 | NoCaps | `/lower` · Send a lowercase version of your message. | nightcord |
 | PollMaker | `/polltext` · Send a numbered text poll. Use Question \| Yes \| No. | evencord |
 | QuoteMessage | `/pdquote` · Send pasted lines as a block quote. | Endcord |
 | ReverseText | `/reverse` · Send text reversed by grapheme, preserving joined emoji. | Endcord |
+| RichFormatting | `/checklist` · Turn semicolon-separated tasks into a checklist. | Argon |
 | SmallCaps | `/smallcaps` · Send small-cap Unicode text where equivalents exist. | evencord |
 | SpaceOut | `/spaceout` · Send text with spaces between characters. | evencord |
+| SpacedOut | `/tidyspace` · Collapse extra spaces and blank lines. | Argon |
 | Starify | `/starify` · Send a message framed by stars. | Endcord |
 | ToneIndicators | `/tone` · Expand tone markers such as /j and /srs before sending. | Equicord |
 | VaporwaveText | /vaporwave · Send fullwidth text. | evencord |
@@ -62,7 +76,9 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
 | AvatarGrabber | Copy the selected user's global Discord avatar URL at 1024px. | evencord |
+| CopyMediaLink | Copy Discord CDN links for attached files. Signed links can expire. | Endcord |
 | CopyProfileColors | Copy cached profile colors as hex codes. Open the profile first. | Equicord |
+| CopyProfileID | Copy a Discord profile URL from the selected user ID. | nightcord |
 | CopyStickerLinks | Copy Discord CDN links for the stickers on a message. | Endcord |
 | CopyUserMention | Copy a mention for the selected user without inserting or sending it. | Equicord |
 
@@ -70,21 +86,60 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
+| AlwaysRight | Align the message composer text to the right. | nightcord |
+| BetterBios | Preserve line breaks and wrap long words in profile bios. | TestCord |
 | CRTEffect | Static scanlines behind the chat, without flicker. | Esharq |
+| ChannelWallpaper | Add a blue rippled backdrop to chat. | evencord |
 | CompactCompose | Keep the composer small and fade accessory buttons until focus. | OpenCord |
+| CompactMode | Tighten spacing between chat messages. | nightcord |
+| CustomCursor | Use a crosshair over media previews. | Endcord |
 | DisableAnimations | Minimize CSS animation and transition time in the app. | Illegalcord |
+| FocusMode | Dim sidebars until hovered or focused. | Endcord |
+| ForceMono | Use a monospace font in chat. | TestCord |
+| FullVCPFP | Fit entire camera-off avatars into voice tiles. | Equicord |
 | GlassPanels | Give side panels a translucent violet background. | OpenCord |
 | GridFloor | Add a static perspective grid at the bottom of chat. | Esharq |
+| HelloKittyTheme | Use a rose and cream color palette for the sidebar and composer. | Kittycord |
+| HideChatButtons | Hide gift, GIF and sticker shortcuts in the composer. | Equicord |
+| HideSidebarTabs | Hide Shop and Nitro links in the DM sidebar. | TestCord |
 | HideStatusPrompts | Hide italic status suggestions without hiding your status. | TestCord |
+| HideSuggestedChannels | Hide the suggested channels section in English clients. | Endcord |
+| MentionColors | Distinguish role, user and channel mentions with different accents. | Endcord |
 | ModalFade | Apply a soft blur to the backdrop behind dialogs. | TestCord |
+| MoreJumboEmoji | Enlarge standalone emoji in chat. | Endcord |
 | NeonGlow | Light up links and avatars on hover. | OpenCord |
 | NoRoleHeaders | Visually collapse role headings in the member list. | Equicord |
 | PastelMentions | Highlight mentions with a two-color gradient. | OpenCord |
 | ReadableSpoilers | Outline spoilers without revealing them. | Endcord |
+| RoundedVCPFP | Round the corners of voice call tiles. | TestCord |
+| SettingsGlint | Highlight the selected settings item with a cyan rail. | Kittycord |
+| ShowTypingUsers | Emphasize names in the typing indicator. | Endcord |
 | SmartBidi | Isolate code and links in mixed right-to-left and left-to-right text. | Esharq |
 | SmoothMessages | Gently slide in the last chat row when motion is allowed. | Esharq |
 | SmoothUI | Ease the appearance of menus and tooltips when motion is allowed. | Endcord |
 | Starfield | Add a stationary star pattern to the channel list. | Esharq |
+| StickerBlocker | Collapse stickers to thumbnails until hover or focus. | Equicord |
+| Streamershield | Blur the DM list until hovered or focused. Visual effect only. | Endcord |
 | SunsetChat | Tint the chat background with a sunset gradient. | OpenCord |
+| ThreadHider | Hide thread rows in the channel sidebar. | Argon |
+| UnreadCountBadge | Give unread count badges a high contrast outline. | Equicord |
 | UrlHighlighter | Underline external links in messages and increase their weight. | Equicord |
+| UserAreaTweaks | Add clear separation around your account controls. | TestCord |
 | VaporScrollbar | Use gradient scrollbar handles. | OpenCord |
+| WigglyText | Animate hovered chat text when motion is allowed. | Equicord |
+
+## Patch
+
+| Plugin | Behavior | Catalog source |
+| --- | --- | --- |
+| AlwaysExpandProfiles | Always expands profile popouts to the full modal | Equicord |
+| CleanerChannelGroups | Hides all channels in collapsed categories, even if they have unread messages. | Equicord |
+| ClickableMentions | Open a user popout by clicking a user mention in the unsent message composer. | TestCord |
+| DefaultStatusForever | Make statuses default to last forever | Endcord |
+| FlattenCopyServerInfo | Moves the Copy Server Info submenu items back into the server context menu. | Equicord |
+| NoEditedTimestamp | Removes the '(edited)' label from all messages globally, not just your own. | TestCord |
+| ProfileInCall | Keeps the DM profile sidebar usable during private calls and activities. | TestCord |
+| ShowResourceChannels | shows the channels hidden behind the server resources in the channel list | Equicord |
+| ShowSongName | Shows song name instead of artist for Spotify activity | Equicord |
+| SortReactions | Sorts reactions by count in chat. | Endcord |
+| StopAutoUnread | Stops Discord from automatically bumping a channels notification setting to "All Messages" | Equicord |

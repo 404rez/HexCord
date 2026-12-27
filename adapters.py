@@ -58,6 +58,7 @@ def generate(src):
     shutil.copytree(HERE / "userplugins",dest)
     shutil.copytree(OVERLAY / "logic", src / "prismdock")
     groups = {p.name[0].upper()+p.name[1:]: ("Style" if (p/"style.css").exists() else "Chat" if p.name=="wordCount" else "Sends") for p in dest.iterdir()}
+    groups.update({name:"Patch" for name in read("ports")})
     for name, group, description, imports, code, css in adapters():
         if not re.fullmatch("[A-Za-z][A-Za-z0-9]+",name) or name in groups:
             raise ValueError(name)
@@ -71,7 +72,7 @@ def generate(src):
 export default definePlugin({
     name: %s,
     description: %s,
-    authors: [{ name: "PrismDock", id: 0n }],
+    authors: [{ name: "HexCord", id: 0n }],
     %s
 });
 """ % (json.dumps(name), json.dumps(description), code)

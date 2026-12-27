@@ -1,6 +1,7 @@
 """Build the Windows GUI from the pinned GPL installer and tested desktop output."""
 import hashlib
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -14,6 +15,16 @@ SHA = "5ec616ffba2a3ec9d9f41c3e6bdc0e32e712adb62d1d269378aa09e56f6aafa4"
 
 def customize(root):
     engine = root / "installer"
+    shutil.copyfile(HERE.parent / "overlay/icon.png", root / "gui/icon.png")
+    theme = root / "gui/theme.go"
+    light = "f1f6fa ffffff e6f0f8 dce7f1 cad9e7 fff5dd ffedf1 183247 102335 587081 475d72 395469 006a93 ac2745 805214 006d82 006a75 005c92".split()
+    dark = "0b1017 101821 192633 203041 293e51 26232a 372032 dfeef8 f1f7fc 8095a9 a5b6c8 b9cbdc 55def9 ff899b f3bf76 53def9 6fe5d6 83c7fa".split()
+    colors = iter(zip(light, dark, strict=True))
+    def palette(match):
+        a,b = next(colors)
+        return f'themeColor("#{a}", "#{b}")'
+    source = re.sub(r'themeColor\("#\w+", "#\w+"\)', palette, theme.read_text(encoding="utf8"))
+    theme.write_text(source, encoding="utf8")
     for helper in HERE.glob("*.go"):
         shutil.copyfile(helper, engine / helper.name)
     patch = engine / "patcher.go"
@@ -26,6 +37,7 @@ def customize(root):
     health = engine / "health.go"
     src = health.read_text(encoding="utf8").replace("!IsDevInstall && !BuildsComplete()", "!BuildsComplete()")
     src = src.replace("Vencord", "PrismDock").replace("download a fresh copy", "restore the bundled copy")
+    src = src.replace("if !BuildsComplete() {", 'if BuildsComplete() && !BundleMatches() { return "Different build detected. Use Repair to install this version." }\n\tif !BuildsComplete() {')
     health.write_text(src, encoding="utf8")
     for name in ("gui", "actions", "dialogs", "installs", "diagnostics"):
         file = root / "gui" / (name + ".go")
@@ -44,6 +56,8 @@ def customize(root):
         if name == "installs":
             src = src.replace('case issue != "":', '''case d.Conflict():
                 status("Check installation", "warning", yellow)
+            case issue == "Different build detected. Use Repair to install this version.":
+                status("Different build", "warning", yellow)
             case issue != "":''')
         if name == "gui":
             src = src.replace("https://vencord.dev/support", "https://github.com/404rez/PrismDock/issues")
@@ -55,6 +69,13 @@ def customize(root):
         body = body.replace("Vencord", "PrismDock").replace("Vendicated/PrismDock", "Vendicated/Vencord")
         body = body.replace("github.com/PrismDock/Installer", "github.com/Vencord/Installer")
         body = body.replace("Dev Install", "PrismDock 0.3 (Vencord-based)")
+        body = body.replace('urlLink("vencord.dev", "https://vencord.dev")', 'urlLink("Guide", "https://github.com/404rez/PrismDock#readme")')
+        body = body.replace("https://github.com/Vendicated/Vencord","https://github.com/404rez/PrismDock")
+        body = body.replace("https://github.com/Vencord/Installer","https://github.com/404rez/PrismDock")
+        body = body.replace("PrismDock 0.3 (Vencord-based)", "Windows   /   0.4.0")
+        body = body.replace("PrismDock","HexCord").replace("404rez/HexCord","404rez/PrismDock")
+        body = body.replace("Support & FAQ","Issues").replace("Select a Discord Install","Choose a client")
+        body = body.replace("textSize(40)", "textSize(32)").replace("#f5edca, #282828","#ffffff, #101821")
         file.write_text(header + "package gui" + body, encoding="utf8")
 
 
@@ -63,7 +84,7 @@ def build(archive, dist, output):
         raise ValueError("Expected the pinned Installer v1.6.1 source archive")
     if "Updater Disabled: true" not in (dist / "patcher.js").read_text(encoding="utf8")[:256]:
         raise ValueError("Rebuild with --disable-updater")
-    if "PrismDock" not in (dist / "renderer.js").read_text(encoding="utf8"):
+    if "HexCord" not in (dist / "renderer.js").read_text(encoding="utf8"):
         raise ValueError("Expected a PrismDock desktop build")
     with tempfile.TemporaryDirectory() as work:
         with zipfile.ZipFile(archive) as source:

@@ -59,7 +59,15 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
     const file=readdirSync(dir).find(f=>/^index\.tsx?$/.test(f));
     const plugin=load(join(dir,file)).default;
     assert(!registry.has(plugin.name));
-    assert(!plugin.enabledByDefault && !plugin.required && !plugin.patches && !plugin.flux);
+    assert(!plugin.enabledByDefault && !plugin.required && !plugin.flux);
+    const ports=JSON.parse(read("overlay/ports.json"));
+    assert.equal(!!plugin.patches, Object.hasOwn(ports,plugin.name));
+    for(const patch of plugin.patches??[]){
+        assert(patch.find);
+        for(const rule of [patch.replacement].flat()){
+            assert(rule.match.source && typeof rule.replace==="string");
+        }
+    }
     registry.set(plugin.name,plugin);
     plugin.start?.();
     for(const cmd of plugin.commands??[]){
@@ -67,14 +75,20 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
         commands.set(cmd.name,cmd);
     }
 }
-assert.equal(registry.size,50);
-assert.equal(commands.size,21);
+assert.equal(registry.size,100);
+assert.equal(commands.size,35);
 assert.equal(accessories.size,7);
 function run(id,message){
     local.length=0;
     return commands.get(id).execute({message},{channel:{id:"local"}});
 }
 const send = [
+    ["leet", "Test", "7357"],
+    ["expand", "brb", "be right back"],
+    ["tidyspace", "one   two", "one two"],
+    ["doubleemoji", "🌊", "🌊🌊"],
+    ["escapeformat", "*hi*", "\\*hi\\*"],
+    ["checklist", "one;two", "☐ one\n☐ two"],
     ["bold","Ab1!","𝐀𝐛𝟏!"],["vaporwave","A 中!","Ａ　中！"],["reverse","a👩‍💻","👩‍💻a"],
     ["lower","TEST","test"],["sentence","hey! new.","Hey! New."],["clap","a b","a 👏 b"],
     ["pdquote","a\nb","> a\n> b"],["smallcaps","Ab","ᴀʙ"],["spaceout","ab","a b"],
@@ -86,6 +100,14 @@ for(const [id,message,expected] of send){
     assert.equal(local.length,0);
 }
 for(const [id,message,expected] of [
+    ["channelname", "My Room", "my-room"],
+    ["timestamp", "1700000000", "<t:1700000000:R>"],
+    ["wiki", "ice cream", "ice%20cream"],
+    ["readtime", "<t:1700000000:F>", "2023-11-14"],
+    ["filesize", "1048576", "1.00 MiB"],
+    ["splittext", "hello", "1. hello"],
+    ["deeplink", "https://discord.com/channels/1/2", "discord://-/channels/1/2"],
+    ["digits", "123456789", "123,456,789"],
     ["calc","2*(2+3) - -1","11"],["convert","32 f to c","0 c"],["convert","2.54 cm to in","1 in"],
     ["pdtime","Asia/Tokyo",":"],["pdmonth","2024-02","29"],["cleantext","a\u200bb","ab"],
     ["fixlinks","https://ptb.discord.com/channels/1/2/3","https://discord.com/channels/1/2/3"],
@@ -111,8 +133,10 @@ for(const [key,fn] of accessories){
     assert(fn({message,channel:{type:11}}),key);
 }
 const avatar="https://cdn.discordapp.com/avatars/"+id+"/a_b.webp?size=1024";
-const target={user:{id,getAvatarURL:()=>avatar},message:{stickerItems:[{id,format_type:1},{id,format_type:1}]}};
+const media="https://cdn.discordapp.com/attachments/1/2/test.png";
+const target={user:{id,getAvatarURL:()=>avatar},message:{attachments:[{url:media}],stickerItems:[{id,format_type:1},{id,format_type:1}]}};
 for(const [name,expected] of [
+    ["CopyProfileID","https://discord.com/users/"+id],["CopyMediaLink",media],
     ["CopyUserMention","<@"+id+">"],["AvatarGrabber",avatar],
     ["CopyProfileColors","#0000ff #ff9000"],["CopyStickerLinks","https://cdn.discordapp.com/stickers/"+id+".png"]
 ]){
@@ -139,11 +163,11 @@ assert.equal(accessories.get("pd-ChannelBadges")({message:{channel_id:"example"}
 for(const p of registry.values())p.stop?.();
 assert.equal(accessories.size,0);
 const css=[...registry.values()].filter(p=>p.managedStyle).map(p=>p.managedStyle);
-assert.equal(new Set(css).size,18);
+assert.equal(new Set(css).size,41);
 for(const style of css) assert(!/@import|url\s*\(|expression\s*\(/i.test(style));
 for(const path of ["renderer.js","extension.js","vencordDesktopRenderer.js"]){
     const bundle=read(join(base,"dist",path));
     for(const id of registry.keys())assert(bundle.includes(id),id+" missing from "+path);
     assert(bundle.includes("Plugin library") && bundle.includes("pd-shell"));
 }
-console.log("50 additions passed · 21 commands, 7 badges, 18 styles, 4 clipboard actions · 3 bundles checked");
+console.log("100 registrations · 35 commands, 7 badges, 41 styles, 6 clipboard actions, 11 patch definitions · 3 bundles checked");

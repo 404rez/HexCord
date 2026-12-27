@@ -1,6 +1,32 @@
 {
-    "CopyUserMention":["user-context","Copy mention","Copy a mention for the selected user without inserting or sending it."],
-    "CopyStickerLinks":["message","Copy sticker links","Copy Discord CDN links for the stickers on a message."],
-    "CopyProfileColors":["user-context","Copy profile colors","Copy cached profile colors as hex codes. Open the profile first."],
-    "AvatarGrabber":["user-context","Copy avatar URL","Copy the selected user's global Discord avatar URL at 1024px."]
+  "CopyUserMention": [
+    "user-context",
+    "Copy mention",
+    "Copy a mention for the selected user without inserting or sending it."
+  ],
+  "CopyStickerLinks": [
+    "message",
+    "Copy sticker links",
+    "Copy Discord CDN links for the stickers on a message."
+  ],
+  "CopyProfileColors": [
+    "user-context",
+    "Copy profile colors",
+    "Copy cached profile colors as hex codes. Open the profile first."
+  ],
+  "AvatarGrabber": [
+    "user-context",
+    "Copy avatar URL",
+    "Copy the selected user's global Discord avatar URL at 1024px."
+  ],
+  "CopyProfileID": [
+    "user-context",
+    "Copy profile URL",
+    "Copy a Discord profile URL from the selected user ID."
+  ],
+  "CopyMediaLink": [
+    "message",
+    "Copy attachment links",
+    "Copy Discord CDN links for attached files. Signed links can expire."
+  ]
 }

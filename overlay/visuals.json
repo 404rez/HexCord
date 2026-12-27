@@ -46,5 +46,97 @@
   "ModalFade": [
     "Apply a soft blur to the backdrop behind dialogs.",
     "[class*='layer_'] [class*='backdrop_'],[class*='layerContainer_'] > [class*='backdrop_'] { backdrop-filter:blur(4px); }"
+  ],
+  "CompactMode": [
+    "Tighten spacing between chat messages.",
+    "[class*='messageListItem_'] [class*='groupStart_']{margin-top:5px!important}"
+  ],
+  "ForceMono": [
+    "Use a monospace font in chat.",
+    "[class*='messageContent_']{font-family:var(--font-code,monospace)!important}"
+  ],
+  "HideChatButtons": [
+    "Hide gift, GIF and sticker shortcuts in the composer.",
+    "[class*='channelTextArea_'] :is([aria-label*='gift' i],[aria-label*='GIF'],[aria-label*='sticker' i]){display:none!important}"
+  ],
+  "HideSuggestedChannels": [
+    "Hide the suggested channels section in English clients.",
+    "[aria-label='Suggested Channels' i]{display:none!important}"
+  ],
+  "MentionColors": [
+    "Distinguish role, user and channel mentions with different accents.",
+    "[class*='messageContent_'] [class*='mention']{border-bottom:2px solid #61d9fc}[class*='messageContent_'] [class*='roleMention']{border-color:#f6b44d}[class*='messageContent_'] [class*='channelMention']{border-color:#a48aff}"
+  ],
+  "MoreJumboEmoji": [
+    "Enlarge standalone emoji in chat.",
+    "[class*='messageContent_'] .emoji.jumboable{width:72px!important;height:72px!important}"
+  ],
+  "RoundedVCPFP": [
+    "Round the corners of voice call tiles.",
+    "[class*='videoGrid_'] [class*='tile_']{border-radius:24px!important;overflow:hidden}"
+  ],
+  "SettingsGlint": [
+    "Highlight the selected settings item with a cyan rail.",
+    "[class*='sidebar_'] [aria-selected='true']{box-shadow:inset 3px 0 #23cbea}"
+  ],
+  "StickerBlocker": [
+    "Collapse stickers to thumbnails until hover or focus.",
+    "[class*='stickerContainer_']:not(:hover,:focus-within){max-height:36px;overflow:hidden;opacity:.5}"
+  ],
+  "ThreadHider": [
+    "Hide thread rows in the channel sidebar.",
+    "[data-list-item-id^='channels___'] [class*='spine_'],[class*='sidebar_'] [class*='typeThread_']{display:none!important}"
+  ],
+  "UserAreaTweaks": [
+    "Add clear separation around your account controls.",
+    "[class*='panels_'] [class*='buttons_']{gap:6px;padding-inline:5px;border-inline-start:1px solid var(--text-muted)}"
+  ],
+  "WigglyText": [
+    "Animate hovered chat text when motion is allowed.",
+    "@media(prefers-reduced-motion:no-preference){[class*='messageContent_']:hover{animation:rtwiggle .4s ease-in-out 2}}@keyframes rtwiggle{25%{transform:translateY(-2px)}75%{transform:translateY(2px)}}"
+  ],
+  "ChannelWallpaper": [
+    "Add a blue rippled backdrop to chat.",
+    "[class*='messagesWrapper_']{background-image:repeating-radial-gradient(ellipse at 0 105%,#179aef19 0 2px,transparent 3px 24px)}"
+  ],
+  "FocusMode": [
+    "Dim sidebars until hovered or focused.",
+    "[class*='sidebar_']:not(:hover,:focus-within),[class*='membersWrap_']:not(:hover,:focus-within){opacity:.42}"
+  ],
+  "BetterBios": [
+    "Preserve line breaks and wrap long words in profile bios.",
+    "[class*='userProfile_'] [class*='bio_'],[class*='userProfile_'] [class*='description_']{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.55}"
+  ],
+  "AlwaysRight": [
+    "Align the message composer text to the right.",
+    "[class*='channelTextArea_'] [role='textbox']{text-align:right}"
+  ],
+  "FullVCPFP": [
+    "Fit entire camera-off avatars into voice tiles.",
+    "[class*='tile_'] [class*='avatar_']{object-fit:contain!important;width:min(65%,180px)!important;height:auto!important;aspect-ratio:1}"
+  ],
+  "HelloKittyTheme": [
+    "Use a rose and cream color palette for the sidebar and composer.",
+    "[class*='sidebar_'],[class*='channelTextArea_']{--brand-500:#d14783;--background-modifier-selected:#ff82ac30;background-image:linear-gradient(130deg,#ff96ce22,#ffc5900c)}"
+  ],
+  "Streamershield": [
+    "Blur the DM list until hovered or focused. Visual effect only.",
+    "[class*='privateChannels_']:not(:hover,:focus-within) [class*='channel_']{filter:blur(6px)}"
+  ],
+  "ShowTypingUsers": [
+    "Emphasize names in the typing indicator.",
+    "[class*='typing_'] strong{color:#2dc7ed!important;text-decoration:underline}"
+  ],
+  "CustomCursor": [
+    "Use a crosshair over media previews.",
+    "[class*='imageWrapper_'] img,[class*='imageWrapper_'] video{cursor:crosshair!important}"
+  ],
+  "HideSidebarTabs": [
+    "Hide Shop and Nitro links in the DM sidebar.",
+    "[class*='privateChannels_'] a:is([href='/shop'],[href='/store']){display:none!important}"
+  ],
+  "UnreadCountBadge": [
+    "Give unread count badges a high contrast outline.",
+    "[class*='numberBadge_']{outline:2px solid var(--text-default);outline-offset:1px;font-weight:800!important}"
   ]
 }

@@ -12,9 +12,9 @@ with sync_playwright() as pw:
     page.on("pageerror",lambda e: errors.append(str(e)))
     page.goto((qa/"index.html").as_uri())
     page.wait_for_selector(".pd-entry")
-    assert page.locator(".pd-entry").count()==50
+    assert page.locator(".pd-entry").count()==100
     page.screenshot(path=str(qa/"settings.png"))
-    for name,count in [("Sends",13),("Style",18),("Chat",7),("Local",8),("Built-in",2),("Copy",4),("All",52)]:
+    for name,count in [("Sends",19),("Style",41),("Patch",11),("Chat",7),("Local",16),("Built-in",2),("Copy",6),("All",102)]:
         page.get_by_role("button",name=name,exact=True).click()
         assert page.locator(".pd-entry").count()==count,name
     page.get_by_role("searchbox").fill("calc")
@@ -23,7 +23,7 @@ with sync_playwright() as pw:
     page.locator("select").select_option("1")
     assert page.get_by_text("No matches").is_visible()
     page.get_by_role("button",name="Reset filters").click()
-    assert page.locator(".pd-entry").count()==52
+    assert page.locator(".pd-entry").count()==102
     assert page.get_by_label("CommandsAPI").is_disabled()
     page.get_by_role("button",name="Compact view").click()
     assert page.locator(".vc-addon-note").first.is_hidden()

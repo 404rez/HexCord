@@ -61,6 +61,21 @@ func plainDir(dir string) error {
 	return nil
 }
 
+// Match content rather than trusting a previous install at the same path.
+func BundleMatches() bool {
+	for _, name := range requiredBuilds {
+		want, err := bundle.ReadFile("prismdist/" + name)
+		if err != nil {
+			return false
+		}
+		have, err := os.ReadFile(filepath.Join(filesDir, name))
+		if err != nil || !bytes.Equal(have, want) {
+			return false
+		}
+	}
+	return true
+}
+
 // Publish a complete bundle and leave user settings outside the swap.
 func StageBundle() error {
 	if FilesDirErr != nil {

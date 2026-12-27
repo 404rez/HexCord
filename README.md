@@ -1,26 +1,30 @@
-# PrismDock
+<img src="overlay/icon.png" width="72" alt="">
 
-An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 50 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
+# HexCord
+
+An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 100 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
 
 **Try it offline** — download the source, extract it, and open [index.html](index.html) in a recent Chromium browser. Toggle styles, export CSS, or search the source catalog. No account or package installation is required for the studio.
 
-## Windows installer (0.3)
+## Windows installer (0.4)
 
-Run PrismDockInstaller.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install PrismDock**. Reopen Discord and look for **PrismDock → Plugin library** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
+Run HexCordInstaller.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install HexCord**. Reopen Discord and look for **HexCord → Plugin library** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
 
 Run the same executable again for **Repair** or **Uninstall**. Repair restores the bundled files shared by all selected clients. Uninstall restores the selected client and leaves the shared files, themes and settings in `%APPDATA%\PrismDock`. Updates are manual. The Windows build uses the [Vencord installer](https://github.com/Vencord/Installer/tree/v1.6.1) under GPL-3.0 with a custom interface and embedded desktop files. This is an independent, unsigned experimental build.
 
 ## What runs in the mod
 
-Go to **Settings → PrismDock → Plugin library**. Search by name or command, select a behavior, and use the switch on a card. Open **Tags & chat controls** for finer filtering. Required modules are grouped separately. Restart when the host prompts you.
+Go to **Settings → HexCord → Plugin library**. Search by name or command, select a behavior, and use the switch on a card. Open **Tags & chat controls** for finer filtering. Required modules are grouped separately. Restart when the host prompts you.
 
 ![Plugin library in a local test fixture](settings.png)
 
 The screenshot uses the real panel with sample switches and data. Live cards and toggles come from Vencord. The standalone studio remains a preview of six styles.
 
-### What's in 0.2
+### What's in 0.4
 
-The [complete plugin list](PLUGINS.md) covers 18 styles, 13 message formatting commands, eight local tools, seven chat annotations and four clipboard actions. All 50 additions are optional and off by default on fresh profiles. The 41 new implementations use selected features from the catalog as references. They have narrower behavior than some original projects.
+The [complete plugin list](PLUGINS.md) covers 41 styles, 19 message formatters, 16 local commands, seven chat annotations, six clipboard actions and 11 optional patches. All 100 additions default to off on a fresh profile. The [patch sources](overlay/ports.json) retain the original project, path and hash. These patches depend on specific Discord code and may stop working after updates. Other adaptations provide selected features and can be narrower than the originals.
+
+Upgrading from PrismDock? Choose **Repair HexCord** on your existing client. The original data directory is retained for compatibility. Avoid running older installers after upgrading.
 
 - Try `/calc (40+2)*3`, `/convert 5 mi to km`, `/pdtime America/Toronto` or `/pdmonth 2028-02` for a local result.
 - **Sends** commands return message content. For example, `/polltext Lunch? | Pasta | Salad` formats a numbered list for the current channel.
@@ -42,11 +46,11 @@ The [complete plugin list](PLUGINS.md) covers 18 styles, 13 message formatting c
 
 The two formatting commands above produce message content. Use them only for text you intend to send. Unicode styling can be difficult to read with assistive technology. GlassPanels uses GPU blur and may reduce frame rates.
 
-The separate [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 50 PrismDock additions and 949 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
+The separate [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 100 HexCord additions and 899 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
 
 ## Before using a mod
 
-[Discord's terms](https://discord.com/terms) prohibit unauthorized modifications. Use of a modified client can put an account at risk. The offline studio works independently. PrismDock has no affiliation with Discord or any upstream project.
+[Discord's terms](https://discord.com/terms) prohibit unauthorized modifications. Use of a modified client can put an account at risk. The offline studio works independently. HexCord has no affiliation with Discord or any upstream project.
 
 The extension inherits Vencord's permissions and ability to run in Discord pages. Treat it as privileged software. Staging verifies the upstream files it edits, checks normalized names and known aliases, and changes the default auto-update preference to off. Existing settings may override it. No third-party binary from the comparison archives is included in the overlay. See [review limits](REVIEW.md). There is no safety certification or comparative performance benchmark.
 
@@ -70,20 +74,20 @@ node test.mjs ../prism-base
 
 Staging changes both extension manifests, the desktop data directory, settings UI, default update preference and src/userplugins. It refuses to overwrite an existing plugin folder. The outputs in the upstream dist directory include desktop modules, a Chromium unpacked extension and a Firefox development archive.
 
-To package the desktop modules on Windows with Go 1.27.5 on PATH, run the following from PrismDock. The packager verifies the installer archive's SHA-256 and runs temporary fixture tests before building the GUI. No installed Discord client is needed to build or test.
+To package the desktop modules on Windows with Go 1.27.5 on PATH, run the following from the project directory. The packager verifies the installer archive's SHA-256 and runs temporary fixture tests before building the GUI. No installed Discord client is needed to build or test.
 
 ```powershell
 Invoke-WebRequest https://codeload.github.com/Vencord/Installer/zip/refs/tags/v1.6.1 -OutFile ../installer-source.zip
-python windows/package.py ../installer-source.zip ../prism-base/dist ../PrismDockInstaller.exe
+python windows/package.py ../installer-source.zip ../prism-base/dist ../HexCordInstaller.exe
 ```
 
 For an optional offline smoke test, install Python Playwright and its Chromium browser, then run `python smoke.py ../prism-base`. The test uses a disposable browser profile. It checks extension registration, studio controls, catalog filtering and mobile layout. The plugin tests stub host APIs. For the panel fixture, create an empty sibling directory named prism-qa and install React and React DOM 19.2.3 inside it. Then run `node preview.mjs ../prism-base ../prism-qa` and `python test_panel.py ../prism-qa` from this repository. Open the generated prism-qa/index.html to try the sample switches. These checks do not establish live Discord compatibility.
 
 ## Credits and license
 
-GPL v3. See [LICENSE](LICENSE) and [pinned sources](pins.json). PrismDock was developed with OpenAI Codex. Please report issues here rather than to upstream maintainers.
+GPL v3. See [LICENSE](LICENSE) and [pinned sources](pins.json). HexCord was developed with OpenAI Codex. Please report issues here rather than to upstream maintainers.
 
 - [Vencord](https://github.com/Vendicated/Vencord/tree/39263b01c71bc93d0c31dab5df4d28dfc99f29aa) supplies the runtime, settings, APIs and base plugins.
 - [Endcord WordCount](https://github.com/Endcord/Endcord/tree/f25428eed516d004cef451bc67fecab687289381/src/plugins/wordCount) by rootpoi, kraethis and ewlle was adapted for Vencord's Text component, with null handling and Unicode code-point counts.
 - [EvenCord's Esharq plugin folder](https://github.com/EVCORD/evencord/tree/9b8ec60f6a47f34bd9e86c4d5b38f5b171500a54/src/esharqplugins) supplied Sharp's BoldText and VaporwaveText. The ports use English command descriptions without the fork's localization dependency.
-- [OpenCord's TestCord plugin folder](https://github.com/MasuRii/OpenCord/tree/05169dfdb224ba878099cc8e6754df21bf174655/src/testcordplugins) supplied the six styles, including MallCord designs. PrismDock wraps those styles with Vencord's managed style lifecycle.
+- [OpenCord's TestCord plugin folder](https://github.com/MasuRii/OpenCord/tree/05169dfdb224ba878099cc8e6754df21bf174655/src/testcordplugins) supplied the six styles, including MallCord designs. HexCord wraps those styles with Vencord's managed style lifecycle.

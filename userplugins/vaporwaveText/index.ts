@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-// Adapted for PrismDock from evencord by 404rez with Codex.
+// Adapted for HexCord from evencord by 404rez with Codex.
 import { findOption, RequiredMessageOption } from "@api/Commands";
 import definePlugin from "@utils/types";
 
@@ -17,7 +17,7 @@ function toFullwidth(text: string): string {
 
 export default definePlugin({
     name: "VaporwaveText",
-    description: "PrismDock · Adds /vaporwave to turn your message into ａｅｓｔｈｅｔｉｃ fullwidth text.",
+    description: "HexCord · Adds /vaporwave to turn your message into ａｅｓｔｈｅｔｉｃ fullwidth text.",
     authors: [{ name: "Sharp", id: 0n }],
     tags: ["Commands", "Fun"],
     dependencies: ["CommandsAPI"],

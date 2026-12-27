@@ -5,10 +5,10 @@ import { React } from "@webpack/common";
 import type { ReactNode } from "react";
 
 export const groups: Record<string,string> = /* PD_GROUPS */ {};
-export const sources = ["All", "PrismDock", "Built-in", "Local", "Sends", "Style", "Chat", "Copy"];
+export const sources = ["All", "HexCord", "Built-in", "Local", "Sends", "Style", "Chat", "Copy", "Patch"];
 export function matchesSource(name:string, filter:string) {
     const group = groups[name];
-    if (filter === "PrismDock") return !!group;
+    if (filter === "HexCord") return !!group;
     if (filter === "Built-in") return !group;
     return filter === "All" || group === filter;
 }
@@ -48,10 +48,10 @@ export function PrismPanel(p: Props) {
     return <div className={"pd-shell"+(p.compact?" pd-dense":"")}>
         <header className="pd-top">
             <div className="pd-mark" aria-hidden="true">
-                <svg viewBox="0 0 36 36"><path fill="#baacf9" d="M17 1 1 30h8L21 8z"/><path fill="#85edd4" d="m23 11-4 7 6 12h9z"/><path fill="#fff" d="m17 21-5 9h10z"/></svg>
+                <img alt="" width="50" height="50" src="data:image/png;base64,PD_ICON" />
             </div>
-            <div><small>PRISMDOCK</small><h2>Plugin library</h2></div>
-            <div className="pd-stat"><b>{p.enabled}</b> of {p.total} enabled</div>
+            <div><small>HEXCORD</small><h2>Plugins</h2></div>
+            <div className="pd-stat"><b>{p.enabled}</b> enabled · {p.total} total</div>
         </header>
         {p.changes}
         <div className="pd-tools">
@@ -70,6 +70,7 @@ export function PrismPanel(p: Props) {
         </div>
         <details className="pd-options"><summary>Tags &amp; chat controls</summary>{p.hostFilters}{p.controls}</details>
         {p.source==="Sends" && <p className="pd-hint">These commands return text for Discord to send. Check the channel before using one.</p>}
+        {p.source==="Patch" && <p className="pd-hint">These plugins change client behavior and may require a restart. Discord updates can break them.</p>}
         {p.source==="Copy" && <p className="pd-hint">Right-click to copy. These actions write to the clipboard only when selected.</p>}
         {p.source==="Local" && <p className="pd-hint">These tools display results locally. Keep private information out of chat inputs.</p>}
         {p.cards.length>0 && <div className="pd-grid">{p.cards}</div>}

@@ -15,14 +15,14 @@ def main():
     upstream={row[0] for row in catalog if "Vencord" in row[2]}
     if set(keys)&upstream or not set(keys).issubset({row[0] for row in catalog}):
         raise ValueError("Check upstream overlap")
-    manifest = {k:"PrismDock" for k in keys}
+    manifest = {k:"HexCord" for k in keys}
     manifest.update({k:"Vencord" for k in upstream})
     (HERE/"coverage.js").write_text("const coverage = "+json.dumps(manifest,sort_keys=True)+";\n")
     lines=[
         "# Plugin selection", "",
-        f"{len(keys)} PrismDock additions and {len(upstream)} upstream groups are present in source. {len(catalog)-len(manifest)} groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.",
+        f"{len(keys)} HexCord additions and {len(upstream)} upstream groups are present in source. {len(catalog)-len(manifest)} groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.",
         "",
-        "The original nine additions are described in the README. The rest implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.",
+        "The original nine additions are described in the README. Patch entries adapt upstream code with attribution in each file and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.",
         "",
         "All additions start off on a fresh profile. All enabled extensions share the host's capabilities. The labels describe the intended behavior of these implementations and do not enforce permissions.",
         "",
@@ -41,7 +41,7 @@ def main():
     }
     for k,(_,desc,_) in json.loads((HERE/"styles.js").read_text().split(" = ",1)[1].strip().rstrip(";")).items():
         original[k[0].upper()+k[1:]]=desc
-    for category in ("Local","Sends","Chat","Copy","Style"):
+    for category in ("Local","Sends","Chat","Copy","Style","Patch"):
         lines += ["", "## "+category, "", "| Plugin | Behavior | Catalog source |", "| --- | --- | --- |"]
         for name,group in sorted(groups.items()):
             if group!=category:continue
@@ -49,8 +49,10 @@ def main():
             elif name in commands:desc="`/"+commands[name][0]+"` · "+commands[name][1]
             elif name in styles:desc=styles[name][0]
             elif name in chat:desc=chat[name]
+            elif group=="Patch":desc=read("ports")[name][0]
             else:desc=menus[name][2]
             origin="OpenCord" if name in original and group=="Style" else raw[name.lower()][0]["repo"]
+            if group=="Patch":origin=read("ports")[name][1]
             desc=desc.replace("|","\\|")
             lines.append(f"| {name} | {desc} | {origin} |")
     (HERE/"PLUGINS.md").write_text("\n".join(lines)+"\n",encoding="utf-8")

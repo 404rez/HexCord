@@ -25,6 +25,13 @@ func TestPrismDock(t *testing.T) {
 		t.Fatal("remote downloader enabled")
 	}
 	must(StageBundle())
+	if !BundleMatches() {
+		t.Fatal("fresh install failed verification")
+	}
+	must(os.WriteFile(patcher, []byte("previous version"), 0644))
+	if BundleMatches() {
+		t.Fatal("incorrect version accepted")
+	}
 	must(os.Remove(patcher))
 	must(StageBundle())
 	if !BuildsComplete() {

@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-// Adapted for PrismDock from evencord by 404rez with Codex.
+// Adapted for HexCord from evencord by 404rez with Codex.
 import { findOption, RequiredMessageOption } from "@api/Commands";
 import definePlugin from "@utils/types";
 
@@ -20,7 +20,7 @@ function toBold(text: string) {
 
 export default definePlugin({
     name: "BoldText",
-    description: "PrismDock · /bold turns your message into 𝐮𝐧𝐢𝐜𝐨𝐝𝐞 bold (works where markdown can't).",
+    description: "HexCord · /bold turns your message into 𝐮𝐧𝐢𝐜𝐨𝐝𝐞 bold (works where markdown can't).",
     authors: [{ name: "Sharp", id: 0n }],
     tags: ["Commands", "Chat"],
     dependencies: ["CommandsAPI"],

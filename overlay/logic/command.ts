@@ -12,7 +12,7 @@ export function makeCommand(key: string, name: string, description: string, loca
                 // Strip control characters and bidi overrides from local tool output.
                 // oxlint-disable-next-line no-control-regex
                 const plain = text.replaceAll("`","ˋ").replace(/[\u0000-\u0008\u000b-\u001f\u202a-\u202e\u2066-\u2069]/g, "�");
-                sendBotMessage(ctx.channel.id, { content: "PrismDock · Only you\n```\n"+plain+"\n```" });
+                sendBotMessage(ctx.channel.id, { content: "HexCord · Only you\n```\n"+plain+"\n```" });
                 // The pinned host checks for literal null to cancel text-command fallback.
                 // @ts-expect-error Vencord's CommandReturnValue lacks that cancellation sentinel.
                 return null;

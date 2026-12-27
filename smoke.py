@@ -11,7 +11,7 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as profile:
         args=[f"--disable-extensions-except={extension}", f"--load-extension={extension}", "--disable-background-networking"])
     try:
         worker=ctx.service_workers[0] if ctx.service_workers else ctx.wait_for_event("serviceworker", timeout=10000)
-        assert worker.evaluate("chrome.runtime.getManifest().name")=="PrismDock for Discord"
+        assert worker.evaluate("chrome.runtime.getManifest().name")=="HexCord for Discord"
         print("Extension registered")
         tab=ctx.new_page()
         errors=[]
@@ -36,10 +36,10 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as profile:
         assert tab.locator("details").count()==40
         tab.click("#more")
         assert tab.locator("details").count()==80
-        for option,n in [("PrismDock",50),("Vencord",168),("Catalog only",949)]:
+        for option,n in [("HexCord",100),("Vencord",168),("Catalog only",899)]:
             tab.select_option("#coverage",option)
             assert tab.locator("#count").inner_text().startswith(str(n)+" groups")
-        tab.select_option("#coverage","PrismDock")
+        tab.select_option("#coverage","HexCord")
         tab.fill("#query","CompactCompose")
         assert tab.locator("details").count()==1
         tab.select_option("#source","OpenCord")

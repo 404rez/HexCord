@@ -39,6 +39,36 @@ function calendar(s: string) {
 }
 const tones:Record<string,string> = { j:"joking", hj:"half joking", s:"sarcastic", srs:"serious", gen:"genuine", nm:"not mad", pos:"positive", lh:"lighthearted", p:"platonic", t:"teasing" };
 export const transforms: Record<string,(s:string)=>string> = {
+    leettext:s=>s.replace(/[aeiost]/gi,c=>"431057"["aeiost".indexOf(c.toLowerCase())]),
+    abbreviationexpander:s=>s.replace(/\b(brb|idk|imo|imho|btw|omw|ty|irl|tbh|afaik|fyi)\b/gi,c=>({brb:"be right back",idk:"I don't know",imo:"in my opinion",imho:"in my humble opinion",btw:"by the way",omw:"on my way",ty:"thank you",irl:"in real life",tbh:"to be honest",afaik:"as far as I know",fyi:"for your information"} as Record<string,string>)[c.toLowerCase()]),
+    spacedout:s=>s.replace(/\s+/g," "),
+    doubleemoji:s=>graphemes(s).map(c=>/\p{Extended_Pictographic}/u.test(c)?c+c:c).join(""),
+    cleanchannelname:s=>s.toLowerCase().replace(/[^\p{L}\p{N}_]+/gu,"-").replace(/^-|-$/g,""),
+    timestampmaker:s=>{
+        if(!/^\d{1,11}$/.test(s)) throw Error("Enter Unix seconds.");
+        return "<t:"+s+":R>";
+    },
+    wikilookup:s=>"https://en.wikipedia.org/wiki/Special:Search?search="+encodeURIComponent(s),
+    bettertimemention:s=>{
+        const match=/^<t:(\d{1,11})(?::[tTdDfFR])?>$/.exec(s);
+        if(!match) throw Error("Enter a Discord timestamp.");
+        return new Date(Number(match[1])*1000).toISOString();
+    },
+    fileconverter:s=>{
+        if(!/^\d{1,15}$/.test(s)) throw Error("Enter bytes.");
+        return (+s/1024).toFixed(2)+" KiB / "+(+s/1048576).toFixed(2)+" MiB";
+    },
+    splitlargemessages:s=>s.match(/[\s\S]{1,500}/gu)!.map((chunk,i)=>(i+1)+". "+chunk).join("\n\n"),
+    deeplinks:s=>{
+        if(!/^https:\/\/discord\.com\/channels\/(?:@me|\d+)\/\d+(?:\/\d+)?$/.test(s)) throw Error("Enter a Discord channel or message URL.");
+        return s.replace("https://discord.com","discord://-");
+    },
+    safenumbers:s=>{
+        if(!/^\d+$/.test(s)) throw Error("Enter digits.");
+        return s.replace(/\B(?=(\d{3})+(?!\d))/g,",");
+    },
+    betterformattingredux:s=>s.replace(/[\\*_~|>\x60]/g,"\\$&"),
+    richformatting:s=>s.split(";").map(t=>t.trim()).filter(Boolean).map(t=>"☐ "+t).join("\n"),
     calculator: calculate, unitconverter: convert, decodebase64: decode, timezones: timeAt, calendar,
     claptext: s=>s.split(/\s+/).join(" 👏 "),
     smallcaps: s=>s.replace(/[a-z]/gi,c=>letters[c.toLowerCase().charCodeAt(0)-97]),

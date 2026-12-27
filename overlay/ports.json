@@ -1,0 +1,68 @@
+{
+  "AlwaysExpandProfiles": [
+    "Always expands profile popouts to the full modal",
+    "Equicord",
+    "src/equicordplugins/alwaysExpandProfiles/index.ts",
+    "4e4567b6b3465662dcf967f3d26e5a54351298b242bfbe42806866ab1c3cfbaa"
+  ],
+  "CleanerChannelGroups": [
+    "Hides all channels in collapsed categories, even if they have unread messages.",
+    "Equicord",
+    "src/equicordplugins/cleanerChannelGroups/index.ts",
+    "fada14991944b3a9803b85cd8e085c68b59db59c40435b41ec7d07ec8cb871b2"
+  ],
+  "ClickableMentions": [
+    "Open a user popout by clicking a user mention in the unsent message composer.",
+    "TestCord",
+    "src/testcordplugins/ClickableMentions/index.tsx",
+    "e85ca065189b967a00edad0b7bb4c6ed72c8b41cdb6910af688e2ca32577e4f2"
+  ],
+  "DefaultStatusForever": [
+    "Make statuses default to last forever",
+    "Endcord",
+    "src/plugins/defaultStatusForever/index.ts",
+    "7b0bda8b07e2b829dac9159bf53a4909103e377fc581b1aa6dab5c48ff1d75fe"
+  ],
+  "FlattenCopyServerInfo": [
+    "Moves the Copy Server Info submenu items back into the server context menu.",
+    "Equicord",
+    "src/equicordplugins/flattenCopyServerInfo/index.ts",
+    "68d684c5840e76c4eccf9b048dd0f3dc9425fd09133819def334d1ed48400b8b"
+  ],
+  "NoEditedTimestamp": [
+    "Removes the '(edited)' label from all messages globally, not just your own.",
+    "TestCord",
+    "src/testcordplugins/noEditedTimestamp/index.ts",
+    "3717a2accfaedcde560ef1665f774033e3ffce40bcdb40e2fe2188edb1395334"
+  ],
+  "ProfileInCall": [
+    "Keeps the DM profile sidebar usable during private calls and activities.",
+    "TestCord",
+    "src/testcordplugins/profileInCall/index.tsx",
+    "a6fccd07a26e54ec18abd6a105f4b60d5ae1aa3d22fe4c5480144eec4188e617"
+  ],
+  "ShowResourceChannels": [
+    "shows the channels hidden behind the server resources in the channel list",
+    "Equicord",
+    "src/equicordplugins/showResourceChannels/index.ts",
+    "13951f6ba67b15d33673a4c67b52eb91940528417b01d5f10f32fb242446b040"
+  ],
+  "ShowSongName": [
+    "Shows song name instead of artist for Spotify activity",
+    "Equicord",
+    "src/equicordplugins/showSongName/index.tsx",
+    "d7e33ec09e28b590b5bd7fed38f7b21f04dd87490e062240d030eaa9bacb60b6"
+  ],
+  "SortReactions": [
+    "Sorts reactions by count in chat.",
+    "Endcord",
+    "src/plugins/SortReactions/index.ts",
+    "15eda24c19216edf8a3ca1a31731f9314529558dd8ccaef0f4fd5e622711bfb1"
+  ],
+  "StopAutoUnread": [
+    "Stops Discord from automatically bumping a channels notification setting to \"All Messages\"",
+    "Equicord",
+    "src/equicordplugins/stopAutoUnread/index.ts",
+    "d29fe243bef18ce39c3c16c8d807785d2f6f9f958e31ec6456ddfc1cc69a32bb"
+  ]
+}

@@ -25,4 +25,4 @@ await esbuild.build({
         build.onStart(()=>{writeFileSync(join(qa,"react.cjs"),'exports.React=require("react");');});
     }}]
 });
-writeFileSync(join(qa,"index.html"),`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PrismDock • UI test</title><link rel="stylesheet" href="preview.css"><body><div id="root"></div><script src="preview.js"></script></body></html>`);
+writeFileSync(join(qa,"index.html"),`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HexCord • UI test</title><link rel="stylesheet" href="preview.css"><body><div id="root"></div><script src="preview.js"></script></body></html>`);

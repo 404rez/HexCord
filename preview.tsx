@@ -6,7 +6,7 @@ import data from "@data";
 import "./preview.css";
 
 function Example(){
-    const [source,onSource]=useState("PrismDock");
+    const [source,onSource]=useState("HexCord");
     const [search,onSearch]=useState("");
     const [compact,setCompact]=useState(false);
     const [status,onStatus]=useState(0);
@@ -21,7 +21,7 @@ function Example(){
         (required?locked:cards).push(entry(name,<label className="vc-addon-card">
             <span className="vc-addon-header">{name}<input aria-label={name} type="checkbox" checked={enabled} disabled={required}
                 onChange={()=>setSelected(enabled?selected.filter(s=>s!==name):[...selected,name])}/></span>
-            <span className="vc-addon-note">{desc.replace("PrismDock · ","")}</span>
+            <span className="vc-addon-note">{desc.replace("HexCord · ","")}</span>
         </label>,enabled));
     }
     return <><div className="test-label">Offline preview · Sample switches only</div>
