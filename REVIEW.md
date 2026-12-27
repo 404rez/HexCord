@@ -1,0 +1,36 @@
+# Source review
+
+Preliminary static screening of pinned archives. No upstream installers or plugin JavaScript ran. No snapshot has been certified safe.
+
+Entries are plugin declarations in common source locations. Internal folders starting with an underscore are excluded. The scan omits large source files over 3 MB, nested and unconventional entry points, generated plugins and transitive dependencies. See inventory.json for skipped candidates and raw source paths.
+
+6,180 entries grouped into 1,167 catalog rows by normalized declared name, identical source or explicit alias. These rows are comparison groups, not a count of working or safe plugins. Common names can hide different implementations. Similar features with different names may remain. No discovered code is enabled by the catalog.
+
+## Review signals by repository
+
+Each column counts entries with a matching text pattern, including matches in comments. Native includes process APIs and bridges. Sensitive includes clipboard and credential terms. Neither a hit nor a lack of hits proves safety.
+
+| Snapshot | Entries | Network | Native | Dynamic | Sensitive | Storage |
+|---|---:|---:|---:|---:|---:|---:|
+| [Vendicated/Vencord](https://github.com/Vendicated/Vencord/tree/39263b01c71bc93d0c31dab5df4d28dfc99f29aa) | 168 | 27 | 11 | 0 | 10 | 10 |
+| [Equicord/Equicord](https://github.com/Equicord/Equicord/tree/3da8577e4f10acaf1a170c0e4b2bcac9771b7f47) | 374 | 70 | 36 | 0 | 38 | 50 |
+| [VitalArgon/Argon](https://github.com/VitalArgon/Argon/tree/3ae3622ac10d8fb9cf251e1289691c4aa0b0ae98) | 390 | 76 | 38 | 0 | 40 | 50 |
+| [KittyCord-Production/Kittycord](https://github.com/KittyCord-Production/Kittycord/tree/348ae0245b25605dae4f9f0faf695a91ee24539e) | 440 | 87 | 60 | 0 | 46 | 69 |
+| [EVCORD/evencord](https://github.com/EVCORD/evencord/tree/9b8ec60f6a47f34bd9e86c4d5b38f5b171500a54) | 423 | 78 | 41 | 0 | 42 | 57 |
+| [ImHisako/Illegalcord](https://github.com/ImHisako/Illegalcord/tree/b82821f54199d490a1bf5b53d613723dd1bb9d73) | 457 | 92 | 65 | 0 | 61 | 71 |
+| [kanvekin/Kernixcord](https://github.com/kanvekin/Kernixcord/tree/ea050618a453b23fbed23aacc2f24125647e2649) | 452 | 90 | 46 | 1 | 51 | 67 |
+| [Endcord/Endcord](https://github.com/Endcord/Endcord/tree/f25428eed516d004cef451bc67fecab687289381) | 467 | 79 | 4 | 0 | 43 | 65 |
+| [LOSTSTR/Esharq](https://github.com/LOSTSTR/Esharq/tree/d75b93a68fb8cf88bd636b2438ca8d7d6b21bfb6) | 478 | 92 | 45 | 0 | 53 | 80 |
+| [TestcordDev/TestCord](https://github.com/TestcordDev/TestCord/tree/1504442e9b7a09dcc27bdf8aaea6883d0934e4b5) | 883 | 183 | 126 | 6 | 135 | 169 |
+| [MasuRii/OpenCord](https://github.com/MasuRii/OpenCord/tree/05169dfdb224ba878099cc8e6754df21bf174655) | 1132 | 224 | 127 | 3 | 147 | 186 |
+| [nightcord/nightcord](https://source.nightcord.st/nightcord/nightcord/src/commit/a1e62580a6ea99890ae7ed9ea0cad18d18ca1a86) | 516 | 122 | 67 | 0 | 69 | 100 |
+
+## Exclusions
+
+Kernixcord, OpenCord and Nightcord contain 1, 3 and 3 compiled discord_voice.node files respectively under stereoInstaller.desktop. Excluded along with every upstream executable, account integration, plugin loader and update mechanism. The root package.json files had no preinstall, install, postinstall or prepare scripts. This does not cover dependencies or custom scripts.
+
+All twelve snapshots carried GPL version 3 license text at the root. Per-file provenance still needs review before porting code. Pins identify the upstream revisions requested. Archive digests in inventory.json identify the bytes inspected locally, not publisher signatures.
+
+## Reproduce
+
+Use Python 3.11+ with the ZIP files listed in pins.json named after each repository, e.g. Vencord.zip. Run `python scan.py PATH_TO_ZIPS` then `python build.py`. The app also works directly from the checked-in catalog without downloading anything.

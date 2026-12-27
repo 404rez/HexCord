@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'">
+<title>PrismDock · Style studio</title>
+<link rel="stylesheet" href="studio.css">
+<script defer src="catalog.js"></script><script defer src="styles.js"></script><script defer src="studio.js"></script></head>
+<body><header><div class="brand"><svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true"><path fill="#baacf9" d="M17 1 1 30h8L21 8z"/><path fill="#85edd4" d="m23 11-4 7 6 12h9z"/><path fill="#fff" d="m17 21-5 9h10z"/></svg> PrismDock</div>
+<nav><button id="studio" aria-pressed="true">Studio</button><button id="browse" aria-pressed="false">Plugin catalog</button></nav><small class="status">● &nbsp; Offline</small></header>
+<main><section id="workspace">
+<div class="intro"><div><small>01 &nbsp; / &nbsp; STYLE STUDIO</small><h1>Make chat yours.</h1><p>Mix visual plugins in a local preview. Export just the styles you pick.</p></div><div class="actions"><button id="reset">Reset</button><button class="primary" id="download">↓ &nbsp; Export CSS</button></div></div>
+<div class="layout"><div><div class="bar"><h2>Live preview</h2><span>Sample messages</span></div>
+<article><div class="sidebar_demo"><b>Orbit Club</b><div>⌄ &nbsp; LOUNGE</div><span># &nbsp; general</span><strong># &nbsp; design</strong><span># &nbsp; projects</span><span># &nbsp; off-topic</span></div>
+<div class="chatContent_demo"><h3># &nbsp; design</h3><div class="messages_demo">
+<div><i>A</i><div><b>Avery</b><time>10:29</time><p>First pass on the new cover. Thoughts?</p><div class="cover"><div></div></div></div></div>
+<div><i>K</i><div><b>Kai</b><time>10:32</time><p>Love the colors <span class="mention_demo">@Avery</span>! Can we use this for the next meetup?</p></div></div>
+<div><i>M</i><div><b>Mika</b><time>10:35</time><p>Yes! I added it to the <span class="anchor_demo">design board</span>.</p></div></div>
+<div><i>A</i><div><b>Avery</b><time>10:37</time><p>I'll share the final version here.</p></div></div>
+</div><div class="channelTextArea_demo"><div class="scrollableContainer_demo"><span>Message #design</span><span class="buttons_demo">＋ &nbsp; ☺</span></div></div></div></article>
+<div class="bar"><span id="summary" aria-live="polite"></span><button id="clear">Clear all</button></div>
+<p class="fine">This preview uses fictional data. Discord is not connected. Exported CSS depends on the host's class names.</p></div>
+<div><div class="bar"><h2>Style plugins</h2><span>CSS only</span></div><div id="options"></div></div></div></section>
+<section id="directory" hidden><small>02 &nbsp; / &nbsp; SOURCE INDEX</small><h1>Plugin catalog</h1>
+<p>Compare entries across 12 projects. Signals are text matches and may be false positives. Catalog code never runs.</p>
+<div class="filters"><input type="search" id="query" placeholder="Search names and aliases" aria-label="Search names and aliases"><select id="source" aria-label="Project"><option value="">All projects</option></select><select id="signal" aria-label="Filter"><option value="">All entries</option><option value="copies">Multiple entries</option><option value="variants">Different versions</option><option value="network">Network signal</option><option value="sensitive">Sensitive API signal</option><option value="native">Native signal</option><option value="dynamic">Dynamic code signal</option><option value="storage">Storage signal</option></select></div>
+<div class="bar"><span id="count" aria-live="polite"></span><span>Expand a row for sources</span></div><div id="rows"></div><button id="more">Show more</button></section>
+</main><footer>PrismDock &nbsp; / &nbsp; 0.1 &nbsp; · &nbsp; Independent project &nbsp; · &nbsp; GPL v3</footer></body></html>
