@@ -33,6 +33,25 @@ def adapters():
         code = 'tags: ["Utility"], contextMenus: { %s: copyMenu(%s, %s) }' % tuple(json.dumps(x) for x in (target,name,label))
         yield name, "Copy", description, imports, code, None
 
+    for name,(cmd,desc) in read("tools").items():
+        imports=IMPORT+'import { makeTool } from "../../prismdock/library";'
+        code='tags: ["Commands"], dependencies: ["CommandsAPI"], commands: [makeTool(%s, %s)]' % (json.dumps(cmd),json.dumps(desc))
+        yield name,"Local" if name!="IconExport" else "Copy","/"+cmd+" \u00b7 "+desc,imports,code,None
+    yield "ServerSearch","Local","Open quick switcher from the server list.",IMPORT+'import { mountSearch, unmountSearch } from "../../prismdock/library";','tags: ["Utility"], dependencies: ["ServerListAPI"], start: mountSearch, stop: unmountSearch',None
+
+    for name, description in read("details").items():
+        imports = IMPORT + 'import { addMessageAccessory, removeMessageAccessory } from "@api/MessageAccessories";\nimport { detail } from "../../prismdock/details";'
+        code = """tags: ["Chat"], dependencies: ["MessageAccessoriesAPI"],
+    start() {
+        addMessageAccessory("hc-NAME", props => {
+            if (!props.message) return null;
+            const result = detail("NAME", props.message);
+            return result ? <div className="hc-detail">{result}</div> : null;
+        });
+    },
+    stop() { removeMessageAccessory("hc-NAME"); }""".replace("NAME", name)
+        yield name, "Chat", description, imports, code, None
+
     for name, description in read("badges").items():
         imports = IMPORT + """import { addMessageAccessory, removeMessageAccessory } from "@api/MessageAccessories";
 import { badge } from "../../prismdock/badges";"""

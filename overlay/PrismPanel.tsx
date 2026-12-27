@@ -26,7 +26,7 @@ const accents = ["Silver","Crimson","Lavender","Mint"];
 export function entry(name:string, card:ReactNode, enabled:boolean) {
     const kind = groups[name] || "Built-in";
     return <div key={name} className="pd-entry" data-enabled={enabled}>
-        <div className="pd-byline">
+        <div className="pd-byline" title={name}>
             <svg aria-hidden="true" viewBox="0 0 24 24"><path d={paths[kind]} /></svg>
             <span>{kind}</span>
         </div>
@@ -77,23 +77,26 @@ export function PrismPanel(p: Props) {
                     onKeyDown={e=>{if(e.key==="Escape" && p.search){ e.stopPropagation(); e.preventDefault(); p.onSearch(""); }}}
                     onChange={e=>p.onSearch(e.currentTarget.value)} />
             </label>
+        </div>
+        <div className="pd-filters">
             <select aria-label="Filter by status" value={p.status} onChange={e=>p.onStatus(Number(e.currentTarget.value))}>
                 {p.statuses.map((s,i)=><option value={i} key={s}>{s}</option>)}
             </select>
-        </div>
-        <div role="group" aria-label="Source and behavior" className="pd-pills">
-            {sources.map(s=><button type="button" key={s} onClick={()=>p.onSource(s)} aria-pressed={p.source===s}>{s}</button>)}
+            <div className="pd-tags">{p.hostFilters}</div>
+            <select aria-label="Filter by source or behavior" value={p.source} onChange={e=>p.onSource(e.currentTarget.value)}>
+                {sources.map(s=><option key={s} value={s}>{s==="All"?"All types":s}</option>)}
+            </select>
         </div>
         <div className="pd-sub">
-            <span role="status">{count} {count===1?"match":"matches"}</span>
+            <span role="status">Plugins · {count}</span>
             <button type="button" onClick={()=>{p.onClear();searchBox.current?.focus();}}>Reset filters</button>
             <button type="button" aria-pressed={p.compact} onClick={()=>p.setCompact(!p.compact)}>Compact view</button>
         </div>
-        <details className="pd-options"><summary>Tags &amp; chat controls</summary>{p.hostFilters}{p.controls}</details>
         {p.source==="Sends" && <p className="pd-hint">These commands return text for Discord to send. Check the channel before using one.</p>}
         {p.source==="Patch" && <p className="pd-hint">These plugins change client behavior and may require a restart. Discord updates can break them.</p>}
         {p.source==="Copy" && <p className="pd-hint">Right-click to copy. These actions write to the clipboard only when selected.</p>}
         {p.source==="Local" && <p className="pd-hint">These tools display results locally. Keep private information out of chat inputs.</p>}
+        {p.controls && <details className="pd-options"><summary>Chat controls</summary>{p.controls}</details>}
         {p.cards.length>0 && <div className="pd-grid">{p.cards}</div>}
         {!count && <div className="pd-empty">{p.empty}</div>}
         {p.locked.length>0 && <details className="pd-options" open={!p.cards.length}>

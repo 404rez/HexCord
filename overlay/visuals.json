@@ -138,5 +138,21 @@
   "UnreadCountBadge": [
     "Give unread count badges a high contrast outline.",
     "[class*='numberBadge_']{outline:2px solid var(--text-default);outline-offset:1px;font-weight:800!important}"
+  ],
+  "HideFormFullscreen": [
+    "Hide the message composer during a fullscreen call.",
+    "body:has([class*='fullScreen_']) form:has([class*='channelTextArea_']){display:none!important}"
+  ],
+  "PerformanceMode": [
+    "Remove expensive backdrop blur and drop shadows from floating panels.",
+    "[class*='layer_'] :is([class*='popout_'],[class*='menu_'],[class*='backdrop_']){backdrop-filter:none!important;box-shadow:none!important}"
+  ],
+  "HideNitroUpsells": [
+    "Hide promotional upsell banners while keeping subscription controls available.",
+    "[class*='nitroUpsell_'],[class*='premiumUpsell_'],[class*='upsellBanner_']{display:none!important}"
+  ],
+  "KeyboardNavigation": [
+    "Make keyboard focus easier to follow throughout the app.",
+    "#app-mount :focus-visible{outline:3px solid var(--text-default)!important;outline-offset:2px!important}"
   ]
 }

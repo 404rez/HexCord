@@ -29,6 +29,9 @@ def check_plugins(folders):
             for name in NAMES.findall(body):
                 key = normalized(name)
                 key = aliases.get(key,key)
+                # Same action, different names in separate forks.
+                key = {"copyprofileid":"copyuserurls", "talkinreverse":"reversetext",
+                       "doubleclickedit":"messageclickactions"}.get(key,key)
                 if not key or key in seen:
                     raise ValueError(f"Duplicate or invalid ID {name} in {path} and {seen.get(key)}")
                 seen[key] = path
@@ -56,7 +59,7 @@ def panel(body):
                 enabled={available.filter(p => isPluginEnabled(p.name)).length}
                 total={available.length}
                 source={source} onSource={setSource}
-                statuses={["All states","Favorites","Enabled","Disabled","New","User plugins","API plugins"]}
+                statuses={["Show all","Show favorites","Show enabled","Show disabled","Show new","Show user plugins","Show API plugins"]}
                 status={searchValue.status}
                 onStatus={status => setSearchValue(prev => ({ ...prev, status }))}
                 search={searchValue.value} onSearch={onSearch}
@@ -111,10 +114,10 @@ def stage(base):
                 raise FileExistsError(file)
             files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
         path = "src/plugins/_core/settings.tsx"
-        files[path] = files[path].replace('title: "Plugins"', 'title: "Plugin library"').replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
+        files[path] = files[path].replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "General"')
                        .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
-                       .replace('Vencord $', 'HexCord 0.5 $')
+                       .replace('Vencord $', 'HexCord 0.6 $')
                        .replace('the Vencord settings', 'the HexCord settings')
                        .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
         tabdir = "src/components/settings/tabs/vencord/"

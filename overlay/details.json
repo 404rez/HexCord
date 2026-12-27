@@ -1,0 +1,14 @@
+{
+  "MessageColors": "Preview up to six hex colors under a message.",
+  "MarkdownTables": "Show a readable table under simple Markdown tables with up to 30 rows.",
+  "BetterForwardMeta": "Show the source server and channel of a forward when visible to you.",
+  "ReplyChain": "Show up to eight cached authors in the reply chain for this channel.",
+  "FriendsSince": "Show the friendship date on messages from friends.",
+  "BetterJoinedDate": "Show a cached server join date below messages.",
+  "ShowRolesInChat": "Show the highest server role below a message when cached.",
+  "LocalTimes": "Show a UTC or US time abbreviation in your local time for today.",
+  "AntiRickRoll": "Flag links to the original Rick Astley music video.",
+  "SuspiciousLinks": "Flag Markdown links where a displayed domain and destination differ.",
+  "RichMagnetLinks": "Show a magnet link’s file name as text without opening it.",
+  "IDTranslater": "Label bare channel IDs that match visible channels in this server."
+}

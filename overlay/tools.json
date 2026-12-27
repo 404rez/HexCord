@@ -1,0 +1,22 @@
+{
+  "ProfileCommand": [
+    "profile",
+    "Open your profile or another user's profile."
+  ],
+  "BetterMutualServers": [
+    "mutuals",
+    "List cached mutual servers with a user."
+  ],
+  "IconExport": [
+    "icons",
+    "Copy server emoji metadata as JSON."
+  ],
+  "DraftList": [
+    "drafts",
+    "List visible server channels with drafts."
+  ],
+  "VoiceCount": [
+    "voicecount",
+    "Count listeners by visible voice and stage channel."
+  ]
+}

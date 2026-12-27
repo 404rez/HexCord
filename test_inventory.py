@@ -30,8 +30,8 @@ class InventoryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             groups=generate(Path(work))
             plugins=check_plugins([Path(work)/"userplugins"])
-        self.assertEqual(len(groups),104)
-        self.assertEqual(len(plugins),104)
+        self.assertEqual(len(groups),126)
+        self.assertEqual(len(plugins),126)
         inventory = json.loads((ROOT / "inventory.json").read_text())["plugins"]
         upstream = {k for k,v in inventory.items() if any(i["repo"]=="Vencord" for i in v)}
         self.assertEqual(set(plugins) & upstream, set())
@@ -43,6 +43,14 @@ class InventoryTests(unittest.TestCase):
                 Path(tmp,f"{i}.ts").write_text(f"definePlugin({{ name: '{key}' }})")
             with self.assertRaises(ValueError):
                 check_plugins([Path(tmp)])
+
+    def test_overlapping_actions(self):
+        for pair in [("CopyProfileID","CopyUserURLs"),("TalkInReverse","ReverseText"),("DoubleClickEdit","MessageClickActions")]:
+            with tempfile.TemporaryDirectory() as tmp:
+                for i,key in enumerate(pair):
+                    Path(tmp,f"{i}.ts").write_text(f"definePlugin({{ name: '{key}' }})")
+                with self.assertRaises(ValueError):
+                    check_plugins([Path(tmp)])
 
     def test_style_parity(self):
         items=json.loads((ROOT / "styles.js").read_text().split(" = ",1)[1].strip().rstrip(";"))

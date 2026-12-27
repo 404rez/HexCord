@@ -19,14 +19,14 @@
     "Copy avatar URL",
     "Copy the selected user's global Discord avatar URL at 1024px."
   ],
-  "CopyProfileID": [
-    "user-context",
-    "Copy profile URL",
-    "Copy a Discord profile URL from the selected user ID."
-  ],
   "CopyMediaLink": [
     "message",
     "Copy attachment links",
     "Copy Discord CDN links for attached files. Signed links can expire."
+  ],
+  "CopyStatusUrls": [
+    "user-context",
+    "Copy status links",
+    "Copy HTTP links found in a cached custom status."
   ]
 }

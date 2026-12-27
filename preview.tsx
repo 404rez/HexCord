@@ -6,6 +6,7 @@ import data from "@data";
 import "./preview.css";
 
 function Example(){
+    const [tag,setTag]=useState("");
     const [accent,onAccent]=useState("Silver");
     const [source,onSource]=useState("HexCord");
     const [search,onSearch]=useState("");
@@ -17,18 +18,19 @@ function Example(){
     for(const [name,desc] of rows){
         const required=name==="CommandsAPI";
         const enabled=required||selected.includes(name);
+        if(tag && (tag==="Commands")!==desc.startsWith("/"))continue;
         if (!matchesSource(name,source)||!(name+" "+desc).toLowerCase().includes(search.toLowerCase()))continue;
         if ((status===1&&!enabled)||(status===2&&enabled))continue;
         (required?locked:cards).push(entry(name,<label className="vc-addon-card">
-            <span className="vc-addon-header">{name}<input aria-label={name} type="checkbox" checked={enabled} disabled={required}
+            <span className="vc-addon-header"><span className="vc-addon-name-author"><span className="vc-addon-title-container"><span className="vc-addon-title">{name}</span></span></span><input aria-label={name} type="checkbox" checked={enabled} disabled={required}
                 onChange={()=>setSelected(enabled?selected.filter(s=>s!==name):[...selected,name])}/></span>
             <span className="vc-addon-note">{desc.replace("HexCord · ","")}</span>
         </label>,enabled));
     }
     return <><div className="test-label">Offline preview · Sample switches only</div>
         <PrismPanel {...{accent,onAccent,source,onSource,search,onSearch,status,onStatus,compact,setCompact,cards,locked}}
-            statuses={["All states","Enabled","Disabled"]} enabled={selected.length+1} total={rows.length}
-            changes={null} empty="No matches" controls="Host controls unavailable in the preview." hostFilters={null}
-            onClear={()=>{onSource("All");onSearch("");onStatus(0);}}/></>;
+            statuses={["Show all","Show enabled","Show disabled"]} enabled={selected.length+1} total={rows.length}
+            changes={null} empty="No matches" controls={<span>Sample controls</span>} hostFilters={<select aria-label="Filter by tags" value={tag} onChange={e=>setTag(e.currentTarget.value)}><option value="">Filter by tags</option><option>Commands</option></select>}
+            onClear={()=>{setTag("");onSource("All");onSearch("");onStatus(0);}}/></>;
 }
 createRoot(document.getElementById("root")!).render(<Example/>);

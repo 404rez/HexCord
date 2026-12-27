@@ -9,16 +9,33 @@ const requireBase = createRequire(join(base,"package.json"));
 const { transformSync } = requireBase("esbuild");
 const registry = new Map(), accessories = new Map(), commands = new Map();
 const local=[],clipboard=[],alerts=[];
+let serverButton;
+const events=[];
+const channel={id:"example",type:11,guild_id:"g",name:"general"};
 const stubs = {
-    "@utils/discord": {copyWithToast: value=>clipboard.push(value)},
+    "@api/ServerList":{ServerListRenderPosition:{Above:1},addServerListElement:(_,fn)=>{serverButton=fn;},removeServerListElement:(_,fn)=>{assert.equal(serverButton,fn);serverButton=null;}},
+    "@components/Icons":{SearchIcon:"svg"},
+    "@utils/discord": {openUserProfile:id=>events.push(id),copyWithToast: value=>clipboard.push(value)},
     "@webpack/common": {
         showToast: alert=>alerts.push(alert),
-        ChannelStore:{getChannel:id=>id==="example"?{type:11}:undefined},
+        ChannelStore:{getChannel:id=>["example","12345678901234567"].includes(id)?channel:undefined,
+            getMutableGuildChannelsForGuild:()=>[channel,{type:2,name:"Talk",id:"v"},{type:2,name:"Hidden",id:"h"}]},
+        PresenceStore:{getActivities:()=>[{type:4,state:"go https://example.org/"}]},
+        GuildRoleStore:{getSortedRoles:()=>[{position:1,id:"1",name:"New"},{position:3,id:"2",name:"Owner"}]},
+        GuildStore:{getGuild:()=>({name:"Home"}),getGuilds:()=>[{id:"g",name:"Home"}]},
+        GuildMemberStore:{getMember:()=>({joinedAt:"2025-01-02",roles:["1","2"]})},
+        RelationshipStore:{isFriend:()=>true,isBlocked:()=>false,getSince:()=>"2023-02-01"},
+        MessageStore:{getMessage:()=>({author:{username:"Alice"},messageReference:{channel_id:"example",message_id:"a"}})},
+        PermissionStore:{can:(_,c)=>c.id!=="h"},PermissionsBits:{VIEW_CHANNEL:1},
+        VoiceStateStore:{getVoiceStatesForChannel:()=>({a:{},b:{}})},
+        DraftStore:{getDraft:()=>"private"},DraftType:{ChannelMessage:1},
+        UserStore:{getCurrentUser:()=>({id:"self"})}, EmojiStore:{getGuildEmoji:()=>[{name:"smile",id:"3"}]},
+        FluxDispatcher:{dispatch:e=>events.push(e.type)},
         UserProfileStore:{getUserProfile:()=>({themeColors:[0xff,0xff9000]})},
         Menu:{MenuItem:props=>props}
     },
     "@api/Commands": {
-        RequiredMessageOption:{}, findOption:(opts,name)=>opts[name],
+        ApplicationCommandOptionType:{USER:6},RequiredMessageOption:{}, findOption:(opts,name)=>opts[name],
         ApplicationCommandInputType:{BUILT_IN:1,BUILT_IN_TEXT:2},
         sendBotMessage: (id,output)=>local.push(output.content)
     },
@@ -30,13 +47,13 @@ const stubs = {
     "@utils/types": def => def
 };
 const create = (component, props, ...children) =>
-    typeof component === "function" ? component(props) : children.flat(Infinity).join("");
+    component==="button"?props:typeof component === "function" ? component(props) : children.flat(Infinity).join("");
 const read = file=>readFileSync(file,"utf8").replaceAll("\r\n","\n");
 function load(path) {
     const code=read(path);
     assert(!/\b(fetch|XMLHttpRequest|WebSocket|eval|localStorage|navigator|document|child_process|getToken)\b/.test(code));
     const context = {
-        module:{exports:{}},create,TextDecoder,atob,
+        module:{exports:{}},create,TextDecoder,atob,URL,URLSearchParams,
         require(id){
             if (id === "./style.css?managed") return read(resolve(path,"../style.css"));
             assert(Object.hasOwn(stubs,id),id);
@@ -50,6 +67,11 @@ for(const [name,id] of [["math","./math"],["tools","./tools"],["command","../../
     const path=join(base,"src/prismdock",name+".ts");
     assert.equal(read(path),read("overlay/logic/"+name+".ts"));
     stubs[id]=load(path);
+}
+for(const n of ["details","library"]){
+    const file=join(base,"src/prismdock",n+".tsx");
+    assert.equal(read(file),read("overlay/logic/"+n+".tsx"));
+    stubs["../../prismdock/"+n]=load(file);
 }
 const menuPath=join(base,"src/prismdock/copyMenu.tsx");
 assert.equal(read(menuPath),read("overlay/logic/copyMenu.tsx"));
@@ -75,9 +97,9 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
         commands.set(cmd.name,cmd);
     }
 }
-assert.equal(registry.size,104);
-assert.equal(commands.size,35);
-assert.equal(accessories.size,7);
+assert.equal(registry.size,126);
+assert.equal(commands.size,40);
+assert.equal(accessories.size,19);
 function run(id,message){
     local.length=0;
     return commands.get(id).execute({message},{channel:{id:"local"}});
@@ -128,15 +150,50 @@ assert.equal(render({message:{content:"a b c d e 🌻"}}),"6 words, 11 character
 const id=String(BigInt(Date.now()-1420070400000-60000)<<22n);
 const message={id,pinned:true,author:{id},attachments:[{filename:"strobe.mp4"}]};
 for(const [key,fn] of accessories){
-    if(key==="word-count")continue;
+    if(key==="word-count"||key.startsWith("hc-"))continue;
     assert.equal(fn({}),null);
     assert(fn({message,channel:{type:11}}),key);
 }
+const ref={channel_id:"example",message_id:"a"};
+const cases={
+    MarkdownTables:["Name|Rank\n---|---\nBob|1","Bob"],
+    LocalTimes:["12:30 UTC","local"], MessageColors:["#abcdef","#ABCDEF"],
+    IDTranslater:["12345678901234567","#general"],
+    BetterJoinedDate:["","2025-01-02"], FriendsSince:["","2023-02-01"],
+    ShowRolesInChat:["","Owner"],ReplyChain:["","Alice",{messageReference:ref}],
+    BetterForwardMeta:["","Home",{messageReference:ref,messageSnapshots:[{}]}],
+    RichMagnetLinks:["magnet:?xt=abc&dn=Hello+World","Hello World"],
+    SuspiciousLinks:["[good.org](https://other.org)","other.org"],
+    AntiRickRoll:["https://youtu.be/dQw4w9WgXcQ","Rickroll"]
+};
+for(const [name,[content,expected,extra]] of Object.entries(cases)){
+    const fn=accessories.get("hc-"+name);
+    assert.equal(fn({}),null);
+    assert.equal(fn({message:{}}),null);
+    const output=fn({message:{...message,channel_id:"example",content,...extra}});
+    assert(output?.includes(expected),name);
+    if(name==="ReplyChain")assert.equal(output.split("Alice").length,2);
+}
+for(const [name,content] of [["LocalTimes","25:00 UTC"],["MessageColors","||#abcdef||"],["MarkdownTables","a|b\n---|---\nc"],["SuspiciousLinks","[a.org](https://a.org)"]])
+    assert.equal(accessories.get("hc-"+name)({message:{content}}),null);
+serverButton().onClick();
+assert.equal(events.pop(),"QUICKSWITCHER_SHOW");
+for(const [name,expected] of [["mutuals","Home"],["drafts","#general"],["voicecount","Talk"]]){
+    await commands.get(name).execute({user:id},{channel});
+    const result=local.pop();
+    assert(result.includes(expected)&&!result.includes("Hidden")&&!result.includes("private"));
+}
+await commands.get("profile").execute({user:id},{channel});
+assert.equal(events.pop(),id);
+await commands.get("icons").execute({},{channel});
+assert.equal(JSON.parse(clipboard.pop())[0].name,"smile");
+stubs["@webpack/common"].PermissionStore.can=()=>false;
+assert.equal(accessories.get("hc-IDTranslater")({message:{channel_id:"example",content:"12345678901234567"}}),null);
 const avatar="https://cdn.discordapp.com/avatars/"+id+"/a_b.webp?size=1024";
 const media="https://cdn.discordapp.com/attachments/1/2/test.png";
 const target={user:{id,getAvatarURL:()=>avatar},message:{attachments:[{url:media}],stickerItems:[{id,format_type:1},{id,format_type:1}]}};
 for(const [name,expected] of [
-    ["CopyProfileID","https://discord.com/users/"+id],["CopyMediaLink",media],
+    ["CopyStatusUrls","https://example.org/"],["CopyMediaLink",media],
     ["CopyUserMention","<@"+id+">"],["AvatarGrabber",avatar],
     ["CopyProfileColors","#0000ff #ff9000"],["CopyStickerLinks","https://cdn.discordapp.com/stickers/"+id+".png"]
 ]){
@@ -162,12 +219,13 @@ assert.equal(invalid.length,0);
 assert.equal(accessories.get("pd-ChannelBadges")({message:{channel_id:"example"}}),"Public thread");
 for(const p of registry.values())p.stop?.();
 assert.equal(accessories.size,0);
+assert.equal(serverButton,null);
 const css=[...registry.values()].filter(p=>p.managedStyle).map(p=>p.managedStyle);
-assert.equal(new Set(css).size,41);
+assert.equal(new Set(css).size,45);
 for(const style of css) assert(!/@import|url\s*\(|expression\s*\(/i.test(style));
 for(const path of ["renderer.js","extension.js","vencordDesktopRenderer.js"]){
     const bundle=read(join(base,"dist",path));
     for(const id of registry.keys())assert(bundle.includes(id),id+" missing from "+path);
-    assert(bundle.includes("Plugin library") && bundle.includes("pd-shell"));
+    assert(bundle.includes("Filter by source or behavior") && bundle.includes("pd-shell"));
 }
-console.log("104 registrations · 35 commands, 7 badges, 41 styles, 6 clipboard actions, 15 patch definitions · 3 bundles checked");
+console.log("126 registrations · 40 commands, 19 annotations, 45 styles, server search, 6 clipboard actions, 15 patch definitions · 3 bundles checked");

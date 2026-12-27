@@ -41,6 +41,9 @@ def main():
     }
     for k,(_,desc,_) in json.loads((HERE/"styles.js").read_text().split(" = ",1)[1].strip().rstrip(";")).items():
         original[k[0].upper()+k[1:]]=desc
+    commands.update(read("tools"))
+    chat.update(read("details"))
+    chat["ServerSearch"]="Open quick switcher from the server list."
     for category in ("Local","Sends","Chat","Copy","Style","Patch"):
         lines += ["", "## "+category, "", "| Plugin | Behavior | Catalog source |", "| --- | --- | --- |"]
         for name,group in sorted(groups.items()):

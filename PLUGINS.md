@@ -1,6 +1,6 @@
 # Plugin selection
 
-104 HexCord additions and 168 upstream groups are present in source. 895 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+126 HexCord additions and 168 upstream groups are present in source. 873 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
 The original nine additions are described in the README. Patch entries adapt upstream code with attribution in each file and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
@@ -18,20 +18,25 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
+| BetterMutualServers | `/mutuals` · List cached mutual servers with a user. | Equicord |
 | BetterTimeMention | `/readtime` · Read a Discord timestamp in UTC. | Equicord |
 | Calculator | `/calc` · Evaluate arithmetic, e.g. (18 + 4) * 2. Local result. | Endcord |
 | Calendar | `/pdmonth` · Display a Monday-first calendar for YYYY-MM. Local result. | evencord |
 | CleanChannelName | `/channelname` · Preview a lowercase channel slug. | Equicord |
 | DecodeBase64 | `/unpack64` · Decode UTF-8 base64 as inert text. Local result. | Equicord |
 | DeepLinks | `/deeplink` · Turn a Discord channel URL into a desktop link. | Kittycord |
+| DraftList | `/drafts` · List visible server channels with drafts. | Endcord |
 | FileConverter | `/filesize` · Display a byte count in KiB and MiB. | TestCord |
 | GoogleThat | `/googlethat` · Prepare a Google search URL without making a request. Local result. | Equicord |
 | NormalizeMessageLinks | `/fixlinks` · Convert PTB and Canary message links to standard URLs. Local result. | Equicord |
+| ProfileCommand | `/profile` · Open your profile or another user's profile. | Kernixcord |
 | SafeNumbers | `/digits` · Group long digit strings without losing precision. | TestCord |
+| ServerSearch | Open quick switcher from the server list. | Equicord |
 | SplitLargeMessages | `/splittext` · Preview chunks of up to 500 code points. Never sends automatically. | Equicord |
 | TimestampMaker | `/timestamp` · Build a relative Discord timestamp from Unix seconds. | OpenCord |
 | Timezones | `/pdtime` · Look up the current time in a zone such as Asia/Tokyo. Local result. | Equicord |
 | UnitConverter | `/convert` · Convert distance, mass, time or temperature. Try 5 mi to km. Local result. | Equicord |
+| VoiceCount | `/voicecount` · Count listeners by visible voice and stage channel. | Kittycord |
 | WikiLookup | `/wiki` · Make a Wikipedia search link without contacting the site. | evencord |
 | ZeroWidthSanitizer | `/cleantext` · Remove zero-width spaces, word joiners and BOM. Local result. | evencord |
 
@@ -63,12 +68,24 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
+| AntiRickRoll | Flag links to the original Rick Astley music video. | TestCord |
+| BetterForwardMeta | Show the source server and channel of a forward when visible to you. | TestCord |
+| BetterJoinedDate | Show a cached server join date below messages. | TestCord |
 | ChannelBadges | Identify thread, announcement and forum channels in chat. | Equicord |
 | ContentWarning | Flag attachments with flashing-light keywords in their filenames. | Equicord |
+| FriendsSince | Show the friendship date on messages from friends. | nightcord |
+| IDTranslater | Label bare channel IDs that match visible channels in this server. | Kernixcord |
+| LocalTimes | Show a UTC or US time abbreviation in your local time for today. | Endcord |
+| MarkdownTables | Show a readable table under simple Markdown tables with up to 30 rows. | Equicord |
+| MessageColors | Preview up to six hex colors under a message. | Equicord |
 | NewUserIndicator | Label authors whose account was created in the past seven days. | TestCord |
 | PinIcon | Mark pinned messages below their text. | Equicord |
 | RealtimeTimestamps | Show exact local send times including seconds. | evencord |
+| ReplyChain | Show up to eight cached authors in the reply chain for this channel. | Endcord |
+| RichMagnetLinks | Show a magnet link’s file name as text without opening it. | Equicord |
 | ShowID | Show the author's numeric ID below messages. | evencord |
+| ShowRolesInChat | Show the highest server role below a message when cached. | Equicord |
+| SuspiciousLinks | Flag Markdown links where a displayed domain and destination differ. | Endcord |
 | WordCount | Count words and Unicode code points under longer messages. | Endcord |
 
 ## Copy
@@ -78,9 +95,10 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | AvatarGrabber | Copy the selected user's global Discord avatar URL at 1024px. | evencord |
 | CopyMediaLink | Copy Discord CDN links for attached files. Signed links can expire. | Endcord |
 | CopyProfileColors | Copy cached profile colors as hex codes. Open the profile first. | Equicord |
-| CopyProfileID | Copy a Discord profile URL from the selected user ID. | nightcord |
+| CopyStatusUrls | Copy HTTP links found in a cached custom status. | Equicord |
 | CopyStickerLinks | Copy Discord CDN links for the stickers on a message. | Endcord |
 | CopyUserMention | Copy a mention for the selected user without inserting or sending it. | Equicord |
+| IconExport | `/icons` · Copy server emoji metadata as JSON. | Kittycord |
 
 ## Style
 
@@ -101,15 +119,19 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | GridFloor | Add a static perspective grid at the bottom of chat. | Esharq |
 | HelloKittyTheme | Use a rose and cream color palette for the sidebar and composer. | Kittycord |
 | HideChatButtons | Hide gift, GIF and sticker shortcuts in the composer. | Equicord |
+| HideFormFullscreen | Hide the message composer during a fullscreen call. | TestCord |
+| HideNitroUpsells | Hide promotional upsell banners while keeping subscription controls available. | OpenCord |
 | HideSidebarTabs | Hide Shop and Nitro links in the DM sidebar. | TestCord |
 | HideStatusPrompts | Hide italic status suggestions without hiding your status. | TestCord |
 | HideSuggestedChannels | Hide the suggested channels section in English clients. | Endcord |
+| KeyboardNavigation | Make keyboard focus easier to follow throughout the app. | Equicord |
 | MentionColors | Distinguish role, user and channel mentions with different accents. | Endcord |
 | ModalFade | Apply a soft blur to the backdrop behind dialogs. | TestCord |
 | MoreJumboEmoji | Enlarge standalone emoji in chat. | Endcord |
 | NeonGlow | Light up links and avatars on hover. | OpenCord |
 | NoRoleHeaders | Visually collapse role headings in the member list. | Equicord |
 | PastelMentions | Highlight mentions with a two-color gradient. | OpenCord |
+| PerformanceMode | Remove expensive backdrop blur and drop shadows from floating panels. | Kittycord |
 | ReadableSpoilers | Outline spoilers without revealing them. | Endcord |
 | RoundedVCPFP | Round the corners of voice call tiles. | TestCord |
 | SettingsGlint | Highlight the selected settings item with a cyan rail. | Kittycord |

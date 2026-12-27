@@ -2,7 +2,7 @@
 import { NavContextMenuPatchCallback } from "@api/ContextMenu";
 import { copyWithToast } from "@utils/discord";
 import type { Message, User } from "@vencord/discord-types";
-import { Menu, showToast, UserProfileStore } from "@webpack/common";
+import { Menu, PresenceStore, showToast, UserProfileStore } from "@webpack/common";
 
 interface Target { message?: Message; user?: User; }
 
@@ -20,7 +20,11 @@ function getText(name:string,{message,user}:Target) {
         return [...new Set(links)].join("\n");
     }
     if(!user || !/^\d{16,20}$/.test(user.id)) return;
-    if(name==="CopyProfileID")return "https://discord.com/users/"+user.id;
+    if(name==="CopyStatusUrls"){
+        const status=PresenceStore.getActivities(user.id)?.find(a=>a.type===4)?.state;
+        const links=status?.match(/https?:\/\/[^\s<>]+/gi) ?? [];
+        return [...new Set(links.filter(s=>{try {return !!new URL(s).hostname;} catch {return false;}}))].join("\n");
+    }
     if(name==="CopyUserMention")return "<@"+user.id+">";
     if(name==="CopyProfileColors"){
         const colors=UserProfileStore.getUserProfile(user.id)?.themeColors;
