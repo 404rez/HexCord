@@ -1,12 +1,26 @@
 # PrismDock
 
-An experimental Discord mod built on a pinned Vencord revision, with nine optional plugins and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
+An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 50 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
 
 **Try it offline** — download the source, extract it, and open [index.html](index.html) in a recent Chromium browser. Toggle styles, export CSS, or search the source catalog. No account or package installation is required for the studio.
 
 ## What runs in the mod
 
-Search for PrismDock in plugin descriptions. Each addition is disabled by default on a fresh profile.
+Go to **Settings → PrismDock → Plugin library**. Search by name or command, select a behavior, and use the switch on a card. Open **Tags & chat controls** for finer filtering. Required modules are grouped separately. Restart when the host prompts you.
+
+![Plugin library in a local test fixture](settings.png)
+
+The screenshot uses the real panel with sample switches and data. Live cards and toggles come from Vencord. The standalone studio remains a preview of six styles.
+
+### What's in 0.2
+
+The [complete plugin list](PLUGINS.md) covers 18 styles, 13 message formatting commands, eight local tools, seven chat annotations and four clipboard actions. All 50 additions are optional and off by default on fresh profiles. The 41 new implementations use selected features from the catalog as references. They have narrower behavior than some original projects.
+
+- Try `/calc (40+2)*3`, `/convert 5 mi to km`, `/pdtime America/Toronto` or `/pdmonth 2028-02` for a local result.
+- **Sends** commands return message content. For example, `/polltext Lunch? | Pasta | Salad` formats a numbered list for the current channel.
+- **Copy** menu actions use cached data and write to the clipboard when clicked. They do not read clipboard contents.
+
+### Original nine additions
 
 | Plugin | Behavior |
 | --- | --- |
@@ -20,15 +34,15 @@ Search for PrismDock in plugin descriptions. Each addition is disabled by defaul
 | SunsetChat | Tints the conversation background |
 | VaporScrollbar | Colors scrollbar handles |
 
-The two commands produce message content. Use them only for text you intend to send. Unicode styling can be difficult to read with assistive technology. GlassPanels uses GPU blur and may reduce frame rates.
+The two formatting commands above produce message content. Use them only for text you intend to send. Unicode styling can be difficult to read with assistive technology. GlassPanels uses GPU blur and may reduce frame rates.
 
-The separate [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. It cannot install or execute catalog entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
+The separate [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 50 PrismDock additions and 949 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
 
 ## Before using a mod
 
 [Discord's terms](https://discord.com/terms) prohibit unauthorized modifications. Use of a modified client can put an account at risk. The offline studio works independently. PrismDock has no affiliation with Discord or any upstream project.
 
-The extension inherits Vencord's permissions and ability to run in Discord pages. Treat it as privileged software. The build changes the default auto-update preference to off. Existing settings may override it. No third-party binary from the comparison archives is included in the overlay. See [review limits](REVIEW.md). There is no safety certification or comparative performance benchmark.
+The extension inherits Vencord's permissions and ability to run in Discord pages. Treat it as privileged software. Staging verifies the upstream files it edits, checks normalized names and known aliases, and changes the default auto-update preference to off. Existing settings may override it. No third-party binary from the comparison archives is included in the overlay. See [review limits](REVIEW.md). There is no safety certification or comparative performance benchmark.
 
 ## Build from source
 
@@ -50,7 +64,7 @@ node test.mjs ../prism-base
 
 Staging changes both extension manifests, the default update preference and src/userplugins. It refuses to overwrite an existing plugin folder. The outputs in the upstream dist directory include desktop modules, a Chromium unpacked extension and a Firefox development archive. Desktop modules require a compatible host. They are not a standalone Windows executable.
 
-For an optional offline smoke test, install Python Playwright and its Chromium browser, then run `python smoke.py ../prism-base`. The test uses a disposable browser profile. It checks extension registration, studio controls, catalog filtering and mobile layout. The plugin tests stub host APIs. These checks do not establish live Discord compatibility.
+For an optional offline smoke test, install Python Playwright and its Chromium browser, then run `python smoke.py ../prism-base`. The test uses a disposable browser profile. It checks extension registration, studio controls, catalog filtering and mobile layout. The plugin tests stub host APIs. For the panel fixture, create an empty sibling directory named prism-qa and install React and React DOM 19.2.3 inside it. Then run `node preview.mjs ../prism-base ../prism-qa` and `python test_panel.py ../prism-qa` from this repository. Open the generated prism-qa/index.html to try the sample switches. These checks do not establish live Discord compatibility.
 
 ## Credits and license
 

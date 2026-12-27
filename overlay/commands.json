@@ -1,0 +1,21 @@
+{
+  "Calculator":["calc","Evaluate arithmetic, e.g. (18 + 4) * 2. Local result.","local"],
+  "UnitConverter":["convert","Convert distance, mass, time or temperature. Try 5 mi to km. Local result.","local"],
+  "DecodeBase64":["unpack64","Decode UTF-8 base64 as inert text. Local result.","local"],
+  "Timezones":["pdtime","Look up the current time in a zone such as Asia/Tokyo. Local result.","local"],
+  "Calendar":["pdmonth","Display a Monday-first calendar for YYYY-MM. Local result.","local"],
+  "ClapText":["clap","Send your words separated by clapping hands.","send"],
+  "SmallCaps":["smallcaps","Send small-cap Unicode text where equivalents exist.","send"],
+  "ReverseText":["reverse","Send text reversed by grapheme, preserving joined emoji.","send"],
+  "SpaceOut":["spaceout","Send text with spaces between characters.","send"],
+  "Starify":["starify","Send a message framed by stars.","send"],
+  "ColorText":["pdcolor","Send a colored ANSI block, e.g. cyan Hello. Rendering varies by device.","send"],
+  "PollMaker":["polltext","Send a numbered text poll. Use Question | Yes | No.","send"],
+  "WriteUpperCase":["sentence","Capitalize sentence openings and send the result.","send"],
+  "NoCaps":["lower","Send a lowercase version of your message.","send"],
+  "QuoteMessage":["pdquote","Send pasted lines as a block quote.","send"],
+  "ToneIndicators":["tone","Expand tone markers such as /j and /srs before sending.","send"],
+  "ZeroWidthSanitizer":["cleantext","Remove zero-width spaces, word joiners and BOM. Local result.","local"],
+  "NormalizeMessageLinks":["fixlinks","Convert PTB and Canary message links to standard URLs. Local result.","local"],
+  "GoogleThat":["googlethat","Prepare a Google search URL without making a request. Local result.","local"]
+}

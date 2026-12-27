@@ -36,6 +36,10 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as profile:
         assert tab.locator("details").count()==40
         tab.click("#more")
         assert tab.locator("details").count()==80
+        for option,n in [("PrismDock",50),("Vencord",168),("Catalog only",949)]:
+            tab.select_option("#coverage",option)
+            assert tab.locator("#count").inner_text().startswith(str(n)+" groups")
+        tab.select_option("#coverage","PrismDock")
         tab.fill("#query","CompactCompose")
         assert tab.locator("details").count()==1
         tab.select_option("#source","OpenCord")

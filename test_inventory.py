@@ -3,6 +3,7 @@ import tempfile
 import unittest
 import json
 from stage import check_plugins
+from adapters import generate
 
 ROOT = Path(__file__).parent
 
@@ -26,11 +27,22 @@ class InventoryTests(unittest.TestCase):
                 self.assertEqual(ids.setdefault(item["hash"],key),key)
 
     def test_unique_additions(self):
-        plugins = check_plugins([ROOT / "userplugins"])
-        self.assertEqual(len(plugins),9)
+        with tempfile.TemporaryDirectory() as work:
+            groups=generate(Path(work))
+            plugins=check_plugins([Path(work)/"userplugins"])
+        self.assertEqual(len(groups),50)
+        self.assertEqual(len(plugins),50)
         inventory = json.loads((ROOT / "inventory.json").read_text())["plugins"]
         upstream = {k for k,v in inventory.items() if any(i["repo"]=="Vencord" for i in v)}
         self.assertEqual(set(plugins) & upstream, set())
+        self.assertEqual(set(plugins) - set(inventory),set())
+
+    def test_alias_collision(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for i, key in enumerate(("AutoCorrect","AutoCorrectNC")):
+                Path(tmp,f"{i}.ts").write_text(f"definePlugin({{ name: '{key}' }})")
+            with self.assertRaises(ValueError):
+                check_plugins([Path(tmp)])
 
     def test_style_parity(self):
         items=json.loads((ROOT / "styles.js").read_text().split(" = ",1)[1].strip().rstrip(";"))

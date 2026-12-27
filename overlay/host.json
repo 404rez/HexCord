@@ -1,0 +1,7 @@
+{
+  "browser/manifest.json": "146ffb7504e5c486853cb1556ea7963ebc61bbc374b9dd512ef7be956023e8dc",
+  "browser/manifestv2.json": "3c6a3ab3a981365575076a5f4dea0c867cdaba8cf5705dae129a17b56d731620",
+  "src/api/Settings.ts": "feb80531c3abcf1b93b960a01a6b5febff735967f1c1f991c5e8fbd9f815a119",
+  "src/plugins/_core/settings.tsx": "0328c29fee58d973e727f9644b04209219c1db297bd544f36cf68333fafa8cfb",
+  "src/components/settings/tabs/plugins/index.tsx": "0d6a5cfd36234207bfa09473e7582890f2f0cb8fc7f8679103014a718c3f1f38"
+}

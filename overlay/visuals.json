@@ -1,0 +1,50 @@
+{
+  "CRTEffect": [
+    "Static scanlines behind the chat, without flicker.",
+    "[class*='messagesWrapper_'] { background-image: repeating-linear-gradient(0deg,transparent 0 3px,rgba(0,0,0,.09) 3px 4px); }"
+  ],
+  "GridFloor": [
+    "Add a static perspective grid at the bottom of chat.",
+    "[class*='chatContent_']::after { content:''; pointer-events:none; position:absolute; inset:auto 0 0; height:28%; background-image:linear-gradient(#89e8da24 1px,transparent 1px),linear-gradient(90deg,#ab89ff29 1px,transparent 1px); background-size:32px 32px; mask-image:linear-gradient(transparent,black); transform:perspective(220px) rotateX(40deg); transform-origin:bottom; }"
+  ],
+  "Starfield": [
+    "Add a stationary star pattern to the channel list.",
+    "[class*='sidebar_'] [class*='scroller_'] { background-image:radial-gradient(1px 1px at 10% 12%,#bdb1ff99,transparent),radial-gradient(1px 1px at 55% 41%,#93e7da88,transparent),radial-gradient(1px 1px at 30% 92%,#eeb6eb99,transparent); background-size:94px 92px; }"
+  ],
+  "SmartBidi": [
+    "Isolate code and links in mixed right-to-left and left-to-right text.",
+    "[class*='messageContent_'] { unicode-bidi:plaintext; } [class*='messageContent_'] :is(a,code,.mention) { unicode-bidi:isolate; }"
+  ],
+  "SmoothMessages": [
+    "Gently slide in the last chat row when motion is allowed.",
+    "@media (prefers-reduced-motion:no-preference) { @keyframes pd-row { from { transform:translateX(-4px); } to { transform:none; } } [data-list-id='chat-messages'] > li:last-of-type { animation:pd-row 130ms ease-out; } }"
+  ],
+  "SmoothUI": [
+    "Ease the appearance of menus and tooltips when motion is allowed.",
+    "@media (prefers-reduced-motion:no-preference) { @keyframes pd-menu { from { opacity:.8; } to { opacity:1; } } :is([role='menu'],[role='tooltip']) { animation:pd-menu 100ms ease-out; } }"
+  ],
+  "DisableAnimations": [
+    "Minimize CSS animation and transition time in the app.",
+    "#app-mount *, #app-mount *::before, #app-mount *::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; transition-duration:.01ms !important; scroll-behavior:auto !important; }"
+  ],
+  "HideStatusPrompts": [
+    "Hide italic status suggestions without hiding your status.",
+    "[class*='addStatusPrompt_'][class*='italicPrompt_'] { display:none !important; }"
+  ],
+  "ReadableSpoilers": [
+    "Outline spoilers without revealing them.",
+    "[class*='spoilerContent_'],[class*='spoilerWarning_'] { outline:1px dashed #a898eb; outline-offset:1px; border-radius:4px; }"
+  ],
+  "NoRoleHeaders": [
+    "Visually collapse role headings in the member list.",
+    "[class*='members_'] [class*='membersGroup_'] { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); }"
+  ],
+  "UrlHighlighter": [
+    "Underline external links in messages and increase their weight.",
+    "[class*='messageContent_'] a[href^='https://'],[class*='messageContent_'] a[href^='http://'] { font-weight:650; text-decoration:underline; text-underline-offset:3px; }"
+  ],
+  "ModalFade": [
+    "Apply a soft blur to the backdrop behind dialogs.",
+    "[class*='layer_'] [class*='backdrop_'],[class*='layerContainer_'] > [class*='backdrop_'] { backdrop-filter:blur(4px); }"
+  ]
+}

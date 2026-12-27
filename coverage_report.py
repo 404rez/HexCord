@@ -1,0 +1,60 @@
+"""Build the catalog status and integration guide from the same feature definitions."""
+import json
+from pathlib import Path
+import tempfile
+
+from adapters import generate, read, HERE
+from stage import check_plugins
+
+def main():
+    raw = json.loads((HERE/"inventory.json").read_text())["plugins"]
+    catalog = json.loads((HERE/"catalog.js").read_text().split(" = ",1)[1].strip().rstrip(";"))
+    with tempfile.TemporaryDirectory() as work:
+        groups=generate(Path(work))
+        keys=check_plugins([Path(work)/"userplugins"])
+    upstream={row[0] for row in catalog if "Vencord" in row[2]}
+    if set(keys)&upstream or not set(keys).issubset({row[0] for row in catalog}):
+        raise ValueError("Check upstream overlap")
+    manifest = {k:"PrismDock" for k in keys}
+    manifest.update({k:"Vencord" for k in upstream})
+    (HERE/"coverage.js").write_text("const coverage = "+json.dumps(manifest,sort_keys=True)+";\n")
+    lines=[
+        "# Plugin selection", "",
+        f"{len(keys)} PrismDock additions and {len(upstream)} upstream groups are present in source. {len(catalog)-len(manifest)} groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.",
+        "",
+        "The original nine additions are described in the README. The rest implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.",
+        "",
+        "All additions start off on a fresh profile. All enabled extensions share the host's capabilities. The labels describe the intended behavior of these implementations and do not enforce permissions.",
+        "",
+        "## Group guide", "",
+        "- Local commands use the host's local message display. They still run inside the client. Never type passwords, tokens or private material into them.",
+        "- Sends commands prepare message content for the selected channel when invoked. PollMaker creates a text list without native polling. ZeroWidthSanitizer preserves emoji joiners.",
+        "- Copy actions use cached data and write only on selection. A menu item may be absent until data is available.",
+        "- Chat annotations are rendered beneath messages. ContentWarning only matches specific filename keywords. It cannot classify media or prevent playback.",
+        "- Style plugins use CSS. DisableAnimations overrides smooth transitions while enabled. Selectors can change when Discord updates.",
+    ]
+    commands,styles,chat,menus=[read(name) for name in ("commands","visuals","badges","clipboard")]
+    original={
+        "BoldText":"/bold · Send Unicode bold text.",
+        "VaporwaveText":"/vaporwave · Send fullwidth text.",
+        "WordCount":"Count words and Unicode code points under longer messages."
+    }
+    for k,(_,desc,_) in json.loads((HERE/"styles.js").read_text().split(" = ",1)[1].strip().rstrip(";")).items():
+        original[k[0].upper()+k[1:]]=desc
+    for category in ("Local","Sends","Chat","Copy","Style"):
+        lines += ["", "## "+category, "", "| Plugin | Behavior | Catalog source |", "| --- | --- | --- |"]
+        for name,group in sorted(groups.items()):
+            if group!=category:continue
+            if name in original:desc=original[name]
+            elif name in commands:desc="`/"+commands[name][0]+"` · "+commands[name][1]
+            elif name in styles:desc=styles[name][0]
+            elif name in chat:desc=chat[name]
+            else:desc=menus[name][2]
+            origin="OpenCord" if name in original and group=="Style" else raw[name.lower()][0]["repo"]
+            desc=desc.replace("|","\\|")
+            lines.append(f"| {name} | {desc} | {origin} |")
+    (HERE/"PLUGINS.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
+    print(lines[2])
+
+if __name__=="__main__":
+    main()

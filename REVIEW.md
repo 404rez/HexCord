@@ -33,4 +33,4 @@ All twelve snapshots carried GPL version 3 license text at the root. Per-file pr
 
 ## Reproduce
 
-Use Python 3.11+ with the ZIP files listed in pins.json named after each repository, e.g. Vencord.zip. Run `python scan.py PATH_TO_ZIPS` then `python build.py`. The app also works directly from the checked-in catalog without downloading anything.
+Use Python 3.11+ with the ZIP files listed in pins.json named after each repository, e.g. Vencord.zip. Run `python scan.py PATH_TO_ZIPS` then `python build.py` and `python coverage_report.py`. The app also works directly from the checked-in catalog without downloading anything.

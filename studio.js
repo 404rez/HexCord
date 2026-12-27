@@ -43,10 +43,11 @@ for(const project of [...new Set(catalog.flatMap(row=>row[2]))].sort()) select.a
 let results=[],shown=0;
 function more(){
     const fragment=document.createDocumentFragment();
-    for(const [,name,projects,entries,flags,aliases,versions] of results.slice(shown,shown+40)){
+    for(const [id,name,projects,entries,flags,aliases,versions] of results.slice(shown,shown+40)){
         const row=document.createElement("details");
         const summary=row.appendChild(document.createElement("summary"));
         summary.textContent=name;
+        row.appendChild(document.createElement("p")).textContent="Build · "+(coverage[id]??"Catalog only");
         summary.appendChild(document.createElement("span")).textContent=entries+" entries · "+versions+" source versions";
         if(aliases.length>1) row.appendChild(document.createElement("p")).textContent="Names · "+aliases.join(", ");
         row.appendChild(document.createElement("p")).textContent=projects.join(" · ");
@@ -60,15 +61,16 @@ function more(){
 function filter(){
     const q=byId("query").value.toLowerCase().trim();
     const f=byId("signal").value;
+    const inclusion=byId("coverage").value;
     results=catalog.filter(([id,,repos,n,flags,aliases,v])=>
-        (!select.value||repos.includes(select.value))&&(!q||id.includes(q)||aliases.some(a=>a.toLowerCase().includes(q)))&&
+        (!inclusion||inclusion===(coverage[id]??"Catalog only"))&&(!select.value||repos.includes(select.value))&&(!q||id.includes(q)||aliases.some(a=>a.toLowerCase().includes(q)))&&
         (!f||(f==="copies"?n>1:f==="variants"?v>1:flags.includes(f))));
     byId("count").textContent=results.length+" groups · "+results.reduce((n,r)=>n+r[3],0)+" entries across all sources";
     byId("rows").replaceChildren();
     shown=0;more();
 }
 byId("more").onclick=more;
-for(const id of ["query","source","signal"])byId(id).oninput=filter;
+for(const id of ["query","source","signal","coverage"])byId(id).oninput=filter;
 for(const id of ["studio","browse"])byId(id).onclick=()=>{
     const browsing=id==="browse";
     byId("workspace").hidden=browsing;

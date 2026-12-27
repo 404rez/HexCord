@@ -1,0 +1,79 @@
+"""Generate narrow Vencord adapters only for explicitly selected features."""
+from pathlib import Path
+import json
+import re
+import shutil
+
+HERE = Path(__file__).resolve().parent
+OVERLAY = HERE / "overlay"
+HEADER = "// SPDX-License-Identifier: GPL-3.0-or-later\n"
+IMPORT = 'import definePlugin from "@utils/types";\n'
+
+
+def read(name):
+    return json.loads((OVERLAY / (name + ".json")).read_text(encoding="utf-8"))
+
+
+def adapters():
+    for name, (description, css) in read("visuals").items():
+        if re.search(r"url\s*\(|@import|expression\s*\(|\\\\", css, re.I):
+            raise ValueError(f"Disallowed CSS in {name}")
+        yield name, "Style", description, IMPORT + 'import managedStyle from "./style.css?managed";', 'tags: ["Appearance"], managedStyle', css
+
+    commands = {"bold", "vaporwave"}
+    for name, (cmd, description, mode) in read("commands").items():
+        if cmd in commands or mode not in {"send", "local"} or not re.fullmatch("[a-z][a-z0-9]+", cmd):
+            raise ValueError(cmd)
+        commands.add(cmd)
+        args = ", ".join(json.dumps(s) for s in (name.lower(), cmd, description, mode == "local"))
+        yield name, "Local" if mode == "local" else "Sends", "/"+cmd+" · "+description, IMPORT+'import { makeCommand } from "../../prismdock/command";', f'tags: ["Commands"], dependencies: ["CommandsAPI"], commands: [makeCommand({args})]', None
+
+    for name,(target,label,description) in read("clipboard").items():
+        imports=IMPORT+'import { copyMenu } from "../../prismdock/copyMenu";'
+        code = 'tags: ["Utility"], contextMenus: { %s: copyMenu(%s, %s) }' % tuple(json.dumps(x) for x in (target,name,label))
+        yield name, "Copy", description, imports, code, None
+
+    for name, description in read("badges").items():
+        imports = IMPORT + """import { addMessageAccessory, removeMessageAccessory } from "@api/MessageAccessories";
+import { badge } from "../../prismdock/badges";"""
+        code = """tags: ["Chat"], dependencies: ["MessageAccessoriesAPI"],
+    start() {
+        addMessageAccessory("pd-NAME", props => {
+            if (!props.message) return null;
+            const label = badge("NAME", props.message, props.channel?.type);
+            return label ? <span className="pd-label">{label}</span> : null;
+        });
+    },
+    stop() {
+        removeMessageAccessory("pd-NAME");
+    }""".replace("NAME", name)
+        if name == "ChannelBadges":
+            imports += '\nimport { ChannelStore } from "@webpack/common";'
+            code = code.replace("props.channel?.type", "props.channel?.type ?? ChannelStore.getChannel(props.message.channel_id)?.type")
+        yield name, "Chat", description, imports, code, None
+
+
+def generate(src):
+    dest = src / "userplugins"
+    shutil.copytree(HERE / "userplugins",dest)
+    shutil.copytree(OVERLAY / "logic", src / "prismdock")
+    groups = {p.name[0].upper()+p.name[1:]: ("Style" if (p/"style.css").exists() else "Chat" if p.name=="wordCount" else "Sends") for p in dest.iterdir()}
+    for name, group, description, imports, code, css in adapters():
+        if not re.fullmatch("[A-Za-z][A-Za-z0-9]+",name) or name in groups:
+            raise ValueError(name)
+        groups[name] = group
+        folder = dest / name
+        folder.mkdir()
+        if css:
+            (folder/"style.css").write_text(css+"\n",encoding="utf-8")
+        program = HEADER + imports + """
+
+export default definePlugin({
+    name: %s,
+    description: %s,
+    authors: [{ name: "PrismDock", id: 0n }],
+    %s
+});
+""" % (json.dumps(name), json.dumps(description), code)
+        (folder/("index.tsx" if group=="Chat" else "index.ts")).write_text(program,encoding="utf-8")
+    return groups

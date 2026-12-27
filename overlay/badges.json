@@ -1,0 +1,8 @@
+{
+  "PinIcon":"Mark pinned messages below their text.",
+  "ShowID":"Show the author's numeric ID below messages.",
+  "NewUserIndicator":"Label authors whose account was created in the past seven days.",
+  "RealtimeTimestamps":"Show exact local send times including seconds.",
+  "ContentWarning":"Flag attachments with flashing-light keywords in their filenames.",
+  "ChannelBadges":"Identify thread, announcement and forum channels in chat."
+}

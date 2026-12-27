@@ -1,46 +1,125 @@
-"""Stage PrismDock only into a clean, dedicated Vencord build tree."""
-from pathlib import Path
+"""Install the PrismDock overlay in a dedicated checkout of the pinned host."""
+import hashlib
 import json
+from pathlib import Path
 import re
 import shutil
 import sys
+import tempfile
 
-HERE = Path(__file__).resolve().parent
+from adapters import generate, HERE, OVERLAY
+
+PINS = json.loads((OVERLAY / "host.json").read_text())
+NAMES = re.compile(r"""definePlugin\(\s*\{\s*["']?name["']?\s*:\s*["'`]([^"'`]+)["'`]""")
+
+
+def normalized(name):
+    return re.sub("[^a-z0-9]", "", name.casefold())
+
+
 def check_plugins(folders):
+    aliases = json.loads((HERE / "aliases.json").read_text())
     seen = {}
     for folder in folders:
         for path in folder.rglob("*.ts*"):
             if not path.name.endswith((".ts", ".tsx")):
                 continue
             body = path.read_text(encoding="utf-8")
-            for name in re.findall(r'definePlugin\(\s*\{\s*name:\s*"([^"]+)"', body):
-                key = re.sub("[^a-z0-9]", "", name.lower())
+            for name in NAMES.findall(body):
+                key = normalized(name)
+                key = aliases.get(key,key)
                 if not key or key in seen:
                     raise ValueError(f"Duplicate or invalid ID {name} in {path} and {seen.get(key)}")
                 seen[key] = path
     return seen
 
+
+def panel(body):
+    body = body.replace('import { Divider } from "@components/Divider";','import { entry, matchesSource, PrismPanel } from "./PrismPanel";')
+    body = body.replace('React, SearchableSelect, Select, TextInput, Tooltip','React, SearchableSelect, Tooltip')
+    body = body.replace('import { isTruthy } from "@utils/guards";','')
+    body = body.replace('    const hasUserPlugins = useMemo(() => !IS_STANDALONE && Object.values(PluginMeta).some(m => m.userPlugin), []);','''    const [source, setSource] = useState("All");
+    const [compact, setCompact] = useState(false);''')
+    body = body.replace("if (!pluginFilter(p))", "if (!matchesSource(p.name, source) || !pluginFilter(p))")
+    body = body.replace("requiredPlugins.push(","requiredPlugins.push(entry(p.name,").replace("plugins.push(","plugins.push(entry(p.name,")
+    body = body.replace('                </Tooltip>\n            );','                </Tooltip>, isPluginEnabled(p.name)));')
+    body = body.replace('                    key={p.name}\n                />\n            );','                    key={p.name}\n                />, isPluginEnabled(p.name)));')
+    left = body.index("    return (\n        <SettingsTab>")
+    right = body.index("function makeDependencyList")
+    return body[:left] + """    const available = sortedPlugins.filter(p => !p.hidden && (p.settings || !p.name.endsWith("API") || showApi));
+    return (
+        <SettingsTab>
+            <PrismPanel
+                enabled={available.filter(p => isPluginEnabled(p.name)).length}
+                total={available.length}
+                source={source} onSource={setSource}
+                statuses={["All states","Favorites","Enabled","Disabled","New","User plugins","API plugins"]}
+                status={searchValue.status}
+                onStatus={status => setSearchValue(prev => ({ ...prev, status }))}
+                search={searchValue.value} onSearch={onSearch}
+                compact={compact} setCompact={setCompact}
+                onClear={() => {
+                    setSearchValue({ value:"", tags:[], status:SearchStatus.ALL });
+                    setSource("All");
+                }}
+                changes={changes.hasChanges && <ReloadRequiredCard required />}
+                controls={<UIElementsButton />}
+                hostFilters={<ErrorBoundary noop>
+                    <SearchableSelect
+                        options={PluginTags.map(tag => ({ label:tag, value:tag }))}
+                        value={searchValue.tags}
+                        onChange={tags => setSearchValue(prev => ({ ...prev,tags }))}
+                        closeOnSelect={false} placeholder="Filter by tags" multi
+                    />
+                </ErrorBoundary>}
+                cards={plugins} locked={requiredPlugins}
+                empty={<ExcludedPluginsList search={search} />}
+            />
+        </SettingsTab>
+    );
+}
+
+""" + body[right:]
+
+
 def stage(base):
     src = base / "src"
-    dest = src / "userplugins"
-    if dest.exists() or dest.is_symlink():
-        raise FileExistsError("Use a fresh build tree with no src/userplugins directory")
-    stock = check_plugins([src / "plugins"])
-    combined = check_plugins([src / "plugins", HERE / "userplugins"])
-    if len(stock)<160 or len(combined)-len(stock)!=9:
-        raise ValueError("Unexpected plugin set. Check the upstream revision.")
-    settings = src / "api/Settings.ts"
-    original = settings.read_text(encoding="utf-8")
-    if original.count("autoUpdate: true,")!=1:
-        raise ValueError("Unexpected updater defaults")
-    for filename in ["manifest.json","manifestv2.json"]:
-        path = base / "browser" / filename
-        manifest = json.loads(path.read_text(encoding="utf-8"))
-        manifest.update(name="PrismDock for Discord",description="Vencord with nine optional PrismDock plugins.",author="404rez and upstream contributors")
-        path.write_text(json.dumps(manifest,indent=4)+"\n",encoding="utf-8")
-    settings.write_text(original.replace("autoUpdate: true,", "autoUpdate: false,"),encoding="utf-8")
-    shutil.copytree(HERE / "userplugins",dest)
-    print(f"{len(stock)} base declarations including internal modules. {len(combined)} after staging.")
+    for dest in [src/"userplugins",src/"prismdock"]:
+        if dest.exists() or dest.is_symlink():
+            raise FileExistsError("Use a fresh build tree without "+str(dest))
+    files = {}
+    for name,digest in PINS.items():
+        text = (base/name).read_text(encoding="utf-8")
+        if hashlib.sha256(text.encode()).hexdigest() != digest:
+            raise ValueError("Unexpected upstream source: "+name)
+        files[name] = text
+    with tempfile.TemporaryDirectory() as work:
+        staging = Path(work)
+        groups = generate(staging)
+        stock = check_plugins([src/"plugins"])
+        combined = check_plugins([src/"plugins",staging/"userplugins"])
+        if len(stock)!=189 or len(combined)-len(stock)!=len(groups):
+            raise ValueError("Unexpected plugin set. Check the upstream revision.")
+        tab = "src/components/settings/tabs/plugins/"
+        files[tab+"index.tsx"] = panel(files[tab+"index.tsx"])
+        for ext in ["tsx","css"]:
+            file = "PrismPanel."+ext
+            if (base/tab/file).exists():
+                raise FileExistsError(file)
+            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_GROUPS */ {}",json.dumps(groups))
+        path = "src/plugins/_core/settings.tsx"
+        files[path] = files[path].replace('title: "Plugins"', 'title: "Plugin library"').replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "PrismDock"')
+        path = "src/api/Settings.ts"
+        files[path] = files[path].replace("autoUpdate: true,", "autoUpdate: false,")
+        for filename in ["browser/manifest.json","browser/manifestv2.json"]:
+            manifest = json.loads(files[filename])
+            manifest.update(name="PrismDock for Discord",description=f"Vencord with {len(groups)} optional PrismDock plugins.",author="404rez and upstream contributors")
+            files[filename] = json.dumps(manifest,indent=4)+"\n"
+        for name,text in files.items():
+            (base/name).write_text(text,encoding="utf-8")
+        for folder in ["prismdock","userplugins"]:
+            shutil.copytree(staging/folder,src/folder)
+        print(f"{len(stock)} base declarations including internal modules + {len(groups)} additions.")
 
 if __name__ == "__main__":
     stage(Path(sys.argv[1]).resolve())
