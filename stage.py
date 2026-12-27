@@ -109,6 +109,16 @@ def stage(base):
             files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_GROUPS */ {}",json.dumps(groups))
         path = "src/plugins/_core/settings.tsx"
         files[path] = files[path].replace('title: "Plugins"', 'title: "Plugin library"').replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "PrismDock"')
+        path = "src/main/utils/constants.ts"
+        body = files[path]
+        files[path] = (body[:body.index("export const DATA_DIR")] +
+                       'export const DATA_DIR = join(app.getPath("appData"), "PrismDock");\n' +
+                       body[body.index("export const SETTINGS_DIR"):])
+        path = "src/main/patcher.ts"
+        body = files[path].replace('import { onceDefined } from "@shared/onceDefined";\n', "")
+        files[path] = body[:body.index("    // Patch appSettings")] + body[body.index("    process.env.DATA_DIR"):]
+        files[path] = files[path].replace('join(app.getPath("userData"), "..", "Vencord")',
+                                          'join(app.getPath("appData"), "PrismDock")')
         path = "src/api/Settings.ts"
         files[path] = files[path].replace("autoUpdate: true,", "autoUpdate: false,")
         for filename in ["browser/manifest.json","browser/manifestv2.json"]:

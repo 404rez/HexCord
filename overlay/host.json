@@ -3,5 +3,7 @@
   "browser/manifestv2.json": "3c6a3ab3a981365575076a5f4dea0c867cdaba8cf5705dae129a17b56d731620",
   "src/api/Settings.ts": "feb80531c3abcf1b93b960a01a6b5febff735967f1c1f991c5e8fbd9f815a119",
   "src/plugins/_core/settings.tsx": "0328c29fee58d973e727f9644b04209219c1db297bd544f36cf68333fafa8cfb",
-  "src/components/settings/tabs/plugins/index.tsx": "0d6a5cfd36234207bfa09473e7582890f2f0cb8fc7f8679103014a718c3f1f38"
+  "src/components/settings/tabs/plugins/index.tsx": "0d6a5cfd36234207bfa09473e7582890f2f0cb8fc7f8679103014a718c3f1f38",
+  "src/main/utils/constants.ts": "97b448972a3e8091ec501441ee822077cae47ef68f9d2a2aa2669666654c74af",
+  "src/main/patcher.ts": "c0d5fb0f6be14091a9a57e9e3df901f35d44c9be7dc687d97384baba5bb94b4d"
 }

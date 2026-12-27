@@ -4,6 +4,12 @@ An experimental Discord mod built on a pinned Vencord revision, with a custom pl
 
 **Try it offline** — download the source, extract it, and open [index.html](index.html) in a recent Chromium browser. Toggle styles, export CSS, or search the source catalog. No account or package installation is required for the studio.
 
+## Windows installer (0.3)
+
+Run PrismDockInstaller.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install PrismDock**. Reopen Discord and look for **PrismDock → Plugin library** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
+
+Run the same executable again for **Repair** or **Uninstall**. Repair restores the bundled files shared by all selected clients. Uninstall restores the selected client and leaves the shared files, themes and settings in `%APPDATA%\PrismDock`. Updates are manual. The Windows build uses the [Vencord installer](https://github.com/Vencord/Installer/tree/v1.6.1) under GPL-3.0 with a custom interface and embedded desktop files. This is an independent, unsigned experimental build.
+
 ## What runs in the mod
 
 Go to **Settings → PrismDock → Plugin library**. Search by name or command, select a behavior, and use the switch on a card. Open **Tags & chat controls** for finer filtering. Required modules are grouped separately. Restart when the host prompts you.
@@ -54,15 +60,22 @@ git -C ../prism-base checkout --detach 39263b01c71bc93d0c31dab5df4d28dfc99f29aa
 python stage.py ../prism-base
 Set-Location ../prism-base
 pnpm install --frozen-lockfile --ignore-scripts
-pnpm build --dev
-pnpm buildWeb --dev
+pnpm build --disable-updater
+pnpm buildWeb --disable-updater
 pnpm test:ts
 Set-Location ../PrismDock
 python -m unittest -v test_inventory
 node test.mjs ../prism-base
 ```
 
-Staging changes both extension manifests, the default update preference and src/userplugins. It refuses to overwrite an existing plugin folder. The outputs in the upstream dist directory include desktop modules, a Chromium unpacked extension and a Firefox development archive. Desktop modules require a compatible host. They are not a standalone Windows executable.
+Staging changes both extension manifests, the desktop data directory, settings UI, default update preference and src/userplugins. It refuses to overwrite an existing plugin folder. The outputs in the upstream dist directory include desktop modules, a Chromium unpacked extension and a Firefox development archive.
+
+To package the desktop modules on Windows with Go 1.27.5 on PATH, run the following from PrismDock. The packager verifies the installer archive's SHA-256 and runs temporary fixture tests before building the GUI. No installed Discord client is needed to build or test.
+
+```powershell
+Invoke-WebRequest https://codeload.github.com/Vencord/Installer/zip/refs/tags/v1.6.1 -OutFile ../installer-source.zip
+python windows/package.py ../installer-source.zip ../prism-base/dist ../PrismDockInstaller.exe
+```
 
 For an optional offline smoke test, install Python Playwright and its Chromium browser, then run `python smoke.py ../prism-base`. The test uses a disposable browser profile. It checks extension registration, studio controls, catalog filtering and mobile layout. The plugin tests stub host APIs. For the panel fixture, create an empty sibling directory named prism-qa and install React and React DOM 19.2.3 inside it. Then run `node preview.mjs ../prism-base ../prism-qa` and `python test_panel.py ../prism-qa` from this repository. Open the generated prism-qa/index.html to try the sample switches. These checks do not establish live Discord compatibility.
 
