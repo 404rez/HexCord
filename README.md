@@ -2,11 +2,11 @@
 
 # HexCord
 
-An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 100 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
+An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 104 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
 
 **Try it offline** — download the source, extract it, and open [index.html](index.html) in a recent Chromium browser. Toggle styles, export CSS, or search the source catalog. No account or package installation is required for the studio.
 
-## Windows installer (0.4)
+## Windows installer (0.5)
 
 Run HexCordInstaller.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install HexCord**. Reopen Discord and look for **HexCord → Plugin library** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
 
@@ -14,15 +14,15 @@ Run the same executable again for **Repair** or **Uninstall**. Repair restores t
 
 ## What runs in the mod
 
-Go to **Settings → HexCord → Plugin library**. Search by name or command, select a behavior, and use the switch on a card. Open **Tags & chat controls** for finer filtering. Required modules are grouped separately. Restart when the host prompts you.
+Go to **Settings → HexCord → Plugin library**. Search by name or command, select a behavior, and use the switch on a card. Open **Tags & chat controls** for finer filtering. Required modules are grouped separately. Restart when the host prompts you. Use the four swatches beside the heading to choose Silver, Crimson, Lavender or Mint. Escape clears a search. Compact view hides descriptions.
 
 ![Plugin library in a local test fixture](settings.png)
 
 The screenshot uses the real panel with sample switches and data. Live cards and toggles come from Vencord. The standalone studio remains a preview of six styles.
 
-### What's in 0.4
+### What's in 0.5
 
-The [complete plugin list](PLUGINS.md) covers 41 styles, 19 message formatters, 16 local commands, seven chat annotations, six clipboard actions and 11 optional patches. All 100 additions default to off on a fresh profile. The [patch sources](overlay/ports.json) retain the original project, path and hash. These patches depend on specific Discord code and may stop working after updates. Other adaptations provide selected features and can be narrower than the originals.
+The [complete plugin list](PLUGINS.md) covers 41 styles, 19 message formatters, 16 local commands, seven chat annotations, six clipboard actions and 15 optional patches. All 104 additions default to off on a fresh profile. The [patch sources](overlay/ports.json) retain the original project, path and hash. These patches depend on specific Discord code and may stop working after updates. Other adaptations provide selected features and can be narrower than the originals.
 
 Upgrading from PrismDock? Choose **Repair HexCord** on your existing client. The original data directory is retained for compatibility. Avoid running older installers after upgrading.
 
@@ -46,7 +46,7 @@ Upgrading from PrismDock? Choose **Repair HexCord** on your existing client. The
 
 The two formatting commands above produce message content. Use them only for text you intend to send. Unicode styling can be difficult to read with assistive technology. GlassPanels uses GPU blur and may reduce frame rates.
 
-The separate [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 100 HexCord additions and 899 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
+The separate [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 104 HexCord additions and 895 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
 
 ## Before using a mod
 

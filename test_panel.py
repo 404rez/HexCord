@@ -12,23 +12,29 @@ with sync_playwright() as pw:
     page.on("pageerror",lambda e: errors.append(str(e)))
     page.goto((qa/"index.html").as_uri())
     page.wait_for_selector(".pd-entry")
-    assert page.locator(".pd-entry").count()==100
+    assert page.locator(".pd-entry").count()==104
     page.screenshot(path=str(qa/"settings.png"))
-    for name,count in [("Sends",19),("Style",41),("Patch",11),("Chat",7),("Local",16),("Built-in",2),("Copy",6),("All",102)]:
+    for tone in ["Crimson","Mint","Lavender","Silver"]:
+        page.get_by_role("button",name=tone,exact=True).click()
+        assert page.locator(".pd-shell").get_attribute("data-tone")==tone
+    for name,count in [("Sends",19),("Style",41),("Patch",15),("Chat",7),("Local",16),("Built-in",2),("Copy",6),("All",106)]:
         page.get_by_role("button",name=name,exact=True).click()
         assert page.locator(".pd-entry").count()==count,name
     page.get_by_role("searchbox").fill("calc")
     assert page.locator(".pd-entry").count()==1
+    page.keyboard.press("Escape")
+    assert page.get_by_role("searchbox").input_value()==""
+    page.get_by_role("searchbox").fill("calc")
     page.get_by_label("Calculator").uncheck()
     page.locator("select").select_option("1")
     assert page.get_by_text("No matches").is_visible()
     page.get_by_role("button",name="Reset filters").click()
-    assert page.locator(".pd-entry").count()==102
+    assert page.locator(".pd-entry").count()==106
     assert page.get_by_label("CommandsAPI").is_disabled()
     page.get_by_role("button",name="Compact view").click()
     assert page.locator(".vc-addon-note").first.is_hidden()
     for compact in [True,False]:
-        for w in [320,390,780,1280]:
+        for w in [320,390,768,1024,1440]:
             page.set_viewport_size({"width":w,"height":800})
             assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), w
         page.get_by_role("button",name="Compact view").click()

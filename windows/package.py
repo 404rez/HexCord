@@ -17,8 +17,8 @@ def customize(root):
     engine = root / "installer"
     shutil.copyfile(HERE.parent / "overlay/icon.png", root / "gui/icon.png")
     theme = root / "gui/theme.go"
-    light = "f1f6fa ffffff e6f0f8 dce7f1 cad9e7 fff5dd ffedf1 183247 102335 587081 475d72 395469 006a93 ac2745 805214 006d82 006a75 005c92".split()
-    dark = "0b1017 101821 192633 203041 293e51 26232a 372032 dfeef8 f1f7fc 8095a9 a5b6c8 b9cbdc 55def9 ff899b f3bf76 53def9 6fe5d6 83c7fa".split()
+    light = "e6e7ea f7f7f8 e2e3e7 d5d7dc c6c8cd f6ecda fce5e7 28292c 17181a 5a5b60 47484d 35363b 23252a 982e32 704519 313236 36383c 27282a".split()
+    dark = "0f1012 17181a 222326 303135 44454a 282729 382325 e2e3e7 f5f5f6 a4a5ac b4b6bd c8c9ce f3f4f6 ff939c e4c694 e1e3e9 d2d4d9 e0e1e4".split()
     colors = iter(zip(light, dark, strict=True))
     def palette(match):
         a,b = next(colors)
@@ -72,10 +72,14 @@ def customize(root):
         body = body.replace('urlLink("vencord.dev", "https://vencord.dev")', 'urlLink("Guide", "https://github.com/404rez/PrismDock#readme")')
         body = body.replace("https://github.com/Vendicated/Vencord","https://github.com/404rez/PrismDock")
         body = body.replace("https://github.com/Vencord/Installer","https://github.com/404rez/PrismDock")
-        body = body.replace("PrismDock 0.3 (Vencord-based)", "Windows   /   0.4.0")
+        body = body.replace("PrismDock 0.3 (Vencord-based)", "Windows   /   0.5.0")
         body = body.replace("PrismDock","HexCord").replace("404rez/HexCord","404rez/PrismDock")
         body = body.replace("Support & FAQ","Issues").replace("Select a Discord Install","Choose a client")
-        body = body.replace("textSize(40)", "textSize(32)").replace("#f5edca, #282828","#ffffff, #101821")
+        body = body.replace("textSize(40)", "textSize(29)").replace("#f5edca, #282828","#f7f7f8, #17181a")
+        if name == "gui":
+            body = body.replace("ui.Image(icon).Style(s.Width(60), s.Height(60)", "ui.Image(icon).Style(s.Width(46), s.Height(46), s.Background(s.Hex(\"#17181a\")), s.Radius(10)")
+            body = body.replace('ui.Text(windowTitle)', 'ui.Text("HexCord")')
+            body = body.replace('s.TextColor(yellow))', 's.TextColor(grey2))')
         file.write_text(header + "package gui" + body, encoding="utf8")
 
 

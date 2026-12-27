@@ -75,7 +75,7 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
         commands.set(cmd.name,cmd);
     }
 }
-assert.equal(registry.size,100);
+assert.equal(registry.size,104);
 assert.equal(commands.size,35);
 assert.equal(accessories.size,7);
 function run(id,message){
@@ -170,4 +170,4 @@ for(const path of ["renderer.js","extension.js","vencordDesktopRenderer.js"]){
     for(const id of registry.keys())assert(bundle.includes(id),id+" missing from "+path);
     assert(bundle.includes("Plugin library") && bundle.includes("pd-shell"));
 }
-console.log("100 registrations · 35 commands, 7 badges, 41 styles, 6 clipboard actions, 11 patch definitions · 3 bundles checked");
+console.log("104 registrations · 35 commands, 7 badges, 41 styles, 6 clipboard actions, 15 patch definitions · 3 bundles checked");

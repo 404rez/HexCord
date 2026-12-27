@@ -6,6 +6,7 @@ import data from "@data";
 import "./preview.css";
 
 function Example(){
+    const [accent,onAccent]=useState("Silver");
     const [source,onSource]=useState("HexCord");
     const [search,onSearch]=useState("");
     const [compact,setCompact]=useState(false);
@@ -25,7 +26,7 @@ function Example(){
         </label>,enabled));
     }
     return <><div className="test-label">Offline preview · Sample switches only</div>
-        <PrismPanel {...{source,onSource,search,onSearch,status,onStatus,compact,setCompact,cards,locked}}
+        <PrismPanel {...{accent,onAccent,source,onSource,search,onSearch,status,onStatus,compact,setCompact,cards,locked}}
             statuses={["All states","Enabled","Disabled"]} enabled={selected.length+1} total={rows.length}
             changes={null} empty="No matches" controls="Host controls unavailable in the preview." hostFilters={null}
             onClear={()=>{onSource("All");onSearch("");onStatus(0);}}/></>;

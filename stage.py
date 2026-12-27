@@ -51,6 +51,8 @@ def panel(body):
     return (
         <SettingsTab>
             <PrismPanel
+                accent={settings.plugins.Settings.hexCordAccent ?? "Silver"}
+                onAccent={tone => { settings.plugins.Settings.hexCordAccent = tone; }}
                 enabled={available.filter(p => isPluginEnabled(p.name)).length}
                 total={available.length}
                 source={source} onSource={setSource}
@@ -112,7 +114,7 @@ def stage(base):
         files[path] = files[path].replace('title: "Plugins"', 'title: "Plugin library"').replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "General"')
                        .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
-                       .replace('Vencord $', 'HexCord 0.4 $')
+                       .replace('Vencord $', 'HexCord 0.5 $')
                        .replace('the Vencord settings', 'the HexCord settings')
                        .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
         tabdir = "src/components/settings/tabs/vencord/"

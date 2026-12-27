@@ -64,5 +64,29 @@
     "Equicord",
     "src/equicordplugins/stopAutoUnread/index.ts",
     "d29fe243bef18ce39c3c16c8d807785d2f6f9f958e31ec6456ddfc1cc69a32bb"
+  ],
+  "BlockKrisp": [
+    "Disable loading Krisp noise cancellation. Restart required.",
+    "Equicord",
+    "src/equicordplugins/blockKrisp/index.ts",
+    "1333ddd5c030e34928d6e1831a99f0cb38c5d036e0fc0231eb996fb4223dd8ed"
+  ],
+  "DisableCameras": [
+    "Default your camera to off when joining a call. Check the preview before joining.",
+    "Equicord",
+    "src/equicordplugins/disableCameras/index.tsx",
+    "d2472a76a3775f637628634933e696b3b15cbc944c75ac7681c9879052cb8874"
+  ],
+  "NeverPausePreviews": [
+    "Keep stream previews active when unfocused. Uses additional CPU and power.",
+    "Equicord",
+    "src/equicordplugins/neverPausePreviews/index.tsx",
+    "8276f7576afe53768e58d37e8e0491bb83b847d2af2c8c81a05758196e0acc44"
+  ],
+  "NoRPC": [
+    "Disable the desktop RPC server used by connected games and apps.",
+    "Equicord",
+    "src/equicordplugins/noRPC.discordDesktop/index.ts",
+    "d0fb277608d965d558d9cff9a61e8b768065468b1982f445ab1805376643f119"
   ]
 }

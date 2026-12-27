@@ -1,6 +1,6 @@
 # Plugin selection
 
-100 HexCord additions and 168 upstream groups are present in source. 899 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+104 HexCord additions and 168 upstream groups are present in source. 895 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
 The original nine additions are described in the README. Patch entries adapt upstream code with attribution in each file and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
@@ -133,11 +133,15 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
 | AlwaysExpandProfiles | Always expands profile popouts to the full modal | Equicord |
+| BlockKrisp | Disable loading Krisp noise cancellation. Restart required. | Equicord |
 | CleanerChannelGroups | Hides all channels in collapsed categories, even if they have unread messages. | Equicord |
 | ClickableMentions | Open a user popout by clicking a user mention in the unsent message composer. | TestCord |
 | DefaultStatusForever | Make statuses default to last forever | Endcord |
+| DisableCameras | Default your camera to off when joining a call. Check the preview before joining. | Equicord |
 | FlattenCopyServerInfo | Moves the Copy Server Info submenu items back into the server context menu. | Equicord |
+| NeverPausePreviews | Keep stream previews active when unfocused. Uses additional CPU and power. | Equicord |
 | NoEditedTimestamp | Removes the '(edited)' label from all messages globally, not just your own. | TestCord |
+| NoRPC | Disable the desktop RPC server used by connected games and apps. | Equicord |
 | ProfileInCall | Keeps the DM profile sidebar usable during private calls and activities. | TestCord |
 | ShowResourceChannels | shows the channels hidden behind the server resources in the channel list | Equicord |
 | ShowSongName | Shows song name instead of artist for Spotify activity | Equicord |
