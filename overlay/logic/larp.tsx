@@ -8,6 +8,7 @@ import type { IconProps } from "@utils/types";
 import ErrorBoundary from "@components/ErrorBoundary";
 import { findByProps, findCssClasses, findModuleId, wreq, findStoreLazy } from "@webpack";
 import { createRoot, React, Tooltip, UserStore, NavigationRouter } from "@webpack/common";
+import { tabIcons, type TabIcon } from "./tabIcons";
 import catalog from "./larpBadges.json";
 
 // Starter is a directory-only design provided by the current Discord client.
@@ -20,12 +21,12 @@ const extras = badgeKeys.filter(k => !/^(nitro|boost)_\d+$/.test(k));
 const tiers = { nitro: [1,3,6,12,24,36,60,72], boost: [1,2,3,6,9,12,15,18,24] };
 const groups=["Profile","Account Age","Gifting","Game Time","Game Variety","Streaming"];
 type Config = {
-    enabled:boolean; tabName:string; alias:string; username:string; tagline:string; pronouns:string;
+    enabled:boolean; tabName:string; tabIcon:TabIcon; alias:string; username:string; tagline:string; pronouns:string;
 
     nitro:number; boost:number; badges:Badge[]; order:Badge[]; hidden:Badge[]; dates:Partial<Record<Badge,number>>; totals:Partial<Record<Badge,number>>;
 };
 function initial():Config {
-    return {enabled:false,tabName:"",alias:"",username:"",tagline:"",pronouns:"",nitro:0,boost:0,badges:[],order:[],hidden:[],dates:{},totals:{}};
+    return {enabled:false,tabName:"",tabIcon:"mask",alias:"",username:"",tagline:"",pronouns:"",nitro:0,boost:0,badges:[],order:[],hidden:[],dates:{},totals:{}};
 }
 function normalize(raw:unknown,existingAccount?:string):Config {
     const p=initial();
@@ -33,6 +34,7 @@ function normalize(raw:unknown,existingAccount?:string):Config {
     const data=raw as Config & {looks?:Config[];slot?:number};
     const x=data.looks?.[data.slot??0]??data;
     p.enabled=data.enabled===true;
+    if (typeof x.tabIcon==="string" && Object.hasOwn(tabIcons,x.tabIcon)) p.tabIcon=x.tabIcon;
     if (typeof x.tabName==="string")
         p.tabName=x.tabName.replace(/[\u0000-\u001f\u007f\u202a-\u202e\u2066-\u2069]/g,"").trim().slice(0,24);
     for (const k of ["alias","tagline","pronouns"] as const) {
@@ -1097,11 +1099,42 @@ export function stopLarp() {
     removeProfileBadge(provider);
     publish({id:"",config:initial(),loading:true,error:""});
 }
-export function LarpIcon({width=20,height=20}:IconProps) {
-    return <svg aria-hidden="true" width={width} height={height} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
-        <path d="M2 5q5 0 10 2 5-2 10-2v5c0 6-4 9-7 9l-3-4-3 4c-3 0-7-3-7-9Z"/>
-        <path d="m6 10 3 1m6 0 3-1"/>
+const iconKeys=Object.keys(tabIcons) as TabIcon[];
+function iconName(id:TabIcon) {
+    return id.replace(/-2$/, "").replaceAll("-", " ").replace(/^./, c=>c.toUpperCase());
+}
+function TabGlyph({id,width=20,height=20}:IconProps & {id:TabIcon}) {
+    const Shape=tabIcons[id];
+    return <svg aria-hidden="true" data-tab-icon={id} width={width} height={height} viewBox="0 0 24 24"
+        fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round">
+        <Shape/>
     </svg>;
+}
+const savedIcon=()=>state.config.tabIcon;
+export function LarpIcon({width,height}:IconProps) {
+    const id=React.useSyncExternalStore(subscribe,savedIcon);
+    return <TabGlyph id={id} width={width} height={height}/>;
+}
+function IconPicker({draft,choose}:{draft:Config;choose:(id:TabIcon)=>void}) {
+    const [query,search]=React.useState("");
+    const term=query.trim().toLowerCase();
+    const matches=iconKeys.filter(id=>iconName(id).toLowerCase().includes(term));
+    return <>
+        <div className="hl-tab-preview">
+            <TabGlyph id={draft.tabIcon}/><strong>{draft.tabName.trim()||"Larp"}</strong>
+        </div>
+        <div className="hl-picker-title">
+            <strong>Sidebar icon</strong><span>{iconName(draft.tabIcon)}</span>
+            <button disabled={draft.tabIcon==="mask"} onClick={()=>{choose("mask");search("");}}>Reset icon</button>
+        </div>
+        <input type="search" className="hl-icon-search" aria-label="Search icons" placeholder={"Search "+iconKeys.length+" icons"}
+            value={query} onChange={e=>search(e.currentTarget.value)}/>
+        <div className="hl-icon-grid" role="group" aria-label="Sidebar icons">
+            {matches.map(id=><button key={id} title={iconName(id)} aria-label={iconName(id)}
+                aria-pressed={draft.tabIcon===id} onClick={()=>choose(id)}><TabGlyph id={id}/></button>)}
+            {!matches.length&&<p>No icons found. Try another name.</p>}
+        </div>
+    </>;
 }
 function Segments<T extends string>({items,value,change,title}:{items:readonly T[];value:T;change:(s:T)=>void;title:string}) {
     return <div role="group" aria-label={title} className="hl-segments">{items.map(item=>
@@ -1155,7 +1188,7 @@ function Editor({saved}:{saved:Snapshot}) {
             {page==="Tab name"&&<div className="hl-editor">
                 <label>Sidebar name<input placeholder="Larp" maxLength={24} value={p.tabName}
                     onChange={e=>patch({tabName:e.currentTarget.value})}/></label>
-                <p>Leave blank to restore Larp. This only changes the label for this account.</p>
+                <IconPicker draft={p} choose={tabIcon=>patch({tabIcon})}/>
             </div>}
             {page==="Identity"&&<div className="hl-editor">
                 <label>Local display name<input placeholder={name} maxLength={32} value={p.alias} onChange={e=>patch({alias:e.currentTarget.value})}/></label>
@@ -1186,7 +1219,7 @@ function Editor({saved}:{saved:Snapshot}) {
                 {!sections.length&&!tierRows.length&&<p className="hl-empty">{selectedOnly?"No selected badges match.":"No badges match this search."}</p>}
             </>}
             <footer>{page==="Tab name"
-                ? <button onClick={()=>patch({tabName:""})}>Restore default</button>
+                ? <button onClick={()=>patch({tabName:""})}>Reset name</button>
                 : <button onClick={()=>{filter(false);search("");patch(initial());}}>Reset</button>}<span role="status">{status||(dirty?"Unsaved changes":"")}</span>
                 {dirty&&<button onClick={()=>{update(saved.config);notify("");}}>Discard</button>}
                 <button className="hl-save" disabled={!dirty} onClick={save}>{busy?"Saving…":"Save changes"}</button>

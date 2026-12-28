@@ -1,6 +1,6 @@
 # HexCord Larp
 
-Open **Settings → HexCord → Larp**, the final HexCord sidebar item. Use **Tab name → Sidebar name → Save changes** to rename this section for your account. Clear the field or choose **Restore default** and save to bring back Larp. The label works even when profile changes are off.
+Open **Settings → HexCord → Larp**, the final HexCord sidebar item. Use **Tab name → Sidebar name → Save changes** to rename this section for your account. Clear the field or choose **Reset name** and save to bring back Larp. Choose from 178 sidebar icons on the same tab. Search by name, select an icon and choose **Save changes**. **Reset icon** restores the mask without changing the label. Both settings work even when profile changes are off. Icons include [Lucide](https://lucide.dev/license) artwork with license notices in the bundled renderer.
 
 Enable Larp, choose your badges and save. Reopen your own profile to see the badges. Your selections are stored locally under your Discord account ID. Turn the switch off and save to suspend changes. Reset and save to clear them.
 

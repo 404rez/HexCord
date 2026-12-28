@@ -1,0 +1,24 @@
+[Unit]
+Description=HexCord activity tunnel
+After=network-online.target hexcord-relay.service
+Wants=hexcord-relay.service
+
+[Service]
+DynamicUser=yes
+LoadCredential=tunnel:/etc/hexcord-relay/tunnel
+ExecStart=/opt/hexcord-relay/cloudflared tunnel --no-autoupdate --metrics 127.0.0.1:43193 run --token-file %d/tunnel
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=160M
+CPUQuota=25%
+
+[Install]
+WantedBy=multi-user.target

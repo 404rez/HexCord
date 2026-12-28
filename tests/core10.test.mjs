@@ -34,7 +34,7 @@ for (const family of families) {
                 for (const hostname of ["canary.discord.com", "discord.com", "ptb.discord.com"])
                     assert.equal(runInNewContext(fields.enabledByDefault.getText(ast), {
                         IS_DISCORD_DESKTOP: desktop, location: { hostname }
-                    }), desktop && hostname === "canary.discord.com");
+                    }), desktop);
         for (const key of name === "EnableStereo" ? ["required", "hidden"] : ["enabledByDefault", "required", "hidden"])
             assert(!fields[key] || fields[key].kind === ts.SyntaxKind.FalseKeyword, name + " " + key);
         for (const dep of fields.dependencies?.elements ?? [])

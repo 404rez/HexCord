@@ -1,0 +1,12 @@
+{
+    "version": "2.2.2",
+    "publicKey": "MCowBQYDK2VwAyEAEVWdba4r9nanwWYd5Y0GcFW1AXWfJgVSudTZ4HS3cMo=",
+    "files": [
+        "patcher.js",
+        "preload.js",
+        "renderer.js",
+        "renderer.css",
+        "patcher.js.LEGAL.txt",
+        "renderer.js.LEGAL.txt"
+    ]
+}

@@ -1,3 +1,18 @@
+# HexCord 2.2.2 · Windows release verification
+
+- AMD64 installer, 21,794,816 bytes, PE TimeDateStamp 0. SHA-256 `bc20b3710ee1a4321d87380d9304c5e19b6cb6b0acf83432fa57d17d511e1881`.
+- Signed update SHA-256 `a2d9df397bf18b3ba0407760f177ca4dfcd8ed7269251e38f74ec01ab029c0c3`.
+- Build with [these commands](docs/BUILD.md). Sign with `node scripts/sign-update.mjs ../hexcord-host/dist ..`. See [release operations](docs/UPDATES.md).
+- TypeScript, desktop and web builds, 57 JavaScript suites, nine inventory tests and Windows installer fixtures passed.
+- All six installed desktop files matched the build and embedded installer files. Stable 1.0.9275 and Canary 1.0.1445 opened the community grid, profile badges and 178-icon picker. PTB and Development passed installer fixtures only.
+- Stable and Canary reported EnableStereo enabled. Applying the plugin replacement to the loaded codec source produced a two-channel 48 kHz Opus configuration. Synthetic WebCodecs tests separated 600 Hz and 1200 Hz tones. No remote listener test.
+- Native notice preview rendered at 48 pixels on Stable. Simulated signed release installation, backup, version, tamper and sender tests passed. No public release was required for this test.
+- Relay health returned HTTP 204. Two identical synthetic check-ins produced one online installation and updated the same Discord message. Test data was removed.
+
+## Sidebar icon picker
+
+Canary 1.0.1445 displayed 178 choices. Selecting Crown changed only the preview until Save. The saved icon survived panel navigation and a full process restart. Discarding Moon preserved Crown. Reset icon restored the mask without changing the custom name. The browser fixture also checked all SVG bounds and invalid stored keys.
+
 # HexCord 2.2.1 release verification
 
 | Windows installer | Value |

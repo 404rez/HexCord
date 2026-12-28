@@ -12,8 +12,7 @@ export default definePlugin({
     description: "Request two-channel Opus in the voice codec list. Requires a stereo input and host support.",
     authors: [{ name: "x2b", id: 0n }, { name: "HexCord", id: 0n }],
     tags: ["Voice"],
-    enabledByDefault: typeof IS_DISCORD_DESKTOP !== "undefined" && IS_DISCORD_DESKTOP
-        && typeof location !== "undefined" && location.hostname === "canary.discord.com",
+    enabledByDefault: typeof IS_DISCORD_DESKTOP !== "undefined" && IS_DISCORD_DESKTOP,
     patches: [{
         find: "getCodecOptions(",
         replacement: {

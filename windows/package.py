@@ -66,8 +66,8 @@ func (di *DiscordInstall) finishPatch(settingsPath string, settings []byte) erro
             }
             if d.HasStereoVoice() {
                 ui.Text("Install / Repair replaces Stable 1.0.9275 voice with x2. Signature mismatch. OpenH264 2.2 bundled, manifest lists 2.6.").Style(small, s.TextColor(yellow))
-            } else if d.Branch == "canary" {
-                ui.Text("Canary uses EnableStereo for two-channel Opus and keeps its native voice files.").Style(small)
+            } else {
+                ui.Text("EnableStereo requests two-channel Opus. Native voice files stay unchanged.").Style(small)
             }
             ''' + src[pos:]
             src = src.replace("work = target.Unpatch", "work = target.UninstallBundle")
@@ -91,7 +91,7 @@ func (di *DiscordInstall) finishPatch(settingsPath string, settings []byte) erro
         body = body.replace('urlLink("vencord.dev", "https://vencord.dev")', 'urlLink("Guide", "https://github.com/404rez/HexCord#readme")')
         body = body.replace("https://github.com/Vendicated/Vencord","https://github.com/404rez/HexCord")
         body = body.replace("https://github.com/Vencord/Installer","https://github.com/404rez/HexCord")
-        body = body.replace("HexCord 0.3 (Vencord-based)", "Windows   /   2.2.1")
+        body = body.replace("HexCord 0.3 (Vencord-based)", "Windows   /   2.2.2")
         body = body.replace("Support & FAQ","Issues").replace("Select a Discord Install","Choose a client")
         body = body.replace("textSize(40)", "textSize(29)").replace("#f5edca, #282828","#f7f7f8, #17181a")
         if name == "gui":

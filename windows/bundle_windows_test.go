@@ -37,16 +37,20 @@ func TestHexCord(t *testing.T) {
 	if !BuildsComplete() {
 		t.Fatal("repair failed")
 	}
-	for _, name := range []string{"Discord", "DiscordCanary"} {
+	for _, name := range []string{"Discord", "DiscordCanary", "DiscordPTB", "DiscordDevelopment"} {
 		res := filepath.Join(root, name, "app-1.0.123", "resources")
 		must(os.MkdirAll(res, 0755))
 		must(os.WriteFile(filepath.Join(res, "app.asar"), []byte("original"), 0644))
 	}
 	clients := FindDiscords()
-	if len(clients) != 2 {
-		t.Fatal("expected two test clients")
+	if len(clients) != 4 {
+		t.Fatalf("expected four test clients, found %d", len(clients))
 	}
 	for _, d := range clients {
+		t.Log("Testing", d.DisplayName())
+		if filepath.Base(d.Path) != windowsNames[d.Branch] {
+			t.Fatal("incorrect channel", d.Path, d.Branch)
+		}
 		if d.Conflict() {
 			t.Fatal("false conflict")
 		}

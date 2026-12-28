@@ -284,3 +284,16 @@ dialog.hl-pop{white-space:normal;text-align:left;font:400 14px/1.35 var(--font-p
     .hl-detail[data-age=true]>:is(.hl-play,.hl-hero,.hl-icon){scale:1.16;translate:0 8px}
 }
 .hl-row-host{display:contents}
+.hl-root .hl-tab-preview,.hl-root .hl-picker-title{display:flex;align-items:center;gap:10px}
+.hl-root .hl-tab-preview{align-self:flex-start;background:var(--hl-raise);padding:8px 12px;border-radius:8px;max-width:100%}
+.hl-tab-preview svg{flex:none}
+.hl-tab-preview strong{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:500}
+.hl-root .hl-picker-title{flex-wrap:wrap}
+.hl-picker-title span{color:var(--hl-dim);font-size:13px}
+.hl-picker-title button{margin-left:auto;font-size:13px}
+.hl-root .hl-icon-search{margin-top:-10px}
+.hl-icon-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:5px;max-height:220px;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:color-mix(in srgb,var(--hl-text) 30%,transparent) transparent;padding-right:4px}
+.hl-root .hl-icon-grid button{height:40px;display:grid;place-items:center;color:var(--hl-dim);padding:0}
+.hl-root .hl-icon-grid button:enabled:hover{color:var(--hl-text)}
+.hl-root .hl-icon-grid button[aria-pressed=true]{background:var(--hl-active);color:var(--hl-text);box-shadow:inset 0 0 0 1px #887ff0}
+.hl-icon-grid p{grid-column:1/-1}

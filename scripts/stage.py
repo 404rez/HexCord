@@ -157,12 +157,13 @@ def stage(base):
                 Component: LarpTab,
                 Icon: LarpIcon
             }),""")
-        files[path] = ('import { startCommunity, stopCommunity } from "../../hexcord/community";\n'
+        files[path] = ('import { startReleases, stopReleases } from "../../hexcord/releases";\n'
+                       'import { startCommunity, stopCommunity } from "../../hexcord/community";\n'
                        'import { larpTitle, LarpIcon, LarpTab, startLarp, stopLarp, larpProfile, larpUser, useLarpRow, useLarpName } from "../../hexcord/larp";\n' +
                        files[path].replace("    required: true,", """    required: true,
-    dependencies: ["MessageAccessoriesAPI", "MessageUpdaterAPI", "BadgeAPI"],
-    start() { void startCommunity(); startLarp(); },
-    stop() { stopLarp(); stopCommunity(); },"""))
+    dependencies: ["MessageAccessoriesAPI", "MessageUpdaterAPI", "BadgeAPI", "NoticesAPI"],
+    start() { void startCommunity(); startLarp(); startReleases(); },
+    stop() { stopReleases(); stopLarp(); stopCommunity(); },"""))
         for field in ("title", "panelTitle"):
             files[path] = files[path].replace(f"useTitle: () => {field},",
                 f'useTitle: key === "hexcord_larp" ? larpTitle : () => {field},')
@@ -212,6 +213,8 @@ def stage(base):
                        .replace('"https://github.com/" + gitRemote','"https://github.com/404rez/HexCord"')
                        .replace('supported by Vencord','supported by HexCord')
                        .replace('"Vencord Settings"', '"HexCord Settings"'))
+        files[path] = ('import { ReleaseInfo } from "../../../../hexcord/releases";\n' +
+                       files[path].replace("<SettingsTab>", "<SettingsTab>\n            <ReleaseInfo />"))
         path = tabdir+"NotificationSettings.tsx"
         files[path] = files[path].replace("by Vencord.", "by HexCord.").replace("Vencord Notifications","HexCord Notifications").replace("use Vencord notifications","use HexCord notifications")
         path = "src/main/utils/constants.ts"
@@ -259,7 +262,24 @@ def stage(base):
                 "return globalPatches.delete(patch);", "hcRuntime.forget(patch);\n    return globalPatches.delete(patch);")
         if files[path].count("hcRuntime.blocked") != 2:
             raise ValueError("Unexpected menu hooks")
-        # A one-way request from the main process. No additional renderer IPC exports.
+        path = "src/main/patcher.ts"
+        files[path] = ('import { registerUpdates } from "../hexcord/releaseMain";\n' +
+                       files[path].replace("if (!IS_VANILLA) {", """if (!IS_VANILLA) {
+    if (IS_DISCORD_DESKTOP) registerUpdates(electron.ipcMain, join(app.getPath("appData"), "HexCord"), __filename);"""))
+        files["src/preload.ts"] = files["src/preload.ts"].replace(
+            '    contextBridge.exposeInMainWorld("VencordNative", VencordNative);',
+            """    contextBridge.exposeInMainWorld("VencordNative", VencordNative);
+    if (IS_DISCORD_DESKTOP) contextBridge.exposeInMainWorld("HexCordUpdates", {
+        check: () => ipcRenderer.invoke("hc-check-release"),
+        activity: (enabled?: boolean) => {
+            if (enabled !== undefined && !navigator.userActivation.isActive) throw Error("Click the activity switch");
+            return ipcRenderer.invoke("hc-activity", enabled);
+        },
+        install: (version: string) => {
+            if (!navigator.userActivation.isActive) throw Error("Click Install update to proceed");
+            return ipcRenderer.invoke("hc-install-release", version);
+        }
+    });""")
         files["src/preload.ts"] = files["src/preload.ts"].replace(
             "import { contextBridge, webFrame }", "import { contextBridge, ipcRenderer, webFrame }"
         ).replace('    invoke(IpcEvents.INIT_FILE_WATCHERS);',

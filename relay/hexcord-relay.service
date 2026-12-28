@@ -1,0 +1,25 @@
+[Unit]
+Description=HexCord opt-in activity relay
+After=network-online.target
+
+[Service]
+DynamicUser=yes
+StateDirectory=hexcord-relay
+StateDirectoryMode=0700
+LoadCredential=webhook:/etc/hexcord-relay/webhook
+ExecStart=/usr/bin/python3 -I -B /opt/hexcord-relay/relay.py
+Restart=on-failure
+RestartSec=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+MemoryMax=96M
+CPUQuota=20%
+
+[Install]
+WantedBy=multi-user.target
