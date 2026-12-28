@@ -30,8 +30,8 @@ class InventoryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             groups=generate(Path(work))
             plugins=check_plugins([Path(work)/"userplugins"])
-        self.assertEqual(len(groups),171)
-        self.assertEqual(len(plugins),171)
+        self.assertEqual(len(groups),260)
+        self.assertEqual(len(plugins),260)
         inventory = json.loads((ROOT / "inventory.json").read_text())["plugins"]
         upstream = {k for k,v in inventory.items() if any(i["repo"]=="Vencord" for i in v)}
         self.assertEqual(set(plugins) & upstream, set())

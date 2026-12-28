@@ -1,0 +1,37 @@
+{
+  "AutoJumpToMention": [
+    "Local",
+    "Jump to direct mentions while Discord is focused and the composer is idle. Excludes muted channels and blocked senders.",
+    "TestCord"
+  ],
+  "MiddleClickTweaks": [
+    "Local",
+    "Prevent middle-click pasting or opening links and media with separate controls.",
+    "Equicord"
+  ],
+  "Vimium": [
+    "Local",
+    "Press F outside inputs for keyboard hints on links and buttons. J and K scroll chat.",
+    "TestCord"
+  ],
+  "HotkeyNav": [
+    "Local",
+    "Use Alt+Shift+1–9 for DMs, Ctrl+Alt+1–9 for servers or Ctrl+Shift+1–9 for mention channels.",
+    "TestCord"
+  ],
+  "FrequentQuickSwitcher": [
+    "Local",
+    "Alt+Shift+F searches channels ranked by Discord’s recorded usage count.",
+    "Equicord"
+  ],
+  "CommandPalette": [
+    "Local",
+    "Alt+Shift+P searches plugin settings and active toolbox actions. Recently used actions appear first.",
+    "Equicord"
+  ],
+  "DeepSearch": [
+    "Local",
+    "Alt+Shift+S searches loaded messages with text, author, channel, date and media filters.",
+    "Esharq"
+  ]
+}

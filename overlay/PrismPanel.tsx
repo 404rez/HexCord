@@ -51,7 +51,9 @@ function Picker({label,items,selected,choose,multi=false,searchable=multi}:{
         const menu=root.current?.querySelector<HTMLElement>(".pd-popup");
         menu?.querySelector<HTMLElement>("input, [aria-checked=true]")?.focus({preventScroll:true});
         const selected=menu?.querySelector<HTMLElement>(":focus");
-        if(menu && selected)menu.scrollTop=Math.max(0,selected.offsetTop+selected.offsetHeight-menu.clientHeight+6);
+        const choices=menu?.querySelector<HTMLElement>(".pd-choices");
+        if(choices && selected && choices.contains(selected))
+            choices.scrollTop=Math.max(0,selected.offsetTop+selected.offsetHeight-choices.clientHeight+6);
         return ()=>document.removeEventListener("pointerdown",outside,true);
     },[open]);
     return <div ref={root} className={"pd-picker"+((multi?" pd-tags":"")+(searchable?" pd-searchable":""))}
@@ -76,8 +78,8 @@ function Picker({label,items,selected,choose,multi=false,searchable=multi}:{
             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6"/></svg>
         </button>
         {open && <div id={id} role="group" aria-label={label} className="pd-popup" onMouseDown={e=>{if(e.target===e.currentTarget)e.preventDefault();}}>
-            {searchable && <input aria-label={multi?"Search tags":"Search types"} placeholder={multi?"Search tags":"Search types"} value={query} onChange={e=>setQuery(e.currentTarget.value)}/>}
-            <div role={multi?"group":"radiogroup"} aria-label={label}>
+            {searchable && <div className="pd-picker-search"><input aria-label={multi?"Search tags":"Search types"} placeholder={multi?"Search tags":"Search types"} value={query} onChange={e=>{setQuery(e.currentTarget.value);root.current?.querySelector(".pd-choices")?.scrollTo(0,0);}}/></div>}
+            <div className="pd-choices" role={multi?"group":"radiogroup"} aria-label={label}>
             {filtered.map(item=><button type="button" className="pd-choice" key={item}
                 role={multi?"checkbox":"radio"} aria-checked={selected.includes(item)}
                 onClick={()=>{choose(item);if(!multi){close();trigger.current?.focus();}}}>

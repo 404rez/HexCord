@@ -1,0 +1,52 @@
+{
+  "Declutter": [
+    "Style",
+    "Hide profile decorations, nameplates, effects, badges or clan tags independently.",
+    "Equicord"
+  ],
+  "GameMode": [
+    "Style",
+    "Pause CSS motion and remove backdrop blur while Discord is in the background.",
+    "Kittycord"
+  ],
+  "CollapsibleUI": [
+    "Style",
+    "Collapse side panels until hover or keyboard focus. Alt+Shift+U temporarily expands all panels.",
+    "Equicord"
+  ],
+  "TopBar": [
+    "Style",
+    "Show a clock, date and available gateway latency in the chat header.",
+    "TestCord"
+  ],
+  "BannersEverywhere": [
+    "Style",
+    "Show a banner thumbnail beside members with cached profile data.",
+    "Equicord"
+  ],
+  "StreamProof": [
+    "Style",
+    "Blur messages and attachments in Streamer Mode or toggle manually with Alt+Shift+P.",
+    "Kittycord"
+  ],
+  "Classify": [
+    "Style",
+    "Expose stable CSS module names through data-hc-class for themes, e.g. [data-hc-class~=messageContent].",
+    "TestCord"
+  ],
+  "CustomTimestamps": [
+    "Style",
+    "Customize visible chat timestamp formats in compact and cozy layouts using Moment patterns.",
+    "Equicord"
+  ],
+  "AutoScroll": [
+    "Local",
+    "Middle-click a scrollable surface and move the pointer to scroll. Click or press Escape to stop.",
+    "TestCord"
+  ],
+  "LiveWallpaper": [
+    "Style",
+    "Use a local photo or muted looping video as a translucent wallpaper. Select a file in settings.",
+    "evencord"
+  ]
+}

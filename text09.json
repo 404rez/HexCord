@@ -1,0 +1,37 @@
+{
+  "Annoiler": [
+    "Sends",
+    "Use /annoil to wrap each character in a separate spoiler.",
+    "TestCord"
+  ],
+  "Nyaaa": [
+    "Sends",
+    "Transform /nyaaa text with playful spelling, optional faces, stutters and tildes.",
+    "TestCord"
+  ],
+  "GrammarFix": [
+    "Sends",
+    "Correct common contractions, capitalize sentences and optionally add punctuation.",
+    "TestCord"
+  ],
+  "EmbeddedURLs": [
+    "Sends",
+    "Rewrite social post links to third-party embed providers before sending.",
+    "TestCord"
+  ],
+  "SecretGuard": [
+    "Sends",
+    "Block likely secrets in outgoing messages and edits without storing matched text.",
+    "Endcord"
+  ],
+  "AutoCorrect": [
+    "Chat",
+    "Request platform autocorrection, completion and capitalization in message editors.",
+    "TestCord"
+  ],
+  "Quoter": [
+    "Local",
+    "Preview and export a local PNG quote card from a message menu.",
+    "Equicord"
+  ]
+}

@@ -4,6 +4,9 @@ import { ConfirmModal } from "@components/ConfirmModal";
 import { closeModal, FluxDispatcher, openModal, showToast, UserStore } from "@webpack/common";
 
 interface Steps {
+    guard(text: string): boolean;
+    links(text: string): string;
+    grammar(text: string): string;
     expand(text: string): string;
     sign(text: string, limit: number, guild: boolean): string;
     filter(text: string): string;
@@ -60,9 +63,13 @@ const send: MessageSendListener = async (id, message, _options, props) => {
         const limit = UserStore.getCurrentUser()?.premiumType === 2 ? 4000 : 2000;
         let text = original;
         if (text.trim()) {
+            if (steps.guard?.(text)) return cancel;
             text = steps.expand?.(text) ?? text;
+            text = steps.links?.(text) ?? text;
+            text = steps.grammar?.(text) ?? text;
             text = steps.sign?.(text, limit, !!props?.channel?.guild_id) ?? text;
             text = steps.filter?.(text) ?? text;
+            if (text !== original && steps.guard?.(text)) return cancel;
             if (!text.trim() || (text.length > limit && text.length > original.length)) {
                 showToast({ text: "Message cancelled. Check the length and composer rules.", variant: "critical" });
                 return cancel;

@@ -11,8 +11,8 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parent
 REASONS = {
-    "overlap": """doubleclickedit copyprofileid talkinreverse autovaporwave recentdmswitcher
-                  imagesearch messagebookmarks savedmessages nonitroupsell""",
+    "overlap": """repeatmessages friendcodes morereact doubleclickedit copyprofileid talkinreverse autovaporwave recentdmswitcher
+                  imagesearch messagebookmarks savedmessages nonitroupsell pluginstars fulluserinchatbox""",
     "credentials": """getmytoken mytoken tokendisplay loginwithtoken loginwithqr tokenimporter
                       tokenloginmanager importmultitokens dxtokenimporter""",
     "bulk automation": """massdm dmbomb massmention messagesscrapper friendsscrapper gifspammer
@@ -21,8 +21,7 @@ REASONS = {
                                bypassblockedorignored nitrosniper nitrosnipernightyver golivebypass""",
     "code loading": """kernixcordremoteloader userplugininstaller customjs eval runinconsole
                        stereoinstaller stereoloader betterdiscordplugins""",
-    "deferred host integration": """voicemessagesinbackground settingsshortcuts frequentquickswitcher
-                                    hidemutedcategories blockkeywords hotkeynav ctrlentersave""",
+    "deferred host integration": """voicemessagesinbackground settingsshortcuts hidemutedcategories betterbackreading ctrlentersave""",
 }
 
 

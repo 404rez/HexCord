@@ -1,0 +1,47 @@
+{
+  "UserNotes": [
+    "Local",
+    "Write, search, edit and delete account-specific local notes from a user menu.",
+    "TestCord"
+  ],
+  "RelationshipIndicators": [
+    "Local",
+    "Show friend, pending and blocked indicators on messages, member rows and profiles.",
+    "TestCord"
+  ],
+  "FriendshipRanks": [
+    "Local",
+    "Show friendship milestones on profiles and optionally beside message authors.",
+    "Equicord"
+  ],
+  "MoreUserTags": [
+    "Chat",
+    "Identify webhooks, owners and members with server-wide admin or moderation permissions.",
+    "Equicord"
+  ],
+  "UserFlags": [
+    "Chat",
+    "Attach a colored local label to a user from their context menu. Appears under their messages.",
+    "TestCord"
+  ],
+  "ProfileMedia": [
+    "Local",
+    "View or save full-resolution avatars and cached banners from user menus.",
+    "Kittycord"
+  ],
+  "ServerPinner": [
+    "Local",
+    "Pin servers locally and jump to them from any server context menu.",
+    "Kernixcord"
+  ],
+  "BetterFriendList": [
+    "Local",
+    "Organize friends into favorites and hidden entries with a searchable, sortable local directory.",
+    "TestCord"
+  ],
+  "ServerDiff": [
+    "Local",
+    "Save a local server snapshot and compare visible channels, role permissions and positions.",
+    "TestCord"
+  ]
+}

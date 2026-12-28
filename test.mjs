@@ -13,7 +13,7 @@ let serverButton;
 const events=[];
 const channel={id:"example",type:11,guild_id:"g",name:"general"};
 const interactions=Object.fromEntries(["ClickSparkles","ElementHighlighter","MediaPlaybackSpeed"].map(n=>[n,{start(){},stop(){}}]));
-const browserPlugins = ["appearance","media"].flatMap(family=>Object.keys(JSON.parse(readFileSync(family+".json","utf8"))));
+const separateSuites = ["appearance","media","paths09","work09","chat09","text09","audio09","visuals09","people09","alerts09","extras09","local09","tools09","messages09"].flatMap(family=>Object.keys(JSON.parse(readFileSync(family+".json","utf8"))));
 const diagnosticHost={plugins:{},isPluginEnabled:name=>name!=="Inactive"};
 let focused = true, muted = false, typists = { self: 1 };
 const stubs = {
@@ -102,7 +102,7 @@ stubs["../../prismdock/composer"]=load(join(base,"src/prismdock/composer.tsx"));
 for (const name of readdirSync(join(base,"src/userplugins"))) {
     const dir=join(base,"src/userplugins",name);
     const file=readdirSync(dir).find(f=>/^index\.tsx?$/.test(f));
-    if (browserPlugins.includes(name)) continue; // Exercised in dedicated offline browser suites.
+    if (separateSuites.includes(name)) continue; // Exercised in dedicated offline browser suites.
     if (name==="EsharqDiagnostics" || name==="AutoJumpToMessage" || Object.hasOwn(JSON.parse(read("overlay/ports.json")),name))
         assert.equal(read(join(dir,file)),read(join("userplugins",name,file)));
     const exports=load(join(dir,file));
@@ -135,8 +135,14 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
         commands.set(cmd.name,cmd);
     }
 }
-assert.equal(registry.size+browserPlugins.length,171);
+assert.equal(registry.size+separateSuites.length,260);
 assert.equal(commands.size,50);
+for (const [plugin, id] of [["Annoiler","annoil"],["Nyaaa","nyaaa"],["BetterCommands","refreshcommands"],["RemindMe","remindme"]]) {
+    const dir=join(base,"src/userplugins",plugin);
+    const code=read(join(dir,readdirSync(dir).find(f=>/^index\.tsx?$/.test(f))));
+    assert(code.includes('name: "' + id + '"'));
+    assert(!commands.has(id));
+}
 assert.equal(accessories.size,19);
 function run(id,message){
     local.length=0;
@@ -309,6 +315,25 @@ assert.match(transformFixture("NoStreamPopout","render(){let{channel:a}=b}render
 assert.match(transformFixture("HomeTyping","if(null==x)return null;BUTTON_HOME,children:(0,a.jsx)(b,{})"),/isTyping\(\).*renderTypingIcon\(\) : \(0,a.jsx\)\(b,{}\)/);
 const multiline=transformFixture("NewlinesInCommands","case K.a.TAB:if(null!=editor.selection&&test(event))A.b.insertText(editor,'x');");
 assert(multiline.includes("case K.a.ENTER:") && multiline.includes("event.shiftKey") && multiline.includes("A.b.insertText(editor,'\\n')"));
+const invite=transformFixture("InviteDefaults","maxAge:a??b??c,maxUses:null!=x&&0!==y?z:i.value,temporary:a??!1");
+assert.equal(invite,"maxAge:$self.settings.store.inviteDuration,maxUses:$self.settings.store.maxUses,temporary:$self.settings.store.temporaryMembership");
+assert.equal(registry.get("InviteDefaults").settings.store.inviteDuration,604800);
+const timeouts=registry.get("CustomStatusTimeouts");
+timeouts.settings.store.extraMinutes="1, 1, -3, 0, 0.5, 600, invalid";
+const rows=timeouts.buildTimeouts([{duration:60000},{duration:undefined}]);
+assert.equal(rows[0].duration,undefined);
+assert.equal(rows.filter(row=>row.duration===60000).length,1);
+assert(rows.some(row=>row.duration===15000 && row.label()==="For 15 Seconds"));
+assert(!rows.some(row=>row.duration<=0));
+assert.equal(transformFixture("CustomStatusTimeouts","[{duration:0,label:()=>f(#{intl::DURATION_FOREVER})}]"),
+    "$self.buildTimeouts([{duration:0,label:()=>f(#{intl::DURATION_FOREVER})}])");
+assert.equal(transformFixture("NotificationTitle","{icon:a,title:t,body:b,emoji:e}"),"($self.makeTitle({icon:a,title:t,body:b,emoji:e},...arguments))");
+const title=registry.get("NotificationTitle");
+stubs["@webpack/common"].RelationshipStore.getNickname=()=>null;
+const author={id:"alex",username:"Alex"};
+const result=title.makeTitle({title:"Alex",body:"test"},channel,{author,referenced_message:{author:{username:"Sam"}}},author);
+assert.equal(result.title,"Alex → Sam · #general · Home");
+assert.equal(title.makeTitle({title:"Redacted",body:"..."},channel,{author},author).title,"Redacted");
 for(const p of registry.values())p.stop?.();
 assert.equal(accessories.size,0);
 assert.equal(serverButton,null);
@@ -317,7 +342,16 @@ assert.equal(new Set(css).size,47);
 for(const style of css) assert(!/@import|url\s*\(|expression\s*\(/i.test(style));
 for(const path of ["renderer.js","extension.js","vencordDesktopRenderer.js"]){
     const bundle=read(join(base,"dist",path));
-    for(const id of [...registry.keys(),...browserPlugins])assert(bundle.includes(id),id+" missing from "+path);
+    const map=JSON.parse(read(join(base,"dist",path+".map")));
+    const loader=map.sourcesContent[map.sources.indexOf("import-plugins:~plugins")];
+    const registered=new Set();
+    for(const [,binding,dir] of loader.matchAll(/import (p\d+) from "\.\/userplugins\/([^"]+)";/g)){
+        assert(loader.includes("["+binding+".name]:"+binding+","),path+" skipped "+dir);
+        assert(map.sources.some(file=>file.includes("/userplugins/"+dir+"/index.")),dir);
+        registered.add(dir.toLowerCase());
+    }
+    assert.deepEqual(registered,new Set([...registry.keys(),...separateSuites].map(n=>n.toLowerCase())));
+    for(const id of [...registry.keys(),...separateSuites])assert(bundle.includes(id),id+" missing from "+path);
     assert(bundle.includes("Filter by source or behavior") && bundle.includes("pd-shell"));
 }
-console.log("171 bundle entries · 50 commands, 19 annotations, 47 managed styles, 3 interactions, server search, 6 clipboard actions, 21 patch definitions · 3 bundles checked");
+console.log("260 bundle entries · 54 commands across suites, 19 annotations, 47 managed styles, 3 interactions, server search, 6 clipboard actions, 37 patch definitions including family suites · 3 bundles checked");

@@ -1,0 +1,32 @@
+{
+  "SaveFavoriteGIFs": [
+    "Local",
+    "Export your cached favorite GIF links as a local text or JSON file from plugin settings.",
+    "Equicord"
+  ],
+  "ToggleVideoBind": [
+    "Local",
+    "Toggle your camera during a call with a configurable shortcut. Defaults to Ctrl+Alt+V outside text inputs.",
+    "Equicord"
+  ],
+  "ThemeStudio": [
+    "Style",
+    "Customize Discord surfaces, accent colors and corners, then export your design as a local CSS theme.",
+    "Endcord"
+  ],
+  "AutoThemeSwitcher": [
+    "Style",
+    "Schedule two enabled local CSS themes by time or system appearance. Enter the filenames in settings.",
+    "TestCord"
+  ],
+  "SmoothType": [
+    "Style",
+    "Customize the chat caret color, width and movement. Reduced motion keeps the caret stationary between updates.",
+    "Kittycord"
+  ],
+  "FavoriteMedia": [
+    "Local",
+    "Favorite individual media attachments from the message menu. Open your local collection from the same menu.",
+    "TestCord"
+  ]
+}

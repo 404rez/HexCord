@@ -1,0 +1,37 @@
+{
+  "FixFileExtensions": [
+    "Patch",
+    "Normalize equivalent JPEG, Ogg and QuickTime filename extensions on upload.",
+    "Equicord"
+  ],
+  "BetterGifLoad": [
+    "Patch",
+    "Choose a maximum preview size for GIF picker images on Discord’s media proxy.",
+    "Endcord"
+  ],
+  "ComposeMode": [
+    "Patch",
+    "Use Enter for a new line in chat. Toggle from the composer or its context menu.",
+    "OpenCord"
+  ],
+  "MessageLinkTooltip": [
+    "Patch",
+    "Preview cached message links, replies and forwards on hover.",
+    "Equicord"
+  ],
+  "MessageFetchTimer": [
+    "Chat",
+    "See the time from channel selection to message load in the composer.",
+    "Equicord"
+  ],
+  "ReorderAttachments": [
+    "Chat",
+    "Move pending attachments earlier or later from the composer menu.",
+    "Endcord"
+  ],
+  "RepeatMessage": [
+    "Chat",
+    "Reuse message text as an editable draft. Shift-click the hover button to reply.",
+    "TestCord"
+  ]
+}

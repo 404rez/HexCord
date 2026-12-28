@@ -1,0 +1,32 @@
+{
+  "IgnoreCalls": [
+    "Local",
+    "Silence incoming DM and group call rings locally for the session or until restored.",
+    "Equicord"
+  ],
+  "SilenceUsers": [
+    "Local",
+    "Suppress incoming server mentions from selected users locally, leaving direct messages untouched.",
+    "Equicord"
+  ],
+  "GatewayLogger": [
+    "Patch",
+    "Batch gateway dispatch names and counts in the developer console without recording payloads.",
+    "Illegalcord"
+  ],
+  "BetterCommands": [
+    "Patch",
+    "Fill optional slash-command arguments and refresh the application command index with /refreshcommands.",
+    "Equicord"
+  ],
+  "FriendTags": [
+    "Local",
+    "Assign custom groups from user menus and find tagged friends or DM contacts by name and &tag.",
+    "Equicord"
+  ],
+  "BetterBlockedUsers": [
+    "Local",
+    "Search and filter the blocked and ignored lists by username, display name or ID.",
+    "Equicord"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "MessageTags": [
+    "Chat",
+    "Right-click messages to add private labels. Search tagged items and jump to their messages.",
+    "Kittycord"
+  ],
+  "SnippetVault": [
+    "Local",
+    "Save code or text from a message, edit and organize snippets by language, category and tags, then copy them.",
+    "Argon"
+  ],
+  "Wellbeing": [
+    "Local",
+    "Review daily focused minutes and sent message counts, set break prompts and clear local statistics.",
+    "Kittycord"
+  ],
+  "FloatingNotes": [
+    "Local",
+    "Open a draggable scratchpad from channel menus. Keep a note visible while reading, with optional per-server notes.",
+    "TestCord"
+  ],
+  "MessagePeek": [
+    "Local",
+    "Preview the most recent cached DM and timestamp beside a conversation. Optionally skip muted chats.",
+    "Equicord"
+  ],
+  "ChannelTabs": [
+    "Local",
+    "Right-click a channel to open a session tab. Switch, reorder and close tabs from the floating strip.",
+    "Equicord"
+  ],
+  "QuickDM": [
+    "Local",
+    "Open a direct conversation with a message author from the message hover toolbar.",
+    "nightcord"
+  ]
+}

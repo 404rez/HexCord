@@ -22,7 +22,7 @@ def main():
         "# Plugin selection", "",
         f"{len(keys)} HexCord additions and {len(upstream)} upstream groups are present in source. {len(catalog)-len(manifest)} groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.",
         "",
-        "The original nine additions are described in the README. Patch entries adapt upstream code with attribution in each file and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.",
+        "The original nine additions are described in the README. Patch entries adapt upstream code with attribution in the sources, family review notes and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.",
         "",
         "All additions start off on a fresh profile. All enabled extensions share the host's capabilities. The labels describe the intended behavior of these implementations and do not enforce permissions.",
         "",
@@ -59,7 +59,7 @@ def main():
             else:desc=menus[name][2]
             origin="OpenCord" if name in original and group=="Style" else raw[name.lower()][0]["repo"]
             if name in families:origin=families[name][2]
-            if group=="Patch":origin=read("ports")[name][1]
+            if group=="Patch" and name not in families:origin=read("ports")[name][1]
             desc=desc.replace("|","\\|")
             lines.append(f"| {name} | {desc} | {origin} |")
     (HERE/"PLUGINS.md").write_text("\n".join(lines)+"\n",encoding="utf-8")

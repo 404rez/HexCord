@@ -124,5 +124,23 @@
     "Equicord",
     "src/equicordplugins/homeTyping/index.tsx",
     "fbc59a3136c70f9e8a1a3d4e9d3b3fbdc2812f5cfad138d220725c2d1b762092"
+  ],
+  "InviteDefaults": [
+    "Allows you to edit the default values when creating server invites.",
+    "Equicord",
+    "src/equicordplugins/inviteDefaults/index.ts",
+    "06d17d8e0fc95f31a21cab7bfa29bd663c065f21269faf8705a6c8bedc9026df"
+  ],
+  "CustomStatusTimeouts": [
+    "Adds configurable timeout presets to the status (presence) menu.",
+    "Equicord",
+    "src/equicordplugins/customStatusTimeouts/index.tsx",
+    "c1d4fda9dc3f194b701cfd2b9933c00dfaf80e888be124e5d2bca6fee2dcf8b5"
+  ],
+  "NotificationTitle": [
+    "Makes desktop notifications more informative",
+    "Equicord",
+    "src/equicordplugins/notificationTitle.discordDesktop/index.tsx",
+    "e74ac07a8f0ac7cd276a1a881ce04415d16c200dd024cc107c2fb714c34400ab"
   ]
 }

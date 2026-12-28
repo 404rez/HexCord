@@ -1,0 +1,42 @@
+{
+  "AdvancedPermissions": [
+    "Patch",
+    "Open advanced channel permissions by default and optionally collapse the simplified card.",
+    "Equicord"
+  ],
+  "ClickableRoles": [
+    "Patch",
+    "Click a profile role or member-list role heading to browse cached members and open profiles.",
+    "Equicord"
+  ],
+  "VoiceStats": [
+    "Local",
+    "Show total time spent in the same voice channel from a user’s context menu.",
+    "Equicord"
+  ],
+  "VoiceJoinMessages": [
+    "Local",
+    "Show local notices in existing DMs when friends join visible voice channels.",
+    "Equicord"
+  ],
+  "QuickThemeSwitcher": [
+    "Local",
+    "Cycle installed local CSS themes with Ctrl+Shift+Left or Right. Restore your original selection on disable.",
+    "Equicord"
+  ],
+  "RemindMe": [
+    "Local",
+    "/remindme creates a personal text notification after a delay in minutes, hours or days.",
+    "Endcord"
+  ],
+  "HideServers": [
+    "Local",
+    "Hide individual server icons from the server rail and restore them from server menus or settings.",
+    "Equicord"
+  ],
+  "DisplayServersAsChannels": [
+    "Style",
+    "Add server and folder names beside their icons in a wider server rail.",
+    "TestCord"
+  ]
+}

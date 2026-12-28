@@ -1,0 +1,32 @@
+{
+  "KeyboardSounds": [
+    "Local",
+    "Play short synthesized key clicks while typing in chat.",
+    "Equicord"
+  ],
+  "ClickToUnmute": [
+    "Local",
+    "Quickly unmute locally muted callers from their member list or DM row.",
+    "TestCord"
+  ],
+  "MicLoopbackTester": [
+    "Local",
+    "Test microphone playback from plugin settings outside calls. Use headphones to prevent feedback.",
+    "Equicord"
+  ],
+  "FavoriteGifSearch": [
+    "Local",
+    "Press Alt+Shift+G to search favorite GIF links and copy a result.",
+    "OpenCord"
+  ],
+  "ZipPreview": [
+    "Chat",
+    "List filenames and sizes in small ZIP attachments on demand, without extracting files.",
+    "Equicord"
+  ],
+  "BetterAudioPlayer": [
+    "Chat",
+    "Open an audio attachment in a local player with live waveform and spectrum views.",
+    "Equicord"
+  ]
+}

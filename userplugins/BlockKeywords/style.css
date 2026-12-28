@@ -1,0 +1,1 @@
+[id^="chat-messages-"]:has(.hc-keyword-hidden) { display: none !important; }

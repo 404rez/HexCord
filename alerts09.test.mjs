@@ -1,0 +1,57 @@
+import assert from "node:assert/strict";
+import { family, host, notifications, actions, toasts, session } from "./fixture09.mjs";
+
+const plugins=family("alerts09");
+const { MessageNotifier, PingNotifications, KeywordNotify, GhostPingAlert, FriendOnlineNotify } =
+    Object.fromEntries(Object.entries(plugins).map(([name,v])=>[name,v.default]));
+session.id="123";
+const event={message:{id:"a",author:{id:"12345678901234567",username:"Sam"},channel_id:"room",content:"Hello <@123>",mentions:[{id:"123",username:"Local"}]}};
+MessageNotifier.settings.store.users=event.message.author.id;
+assert.notEqual(MessageNotifier.settings.defs.users.isValid("123str"),true);
+for(const [key,value] of [["muted",true],["blocked",true],["current","room"],["status","dnd"]]){
+    const prev=session[key];
+    session[key]=value;
+    MessageNotifier.flux.MESSAGE_CREATE(event);
+    session[key]=prev;
+}
+assert.equal(notifications.length,0);
+MessageNotifier.flux.MESSAGE_CREATE(event);
+PingNotifications.flux.MESSAGE_CREATE(event);
+assert.equal(notifications.length,1);
+assert.equal(notifications[0].noPersist,true);
+assert(!notifications[0].body.includes("Hello"));
+notifications[0].onClick();
+assert.equal(actions.pop(),"/channels/g/room/a");
+session.id="other";
+notifications[0].onClick();
+assert.equal(actions.length,0);
+session.id="123";
+PingNotifications.settings.store.preview=true;
+event.message.id="b";
+PingNotifications.flux.MESSAGE_CREATE(event);
+assert(notifications.pop().body.includes("Hello @Local"));
+KeywordNotify.settings.store.terms="HELLO|another";
+event.message.id="c";
+event.message.author.bot=true;
+KeywordNotify.flux.MESSAGE_CREATE(event);
+assert.equal(notifications.length,1);
+event.message.author.bot=false;
+KeywordNotify.flux.MESSAGE_CREATE(event);
+assert.equal(notifications.pop().title,"Keyword matched");
+KeywordNotify.stop();
+event.message.mentions=["123"];
+GhostPingAlert.flux.MESSAGE_CREATE(event);
+GhostPingAlert.stop();
+GhostPingAlert.flux.MESSAGE_DELETE({id:"c"});
+assert.equal(toasts.length,0);
+GhostPingAlert.flux.MESSAGE_CREATE(event);
+GhostPingAlert.flux.MESSAGE_DELETE({id:"c"});
+GhostPingAlert.flux.MESSAGE_DELETE({id:"c"});
+assert.deepEqual(toasts.splice(0),["Sam deleted a mention."]);
+FriendOnlineNotify.start();
+const update=status=>FriendOnlineNotify.flux.PRESENCE_UPDATES({updates:[{user:{id:"alex"},status}]});
+update("online");update("idle");update("offline");
+assert.deepEqual(toasts.splice(0),["alex came online"]);
+FriendOnlineNotify.stop();
+assert(host.UserStore.getCurrentUser());
+console.log("Five notification plugins passed filtering, deduplication, navigation, privacy and cleanup fixtures.");

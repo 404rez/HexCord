@@ -1,0 +1,27 @@
+{
+  "MessageNotifier": [
+    "Local",
+    "Get a notification for messages from selected user IDs outside the current channel.",
+    "Equicord"
+  ],
+  "PingNotifications": [
+    "Local",
+    "Choose notifications for direct mentions, DMs and friends, with optional text previews.",
+    "Equicord"
+  ],
+  "GhostPingAlert": [
+    "Local",
+    "Show a toast when a message mentioning you is deleted. Message text is never saved.",
+    "TestCord"
+  ],
+  "FriendOnlineNotify": [
+    "Local",
+    "Show local alerts when friends come online or go offline.",
+    "OpenCord"
+  ],
+  "KeywordNotify": [
+    "Local",
+    "Receive alerts for matching words or phrases and revisit recent hits from the toolbox.",
+    "Equicord"
+  ]
+}

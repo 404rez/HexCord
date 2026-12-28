@@ -1,0 +1,42 @@
+{
+  "TriggerWarning": [
+    "Patch",
+    "Apply spoiler covers to matching attachment filenames and media links.",
+    "TestCord"
+  ],
+  "ShyTyping": [
+    "Patch",
+    "Share typing only after participating recently, with separate server and DM timers.",
+    "TestCord"
+  ],
+  "ReplyPingControl": [
+    "Patch",
+    "Adjust local reply mentions by author when the original message is cached.",
+    "Equicord"
+  ],
+  "ReactionTimestamps": [
+    "Patch",
+    "Show when individual reactions were observed during this session.",
+    "Equicord"
+  ],
+  "SearchFix": [
+    "Patch",
+    "Restart searches from the opposite end when the page offset exceeds 5,000.",
+    "Equicord"
+  ],
+  "CustomReactionButtons": [
+    "Chat",
+    "Add up to six labeled emoji shortcuts to the message hover menu.",
+    "Endcord"
+  ],
+  "HideMessages": [
+    "Chat",
+    "Temporarily hide individual messages or DM list entries from their menus.",
+    "Equicord"
+  ],
+  "BlockKeywords": [
+    "Chat",
+    "Hide chat rows with matching words or phrases in text and embed titles or descriptions.",
+    "Equicord"
+  ]
+}
