@@ -158,14 +158,14 @@ def stage(base):
                 Icon: LarpIcon
             }),""")
         files[path] = ('import { startCommunity, stopCommunity } from "../../hexcord/community";\n'
-                       'import { larpTitle, useLarpTitle, LarpIcon, LarpTab, startLarp, stopLarp, larpProfile, larpUser, useLarpRow, useLarpName } from "../../hexcord/larp";\n' +
+                       'import { larpTitle, LarpIcon, LarpTab, startLarp, stopLarp, larpProfile, larpUser, useLarpRow, useLarpName } from "../../hexcord/larp";\n' +
                        files[path].replace("    required: true,", """    required: true,
     dependencies: ["MessageAccessoriesAPI", "MessageUpdaterAPI", "BadgeAPI"],
     start() { void startCommunity(); startLarp(); },
     stop() { stopLarp(); stopCommunity(); },"""))
         for field in ("title", "panelTitle"):
             files[path] = files[path].replace(f"useTitle: () => {field},",
-                f'useTitle: key === "hexcord_larp" ? useLarpTitle : () => {field},')
+                f'useTitle: key === "hexcord_larp" ? larpTitle : () => {field},')
         files[path] = files[path].replace("useSearchTerms: () => [title]",
             'useSearchTerms: () => key === "hexcord_larp" ? [title, larpTitle()] : [title]')
         files[path] = files[path].replace("    patches: [", r"""    useLarpName,

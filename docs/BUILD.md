@@ -27,7 +27,7 @@ To package the desktop modules on Windows with Go 1.27.5 on PATH, run the follow
 
 ```powershell
 Invoke-WebRequest https://codeload.github.com/Vencord/Installer/zip/refs/tags/v1.6.1 -OutFile ../installer-source.zip
-python windows/package.py ../installer-source.zip ../hexcord-host/dist ../HexCordInstaller-2.2.0.exe
+python windows/package.py ../installer-source.zip ../hexcord-host/dist ../HexCordInstaller-2.2.1.exe
 ```
 
 For an optional offline smoke test, install Python Playwright and its Chromium browser, then run `python tests/smoke.py ../hexcord-host`. The test uses a disposable browser profile. It checks extension registration, studio controls, catalog filtering and mobile layout. The plugin tests stub host APIs. For the panel fixture, create an empty sibling directory named hexcord-qa and install React and React DOM 19.2.3 inside it. Then run `node tests/preview.mjs ../hexcord-host ../hexcord-qa` and `python tests/test_panel.py ../hexcord-qa` from this repository. Open the generated hexcord-qa/index.html to try the sample switches. These checks do not establish live Discord compatibility.

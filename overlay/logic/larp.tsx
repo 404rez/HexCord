@@ -102,8 +102,20 @@ const snapshot=()=>state;
 export function larpTitle() {
     return state.config.tabName || "Larp";
 }
-export function useLarpTitle() {
-    return React.useSyncExternalStore(subscribe,larpTitle);
+// Canary caches these labels until the next navigation. Keep its existing text nodes
+// and event handlers intact. Title callbacks must stay hook-free across panel switches.
+function refreshSettingsTitle(previous:string) {
+    const next=larpTitle();
+    if (previous===next) return;
+    const link=document.querySelector('[data-list-item-id="settings-sidebar___hexcord_larp_panel"]');
+    if (!link) return;
+    function update(node:Element) {
+        const text=node.firstChild;
+        if (text?.nodeType===Node.TEXT_NODE && text.nodeValue===previous) text.nodeValue=next;
+    }
+    link.querySelectorAll("div").forEach(update);
+    if (link.getAttribute("aria-current")==="page")
+        link.closest('[role="dialog"]')?.querySelectorAll('[class*="breadcrumbText_"], [class*="hiddenVisually_"] h1').forEach(update);
 }
 // Only a saved selection can start a reveal. Browsing artwork never earns a tier.
 const pendingReveals=new Map<Badge,Badge|undefined>();
@@ -119,7 +131,9 @@ function publish(next:Snapshot,keepViewer=false) {
             if(!prior||upgrade)pendingReveals.set(id,prior);
         }
     }
+    const previousTitle=larpTitle();
     state=next;
+    refreshSettingsTitle(previousTitle);
     listeners.forEach(fn=>fn());
     syncPresentation(keepViewer);
 }
@@ -941,7 +955,7 @@ function editLocalUsername(button:HTMLButtonElement, id:string, username:string)
                 <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 5l14 14M19 5 5 19"/></svg>
             </button>
             <h3 id="hl-username-title">Change your username</h3>
-            <p>Enter a new username for your Larp profile.</p>
+            <p>Enter a new username for your {larpTitle()} profile.</p>
             <label>Username<input name="username" autoFocus autoComplete="off" spellCheck={false} defaultValue={username} disabled={busy} required maxLength={32}/></label>
             <small>Only you can see this username.</small>
             {error&&<p role="alert">{error}</p>}

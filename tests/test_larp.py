@@ -34,23 +34,33 @@ with sync_playwright() as pw:
         } finally {Math.random=random;}
         return count;
     }""")==63
-    sidebar=page.locator("#sidebar")
+    page.evaluate("""() => {
+        const dialog=document.createElement("section");
+        dialog.id="settings-fixture";
+        dialog.setAttribute("role","dialog");
+        dialog.hidden=true;
+        dialog.innerHTML='<div class="hiddenVisually_test"><h1>Larp</h1></div><div class="breadcrumbText_test">Larp</div><div aria-current="page" data-list-item-id="settings-sidebar___hexcord_larp_panel"><div>Larp</div></div>';
+        document.body.append(dialog);
+    }""")
+    def sidebar(title):
+        page.wait_for_function("title => window.sidebarTitle() === title", arg=title)
     click("Tab name")
     field=page.get_by_label("Sidebar name")
     field.fill("  My profile  ")
-    expect(sidebar).to_have_text("Larp")
+    sidebar("Larp")
     click("Save changes")
-    expect(sidebar).to_have_text("My profile")
+    sidebar("My profile")
     expect(page.locator(".hl-root h2")).to_have_text("My profile")
+    expect(page.locator("#settings-fixture")).to_have_text("My profile"*3)
     page.reload()
-    expect(sidebar).to_have_text("My profile")
+    sidebar("My profile")
     click("Tab name")
     click("Restore default")
     click("Discard")
     expect(field).to_have_value("My profile")
     field.fill("   ")
     click("Save changes")
-    expect(sidebar).to_have_text("Larp")
+    sidebar("Larp")
     click("Badges")
     toggle=page.get_by_role("switch",name="Enable Larp")
     alias=page.get_by_label("Local display name")

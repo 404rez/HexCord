@@ -4,7 +4,7 @@
 
 A Discord desktop mod built on Vencord. Search plugins by name or command, install community tools in batches, and try themes in an offline CSS studio.
 
-**[Download HexCord 2.2.0 for Windows](https://github.com/404rez/HexCord/releases/download/v2.2.0/HexCordInstaller-2.2.0.exe)** · [Release notes and checksum](https://github.com/404rez/HexCord/releases/tag/v2.2.0) · [Build from source](docs/BUILD.md)
+**[Download HexCord 2.2.1 for Windows](https://github.com/404rez/HexCord/releases/download/v2.2.1/HexCordInstaller-2.2.1.exe)** · [Release notes and checksum](https://github.com/404rez/HexCord/releases/tag/v2.2.1) · [Build from source](docs/BUILD.md)
 
 ## Get started
 

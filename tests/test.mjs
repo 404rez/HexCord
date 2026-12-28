@@ -384,3 +384,7 @@ for (const name of separateSuites) {
 }
 assert.equal(commandNames.size, 77);
 console.log("733 plugin entries in three bundles, 77 command names and HexCord sidebar checked");
+
+// Canary calls these getters in shared components that also render non-HexCord panels.
+for (const field of ["title", "panelTitle"])
+    assert.ok(sidebar.includes(`useTitle: key === "hexcord_larp" ? larpTitle : () => ${field},`));
