@@ -20,17 +20,17 @@ function Example(){
         const enabled=required||selected.includes(name);
         if(tag.some(t=>!tags.includes(t)))continue;
         if (!matchesSource(name,source)||!(name+" "+desc).toLowerCase().includes(search.toLowerCase()))continue;
-        if ((status===1&&!enabled)||(status===2&&enabled))continue;
+        if ((status===1&&name!=="Calendar")||(status===2&&!enabled)||(status===3&&enabled))continue;
         (required?locked:cards).push(entry(name,<label className="vc-addon-card">
             <span className="vc-addon-header"><span className="vc-addon-name-author"><span className="vc-addon-title-container"><span className="vc-addon-title">{name}</span></span></span><input aria-label={name} type="checkbox" checked={enabled} disabled={required}
                 onChange={()=>setSelected(enabled?selected.filter(s=>s!==name):[...selected,name])}/></span>
             <span className="vc-addon-note">{desc.replace("HexCord · ","")}</span>
         </label>,enabled));
     }
-    return <><div className="test-label">Offline preview · Sample switches only</div>
+    return <main className="fixture-pane"><section className="vc-settings-tab"><div className="test-label">Offline preview · Sample switches only</div>
         <PrismPanel {...{accent,onAccent,source,onSource,search,onSearch,status,onStatus,compact,setCompact,cards,locked}}
-            statuses={["Show all","Show enabled","Show disabled"]} enabled={selected.length+1} total={rows.length}
+            statuses={["Show all","Show favorites","Show enabled","Show disabled"]} enabled={selected.length+1} total={rows.length}
             changes={null} empty="No matches" controls={<span>Sample controls</span>} tagOptions={HOST_TAGS} tags={tag} onTags={setTag}
-            onClear={()=>{setTag([]);onSource("All");onSearch("");onStatus(0);}}/></>;
+            onClear={()=>{setTag([]);onSource("All");onSearch("");onStatus(0);}}/></section></main>;
 }
 createRoot(document.getElementById("root")!).render(<Example/>);

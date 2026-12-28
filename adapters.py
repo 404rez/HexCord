@@ -76,12 +76,26 @@ import { badge } from "../../prismdock/badges";"""
         yield name, "Chat", description, imports, code, None
 
 
+def family_plugins():
+    plugins = {}
+    for family in ("nav", "appearance", "messaging", "utilities", "media", "productivity"):
+        for name, metadata in json.loads((HERE / (family + ".json")).read_text(encoding="utf-8")).items():
+            if name in plugins or metadata[0] not in {"Local", "Chat", "Style", "Sends", "Copy"}:
+                raise ValueError(f"Invalid or duplicate family plugin {name}")
+            plugins[name] = metadata
+    return plugins
+
+
 def generate(src):
     dest = src / "userplugins"
     shutil.copytree(HERE / "userplugins",dest)
     shutil.copytree(OVERLAY / "logic", src / "prismdock")
     groups = {p.name[0].upper()+p.name[1:]: ("Style" if (p/"style.css").exists() else "Chat" if p.name=="wordCount" else "Sends") for p in dest.iterdir()}
     groups.update({name:"Patch" for name in read("ports")})
+    for name, (category, _, _) in family_plugins().items():
+        if name not in groups or groups[name] == "Patch":
+            raise ValueError(f"Missing or conflicting plugin {name}")
+        groups[name] = category
     for name, group, description, imports, code, css in adapters():
         if not re.fullmatch("[A-Za-z][A-Za-z0-9]+",name) or name in groups:
             raise ValueError(name)

@@ -1,0 +1,32 @@
+{
+  "CleanerDiscord": [
+    "Style",
+    "Hide Active Now, Quests and server boost prompts independently.",
+    "Endcord"
+  ],
+  "PrivacyCurtain": [
+    "Style",
+    "Cover Discord after inactivity or when switching windows. Move or press a key to resume.",
+    "Endcord"
+  ],
+  "Title": [
+    "Style",
+    "Set a custom window title prefix and optionally hide channel names.",
+    "Equicord"
+  ],
+  "FontLoader": [
+    "Style",
+    "Choose an installed font or opt in to Google Fonts, with separate control for code blocks.",
+    "Equicord"
+  ],
+  "MotionBlur": [
+    "Style",
+    "Apply adjustable motion blur while scrolling and switching channels. Respects reduced motion.",
+    "Endcord"
+  ],
+  "LivingAccent": [
+    "Style",
+    "Match the HexCord panel accent to playing Spotify album art from Spotify’s image CDN.",
+    "TestCord"
+  ]
+}

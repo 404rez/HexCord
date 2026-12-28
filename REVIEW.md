@@ -34,3 +34,22 @@ All twelve snapshots carried GPL version 3 license text at the root. Per-file pr
 ## Reproduce
 
 Use Python 3.11+ with the ZIP files listed in pins.json named after each repository, e.g. Vencord.zip. Run `python scan.py PATH_TO_ZIPS` then `python build.py` and `python coverage_report.py`. The app also works directly from the checked-in catalog without downloading anything.
+
+## 0.8 review
+
+The 0.7 baseline contained 168 upstream groups and 140 additions. Of 859 catalog-only groups, 31 now have implementations. [Backlog](backlog.csv) lists the other 828. Run `python backlog.py PATH_TO_ZIPS` after regenerating coverage. This verifies all 12 archive hashes, scans entry points for integration features and merges the earlier inventory signals across forks. Only reviewed selections are included in staging. Static signals cannot establish compatibility.
+
+| Review status | Groups | Decision |
+| --- | ---: | --- |
+| Credentials, bulk automation, access or entitlement, code loading | 35 | Exclude account secrets, unsolicited messaging, bypasses and arbitrary code loaders. |
+| Overlap | 9 | Existing actions or features cover the use case. |
+| Deferred host integration | 7 | Requires new APIs, store handling or conflict checks. |
+| Unassessed | 777 | Individual compatibility and security decisions pending. This includes other potentially unsuitable groups. |
+
+Source notes for the 23 family additions are in [appearance](appearance.md), [navigation](nav.md), [messaging](messaging.md), [media](media.md) and [productivity](productivity.md).
+
+AutoJumpToMessage follows Equicord's k304 implementation. Matching forks share the notification event. The adaptation also ignores unknown channels. The host manages the Flux subscription. EsharqDiagnostics adapts LOSTSTR's OpenCord entry under src/esharqplugins. The settings and toolbox actions replace HeaderBarAPI. The report counts declarations and samples renderer heap if exposed. It avoids native process access, profiler hooks and speculative per-plugin cost scores. Timed scans run only in the open report.
+
+[Patch provenance](overlay/ports.json) records the six additional GPL ports. Endcord's NoDraftLengthLimit handles both constant and inline truncation forms. TestCord's DisableCompression retains the original method signature, NewlinesInCommands uses the command editor and NoStreamPopout retains both settings. Equicord's BetterPollDetails is grouped so both replacements must match. It only displays data already present. HomeTyping uses the narrower Home icon target, with a local text indicator and the host's private channel store. BetterFolders and ServerListAPI patch separate expressions in the same module. Validate their combination in Canary.
+
+All tests use offline samples, temporary installer fixtures or mocked host APIs. Canary still needs verification of actual module matches, menus, notifications, voice APIs, composer ordering with other plugins and the widened layout at different zoom levels. No live client was installed or repaired during 0.8 preparation.

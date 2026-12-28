@@ -15,7 +15,7 @@ const data=names.map(name=>{
     let code;
     try{code=readFileSync(join(dir,"index.ts"),"utf8");}catch{code=readFileSync(join(dir,"index.tsx"),"utf8");}
     const tags=Array.from((code.match(/tags:\s*\[([^\]]*)\]/)?.[1]??"").matchAll(/"([^"]+)"/g),m=>m[1]);
-    return [name,JSON.parse(code.match(/description: (".*"),/)[1]),tags];
+    return [name,JSON.parse(code.split("definePlugin({").at(-1).match(/description: (".*"),/)[1]),tags];
 });
 writeFileSync(join(qa,"items.json"),JSON.stringify(data));
 await esbuild.build({

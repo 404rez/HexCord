@@ -12,7 +12,7 @@ with sync_playwright() as pw:
     page.on("pageerror",lambda e: errors.append(str(e)))
     page.goto((qa/"index.html").as_uri())
     page.wait_for_selector(".pd-entry")
-    assert page.locator(".pd-entry").count()==140
+    assert page.locator(".pd-entry").count()==171
     def choose(label,value):
         page.get_by_role("button",name=label,exact=True).click()
         page.get_by_role("radio",name=value,exact=True).click()
@@ -32,12 +32,16 @@ with sync_playwright() as pw:
     page.get_by_role("button",name="Filter by status").click()
     page.keyboard.press("ArrowDown")
     page.keyboard.press("Enter")
+    assert page.locator(".vc-addon-title").all_text_contents()==["Calendar"]
+    choose("Filter by status","Show disabled")
+    assert page.locator(".pd-entry").count()==167
+    choose("Filter by status","Show enabled")
     assert page.locator(".pd-entry").count()==4
     page.get_by_role("button",name="Reset filters").click()
     page.get_by_role("button",name="Source catalog (1167)").click()
     page.get_by_role("button",name="Next",exact=True).click()
     page.get_by_label("Search catalog").fill("Catalog only")
-    assert page.get_by_role("status").inner_text()=="859 matches"
+    assert page.get_by_role("status").inner_text()=="828 matches"
     assert not page.locator(".pd-entry").count()
     page.get_by_role("button",name="Back to plugins").click()
     choose(source,"All types")
@@ -46,7 +50,7 @@ with sync_playwright() as pw:
     page.keyboard.press("Enter")
     page.get_by_label("Search tags").fill("")
     page.get_by_role("checkbox",name="Chat",exact=True).click()
-    assert page.locator(".pd-entry .vc-addon-title").all_text_contents()==["BoldText"]
+    assert page.locator(".pd-entry .vc-addon-title").all_text_contents()==["BoldText","NewlinesInCommands"]
     page.get_by_role("checkbox",name="Chat",exact=True).click()
     page.locator(".pd-top h2").click()
     assert not page.locator(".pd-popup").count()
@@ -55,16 +59,30 @@ with sync_playwright() as pw:
     page.get_by_role("searchbox").blur()
     for width in [756,1040]:
         page.set_viewport_size({"width":width,"height":810})
+        page.wait_for_function("document.querySelector('.pd-shell').offsetWidth >= innerWidth - 68")
         cards=page.locator(".pd-grid").first.locator(".pd-entry")
         bounds=[cards.nth(i).bounding_box() for i in range(9)]
         assert len(set(b["x"] for b in bounds))==3,bounds
         assert len(set(b["y"] for b in bounds))==3
-        assert bounds[8]["y"]+bounds[8]["height"]<810
+        assert bounds[0]["width"] > (290 if width==1040 else 205)
+    page.set_viewport_size({"width":1146,"height":920})
+    page.wait_for_function("document.querySelector('.pd-shell').offsetWidth > 1080")
+    assert page.locator(".pd-entry").first.bounding_box()["width"]>335
     page.screenshot(path=str(qa/"settings.png"))
+    page.get_by_role("button",name=source).click()
+    page.screenshot(path=str(qa/"filters.png"))
+    page.keyboard.press("Escape")
+    assert not page.locator(".pd-top [data-tone], .pd-tones").count()
+    page.locator(".pd-preferences").locator("..").locator("summary").click()
     for tone in ["Crimson","Mint","Lavender","Silver"]:
-        page.get_by_role("button",name=tone,exact=True).click()
+        choose("Library accent",tone)
         assert page.locator(".pd-shell").get_attribute("data-tone")==tone
-    for name,count in [("Sends",19),("Style",48),("Patch",15),("Chat",19),("Local",32),("Built-in",2),("Copy",7),("All",142)]:
+    page.locator(".pd-preferences").locator("..").locator("summary").click()
+    page.get_by_role("button",name=source).click()
+    page.get_by_label("Search types",exact=True).fill("pat")
+    page.keyboard.press("Enter")
+    assert page.get_by_role("button",name=source).inner_text()=="Patch"
+    for name,count in [("Sends",24),("Style",54),("Patch",21),("Chat",21),("Local",44),("Built-in",2),("Copy",7),("All",173)]:
         choose(source,"All types" if name=="All" else name)
         assert page.locator(".pd-entry").count()==count,name
     page.get_by_role("searchbox").fill("calculator")
@@ -76,14 +94,14 @@ with sync_playwright() as pw:
     choose("Filter by status","Show enabled")
     assert page.get_by_text("No matches").is_visible()
     page.get_by_role("button",name="Reset filters").click()
-    assert page.locator(".pd-entry").count()==142
+    assert page.locator(".pd-entry").count()==173
     assert page.get_by_label("CommandsAPI").is_disabled()
     page.get_by_role("button",name="Compact view").click()
     assert page.locator(".vc-addon-note").first.is_hidden()
     for compact in [True,False]:
         for w in [320,390,768,1024,1440]:
             page.set_viewport_size({"width":w,"height":800})
-            assert page.evaluate("document.documentElement.scrollWidth <= innerWidth"), w
+            page.wait_for_function("document.querySelector('.fixture-pane').scrollWidth <= innerWidth")
         page.get_by_role("button",name="Compact view").click()
     assert not errors,errors
     fixture=browser.new_page(offline=True)

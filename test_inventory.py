@@ -3,7 +3,7 @@ import tempfile
 import unittest
 import json
 from stage import check_plugins
-from adapters import generate
+from adapters import generate, family_plugins, read
 
 ROOT = Path(__file__).parent
 
@@ -30,12 +30,24 @@ class InventoryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             groups=generate(Path(work))
             plugins=check_plugins([Path(work)/"userplugins"])
-        self.assertEqual(len(groups),140)
-        self.assertEqual(len(plugins),140)
+        self.assertEqual(len(groups),171)
+        self.assertEqual(len(plugins),171)
         inventory = json.loads((ROOT / "inventory.json").read_text())["plugins"]
         upstream = {k for k,v in inventory.items() if any(i["repo"]=="Vencord" for i in v)}
         self.assertEqual(set(plugins) & upstream, set())
         self.assertEqual(set(plugins) - set(inventory),set())
+
+    def test_coverage_and_provenance(self):
+        raw = json.loads((ROOT / "inventory.json").read_text())["plugins"]
+        covered = json.loads((ROOT / "coverage.js").read_text().split(" = ", 1)[1].strip().rstrip(";"))
+        additions = {name for name, origin in covered.items() if origin == "HexCord"}
+        with tempfile.TemporaryDirectory() as work:
+            groups = generate(Path(work))
+            self.assertEqual({name.lower() for name in groups}, additions)
+        for name, (_, _, repo) in family_plugins().items():
+            self.assertIn(repo, {item["repo"] for item in raw[name.lower()]}, name)
+        for name, (_, repo, path, digest) in read("ports").items():
+            self.assertIn((repo, path, digest), {(i["repo"], i["path"], i["hash"]) for i in raw[name.lower()]}, name)
 
     def test_alias_collision(self):
         with tempfile.TemporaryDirectory() as tmp:

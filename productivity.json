@@ -1,0 +1,17 @@
+{
+  "Bookmarks": [
+    "Local",
+    "Bookmark a message from its hover or right-click menu and search saved excerpts by author, channel, server or text.",
+    "Endcord"
+  ],
+  "MessageReminders": [
+    "Local",
+    "Set, review and cancel message reminders from the right-click menu. Click a notification to return.",
+    "TestCord"
+  ],
+  "PresetReplies": [
+    "Local",
+    "Create searchable reply templates with categories, favorites and fill-in fields. Insert from the composer without sending.",
+    "Kittycord"
+  ]
+}

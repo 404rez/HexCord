@@ -1,0 +1,27 @@
+{
+  "Abbreviation": [
+    "Sends",
+    "Expand whole-word shortcuts in outgoing prose while preserving links and code.",
+    "TestCord"
+  ],
+  "Signature": [
+    "Sends",
+    "Append a custom signature to outgoing text with a quick composer toggle.",
+    "Equicord"
+  ],
+  "ProfanityFilter": [
+    "Sends",
+    "Remove specified whole words or phrases from outgoing messages.",
+    "evencord"
+  ],
+  "FirstMessageGuard": [
+    "Sends",
+    "Confirm the first send on each visit to a conversation.",
+    "TestCord"
+  ],
+  "CustomSendWarnings": [
+    "Sends",
+    "Ask for confirmation before sending text that matches your warning rules.",
+    "TestCord"
+  ]
+}

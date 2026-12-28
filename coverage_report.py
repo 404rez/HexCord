@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 import tempfile
 
-from adapters import generate, read, HERE
+from adapters import generate, read, HERE, family_plugins
 from stage import check_plugins
 
 def main():
@@ -28,11 +28,12 @@ def main():
         "",
         "## Group guide", "",
         "- Local commands use the host's local message display. They still run inside the client. Never type passwords, tokens or private material into them.",
-        "- Sends commands prepare message content for the selected channel when invoked. PollMaker creates a text list without native polling. ZeroWidthSanitizer preserves emoji joiners.",
+        "- Sends includes explicit commands and automatic pre-send checks or transformations. See [composer settings](messaging.md). PollMaker creates a text list without native polling. ZeroWidthSanitizer preserves emoji joiners.",
         "- Copy actions use cached data and write only on selection. A menu item may be absent until data is available.",
-        "- Chat annotations are rendered beneath messages. ContentWarning only matches specific filename keywords. It cannot classify media or prevent playback.",
-        "- Style plugins use CSS. DisableAnimations overrides smooth transitions while enabled. Selectors can change when Discord updates.",
+        "- Chat includes message annotations, typing speed and navigation menus. ContentWarning only matches specific filename keywords. It cannot classify media or prevent playback.",
+        "- Style includes CSS and interactive appearance controls. DisableAnimations overrides smooth transitions while enabled. Selectors can change when Discord updates.",
     ]
+    families = family_plugins()
     commands,styles,chat,menus=[read(name) for name in ("commands","visuals","badges","clipboard")]
     original={
         "BoldText":"/bold · Send Unicode bold text.",
@@ -49,13 +50,15 @@ def main():
         lines += ["", "## "+category, "", "| Plugin | Behavior | Catalog source |", "| --- | --- | --- |"]
         for name,group in sorted(groups.items()):
             if group!=category:continue
-            if name in original:desc=original[name]
+            if name in families:desc=families[name][1]
+            elif name in original:desc=original[name]
             elif name in commands:desc="`/"+commands[name][0]+"` · "+commands[name][1]
             elif name in styles:desc=styles[name][0]
             elif name in chat:desc=chat[name]
             elif group=="Patch":desc=read("ports")[name][0]
             else:desc=menus[name][2]
             origin="OpenCord" if name in original and group=="Style" else raw[name.lower()][0]["repo"]
+            if name in families:origin=families[name][2]
             if group=="Patch":origin=read("ports")[name][1]
             desc=desc.replace("|","\\|")
             lines.append(f"| {name} | {desc} | {origin} |")

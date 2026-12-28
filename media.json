@@ -1,0 +1,17 @@
+{
+  "MuteAlert": [
+    "Local",
+    "Show a reminder and optional tone when Discord detects speech while muted.",
+    "TestCord"
+  ],
+  "UniversalVolume": [
+    "Local",
+    "Set a shared local voice level for other participants and restore their previous levels on exit.",
+    "Endcord"
+  ],
+  "WPMTracker": [
+    "Chat",
+    "Display your live typing speed and show recent estimates in your own message menus.",
+    "TestCord"
+  ]
+}

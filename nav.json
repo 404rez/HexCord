@@ -1,0 +1,32 @@
+{
+  "DraftNavigator": [
+    "Local",
+    "Search and preview unsent drafts from the composer and jump to their channels.",
+    "Equicord"
+  ],
+  "JumpTo": [
+    "Chat",
+    "Jump to the first or latest message via channel menus, or search for a server author\u2019s first or latest message here.",
+    "Equicord"
+  ],
+  "DirectMessageOpener": [
+    "Local",
+    "Open a conversation by Discord user ID from the composer, without sending a message.",
+    "TestCord"
+  ],
+  "ChannelNotes": [
+    "Local",
+    "Add, edit and search device-local notes from channel, thread and DM context menus.",
+    "Endcord"
+  ],
+  "RecentChannelSwitcher": [
+    "Local",
+    "Browse session history from the composer or press Alt+Shift+J. Filter DMs, pin or remove entries.",
+    "Endcord"
+  ],
+  "PluginsShortcutButton": [
+    "Local",
+    "Open HexCord plugin settings directly from the chat composer.",
+    "TestCord"
+  ]
+}

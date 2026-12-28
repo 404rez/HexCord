@@ -1,0 +1,71 @@
+"""Read pinned declarations without loading code. Emit one review row per catalog-only group."""
+from collections import Counter, defaultdict
+from contextlib import ExitStack
+import csv
+import hashlib
+import json
+from pathlib import Path
+import re
+import sys
+import zipfile
+
+ROOT = Path(__file__).resolve().parent
+REASONS = {
+    "overlap": """doubleclickedit copyprofileid talkinreverse autovaporwave recentdmswitcher
+                  imagesearch messagebookmarks savedmessages nonitroupsell""",
+    "credentials": """getmytoken mytoken tokendisplay loginwithtoken loginwithqr tokenimporter
+                      tokenloginmanager importmultitokens dxtokenimporter""",
+    "bulk automation": """massdm dmbomb massmention messagesscrapper friendsscrapper gifspammer
+                          screensharespammer sendtoalldms automessagesender automessagerepeater""",
+    "access or entitlement": """ageverificationbypass nsfwgatebypass nopushtotalk automodbypass
+                               bypassblockedorignored nitrosniper nitrosnipernightyver golivebypass""",
+    "code loading": """kernixcordremoteloader userplugininstaller customjs eval runinconsole
+                       stereoinstaller stereoloader betterdiscordplugins""",
+    "deferred host integration": """voicemessagesinbackground settingsshortcuts frequentquickswitcher
+                                    hidemutedcategories blockkeywords hotkeynav ctrlentersave""",
+}
+
+
+def main(cache):
+    inventory = json.loads((ROOT / "inventory.json").read_text())
+    aliases = json.loads((ROOT / "aliases.json").read_text())
+    coverage = json.loads((ROOT / "coverage.js").read_text().split(" = ", 1)[1].strip().rstrip(";"))
+    decisions = {key: reason for reason, keys in REASONS.items() for key in keys.split()}
+    groups = defaultdict(list)
+    for name, items in inventory["plugins"].items():
+        key = aliases.get(name, name)
+        if key not in coverage:
+            groups[key].extend(items)
+    if decisions.keys() - groups.keys():
+        raise ValueError(f"Stale review decisions: {decisions.keys() - groups.keys()}")
+    rows = []
+    with ExitStack() as stack:
+        archives = {}
+        for source in inventory["sources"]:
+            repo = source["repo"].split("/")[-1]
+            path = cache / (repo + ".zip")
+            with path.open("rb") as stream:
+                if hashlib.file_digest(stream, "sha256").hexdigest() != source["archive"]:
+                    raise ValueError(f"Archive changed: {repo}")
+            archives[repo] = stack.enter_context(zipfile.ZipFile(path))
+        for key, items in sorted(groups.items()):
+            signals = set()
+            for item in items:
+                archive = archives[item["repo"]]
+                prefix = archive.namelist()[0].split("/")[0]
+                body = archive.read(prefix + "/" + item["path"]).decode("utf8", "replace")
+                signals.update(item["flags"])
+                for feature in ("patches", "commands", "contextMenus", "flux", "dependencies"):
+                    if re.search(r"\b" + feature + r"\s*:", body):
+                        signals.add(feature)
+            rows.append((key, decisions.get(key, "unassessed"), len(items),
+                         len({i["hash"] for i in items}), " ".join(sorted(signals))))
+    with (ROOT / "backlog.csv").open("w", encoding="utf8", newline="") as out:
+        writer = csv.writer(out, lineterminator="\n")
+        writer.writerow(("catalog_key", "review", "entries", "source_variants", "static_signals"))
+        writer.writerows(rows)
+    print(len(rows), Counter(row[1] for row in rows))
+
+
+if __name__ == "__main__":
+    main(Path(sys.argv[1]))

@@ -1,0 +1,12 @@
+{
+  "AutoJumpToMessage": [
+    "Local",
+    "Open the channel of an incoming notification unless muted. Only while unfocused by default.",
+    "Equicord"
+  ],
+  "EsharqDiagnostics": [
+    "Local",
+    "Inspect enabled plugins, their declared integrations and renderer heap from plugin settings or the toolbox.",
+    "OpenCord"
+  ]
+}

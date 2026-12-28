@@ -34,8 +34,8 @@ export function entry(name:string, card:ReactNode, enabled:boolean) {
     </div>;
 }
 
-function Picker({label,items,selected,choose,multi=false}:{
-    label:string; items:readonly string[]; selected:string[]; choose:(item:string)=>void; multi?:boolean;
+function Picker({label,items,selected,choose,multi=false,searchable=multi}:{
+    label:string; items:readonly string[]; selected:string[]; choose:(item:string)=>void; multi?:boolean; searchable?:boolean;
 }) {
     const [open,setOpen]=React.useState(false);
     const [query,setQuery]=React.useState("");
@@ -54,7 +54,7 @@ function Picker({label,items,selected,choose,multi=false}:{
         if(menu && selected)menu.scrollTop=Math.max(0,selected.offsetTop+selected.offsetHeight-menu.clientHeight+6);
         return ()=>document.removeEventListener("pointerdown",outside,true);
     },[open]);
-    return <div ref={root} className={"pd-picker"+(multi?" pd-tags":"")}
+    return <div ref={root} className={"pd-picker"+((multi?" pd-tags":"")+(searchable?" pd-searchable":""))}
         onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))close();}}
         onKeyDown={e=>{
             if(e.key==="Escape" && open){e.stopPropagation();e.preventDefault();close();trigger.current?.focus();return;}
@@ -75,14 +75,16 @@ function Picker({label,items,selected,choose,multi=false}:{
             <span>{selected.length?selected.join(", "):label}</span>
             <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6"/></svg>
         </button>
-        {open && <div id={id} role={multi?"group":"radiogroup"} aria-label={label} className="pd-popup" onMouseDown={e=>{if(e.target===e.currentTarget)e.preventDefault();}}>
-            {multi && <input aria-label="Search tags" placeholder="Search tags" value={query} onChange={e=>setQuery(e.currentTarget.value)}/>}
+        {open && <div id={id} role="group" aria-label={label} className="pd-popup" onMouseDown={e=>{if(e.target===e.currentTarget)e.preventDefault();}}>
+            {searchable && <input aria-label={multi?"Search tags":"Search types"} placeholder={multi?"Search tags":"Search types"} value={query} onChange={e=>setQuery(e.currentTarget.value)}/>}
+            <div role={multi?"group":"radiogroup"} aria-label={label}>
             {filtered.map(item=><button type="button" className="pd-choice" key={item}
                 role={multi?"checkbox":"radio"} aria-checked={selected.includes(item)}
                 onClick={()=>{choose(item);if(!multi){close();trigger.current?.focus();}}}>
                 {item}<i aria-hidden="true">{selected.includes(item)?"\u2713":""}</i>
             </button>)}
-            {!filtered.length && <span className="pd-hint">No matching tags</span>}
+            </div>
+            {!filtered.length && <span role="status" className="pd-hint">No matches</span>}
         </div>}
     </div>;
 }
@@ -131,18 +133,39 @@ interface Props {
 }
 
 export function PrismPanel(p: Props) {
+    // Discord centers a narrow content column within its scroll pane. Only
+    // borrow symmetric space inside that pane, never the sidebar or viewport.
+    const shell = React.useRef<HTMLDivElement>(null);
+    React.useLayoutEffect(() => {
+        const panel = shell.current;
+        const column = panel?.parentElement;
+        if (!panel || !column) return;
+        let pane = column.parentElement;
+        while (pane && pane !== document.body && !/^(auto|scroll|overlay)$/.test(getComputedStyle(pane).overflowY))
+            pane = pane.parentElement;
+        if (!pane || pane === document.body) return;
+        const scroller = pane;
+        const measure = () => {
+            const rect = column.getBoundingClientRect();
+            const left = scroller.getBoundingClientRect().left + scroller.clientLeft;
+            const gap = Math.min(rect.left - left, left + scroller.clientWidth - rect.right);
+            const extra = Math.max(0, Math.floor(Math.min(gap - 22, (1280 - rect.width) / 2)));
+            panel.style.setProperty("--pd-extra", extra + "px");
+        };
+        measure();
+        const observer = new ResizeObserver(measure);
+        observer.observe(scroller);
+        observer.observe(column);
+        return () => observer.disconnect();
+    }, []);
     const [browse,setBrowse]=React.useState(false);
     const count=p.cards.length+p.locked.length;
     const searchBox = React.useRef<HTMLInputElement>(null);
-    return <div data-tone={p.accent} className={"pd-shell"+(p.compact?" pd-dense":"")}>
+    return <div ref={shell} data-tone={p.accent} className={"pd-shell"+(p.compact?" pd-dense":"")}>
         <header className="pd-top">
             <img alt="" width="44" height="44" src="data:image/png;base64,PD_ICON" />
             <div><h2>HexCord</h2><span>{p.enabled} enabled out of {p.total} plugins</span>
                 <button type="button" className="pd-catalog-link" onClick={()=>setBrowse(!browse)}>{browse?"Back to plugins":"Source catalog ("+catalog.length+")"}</button></div>
-            <div className="pd-tones" role="group" aria-label="Library accent">
-                {accents.map(tone=><button key={tone} type="button" aria-label={tone} title={tone}
-                    data-tone={tone} aria-pressed={tone===p.accent} onClick={()=>p.onAccent(tone)}/>)}
-            </div>
         </header>
         {p.changes}
         {browse?<Catalog/>:<>
@@ -158,7 +181,7 @@ export function PrismPanel(p: Props) {
             <Picker label="Filter by status" items={p.statuses} selected={[p.statuses[p.status]]} choose={s=>p.onStatus(p.statuses.indexOf(s))}/>
             <Picker label="Filter by tags" items={p.tagOptions} selected={p.tags} multi
                 choose={s=>p.onTags(p.tags.includes(s)?p.tags.filter(t=>t!==s):[...p.tags,s])}/>
-            <Picker label="Filter by source or behavior" items={sources.map(s=>s==="All"?"All types":s)}
+            <Picker searchable label="Filter by source or behavior" items={sources.map(s=>s==="All"?"All types":s)}
                 selected={[p.source==="All"?"All types":p.source]} choose={s=>p.onSource(s==="All types"?"All":s)}/>
         </div>
         <div className="pd-sub">
@@ -166,11 +189,18 @@ export function PrismPanel(p: Props) {
             <button type="button" onClick={()=>{p.onClear();searchBox.current?.focus();}}>Reset filters</button>
             <button type="button" aria-pressed={p.compact} onClick={()=>p.setCompact(!p.compact)}>Compact view</button>
         </div>
-        {p.source==="Sends" && <p className="pd-hint">These commands return text for Discord to send. Check the channel before using one.</p>}
+        {p.source==="Sends" && <p className="pd-hint">These plugins prepare or check outgoing messages. Review their settings before sending.</p>}
         {p.source==="Patch" && <p className="pd-hint">These plugins change client behavior and may require a restart. Discord updates can break them.</p>}
         {p.source==="Copy" && <p className="pd-hint">Right-click to copy. These actions write to the clipboard only when selected.</p>}
         {p.source==="Local" && <p className="pd-hint">These tools display results locally. Keep private information out of chat inputs.</p>}
-        {p.controls && <details className="pd-options"><summary>Chat controls</summary>{p.controls}</details>}
+        <details className="pd-options">
+            <summary>Library and chat controls</summary>
+            <div className="pd-preferences">
+                <span>Library accent</span>
+                <Picker label="Library accent" items={accents} selected={[p.accent]} choose={p.onAccent}/>
+            </div>
+            {p.controls}
+        </details>
         {p.cards.length>0 && <div className="pd-grid">{p.cards}</div>}
         {!count && <div className="pd-empty">{p.empty}</div>}
         {p.locked.length>0 && <details className="pd-options" open={!p.cards.length}>

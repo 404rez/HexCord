@@ -88,5 +88,41 @@
     "Equicord",
     "src/equicordplugins/noRPC.discordDesktop/index.ts",
     "d0fb277608d965d558d9cff9a61e8b768065468b1982f445ab1805376643f119"
+  ],
+  "NoDraftLengthLimit": [
+    "Keep long local drafts intact. Does not change send limits.",
+    "Endcord",
+    "src/plugins/noDraftLengthLimit/index.ts",
+    "445303004d0c030b46bc0a7ba3c3cc41630c2d11b69d371d1e0bab845e994956"
+  ],
+  "NoStreamPopout": [
+    "Hide stream popouts for all streams or only your own.",
+    "TestCord",
+    "src/testcordplugins/NoStreamPopout/index.ts",
+    "cf6fa9bd24c392035a3ccfa05b487e9d350aa76e4437cf481e1411080924c1a1"
+  ],
+  "DisableCompression": [
+    "Skip automatic WebP conversion for uploaded images.",
+    "TestCord",
+    "src/testcordplugins/nocompress/index.ts",
+    "40165c4902d846209bebfab492854a7e9a88a983d894cd5d2ee3998b99b61af4"
+  ],
+  "NewlinesInCommands": [
+    "Use Shift+Enter for line breaks in command inputs.",
+    "TestCord",
+    "src/testcordplugins/vc-NewlinesInCommands/index.tsx",
+    "944b25a03f99eb55028852085f5bf8d3818f41b437e7050504bc1735c0cba0e3"
+  ],
+  "BetterPollDetails": [
+    "Show available vote counts and percentages while voting remains open.",
+    "Equicord",
+    "src/equicordplugins/betterPollDetails/index.ts",
+    "b99425204f97151c3b6d4d7ded5e40143db57576256afab9c33ba8db99cd5558"
+  ],
+  "HomeTyping": [
+    "Show a typing indicator on Home when someone types in a direct message.",
+    "Equicord",
+    "src/equicordplugins/homeTyping/index.tsx",
+    "fbc59a3136c70f9e8a1a3d4e9d3b3fbdc2812f5cfad138d220725c2d1b762092"
   ]
 }

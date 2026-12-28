@@ -13,12 +13,30 @@ let serverButton;
 const events=[];
 const channel={id:"example",type:11,guild_id:"g",name:"general"};
 const interactions=Object.fromEntries(["ClickSparkles","ElementHighlighter","MediaPlaybackSpeed"].map(n=>[n,{start(){},stop(){}}]));
+const browserPlugins = ["appearance","media"].flatMap(family=>Object.keys(JSON.parse(readFileSync(family+".json","utf8"))));
+const diagnosticHost={plugins:{},isPluginEnabled:name=>name!=="Inactive"};
+let focused = true, muted = false, typists = { self: 1 };
 const stubs = {
+    "@api/Settings":{definePluginSettings:defs=>({store:Object.fromEntries(Object.entries(defs).map(([k,v])=>[k,v.default??v.options?.find(o=>o.default)?.value]))})},
+    "@api/ChatButtons":{ChatBarButton:"button"},
+    "@api/PluginManager":diagnosticHost,
+    "@api/Notifications":{showNotification(){}},
+    "@api/DataStore":{get:async()=>[],update:async()=>{}},
+    "@api/MessageEvents":{addMessagePreSendListener:fn=>fn,removeMessagePreSendListener:()=>true},
+    "@components/ConfirmModal":{ConfirmModal:"modal"},
+    "@components/Button":{Button:"button"},
+    "@components/ErrorBoundary":{wrap:fn=>fn},
     "../../prismdock/interactions":interactions,
     "@api/ServerList":{ServerListRenderPosition:{Above:1},addServerListElement:(_,fn)=>{serverButton=fn;},removeServerListElement:(_,fn)=>{assert.equal(serverButton,fn);serverButton=null;}},
     "@components/Icons":{SearchIcon:"svg"},
     "@utils/discord": {openUserProfile:id=>events.push(id),copyWithToast: value=>clipboard.push(value)},
     "@webpack/common": {
+        SelectedChannelStore:{addChangeListener(){},removeChangeListener(){},getChannelId(){}},
+        closeModal(){}, useStateFromStores:(_,fn)=>fn(),
+        PrivateChannelSortStore:{getPrivateChannelIds:()=>["dm"]},
+        TypingStore:{getTypingUsers:()=>typists},
+        ChannelRouter:{transitionToChannel:id=>events.push(id)},
+        UserGuildSettingsStore:{isGuildOrCategoryOrChannelMuted:()=>muted},
         showToast: alert=>alerts.push(alert),
         ChannelStore:{getChannel:id=>["example","12345678901234567"].includes(id)?channel:undefined,
             getMutableGuildChannelsForGuild:()=>[channel,{type:2,name:"Talk",id:"v"},{type:2,name:"Hidden",id:"h"}]},
@@ -31,8 +49,8 @@ const stubs = {
         PermissionStore:{can:(_,c)=>c.id!=="h"},PermissionsBits:{VIEW_CHANNEL:1},
         VoiceStateStore:{getVoiceStatesForChannel:()=>({a:{},b:{}})},
         DraftStore:{getDraft:()=>"private"},DraftType:{ChannelMessage:1},
-        UserStore:{getCurrentUser:()=>({id:"self"})}, EmojiStore:{getGuildEmoji:()=>[{name:"smile",id:"3"}]},
-        FluxDispatcher:{dispatch:e=>events.push(e.type)},
+        UserStore:{addChangeListener(){},removeChangeListener(){},getCurrentUser:()=>({id:"self"})}, EmojiStore:{getGuildEmoji:()=>[{name:"smile",id:"3"}]},
+        FluxDispatcher:{subscribe(){},unsubscribe(){},dispatch:e=>events.push(e.type)},
         UserProfileStore:{getUserProfile:()=>({themeColors:[0xff,0xff9000]})},
         Menu:{MenuItem:props=>props}
     },
@@ -46,15 +64,17 @@ const stubs = {
         removeMessageAccessory: id => accessories.delete(id)
     },
     "@components/Text": { Text: "text" },
-    "@utils/types": def => def
+    "@utils/types": Object.assign(def => def,{OptionType:{STRING:1,BOOLEAN:2,NUMBER:3,SELECT:4}})
 };
 const create = (component, props, ...children) =>
     component==="button"?props:typeof component === "function" ? component(props) : children.flat(Infinity).join("");
 const read = file=>readFileSync(file,"utf8").replaceAll("\r\n","\n");
 function load(path) {
     const code=read(path);
-    assert(!/\b(fetch|XMLHttpRequest|WebSocket|eval|localStorage|navigator|document|child_process|getToken)\b/.test(code));
+    assert(!/\b(fetch|XMLHttpRequest|WebSocket|eval|localStorage|navigator|child_process|getToken)\b/.test(code));
     const context = {
+        performance:{memory:{usedJSHeapSize:10485760}},setTimeout:()=>1,clearTimeout(){},
+        document:{hasFocus:()=>focused},window:{addEventListener(){},removeEventListener(){}},
         module:{exports:{}},create,VERSION:"test-host",IS_WEB:false,TextDecoder,atob,URL,URLSearchParams,
         require(id){
             if (id === "./style.css?managed") return read(resolve(path,"../style.css"));
@@ -78,18 +98,34 @@ for(const n of ["details","library"]){
 const menuPath=join(base,"src/prismdock/copyMenu.tsx");
 assert.equal(read(menuPath),read("overlay/logic/copyMenu.tsx"));
 stubs["../../prismdock/copyMenu"]=load(menuPath);
+stubs["../../prismdock/composer"]=load(join(base,"src/prismdock/composer.tsx"));
 for (const name of readdirSync(join(base,"src/userplugins"))) {
     const dir=join(base,"src/userplugins",name);
     const file=readdirSync(dir).find(f=>/^index\.tsx?$/.test(f));
-    const plugin=load(join(dir,file)).default;
+    if (browserPlugins.includes(name)) continue; // Exercised in dedicated offline browser suites.
+    if (name==="EsharqDiagnostics" || name==="AutoJumpToMessage" || Object.hasOwn(JSON.parse(read("overlay/ports.json")),name))
+        assert.equal(read(join(dir,file)),read(join("userplugins",name,file)));
+    const exports=load(join(dir,file));
+    if(name==="EsharqDiagnostics"){
+        diagnosticHost.plugins={
+            Active:{name:"Active",started:true,flux:{EXAMPLE(){}},patches:[{}],commands:[{name:"cmd"}],chatBarButton:{}},
+            Inactive:{name:"Inactive",started:false}
+        };
+        const report=exports.snapshot();
+        assert.equal(report.rows.length,1);
+        assert.equal(report.rows[0].total,4);
+        assert.equal(report.heap,10);
+        assert.equal(report.rows[0].details.join(","),"EXAMPLE,/cmd,Chat button");
+    }
+    const plugin=exports.default;
     assert(!registry.has(plugin.name));
-    assert(!plugin.enabledByDefault && !plugin.required && !plugin.flux);
+    assert(!plugin.enabledByDefault && !plugin.required && (!plugin.flux || plugin.name==="AutoJumpToMessage"));
     const ports=JSON.parse(read("overlay/ports.json"));
     assert.equal(!!plugin.patches, Object.hasOwn(ports,plugin.name));
     for(const patch of plugin.patches??[]){
         assert(patch.find);
         for(const rule of [patch.replacement].flat()){
-            assert(rule.match.source && typeof rule.replace==="string");
+            assert(rule.match.source && ["string","function"].includes(typeof rule.replace));
         }
     }
     registry.set(plugin.name,plugin);
@@ -99,7 +135,7 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
         commands.set(cmd.name,cmd);
     }
 }
-assert.equal(registry.size,140);
+assert.equal(registry.size+browserPlugins.length,171);
 assert.equal(commands.size,50);
 assert.equal(accessories.size,19);
 function run(id,message){
@@ -231,15 +267,57 @@ const invalid=[];
 registry.get("AvatarGrabber").contextMenus["user-context"](invalid,{user:{id,getAvatarURL:()=>"https://example.com/image"}});
 assert.equal(invalid.length,0);
 assert.equal(accessories.get("pd-ChannelBadges")({message:{channel_id:"example"}}),"Public thread");
+const jump=registry.get("AutoJumpToMessage").flux.RPC_NOTIFICATION_CREATE;
+const marker=events.length;
+jump({channelId:"example"});
+focused=false;
+muted=true;
+jump({channelId:"example"});
+muted=false;
+jump({channelId:"missing"});
+assert.equal(events.length,marker);
+jump({channelId:"example"});
+assert.equal(events.pop(),"example");
+focused=true;
+const home=registry.get("HomeTyping");
+assert.equal(home.isTyping(),false);
+typists.other=1;
+assert.equal(home.isTyping(),true);
+const popout=registry.get("NoStreamPopout");
+assert(popout.hideAll && !popout.hideOwnStream && !popout.hidePopoutButton);
+popout.settings.store.hideMode="ownStream";
+popout.settings.store.hidePopoutButton=true;
+assert(!popout.hideAll && popout.hideOwnStream && popout.hidePopoutButton);
+
+// Discord's minified identifiers vary. Exercise the actual replacement rules
+// on isolated synthetic fragments, without loading any remote modules.
+function transformFixture(name,source,index=0) {
+    for(const rule of [registry.get(name).patches[index].replacement].flat()){
+        const match=new RegExp(rule.match.source.replaceAll("\\i","(?:[A-Za-z_$][\\w$]*)"),rule.match.flags);
+        assert(match.test(source),name+" "+match);
+        source=source.replace(match,rule.replace);
+    }
+    return source;
+}
+assert.equal(transformFixture("NoDraftLengthLimit","let a=b(42).CS1+500"),"let a=Number.MAX_SAFE_INTEGER");
+assert.equal(transformFixture("NoDraftLengthLimit","c.length>4500&&(c=c.substr(0,4500))"),"c.length>Number.MAX_SAFE_INTEGER&&(c=c.substr(0,4500))");
+assert.equal(transformFixture("DisableCompression","static async tryConvertToWebP(a,b){work(a,b)}"),"static async tryConvertToWebP(a,b){return;work(a,b)}");
+assert.equal(transformFixture("BetterPollDetails","canRemoveVote:a&&b,canShowVoteCounts:c,secondaryAction:d,tertiaryAction:e"),
+    "canRemoveVote:a&&b,canShowVoteCounts:true,secondaryAction:d,tertiaryAction:void 0");
+assert.match(transformFixture("NoStreamPopout",'return (0,a.jsxs)("div",{'),/if\(\$self.hideAll\)return null/);
+assert.match(transformFixture("NoStreamPopout","render(){let{channel:a}=b}renderPopoutIcon=()=>x",1),/hideOwnStream.*hidePopoutButton\?null:x/);
+assert.match(transformFixture("HomeTyping","if(null==x)return null;BUTTON_HOME,children:(0,a.jsx)(b,{})"),/isTyping\(\).*renderTypingIcon\(\) : \(0,a.jsx\)\(b,{}\)/);
+const multiline=transformFixture("NewlinesInCommands","case K.a.TAB:if(null!=editor.selection&&test(event))A.b.insertText(editor,'x');");
+assert(multiline.includes("case K.a.ENTER:") && multiline.includes("event.shiftKey") && multiline.includes("A.b.insertText(editor,'\\n')"));
 for(const p of registry.values())p.stop?.();
 assert.equal(accessories.size,0);
 assert.equal(serverButton,null);
 const css=[...registry.values()].filter(p=>p.managedStyle).map(p=>p.managedStyle);
-assert.equal(new Set(css).size,46);
+assert.equal(new Set(css).size,47);
 for(const style of css) assert(!/@import|url\s*\(|expression\s*\(/i.test(style));
 for(const path of ["renderer.js","extension.js","vencordDesktopRenderer.js"]){
     const bundle=read(join(base,"dist",path));
-    for(const id of registry.keys())assert(bundle.includes(id),id+" missing from "+path);
+    for(const id of [...registry.keys(),...browserPlugins])assert(bundle.includes(id),id+" missing from "+path);
     assert(bundle.includes("Filter by source or behavior") && bundle.includes("pd-shell"));
 }
-console.log("140 registrations · 50 commands, 19 annotations, 46 styles, 3 interactions, server search, 6 clipboard actions, 15 patch definitions · 3 bundles checked");
+console.log("171 bundle entries · 50 commands, 19 annotations, 47 managed styles, 3 interactions, server search, 6 clipboard actions, 21 patch definitions · 3 bundles checked");
