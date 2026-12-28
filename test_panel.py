@@ -12,7 +12,7 @@ with sync_playwright() as pw:
     page.on("pageerror",lambda e: errors.append(str(e)))
     page.goto((qa/"index.html").as_uri())
     page.wait_for_selector(".pd-entry")
-    assert page.locator(".pd-entry").count()==630
+    assert page.locator(".pd-entry").count()==672
     # Reproduce the upstream hover rule even when its stylesheet loads last.
     page.add_style_tag(content=".vc-addon-card:hover{transform:translateY(-1px);box-shadow:0 10px 20px black}")
     assert not page.locator(".pd-origin:visible, .pd-shortcuts:visible, .pd-disclosure:visible").count()
@@ -58,14 +58,14 @@ with sync_playwright() as pw:
     page.keyboard.press("Enter")
     assert page.locator(".vc-addon-title").all_text_contents()==["Calendar"]
     choose("Filter by status","Show disabled")
-    assert page.locator(".pd-entry").count()==626
+    assert page.locator(".pd-entry").count()==668
     choose("Filter by status","Show enabled")
     assert page.locator(".pd-entry").count()==4
     page.get_by_role("button",name="Reset filters").click()
     page.get_by_role("button",name="Source catalog (1167)").click()
     page.get_by_role("button",name="Next",exact=True).click()
     page.get_by_label("Search catalog").fill("Catalog only")
-    assert page.get_by_role("status").inner_text()=="369 matches"
+    assert page.get_by_role("status").inner_text()=="327 matches"
     assert not page.locator(".pd-entry").count()
     page.get_by_role("button",name="Back to plugins").click()
     choose(source,"All types")
@@ -80,7 +80,7 @@ with sync_playwright() as pw:
     page.get_by_label("Search tags").fill("Comm")
     page.keyboard.press("Enter")
     command_cards = page.locator(".pd-entry .vc-addon-title").all_text_contents()
-    assert 5 < len(command_cards) < 632 and "CommandStudio" in command_cards
+    assert 5 < len(command_cards) < 674 and "CommandStudio" in command_cards
     page.get_by_label("Search tags").fill("")
     page.get_by_role("checkbox",name="Chat",exact=True).click()
     assert page.locator(".pd-entry .vc-addon-title").all_text_contents()==["BoldText","CommandStudio","MessageScheduler","NewlinesInCommands","Nyaaa","SedEnhanced"]
@@ -115,7 +115,7 @@ with sync_playwright() as pw:
     page.get_by_label("Search types",exact=True).fill("pat")
     page.keyboard.press("Enter")
     assert page.get_by_role("button",name=source).inner_text()=="Patch"
-    for name,count in [('Sends', 38), ('Style', 97), ('Patch', 75), ('Chat', 94), ('Local', 319), ('Built-in', 2), ('Copy', 7), ('All', 632)]:
+    for name,count in [('Sends', 39), ('Style', 98), ('Patch', 80), ('Chat', 97), ('Local', 351), ('Built-in', 2), ('Copy', 7), ('All', 674)]:
         choose(source,"All types" if name=="All" else name)
         assert page.locator(".pd-entry").count()==count,name
     page.get_by_role("searchbox").fill("calculator")
@@ -127,7 +127,7 @@ with sync_playwright() as pw:
     choose("Filter by status","Show enabled")
     assert page.get_by_text("No matches").is_visible()
     page.get_by_role("button",name="Reset filters").click()
-    assert page.locator(".pd-entry").count()==632
+    assert page.locator(".pd-entry").count()==674
     assert page.get_by_label("CommandsAPI").is_disabled()
     page.get_by_role("button",name="Compact view").click()
     assert page.locator(".vc-addon-note").first.is_hidden()

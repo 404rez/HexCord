@@ -48,6 +48,24 @@ def main(cache):
                 raise ValueError(f"Conflicting or incomplete review for {key}")
             decisions[key] = category
             notes[key] = detail
+    # Preserve 1.3 history, then reconcile every previously unresolved group.
+    candidates = {key for key, label in decisions.items() if label.startswith(("unsupported", "deferred"))}
+    for family in ("chat14", "media14", "visuals14", "core14"):
+        ports = json.loads((ROOT / f"{family}.json").read_text(encoding="utf8"))
+        for name in ports:
+            key = name.lower()
+            candidates.remove(key)
+            if coverage.get(key) != "HexCord":
+                raise ValueError(f"Unregistered port: {name}")
+            del decisions[key]
+        reviews = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
+        for key, (category, detail) in reviews.items():
+            candidates.remove(key)
+            if category != decisions[key] or not detail.strip():
+                raise ValueError(f"Missing or inconsistent review: {key}")
+            notes[key] = detail
+    if candidates:
+        raise ValueError(f"Missing 1.4 reviews: {candidates}")
     groups = defaultdict(list)
     for name, items in inventory["plugins"].items():
         key = aliases.get(name, name)

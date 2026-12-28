@@ -1,0 +1,14 @@
+{
+  "songspotlight": [
+    "deferred",
+    "ProfileCollectionsAPI, external publishing authorization and a licensed playback service remain unavailable."
+  ],
+  "soundcloudrichpresence": [
+    "unsupported",
+    "The remote implementation depends on an extracted browser session secret. SoundcloudRPC instead supports a named local Windows session."
+  ],
+  "spicetifyjam": [
+    "unsupported",
+    "Depends on installing a separate Spotify extension and a shared queue service. No companion installer or remote queue control is bundled."
+  ]
+}

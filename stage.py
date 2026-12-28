@@ -118,7 +118,7 @@ def stage(base):
         files[path] = files[path].replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "HexCord"')
                        .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
-                       .replace('Vencord $', 'HexCord 1.3 $')
+                       .replace('Vencord $', 'HexCord 1.4 $')
                        .replace('the Vencord settings', 'the HexCord settings')
                        .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
         tabdir = "src/components/settings/tabs/vencord/"
@@ -150,6 +150,12 @@ def stage(base):
             manifest = json.loads(files[filename])
             manifest.update(homepage_url="https://github.com/404rez/PrismDock",name="HexCord for Discord",description=f"HexCord with {len(groups)} optional plugins.",author="404rez and upstream contributors")
             files[filename] = json.dumps(manifest,indent=4)+"\n"
+        # A one-way request from the main process. No additional renderer IPC exports.
+        files["src/preload.ts"] = files["src/preload.ts"].replace(
+            "import { contextBridge, webFrame }", "import { contextBridge, ipcRenderer, webFrame }"
+        ).replace('    invoke(IpcEvents.INIT_FILE_WATCHERS);',
+                  '    ipcRenderer.on("hexcord-release-memory", () => webFrame.clearCache());\n'
+                  '    invoke(IpcEvents.INIT_FILE_WATCHERS);')
         for name,text in files.items():
             (base/name).write_text(text,encoding="utf-8")
         for folder in ["prismdock","userplugins"]:

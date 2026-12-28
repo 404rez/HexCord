@@ -1,0 +1,9 @@
+{
+  "e2eeprivatechat": ["deferred", "The SimpleX and Cwtch provider bridges require separate processes, isolated profiles, invitation lifecycles and verified binary distributions."],
+  "igp": ["deferred", "The archived client loads OpenPGP from a public CDN at runtime. A reviewed bundled package and local private-key lifecycle are still needed."],
+  "invisiblechat": ["deferred", "StegCloak is missing from this pinned host. A compatible dependency and explicit controls for hidden text are needed."],
+  "qxchat": ["deferred", "Nightcord's separate encrypted application depends on its own backend, session management and fullscreen overlay runtime."],
+  "securecordopossum": ["unsupported", "The bundled BlazingOpossum cipher is incompatible with established providers. Nightcord SC support does not read this format."],
+  "securezipper": ["unsupported", "The native 7-Zip adapter requires a separately installed binary, private temporary storage and passphrase handling outside process arguments."],
+  "tenorgifsearch": ["unsupported", "The archived forks depend on a legacy Tenor endpoint and another application's API key. Existing GifSources already uses Discord search."]
+}

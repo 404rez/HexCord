@@ -3,9 +3,7 @@ catalog_key,review,entries,source_variants,static_signals,reason
 afkmode,overlap,1,1,dependencies,DMAway covers the manual away session and prepared DM response without unsolicited sends.
 ageverificationbypass,access or entitlement,1,1,patches,access or entitlement
 allconnectionsenabled,excluded,4,4,patches,Forces disabled connection providers to appear enabled.
-amrpcstatusdisplaytype,unsupported host or service,2,2,flux,unsupported host or service
 animatedstatus,overlap,2,2,dependencies,overlap
-anonli,deferred,4,4,contextMenus dependencies native network sensitive,Needs a reviewed encrypted file format and sharing flow for the external service.
 antiantilog,excluded,3,3,patches,Restores deleted content and removed media that the author intended to withdraw.
 antideletemessage,excluded,4,4,flux storage,Reposts deleted messages automatically from a persistent cache.
 antidisconnect,excluded,1,1,flux,Automatically reverses forced disconnects. VoiceRejoin already provides a user-controlled return.
@@ -18,9 +16,8 @@ antimovedeco,excluded,2,2,dependencies,Combines forced-disconnect recovery and a
 antinickname,overlap,5,5,contextMenus flux,overlap
 antisoaphidesoap,excluded,3,3,flux patches,Targets a protected group with a discriminatory filter. Neutral keyword filters already exist.
 apisniper,credentials,3,3,flux native sensitive storage,credentials
-applemusicrichpresence,unsupported host or service,5,4,native network,unsupported host or service
 argonbadges,overlap,1,1,network,Argon labels are included as an optional directory in GlobalBadges.
-argoncoreapi,unsupported,1,1,dependencies sensitive storage,Internal helper for a different plugin runtime with no standalone controls required here.
+argoncoreapi,unsupported,1,1,dependencies sensitive storage,No port requires the Argon event bus. Its global plugin registry conflicts with native lifecycle handling.
 autoban,excluded,2,2,contextMenus,Bans voice participants automatically without individual review.
 autobump,bulk automation,3,3,,bulk automation
 autocallrecorder,excluded,1,1,native storage,Captures other participants as soon as a call starts without an explicit recording action.
@@ -45,7 +42,6 @@ badgespoofer,excluded,1,1,commands native network sensitive storage,Simulates ga
 betterdiscordplugins,code loading,1,1,,code loading
 betterdownload,overlap,1,1,contextMenus native sensitive,overlap
 bettergodmoderisky,access or entitlement,2,2,contextMenus,access or entitlement
-bettermicrophone,unsupported,7,7,dependencies native patches,Requires a native voice module patcher or unsupported PhilsPluginLibrary integration.
 betterscreenshare,overlap,8,8,contextMenus dependencies patches,CustomStreamQuality covers capture limits. Native codec overrides and quality unlocks are omitted.
 betterusertools,overlap,2,2,dependencies storage,"MicLoopbackTester, GameActivityToggle and existing status tools cover the underlying controls."
 bigfileupload,access or entitlement,7,7,commands contextMenus dependencies dynamic native network patches sensitive storage,access or entitlement
@@ -54,7 +50,6 @@ bulkfriendremove,overlap,4,4,network sensitive,RelationshipPruner already offers
 bypassaccounts,excluded,2,2,sensitive storage,Changes account limits or handles account session secrets.
 bypassblockedorignored,access or entitlement,2,2,patches,access or entitlement
 bypasspinprompt,access or entitlement,12,6,patches,access or entitlement
-chatgpt,deferred,4,4,commands dependencies network sensitive,The hosted slash command requires provider credential handling. The local chat tool cannot claim ChatGPT compatibility.
 chatsscrapper,overlap,3,3,dependencies,overlap
 chrometabs,overlap,1,1,contextMenus dependencies flux patches storage,overlap
 cleardms,overlap,1,1,contextMenus dependencies,CloseAllDMs already reviews and closes private conversations.
@@ -65,8 +60,6 @@ closegroup,excluded,1,1,contextMenus dependencies,Expels every other participant
 contextlarp,excluded,1,1,contextMenus,Fabricates violent roleplay actions and misleading system reports.
 copyprofileid,overlap,1,1,sensitive,overlap
 createtheme,overlap,1,1,native network storage,overlap
-crossplatform,deferred,1,1,native network sensitive storage,Needs user-managed service keys and per-friend privacy controls.
-customdns,deferred,4,4,native network,Process-wide DNS changes need independent rollback and isolation from other Electron sessions.
 customjs,code loading,1,1,,code loading
 customprofile,excluded,5,5,dependencies network patches sensitive storage,Replaces official identity and subscription attributes and can share them externally.
 customscreensharepreview,overlap,1,1,flux network patches sensitive,CustomStream already replaces the preview with a local image.
@@ -76,31 +69,26 @@ deraculfollouser,overlap,1,1,contextMenus dependencies flux,FollowVoiceUser cove
 deraculpanellayout,overlap,1,1,dependencies,overlap
 detectblock,excluded,6,6,flux,Attempts to infer private block relationships outside supported indicators.
 directmessagebypass,access or entitlement,1,1,dependencies,access or entitlement
-disableclicktraps,deferred,1,1,patches,Removing global modal focus guards breaks keyboard navigation.
 disconnectuser,excluded,2,2,contextMenus flux network patches sensitive,Automatically disconnects a selected person each time they join voice.
-discordcleaner,unsupported host or service,1,1,native,unsupported host or service
 disguise,excluded,2,2,contextMenus patches,Substitutes another account's identity in local profile displays.
 dmbomb,bulk automation,3,3,dependencies network sensitive,bulk automation
 dmpurger,excluded,1,1,native network sensitive,Accesses account export and email workflows to automate private message purges.
 donotleak,overlap,1,1,,overlap
 dontcontrolme,excluded,1,1,contextMenus flux,Pins the caller by reversing transfers and can undo server mutes.
 dontlimitme,bulk automation,6,4,patches,bulk automation
-doublecall,unsupported,1,1,native sensitive,Parallel voice sessions require a second unsupported account gateway connection.
+doublecall,unsupported,1,1,native sensitive,Requires an additional authenticated gateway session and accesses account secrets. The host supports one active voice connection.
 doubleclickedit,overlap,1,1,,overlap
-dsawarnings,unsupported host or service,2,2,commands dependencies native network,unsupported host or service
+dsawarnings,unsupported host or service,2,2,commands dependencies native network,The CordCat API requires a separate identity lookup service and credentials. No trusted source of account standing in this host.
 dxtokenimporter,credentials,1,1,commands contextMenus flux native sensitive storage,credentials
-e2eeprivatechat,deferred,1,1,commands contextMenus dependencies flux native network sensitive storage,"Requires external SimpleX or Cwtch processes, private invitation state and a separate backend lifecycle."
-enablestereo,unsupported,3,3,patches,The codec patch writes a misspelled field and a fractional channel count.
-encryptedmessage,unsupported,4,4,dependencies sensitive,The fork-specific text scrambling format lacks an independently validated interoperability target.
+e2eeprivatechat,deferred,1,1,commands contextMenus dependencies flux native network sensitive storage,"The SimpleX and Cwtch provider bridges require separate processes, isolated profiles, invitation lifecycles and verified binary distributions."
 endcordtoolbox,overlap,1,1,network patches storage,Quick actions already have a host in VencordToolbox.
 equibopstreamfixes,excluded,11,7,patches storage,Targets Equibop encoder restrictions and gated quality options.
-equicordhelper,unsupported,9,7,commands dependencies flux patches storage,Support and crash diagnostics assume the originating client and its support servers.
 equicordtoolbox,overlap,8,5,dependencies native,Quick actions already have a host in VencordToolbox.
 eval,code loading,2,2,commands dynamic native,code loading
 everytwo,bulk automation,1,1,commands patches,bulk automation
 exporter,overlap,3,3,dependencies sensitive storage,overlap
 expressioncloner,overlap,4,4,contextMenus network,overlap
-externalplayer,unsupported host or service,1,1,contextMenus native patches sensitive,unsupported host or service
+externalplayer,unsupported host or service,1,1,contextMenus native patches sensitive,The mpv use case is covered by OpenInMpv. Audio and arbitrary player executables or arguments require separate reviewed player adapters.
 fakeaccount,excluded,1,1,dependencies storage,Simulates logging into another user's identity.
 fakeaccounts,excluded,3,3,network patches sensitive,Creates impersonated identities in account switching.
 fakeadmin,excluded,2,2,contextMenus patches,Displays administrator privileges not held by the account.
@@ -131,9 +119,8 @@ fastdeletechannels,overlap,12,8,patches,QuickChannDelete already supports fast c
 favouriteanything,overlap,4,4,native network patches,overlap
 femboycommand,excluded,2,2,commands network,Random images from unverified feeds can be posted without reliable age or content checks.
 filesplitter,access or entitlement,3,3,,access or entitlement
-fixscreenshare,deferred,4,4,patches storage,Globally suppresses media errors and reloads. A scoped fix requires a reproducible failure.
 fixyoutubeembeds,access or entitlement,7,5,patches,access or entitlement
-floep2pservice,unsupported,3,3,commands contextMenus dependencies native storage,Requires an unbundled local CLI and native file paths.
+floep2pservice,unsupported,3,3,commands contextMenus dependencies native storage,"Floe CLI not bundled. Needs a constrained native helper, session revocation and transfer isolation."
 floodpanel,bulk automation,3,3,dependencies,bulk automation
 followme,excluded,5,5,contextMenus dependencies flux storage,Forces other callers into the local user's next room.
 followuser,overlap,9,9,contextMenus dependencies flux patches storage,overlap
@@ -155,38 +142,32 @@ gifspammer,bulk automation,2,2,commands,bulk automation
 giftransfer,excluded,2,2,patches,Overrides platform limits or required consent.
 gimmeallpermissions,access or entitlement,1,1,contextMenus,access or entitlement
 golivebypass,access or entitlement,1,1,commands flux native patches sensitive storage,access or entitlement
-goofcordsecurity,unsupported host or service,2,2,dependencies network sensitive,unsupported host or service
-goofcordsettings,unsupported host or service,1,1,patches,unsupported host or service
-gpubinder,unsupported host or service,6,6,native,unsupported host or service
 grammar,overlap,2,2,dependencies,"GrammarFix already handles sentence capitalization, punctuation and apostrophe repairs."
 greedcmds,excluded,1,1,commands flux,Automates retaliatory bot commands and repeated enforcement actions.
 groupkicker,excluded,2,2,contextMenus dependencies,Performs one-click removal of all other group members.
-guildpluginsframework,unsupported,1,1,,Requires Argon's guild-specific plugin manager and gated module manifests absent from the pinned host.
-hevcfallback,unsupported,1,1,native network,Needs an audited native FFmpeg and FFprobe bridge. Neither tool is available in this build.
+guildpluginsframework,unsupported,1,1,,The Argon loader needs signed guild manifests and compatible opt-in plugins. No eligible consumer is bundled.
+hevcfallback,unsupported,1,1,native network,"FFmpeg and FFprobe are not bundled. Safe inline HEVC conversion needs a reviewed, resource-limited media transcoder."
 hideendcord,excluded,1,1,,Installs or conceals another modification.
 hook,excluded,2,2,contextMenus flux,Prevents a selected caller from changing voice rooms freely.
 huskbot,bulk automation,2,2,flux network,bulk automation
 hypesquadchanger,overlap,2,2,network sensitive storage,HypeSquadSwitcher uses the same legacy house membership operation.
-hypesquadswitcher,deferred,4,3,commands,Current availability of Discord's legacy HypeSquad house changes is unverified.
+hypesquadswitcher,deferred,4,3,commands,The archived adapter posts directly to a legacy membership endpoint. Current availability of house changes could not be established.
 hyprtilespremium,overlap,2,2,commands contextMenus dependencies native patches storage,The base entry migrates old HyprTiles settings. The other fork repeats tiled workspaces.
 identity,excluded,2,2,native network patches storage,Replaces public profile fields with a generated fake identity.
 idlepage,overlap,2,2,commands flux patches,overlap
 ignoreterms,excluded,3,3,patches,Overrides platform limits or required consent.
-igp,deferred,4,4,commands dependencies network sensitive storage,Requires a reviewed packaged OpenPGP implementation and secure key management before integration.
-illegalcordannouncements,unsupported,2,2,flux native network,News feed and service identity belong to a different project.
+igp,deferred,4,4,commands dependencies network sensitive storage,The archived client loads OpenPGP from a public CDN at runtime. A reviewed bundled package and local private-key lifecycle are still needed.
 illegalcorddynamicisland,overlap,2,2,dependencies native network sensitive,DynamicIslande covers the floating call and stream panel. External music bridges are deferred.
 illegalmessagelogger,excluded,1,1,commands contextMenus dependencies flux patches,Persists deleted messages and searchable edit history outside normal retention.
 imagesearch,overlap,1,1,contextMenus,overlap
 impersonate,excluded,2,2,commands dependencies,Attributes fabricated messages to another person.
 importmultitokens,credentials,2,2,,credentials
 infinitering,excluded,1,1,contextMenus dependencies,Repeats outgoing call rings until stopped.
-invisiblechat,deferred,12,8,dependencies network patches sensitive,Hidden-message transport includes saved passwords and remote embed handling. Requires separate privacy review.
+invisiblechat,deferred,12,8,dependencies network patches sensitive,StegCloak is missing from this pinned host. A compatible dependency and explicit controls for hidden text are needed.
 kernixcordai,overlap,1,1,contextMenus native network patches sensitive storage,TestCordAI already supplies the shared chat window and message prompt action with a local provider.
 kernixcordremoteloader,code loading,1,1,network,code loading
-kittycordbadges,unsupported,1,1,dependencies native network,"Requires Kittycord install, supporter or telemetry infrastructure."
 kittycordcosmetics,overlap,1,1,native network patches,overlap
-kittydeko,unsupported,1,1,native network patches,"Decorations depend on Kittycord authentication, licensed assets and a remote equipment service."
-kittyinvites,unsupported,1,1,flux native network,"Requires Kittycord's referral backend, creator codes and authenticated leaderboard."
+kittydeko,unsupported,1,1,native network patches,Remote equip and decoration ownership require Kittycord identity and asset permissions.
 kittylogo,overlap,1,1,native patches,CustomAppIcons already supports a local Home logo without replacing HexCord branding.
 kittytweaks,overlap,1,1,commands contextMenus dependencies patches,overlap
 larpcord,excluded,2,2,contextMenus dependencies flux network patches storage,Simulates arbitrary account identities and unearned profile effects.
@@ -198,7 +179,6 @@ loginwithqr,credentials,12,7,dynamic native patches sensitive storage,credential
 loginwithtoken,credentials,2,2,sensitive storage,credentials
 lyricsstatus,excluded,4,4,dependencies network storage,Retrieves and republishes song lyrics in activity or status.
 lyricstats,excluded,1,1,network patches,Retrieves and republishes song lyrics in activity or status.
-mallcordhelper,unsupported,1,1,commands dependencies flux patches,Support and crash diagnostics assume the originating client and its support servers.
 mallcordserveruserpuller,excluded,1,1,,Automatically redirects membership to a replacement server.
 mallcordtoolbox,overlap,1,1,dependencies native,Quick actions already have a host in VencordToolbox.
 massdm,bulk automation,3,3,commands patches,bulk automation
@@ -214,17 +194,14 @@ messagesscrapper,bulk automation,2,2,dependencies network,bulk automation
 mimictroll,excluded,2,2,,Copies and posts another user’s messages without individual review.
 morealts,excluded,3,3,patches,Changes account limits or handles account session secrets.
 morereact,overlap,2,2,patches,overlap
-mullvaddns,deferred,2,2,native network,Process-wide DNS changes need independent rollback and isolation from other Electron sessions.
-mullvaddnslighterver,deferred,1,1,network,Process-wide DNS changes need independent rollback and isolation from other Electron sessions.
-multiinstance,deferred,7,7,dependencies flux native network sensitive storage,Needs isolated per-account desktop profiles and lifecycle tests across processes.
+mullvaddns,deferred,2,2,native network,Mullvad DNS is integrated as a CustomDNS provider. Multiple process-wide resolvers would conflict.
+mullvaddnslighterver,deferred,1,1,network,CustomDNS covers the shared Mullvad resolver. Selective CDN exceptions need per-domain Electron resolver support.
 multiserverautoban,excluded,2,2,contextMenus,Executes unattended bans across several servers.
-musiccontrols,deferred,12,9,native network patches storage,Multiple player adapters need independent authentication and presence ownership.
 muteallservers,overlap,3,3,dependencies,overlap
 mybadges,excluded,1,1,dependencies storage,Falsifies official badge ownership and account identity details.
 mytoken,credentials,1,1,commands dependencies network sensitive storage,credentials
 nightcordai,overlap,1,1,contextMenus network patches sensitive storage,The Shop replacement uses the same modal chat workflow as TestCordAI. Hosted credentials are unnecessary.
-nightcordhelper,unsupported,1,1,commands flux patches,Support and crash diagnostics assume the originating client and its support servers.
-nightcordofficialdm,unsupported,1,1,flux native network patches storage,News feed and service identity belong to a different project.
+nightcordhelper,unsupported,1,1,commands flux patches,"Overlaps EquicordHelper, MallCordHelper and EquiTweaks. The remaining support commands depend on Nightcord."
 nightcordupdater,overlap,1,1,native network,ArabicAutoUpdater checks HexCord releases. Nightcord binaries are incompatible.
 nitrosniper,access or entitlement,7,7,flux native network patches sensitive,access or entitlement
 nitrosnipernightyver,access or entitlement,1,1,flux native network sensitive storage,access or entitlement
@@ -232,11 +209,9 @@ nonitroupsell,overlap,12,5,flux patches,overlap
 noonboarding,access or entitlement,3,3,patches,access or entitlement
 nopushtotalk,access or entitlement,12,6,patches,access or entitlement
 nsfwgatebypass,access or entitlement,3,3,patches,access or entitlement
-openinmpv,unsupported host or service,4,1,contextMenus native patches sensitive,unsupported host or service
 openoptimizer,overlap,4,4,dependencies,overlap
 optimizerpremium,overlap,1,1,network patches,"Overlaps Perf, Hisako and existing animation controls. Combining global patches risks duplicate interception."
-orbolaybridge,unsupported host or service,11,6,flux network storage,unsupported host or service
-orchestratorapi,unsupported,1,1,network,Internal helper for a different plugin runtime with no standalone controls required here.
+orchestratorapi,unsupported,1,1,network,Intercepting subscriptions across all plugins can alter event order and teardown. No opt-in host adapter yet.
 osinttoolkit,excluded,4,4,commands contextMenus native network sensitive storage,External user profiling and private lookup integrations.
 osspoofer,excluded,2,2,commands patches,Misrepresents client identity to Discord.
 overlayfix,excluded,2,2,patches,Spoofs a process identity and forces installation of a native overlay module.
@@ -246,14 +221,10 @@ passwordmanager,excluded,3,3,sensitive storage,"Moves unrelated credentials, sec
 passwordprotect,overlap,2,2,contextMenus patches sensitive storage,overlap
 permanentunmute,excluded,1,1,contextMenus flux,Continuously reverses server mute and deafen actions.
 permanentvoicecontrols,excluded,1,1,contextMenus flux,Repeated server actions enforce persistent disconnects and mutes on other users.
-philspluginlibrary,unsupported,8,8,native network patches storage,Internal helper for a different plugin runtime with no standalone controls required here.
-pinterestsearch,deferred,2,2,native network patches sensitive,Requires a supported image search endpoint and image editing workflow.
-pinteresttool,deferred,1,1,native network sensitive storage,Requires a supported image search endpoint and image editing workflow.
+philspluginlibrary,unsupported,8,8,native network patches storage,The supported voice bitrate hook is integrated directly into BetterMicrophone. The remaining helper exports have no standalone functionality.
 platformemulator,excluded,2,2,commands dynamic patches,Misrepresents client identity to Discord.
 platformspoofer,excluded,5,5,patches,Misrepresents client identity to Discord.
 pluginstars,overlap,3,3,storage,overlap
-powersync,unsupported host or service,1,1,native,unsupported host or service
-prettynotifications,deferred,1,1,native patches,Interactive replies need native desktop notification routing and channel checks.
 privatebrowser,overlap,1,1,dependencies native network storage,PrivateSearchBrowser covers isolated temporary browsing.
 profilecopybutton,excluded,2,2,network patches,Copies other users' identity fields and avatar into your account.
 profilekeeper,access or entitlement,1,1,storage,access or entitlement
@@ -263,25 +234,23 @@ purgedms,excluded,2,2,contextMenus,Automatically deletes all outgoing messages t
 purgemessages,excluded,2,2,commands,Slash command deletes a configurable batch of messages.
 questregions,excluded,1,1,commands contextMenus flux native network patches sensitive storage,Automates rewards or circumvents regional restrictions.
 quickmsg,excluded,2,2,dependencies,Posts and immediately deletes text to evade ordinary message visibility.
-qxchat,deferred,1,1,dependencies native network sensitive,"Separate encrypted chat application requires independent service, session and key-management review."
-ramoptimizer,deferred,1,1,commands native,"Trimming Electron working sets needs foreground, call and screen-share protection."
+qxchat,deferred,1,1,dependencies native network sensitive,"Nightcord's separate encrypted application depends on its own backend, session management and fullscreen overlay runtime."
 reactionlogger,overlap,1,1,flux,overlap
 remotecontrol,excluded,1,1,dependencies flux storage,Exposes client actions to network or message-driven commands.
 repeatmessages,overlap,12,7,contextMenus dependencies,overlap
-resourcemanager,unsupported,1,1,storage,Prunes fork-specific cache keys that do not exist on the pinned base.
+resourcemanager,unsupported,1,1,storage,The pinned datastore lacks the expected timestamped cache namespace. Generic deletion could affect saved settings.
 retardexterminator,excluded,2,2,flux,Automatically bans users based on voice rejoin counts.
-richpresence,deferred,12,9,native network sensitive,Multiple player adapters need independent authentication and presence ownership.
 ripcordstereofixed,overlap,1,1,patches,CustomMicQuality and MicPro cover processing. Forced voice bitrate changes are omitted.
 rotatorsuite,excluded,2,2,dependencies network sensitive storage,Automates recurring account and profile changes.
-rpcmirror,deferred,1,1,native,Needs isolated per-account desktop profiles and lifecycle tests across processes.
+rpcmirror,deferred,1,1,native,Secondary web windows are sandboxed without HexCord. Cross-session presence requires a separate consent and identity bridge.
 runinconsole,code loading,2,2,patches,code loading
 rzstudioaudio,overlap,3,2,patches,MicPro and CustomMicQuality cover the safe processing options. Global encoder overrides are omitted.
 savegroups,access or entitlement,1,1,contextMenus dependencies flux storage,access or entitlement
 scheduledmessages,overlap,12,9,dependencies flux patches storage,MessageScheduler already provides scheduled draft review. Repeated background sending is omitted.
 screensharespammer,bulk automation,1,1,contextMenus,bulk automation
-securecordopossum,unsupported,4,4,commands dependencies flux sensitive,Custom BlazingOpossum cipher integration lacks a reviewed maintained provider for this host.
-securedns,deferred,2,2,native network,Process-wide DNS changes need independent rollback and isolation from other Electron sessions.
-securezipper,unsupported,2,2,native sensitive storage,Requires an unbundled local CLI and native file paths.
+securecordopossum,unsupported,4,4,commands dependencies flux sensitive,The bundled BlazingOpossum cipher is incompatible with established providers. Nightcord SC support does not read this format.
+securedns,deferred,2,2,native network,CustomDNS includes secure DNS and Mullvad. A second process-wide resolver would overwrite the first.
+securezipper,unsupported,2,2,native sensitive storage,"The native 7-Zip adapter requires a separately installed binary, private temporary storage and passphrase handling outside process arguments."
 selfreactcommand,overlap,1,1,commands dependencies,UserReact already provides own-message emoji suggestions. Automatic reactions to every message are omitted.
 sendtoalldms,bulk automation,3,3,commands,bulk automation
 serverbadges,excluded,3,3,,Falsifies partner and verified server labels.
@@ -296,11 +265,10 @@ silentgroupcall,overlap,2,2,,SilentCall already provides separate direct and gro
 smartcleanupsuite,excluded,2,2,commands,Automatically removes ranges of messages and other users’ content.
 snipeattachments,excluded,1,1,flux native storage,Downloads other people’s attachments in the background for later recovery.
 socket,excluded,2,2,native sensitive,Exposes client actions to network or message-driven commands.
-songspotlight,deferred,12,9,dependencies flux native network patches sensitive storage,Requires verified profile playback and song selection APIs.
-soundcloudrichpresence,unsupported,4,4,network sensitive,Needs an external playback bridge or authenticated player session absent from this build.
-soundcloudrpc,unsupported,1,1,,Needs an external playback bridge or authenticated player session absent from this build.
+songspotlight,deferred,12,9,dependencies flux native network patches sensitive storage,"ProfileCollectionsAPI, external publishing authorization and a licensed playback service remain unavailable."
+soundcloudrichpresence,unsupported,4,4,network sensitive,The remote implementation depends on an extracted browser session secret. SoundcloudRPC instead supports a named local Windows session.
 soundcordplayer,excluded,1,1,native network sensitive storage,External media extraction or third-party client ID retrieval.
-spicetifyjam,unsupported,1,1,contextMenus native network,Needs an external playback bridge or authenticated player session absent from this build.
+spicetifyjam,unsupported,1,1,contextMenus native network,Depends on installing a separate Spotify extension and a shared queue service. No companion installer or remote queue control is bundled.
 spoofsystemv2,excluded,2,2,commands dependencies,Constructs fake official system messages and embeds.
 spoofusername,excluded,1,1,,Replaces the active account's visible username with a fabricated one.
 spotifyactivitytoggle,overlap,6,6,dependencies flux,overlap
@@ -308,30 +276,24 @@ spotifylyricsstatus,excluded,1,1,dependencies flux network,Retrieves and republi
 stalker,excluded,7,7,contextMenus dependencies flux native storage,Persists targeted activity and message tracking to external files.
 stalkerplus,excluded,1,1,contextMenus flux,"Monitors selected users across messages, voice and profile changes."
 statuswatch,overlap,1,1,contextMenus flux storage,overlap
-steamstatussync,unsupported host or service,12,7,flux,unsupported host or service
 stereoinstaller,code loading,6,6,native network sensitive storage,code loading
 stereoloader,code loading,1,1,native network,code loading
 stereosound,overlap,1,1,patches,CustomMicQuality already requests stereo from supported microphones.
 stickymessages,excluded,2,2,commands dependencies flux storage,Repeatedly deletes and reposts messages to keep them at the bottom of a channel.
 streampreviewcapture,excluded,1,1,contextMenus flux native network sensitive storage,Archives other people's previews across servers and private chats in the background.
-summaries,unsupported,4,3,flux patches storage,Depends on experimental server summaries. The upstream patch forces the eligibility check.
 summarizeai,overlap,3,3,commands dependencies network sensitive,overlap
-supportkittycord,unsupported,1,1,native network,"Requires Kittycord install, supporter or telemetry infrastructure."
+supportkittycord,unsupported,1,1,native network,Requires verified paid supporter state and a Kittycord account.
 surveillance,excluded,6,6,contextMenus dependencies flux sensitive storage,Aggregates targeted user and server activity into persistent monitoring logs.
 systemmessagespoofer,excluded,2,2,commands dependencies,"Forges Discord system, gift and verified account messages."
 talkinreverse,overlap,11,4,dependencies,overlap
-taskbarstatus,unsupported host or service,1,1,dependencies native,unsupported host or service
 tempmail,excluded,4,4,dependencies native network sensitive storage,"Moves unrelated credentials, second factors or mail into the client."
-tenorgifsearch,unsupported,2,1,network patches,Relies on a legacy Tenor endpoint and provider key. GifSources instead uses Discord GIF search.
+tenorgifsearch,unsupported,2,1,network patches,The archived forks depend on a legacy Tenor endpoint and another application's API key. Existing GifSources already uses Discord search.
 testcordcosmetics,overlap,1,1,patches,overlap
-testcordhelper,unsupported,2,2,commands dependencies native network patches sensitive,Support and crash diagnostics assume the originating client and its support servers.
 testcordoptimizer,overlap,1,1,native network patches,"Overlaps Perf, Hisako and existing animation controls. Combining global patches risks duplicate interception."
 testcordosint,excluded,1,1,commands contextMenus dependencies native network sensitive storage,External user profiling and private lookup integrations.
 testcordosinttoolkit,excluded,1,1,commands contextMenus dependencies native network sensitive storage,External user profiling and private lookup integrations.
 testcordtoolbox,overlap,2,2,dependencies native,Quick actions already have a host in VencordToolbox.
-testcordwatch,unsupported,1,1,flux storage,Requires TestCord's badge service and monitors other users' badge acquisition.
-themestore,unsupported host or service,1,1,native network patches,unsupported host or service
-tiktoktts,unsupported host or service,4,3,contextMenus dependencies network,unsupported host or service
+testcordwatch,unsupported,1,1,flux storage,The TestCord user badge service is absent. Local profile labels cannot establish acquisition dates.
 timealog,excluded,1,1,dependencies,Combines timed deletion with attempts to evade message loggers.
 timedelete,excluded,1,1,dependencies,Automatically deletes sent messages without individual review. SelfDestruct provides confirmed timers.
 timelessclips,overlap,2,2,patches,overlap
@@ -347,11 +309,10 @@ undiscord,excluded,1,1,dynamic network sensitive storage,Loads remote executable
 unifiedstereo,overlap,1,1,patches,StereoScreenshareAudio and CustomMicQuality already handle supported stereo negotiation.
 unlimitedaccounts,excluded,12,6,patches,Changes account limits or handles account session secrets.
 unlimitedfavoritegifs,excluded,3,3,dynamic patches sensitive storage,Overrides native favorites limits. HeartGifs provides a separate bounded local collection.
-usagestats,unsupported,1,1,native,"Requires Kittycord install, supporter or telemetry infrastructure."
+usagestats,unsupported,1,1,native,Kittycord install telemetry would misrepresent HexCord users and disclose an unrelated installation identifier.
 userpfp,access or entitlement,12,7,contextMenus native network patches storage,access or entitlement
 userplugininstaller,code loading,14,10,native network sensitive storage,code loading
 usertools,excluded,3,3,contextMenus flux patches sensitive,Continuously disrupts other participants through voice moderation actions.
-useskittycord,unsupported,1,1,native network,"Requires Kittycord install, supporter or telemetry infrastructure."
 uwulock,excluded,1,1,commands contextMenus flux native network sensitive storage,Replaces another user’s messages through an impersonating webhook.
 vcgrape,excluded,2,2,contextMenus network storage,Automates harassment of selected call participants.
 viewrawvariant,overlap,4,2,contextMenus,overlap
@@ -361,10 +322,7 @@ voiceisolator,overlap,1,1,contextMenus flux,overlap
 voicesettings,overlap,6,4,patches,MicPro and CustomMicQuality cover input processing. The other fork removes voice parameter caps.
 watchusers,overlap,1,1,contextMenus flux,overlap
 webcamstartnotifier,overlap,3,3,flux,overlap
-webhooksend,deferred,2,2,dependencies native network sensitive storage,A webhook destination embeds sensitive authorization. Saved webhook history requires a protected storage design.
 yaoi,excluded,1,1,commands network,Posts random explicit imagery from unverified sources.
-ymusicsync,unsupported,2,2,native network patches sensitive,Needs an external playback bridge or authenticated player session absent from this build.
 youtubeadblock,excluded,7,5,,Changes third-party ad delivery through request interception.
-youtubeplayer,deferred,1,1,dependencies native network sensitive,Embedded player permissions and frame restrictions need validation in Canary.
 ytdownloader,excluded,2,2,commands native patches storage,External media extraction or third-party client ID retrieval.
 yuri,excluded,3,3,commands network,Retrieves and posts uncontrolled random images from third-party feeds.

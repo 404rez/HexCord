@@ -95,8 +95,16 @@ The automated tests use offline Chromium, local loopback services and synthetic 
 
 ## 1.3 review
 
-We compared the 295 previously unassessed keys against the four new manifests and their matching review files. The sets match exactly. Of these, 45 have optional implementations, 46 duplicate functionality, 32 lack compatible host or service support, 25 need more work and 147 were excluded. The [four guides](README.md#whats-in-13) explain implementation limits. For example, Questify filters promotions only and FileUpload supports WebDAV only.
+We compared the 295 previously unassessed keys against the four new manifests and their matching review files. The sets match exactly. Of these, 45 have optional implementations, 46 duplicate functionality, 32 lack compatible host or service support, 25 need more work and 147 were excluded. The [four guides](https://github.com/404rez/PrismDock/blob/1de9b8c362c90b3c8e93c71528c43f1ef019d03c/README.md#whats-in-13) explain implementation limits. For example, Questify filters promotions only and FileUpload supports WebDAV only.
 
-The [369 remaining groups](backlog.csv) include the 119 decisions from 1.2. In total there are 91 overlaps, 47 unsupported groups, 25 deferred ports, one empty scaffold and 205 exclusions. These are source assessments. A deferred group may still prove incompatible. Run `python coverage_report.py` then `python backlog.py ../cord-review` to reproduce coverage and check all 12 archive hashes. Stale or conflicting decisions fail generation.
+The [369 remaining groups](https://github.com/404rez/PrismDock/blob/1de9b8c362c90b3c8e93c71528c43f1ef019d03c/backlog.csv) include the 119 decisions from 1.2. In total there are 91 overlaps, 47 unsupported groups, 25 deferred ports, one empty scaffold and 205 exclusions. These are source assessments. A deferred group may still prove incompatible. Run `python coverage_report.py` then `python backlog.py ../cord-review` to reproduce coverage and check all 12 archive hashes. Stale or conflicting decisions fail generation.
 
 The combined build has 168 upstream groups and 630 HexCord additions. Registration and default-state checks are separate from behavior fixtures. Live Canary patch matching, account changes, service connectivity, device permissions and capture remain unverified.
+
+## 1.4 compatibility review
+
+We revisited all 25 deferred and 47 unsupported groups. The archived source folder hashes matched the inventory for all 225 declarations in these groups. Fifteen deferred and 27 unsupported groups now have optional ports. The [four guides](README.md#whats-in-14) distinguish the supported controls from omitted features. A port can require an installed desktop client, an API key, a user-approved domain or a separate player. Source coverage counts implementations. It does not certify external services, devices or live Discord behavior.
+
+The [327 remaining groups](backlog.csv) include 10 deferred, 20 unsupported, 91 overlapping, 205 excluded and one empty entry. Three deferred DNS variants share functionality with CustomDNS and remain uncounted. No group moved from an exclusion into the build. The new manifests and matching review files must partition the previous unresolved set exactly. The generator verifies each archive SHA-256 before reading remaining declarations.
+
+Automated coverage includes staged defaults, dependencies, synthetic IPC and session isolation, host event fixtures, offline Web Crypto interoperability, desktop restoration and UI checks. We did not install clients, change actual power plans or DNS, send messages, call external services from plugins or exercise live account settings.

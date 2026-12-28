@@ -1,0 +1,82 @@
+{
+  "KittycordBadges": [
+    "Local",
+    "Mark Kittycord team members using the archived public roster. No live membership requests.",
+    "Kittycord"
+  ],
+  "GoofcordSettings": [
+    "Style",
+    "Limit repaints while scrolling Discord member and message lists. Configure each surface separately.",
+    "TestCord"
+  ],
+  "DisableClicktraps": [
+    "Patch",
+    "Allow clicks through menu click traps while retaining modal scrims and keyboard focus guards.",
+    "TestCord"
+  ],
+  "EquicordHelper": [
+    "Patch",
+    "Keep the stream settings panel usable with nonstandard resolutions or frame rates and pass complete GIF context to menus.",
+    "Equicord"
+  ],
+  "MallCordHelper": [
+    "Patch",
+    "Adjust modal and switch transitions and silence the guild tag suggestion.",
+    "OpenCord"
+  ],
+  "CustomDNS": [
+    "Local",
+    "Use DNS over HTTPS for this desktop Discord process until reset, disable or exit.",
+    "Illegalcord"
+  ],
+  "MultiInstance": [
+    "Local",
+    "Open separately signed-in Discord web windows in temporary desktop sessions. Closing a window discards its session.",
+    "Esharq"
+  ],
+  "RamOptimizer": [
+    "Local",
+    "Release cached renderer resources on desktop under memory pressure when Discord is hidden and no call or stream is active.",
+    "Illegalcord"
+  ],
+  "DiscordCleaner": [
+    "Local",
+    "Clear compiled script caches on demand or on a daily idle schedule, with optional HTTP cache cleanup.",
+    "Illegalcord"
+  ],
+  "GoofcordSecurity": [
+    "Local",
+    "Filter renderer fetch and XHR requests to analytics hosts and your own domain list. Allow exceptions per host.",
+    "TestCord"
+  ],
+  "PrettyNotifications": [
+    "Patch",
+    "Customize desktop message alerts with private previews, grouped channels and click-to-open navigation.",
+    "TestCord"
+  ],
+  "TestcordHelper": [
+    "Local",
+    "Profile HexCord event dispatches locally and inspect the busiest plugin subscriptions without capturing message payloads.",
+    "TestCord"
+  ],
+  "IllegalcordAnnouncements": [
+    "Local",
+    "Read recent Illegalcord development announcements and open its public GitHub or Telegram channels.",
+    "Illegalcord"
+  ],
+  "KittyInvites": [
+    "Local",
+    "Browse Kittycord's public monthly and all-time invitation rankings without linking your account.",
+    "Kittycord"
+  ],
+  "UsesKittycord": [
+    "Local",
+    "Show a profile label for accounts in Kittycord's public user directory, loaded manually without registering your account.",
+    "Kittycord"
+  ],
+  "NightcordOfficialDM": [
+    "Local",
+    "Read Nightcord's public community feed in a separate inbox with local read tracking.",
+    "nightcord"
+  ]
+}

@@ -1,0 +1,34 @@
+/*
+ * Vencord, a Discord client mod
+ * Copyright (c) 2026 Vendicated and contributors
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+// HexCord adaptation of Equicord src/equicordplugins/openInMpv/index.tsx
+import type { IpcMainInvokeEvent } from "electron";
+import { RendererSettings } from "../../main/settings";
+
+function check(event: IpcMainInvokeEvent, requireEnabled = true) {
+    const { sender, senderFrame } = event;
+    if (sender.isDestroyed() || !senderFrame || senderFrame !== sender.mainFrame ||
+        !["https://discord.com", "https://canary.discord.com", "https://ptb.discord.com"].includes(new URL(senderFrame.url).origin))
+        throw Error("Expected Discord main frame");
+    if (requireEnabled && !RendererSettings.store.plugins?.OpenInMpv?.enabled) throw Error("Plugin disabled");
+    return sender;
+}
+import { spawn } from "node:child_process";
+import { existsSync } from "node:fs";
+import { valid } from "./url";
+export async function play(event: IpcMainInvokeEvent, url: string, loop: boolean) {
+    check(event);
+    if (!valid(url)) throw Error("Invalid attachment");
+    const paths = process.platform === "win32" ? ["C:\\Program Files\\mpv\\mpv.exe"] :
+        process.platform === "darwin" ? ["/Applications/mpv.app/Contents/MacOS/mpv"] : ["/usr/bin/mpv", "/usr/local/bin/mpv"];
+    const exe = paths.find(p => existsSync(p));
+    if (!exe) throw Error("mpv unavailable");
+    return new Promise<void>((resolve, reject) => {
+        const child = spawn(exe, ["--no-config", "--load-scripts=no", "--ytdl=no", "--access-references=no",
+            "--loop-file=" + (loop === true ? "inf" : "no"), "--", new URL(url).href], { stdio: "ignore", detached: true, windowsHide: true });
+        child.once("error", () => reject(Error("mpv failed")));
+        child.once("spawn", () => { child.unref(); resolve(); });
+    });
+}

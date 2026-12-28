@@ -1,0 +1,47 @@
+{
+  "SteamStatusSync": [
+    "Local",
+    "Mirror Discord status changes to an installed Steam client using configurable status mappings.",
+    "Equicord"
+  ],
+  "MusicControls": [
+    "Local",
+    "Control the current Windows media session from the toolbox or settings, including Spotify and Tidal when supported.",
+    "Equicord"
+  ],
+  "AppleMusicRichPresence": [
+    "Local",
+    "Share playing Apple Music titles as Discord activity from a named Windows app session.",
+    "Kittycord"
+  ],
+  "SoundcloudRPC": [
+    "Local",
+    "Share playing SoundCloud titles as Discord activity from a named Windows app session.",
+    "Illegalcord"
+  ],
+  "YMusicSync": [
+    "Local",
+    "Share playing Yandex Music titles as Discord activity from a named Windows app session. Includes local playback controls.",
+    "Illegalcord"
+  ],
+  "AMRPCStatusDisplayType": [
+    "Local",
+    "Show Apple Music artist or track in the member list and optionally notify on playback changes.",
+    "TestCord"
+  ],
+  "RichPresence": [
+    "Local",
+    "Share stats.fm playback or local tosu beatmap metadata as Discord activity after explicitly connecting.",
+    "Equicord"
+  ],
+  "CrossPlatform": [
+    "Local",
+    "Check a linked Steam or Hypixel friend's current game privately in Discord with a session API key.",
+    "Esharq"
+  ],
+  "YouTubePlayer": [
+    "Local",
+    "Open a YouTube video link in a floating, isolated desktop player from settings or the toolbox.",
+    "nightcord"
+  ]
+}

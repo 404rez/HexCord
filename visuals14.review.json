@@ -1,0 +1,18 @@
+{
+  "doublecall": [
+    "unsupported",
+    "Requires an additional authenticated gateway session and accesses account secrets. The host supports one active voice connection."
+  ],
+  "hevcfallback": [
+    "unsupported",
+    "FFmpeg and FFprobe are not bundled. Safe inline HEVC conversion needs a reviewed, resource-limited media transcoder."
+  ],
+  "externalplayer": [
+    "unsupported host or service",
+    "The mpv use case is covered by OpenInMpv. Audio and arbitrary player executables or arguments require separate reviewed player adapters."
+  ],
+  "philspluginlibrary": [
+    "unsupported",
+    "The supported voice bitrate hook is integrated directly into BetterMicrophone. The remaining helper exports have no standalone functionality."
+  ]
+}

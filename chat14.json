@@ -1,0 +1,32 @@
+{
+  "ChatGPT": [
+    "Local",
+    "Ask an OpenAI model using /chatgpt. Review the prompt and result privately with your own one-time API key.",
+    "TestCord"
+  ],
+  "WebhookSend": [
+    "Sends",
+    "Compose and preview a single Discord webhook post with an embed. No saved destinations or mention notifications.",
+    "TestCord"
+  ],
+  "EncryptedMessage": [
+    "Chat",
+    "Compose and open Nightcord SC version 2 envelopes for cross-client conversations using a shared passphrase.",
+    "nightcord"
+  ],
+  "Summaries": [
+    "Chat",
+    "Browse recent Discord channel summaries or group loaded messages by conversation with local topic extraction.",
+    "nightcord"
+  ],
+  "TiktokTTS": [
+    "Chat",
+    "Review a message and read it aloud through a TikTok TTS compatible service you configure. Supports chunking and playback volume.",
+    "TestCord"
+  ],
+  "AnonLi": [
+    "Local",
+    "Encrypt a selected file locally and upload a single Anon.li Drop with expiry and download limits. Requires service access.",
+    "TestCord"
+  ]
+}

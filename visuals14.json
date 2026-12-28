@@ -1,0 +1,57 @@
+{
+  "FixScreenshare": [
+    "Local",
+    "Reinitialize supported media engines after reload or from the toolbox before joining a call.",
+    "OpenCord"
+  ],
+  "EnableStereo": [
+    "Patch",
+    "Request two-channel Opus in the voice codec list. Requires a stereo input and host support.",
+    "OpenCord"
+  ],
+  "BetterMicrophone": [
+    "Local",
+    "Select a microphone bitrate cap for desktop voice connections. Discord and channel limits still apply.",
+    "evencord"
+  ],
+  "OrbolayBridge": [
+    "Local",
+    "Send voice roster and speaking state to local Orbolay. Incoming commands and chat forwarding are disabled.",
+    "Equicord"
+  ],
+  "ThemeStore": [
+    "Local",
+    "Browse EquiThemes, filter by author or tag and save selected GitHub themes to your online theme list.",
+    "OpenCord"
+  ],
+  "OpenInMpv": [
+    "Local",
+    "Open Discord video attachments in a local mpv installation from a message or media menu.",
+    "Equicord"
+  ],
+  "TaskbarStatus": [
+    "Local",
+    "Set Discord status with four buttons in the Windows taskbar thumbnail preview.",
+    "TestCord"
+  ],
+  "PowerSync": [
+    "Local",
+    "Use an installed Windows power plan during detected games and restore the previous plan on exit.",
+    "TestCord"
+  ],
+  "GpuBinder": [
+    "Local",
+    "Keep a per-executable Windows graphics preference across Discord updates. Existing custom GPU entries are preserved.",
+    "Endcord"
+  ],
+  "PinterestSearch": [
+    "Local",
+    "Search public Pinterest images and GIFs on desktop and insert selected links into your draft.",
+    "TestCord"
+  ],
+  "PinterestTool": [
+    "Local",
+    "Find a Pinterest avatar or banner, crop a downloaded image and export a profile-ready PNG.",
+    "TestCord"
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "argoncoreapi": [
+    "unsupported",
+    "No port requires the Argon event bus. Its global plugin registry conflicts with native lifecycle handling."
+  ],
+  "dsawarnings": [
+    "unsupported host or service",
+    "The CordCat API requires a separate identity lookup service and credentials. No trusted source of account standing in this host."
+  ],
+  "floep2pservice": [
+    "unsupported",
+    "Floe CLI not bundled. Needs a constrained native helper, session revocation and transfer isolation."
+  ],
+  "guildpluginsframework": [
+    "unsupported",
+    "The Argon loader needs signed guild manifests and compatible opt-in plugins. No eligible consumer is bundled."
+  ],
+  "hypesquadswitcher": [
+    "deferred",
+    "The archived adapter posts directly to a legacy membership endpoint. Current availability of house changes could not be established."
+  ],
+  "kittydeko": [
+    "unsupported",
+    "Remote equip and decoration ownership require Kittycord identity and asset permissions."
+  ],
+  "mullvaddns": [
+    "deferred",
+    "Mullvad DNS is integrated as a CustomDNS provider. Multiple process-wide resolvers would conflict."
+  ],
+  "mullvaddnslighterver": [
+    "deferred",
+    "CustomDNS covers the shared Mullvad resolver. Selective CDN exceptions need per-domain Electron resolver support."
+  ],
+  "nightcordhelper": [
+    "unsupported",
+    "Overlaps EquicordHelper, MallCordHelper and EquiTweaks. The remaining support commands depend on Nightcord."
+  ],
+  "orchestratorapi": [
+    "unsupported",
+    "Intercepting subscriptions across all plugins can alter event order and teardown. No opt-in host adapter yet."
+  ],
+  "resourcemanager": [
+    "unsupported",
+    "The pinned datastore lacks the expected timestamped cache namespace. Generic deletion could affect saved settings."
+  ],
+  "rpcmirror": [
+    "deferred",
+    "Secondary web windows are sandboxed without HexCord. Cross-session presence requires a separate consent and identity bridge."
+  ],
+  "securedns": [
+    "deferred",
+    "CustomDNS includes secure DNS and Mullvad. A second process-wide resolver would overwrite the first."
+  ],
+  "supportkittycord": [
+    "unsupported",
+    "Requires verified paid supporter state and a Kittycord account."
+  ],
+  "testcordwatch": [
+    "unsupported",
+    "The TestCord user badge service is absent. Local profile labels cannot establish acquisition dates."
+  ],
+  "usagestats": [
+    "unsupported",
+    "Kittycord install telemetry would misrepresent HexCord users and disclose an unrelated installation identifier."
+  ]
+}
