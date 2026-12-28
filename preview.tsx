@@ -3,6 +3,11 @@ import React,{useState} from "react";
 import {createRoot} from "react-dom/client";
 import {startCommunity} from "@community";
 void startCommunity();
+Object.assign(window,{mountAccessory(element:HTMLElement,message:unknown){
+    const root=createRoot(element);
+    root.render(React.createElement((window as any).previewRender,{message}));
+    return ()=>root.unmount();
+}});
 import {PrismPanel,matchesRelated,matchesSource,entry} from "@panel";
 import data from "@data";
 import "./preview.css";

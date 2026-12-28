@@ -18,7 +18,6 @@ antisoaphidesoap,excluded,3,3,flux patches,Targets a protected group with a disc
 apisniper,credentials,3,3,flux native sensitive storage,credentials
 argonbadges,overlap,1,1,network,GlobalBadges already loads optional Argon labels without arbitrary third-party image loads.
 autoban,excluded,2,2,contextMenus,Bans voice participants automatically without individual review.
-autobump,bulk automation,3,3,,bulk automation
 autocallrecorder,excluded,1,1,native storage,Captures other participants as soon as a call starts without an explicit recording action.
 autochannelreact,bulk automation,1,1,contextMenus,bulk automation
 autoclaim,excluded,4,4,contextMenus flux patches sensitive,Automates ticket claim button clicks on other bots.
@@ -119,7 +118,7 @@ floodpanel,bulk automation,3,3,dependencies,bulk automation
 followme,excluded,5,5,contextMenus dependencies flux storage,Forces other callers into the local user's next room.
 followuser,overlap,9,9,contextMenus dependencies flux patches storage,Use FollowVoiceUser for this workflow. A second implementation would duplicate the existing control.
 followvoiceuserextand,overlap,2,2,contextMenus flux,Use FollowVoiceUser for this workflow. A second implementation would duplicate the existing control.
-forwardanywhere,excluded,2,1,patches,Bypasses restricted forwarding decisions and falls back to copying content.
+forwardanywhere,excluded,2,1,patches,Both archived copies disable forwarding restrictions and silently repost blocked forwards. BetterForwards and SelfForward already cover unrestricted navigation and same-channel forwarding.
 friendcodes,overlap,14,9,patches sensitive,"FriendInvites already creates, lists and revokes friend invite links using the host's commands."
 friendsremover,overlap,2,2,dependencies,RelationshipPruner covers safe individual removals without mass unfriending.
 friendsscrapper,bulk automation,1,1,,bulk automation
@@ -216,7 +215,7 @@ pulluserintovoice,excluded,1,1,flux,Continuously forces a participant into the o
 purgedms,excluded,2,2,contextMenus,Automatically deletes all outgoing messages to a selected account.
 purgemessages,excluded,2,2,commands,Slash command deletes a configurable batch of messages.
 questregions,excluded,1,1,commands contextMenus flux native network patches sensitive storage,Automates rewards or circumvents regional restrictions.
-quickmsg,excluded,2,2,dependencies,Posts and immediately deletes text to evade ordinary message visibility.
+quickmsg,excluded,2,2,dependencies,Both versions immediately send then delete the draft to evade visibility. QuickDelete already offers deliberate removal of your latest message.
 reactionlogger,overlap,1,1,flux,Use ReactionTracker for this workflow. A second implementation would duplicate the existing control.
 remotecontrol,excluded,1,1,dependencies flux storage,Exposes client actions to network or message-driven commands.
 repeatmessages,overlap,12,7,contextMenus dependencies,Merged a reply draft action into RepeatMessage so the Shift shortcut is optional.
@@ -255,7 +254,6 @@ statuswatch,overlap,1,1,contextMenus flux storage,Merged detailed versus online/
 stereoinstaller,code loading,6,6,native network sensitive storage,code loading
 stereoloader,code loading,1,1,native network,code loading
 stereosound,overlap,1,1,patches,EnableStereo covers stereo requests. MicPro controls capture processing.
-stickymessages,excluded,2,2,commands dependencies flux storage,Repeatedly deletes and reposts messages to keep them at the bottom of a channel.
 streampreviewcapture,excluded,1,1,contextMenus flux native network sensitive storage,Archives other people's previews across servers and private chats in the background.
 summarizeai,overlap,3,3,commands dependencies network sensitive,Use AISummarizer for this workflow. A second implementation would duplicate the existing control.
 surveillance,excluded,6,6,contextMenus dependencies flux sensitive storage,Aggregates targeted user and server activity into persistent monitoring logs.
@@ -270,7 +268,7 @@ testcordosinttoolkit,excluded,1,1,commands contextMenus dependencies native netw
 testcordtoolbox,overlap,2,2,dependencies native,Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry.
 testcordwatch,unsupported,1,1,flux storage,TestCord checks use its separately authenticated badge service. Local labels cannot verify badge issue dates.
 timealog,excluded,1,1,dependencies,Combines timed deletion with attempts to evade message loggers.
-timedelete,excluded,1,1,dependencies,Automatically deletes sent messages without individual review. SelfDestruct provides confirmed timers.
+timedelete,excluded,1,1,dependencies,OpenCord deletes every newly sent message while armed. SelfDestruct already handles a single chosen message with review at expiry.
 timelessclips,overlap,2,2,patches,Merged arbitrary whole-minute clip lengths up to 30 minutes into ClipsEnhancements.
 tokendisplay,credentials,2,2,commands dependencies network sensitive storage,credentials
 tokenimporter,credentials,3,3,dependencies native sensitive storage,credentials
@@ -283,11 +281,10 @@ uioptimisations,overlap,1,1,patches,ResourceManager can expire generated caches.
 undiscord,excluded,1,1,dynamic network sensitive storage,Loads remote executable code and attempts to inject account authentication into requests.
 unifiedstereo,overlap,1,1,patches,"EnableStereo, StereoScreenshareAudio and BetterMicrophone already control their respective audio paths. Avoid competing patches."
 unlimitedaccounts,excluded,12,6,patches,Changes account limits or handles account session secrets.
-unlimitedfavoritegifs,excluded,3,3,dynamic patches sensitive storage,Dynamic code replacement to override the native limit is excluded. HeartGifs and GifTransfer cover independent local storage and backups.
+unlimitedfavoritegifs,excluded,3,3,dynamic patches sensitive storage,"Three variants replace the native favorite size check. HeartGifs and GifTransfer already provide independent local favorites, import and export without modifying Discord limits."
 userpfp,access or entitlement,12,7,contextMenus native network patches storage,"EditUsers already supports static local avatar files, default avatars and server override priority. A second hook would conflict. No animated entitlement modifications or external identity database."
 userplugininstaller,code loading,14,10,native network sensitive storage,code loading
 usertools,excluded,3,3,contextMenus flux patches sensitive,"Continuous forced disconnect, mute and deafen loops are deliberately omitted."
-uwulock,excluded,1,1,commands contextMenus flux native network sensitive storage,Replaces another user’s messages through an impersonating webhook.
 vcgrape,excluded,2,2,contextMenus network storage,Automates harassment of selected call participants.
 viewrawvariant,overlap,4,2,contextMenus,Use ViewRaw for this workflow. A second implementation would duplicate the existing control.
 voicechannelblacklist,excluded,2,2,contextMenus flux,Both implementations continually kick or server-mute selected callers. A local mute would duplicate GlobalVoiceMute.

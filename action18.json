@@ -1,0 +1,42 @@
+[
+  {
+    "name": "CopyDMChannelID",
+    "description": "Copy an existing direct message channel ID from the user menu. No DM is created.",
+    "path": "GriefMoDz/copy-dm-channel-id/a5a8b024dedfc19850bdc68a34e5ef056f3a7388/index.js",
+    "kind": "Action",
+    "sha": "3ab12c342997bba659382a71bd944dfba40390194cda9fe88f5d341e7e1a505a",
+    "license": "MIT"
+  },
+  {
+    "name": "CopyEmbed",
+    "description": "Right-click a message to copy all its embeds as plain text or JSON.",
+    "path": "SirTenzin/enmity-copy-embed/dc13a8a8c27af612f24da0da5301fc09fd37e4e2/src/index.tsx",
+    "kind": "Action",
+    "sha": "f11e1083437cfc9000aadc8548e5ddcde7fa04f7aa3cbef60d1d70fb038bd1ed",
+    "license": "GPL-3.0-only"
+  },
+  {
+    "name": "AvatarDownloader",
+    "description": "Download global and server avatars at full resolution from the user menu, including animated GIFs.",
+    "path": "brainage04/AvatarDownloader/8dca38a93438b565765e95e5fef8019bd9afb70b/vencord/index.tsx",
+    "kind": "Action",
+    "sha": "795447dc0f255487c809fdb95563050b9512d76b45cc35a6614c6dcb93869e9b",
+    "license": "MIT"
+  },
+  {
+    "name": "DestinyLFGJoinInviteCopier",
+    "description": "Right-click Destiny /join or /invite messages to copy commands in English, Spanish, French, Italian or German.",
+    "path": "bodaay/DestinyLFGJoinInviteCopier/3a20079c5634b6a4e333b015bc3043a2e2edf71e/DestinyLFGJoinInviteCopier.plugin.js",
+    "kind": "Action",
+    "sha": "c4bc194434f27b38bafa28fe39d46768539534b80ad24ff0b6bd32b6bd70672b",
+    "license": "MIT"
+  },
+  {
+    "name": "UnifiedCopy",
+    "description": "Single-click inline code, embed descriptions and field values to copy them with basic Markdown.",
+    "path": "LoneDestroyer/vc-unifiedCopy/0590aab56c3153fdebf87e41315e2a4d654506a9/index.ts",
+    "kind": "Action",
+    "sha": "33a988129746d4c8734b263231f7268ed12e28a973d3eb15838e03e191508ca0",
+    "license": "GPL-3.0-or-later"
+  }
+]

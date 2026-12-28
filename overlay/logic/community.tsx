@@ -8,6 +8,9 @@ import { Menu, React, showToast } from "@webpack/common";
 import { activateText } from "./text17";
 import { activateAction } from "./action17";
 import { activateInterface } from "./interface17";
+import { activateInterface18 } from "./interface18";
+import { activateAction18 } from "./action18";
+import { activateText18 } from "./text18";
 import packages from "./packages.json";
 import directory from "./directory.json";
 import extracted from "./members17.json";
@@ -116,6 +119,12 @@ function filterElements(p:Pack,source:string){
     return ()=>{watcher.disconnect();style.remove();document.querySelectorAll("["+attr+"]").forEach(el=>el.removeAttribute(attr));};
 }
 function activate(p:Pack,source:string){
+    if(p.generation===18){
+        if(p.kind==="Action")return activateAction18(p.name,source);
+        if(p.kind==="Text")return activateText18(p.name,source);
+        if(p.kind==="Interface")return activateInterface18(p.name,source);
+        throw Error("Unsupported package type");
+    }
     if(p.kind==="Text")return activateText(p.name,source);
     if(p.kind==="Action")return activateAction(p.name,source);
     if(p.kind==="Interface"||p.kind==="Palette")return activateInterface(p.name,source,p.kind);
@@ -265,7 +274,7 @@ export function Community(){
     React.useEffect(()=>{heading.current?.focus();},[review]);
     const words=query.trim().toLowerCase().split(/\s+/);
     const matches=(s:string)=>words.every(w=>s.toLowerCase().includes(w));
-    const cards=packages.filter(p=>(kind==="All"||kind===p.kind)&&matches([p.name,p.description,p.kind,p.path.split("/")[0]].join(" "))&&
+    const cards=packages.filter(p=>(kind==="All"||kind===p.kind||(kind==="New in 1.8"&&p.generation===18))&&matches([p.name,p.description,p.kind,p.path.split("/")[0]].join(" "))&&
         (tab==="Installed"?installed.has(p.name):!installed.has(p.name)));
     const batch=packages.filter(p=>selected.includes(p.name)&&!installed.has(p.name));
     const offscreen=batch.filter(p=>!cards.includes(p)).length;
@@ -294,7 +303,7 @@ export function Community(){
             {t} ({t==="Installed"?installed.size:t==="Directory"?directory.length:packages.length-installed.size})</button>)}</div>
         <div className="pd-tools"><label><input type="search" value={query} aria-label="Search community" placeholder={tab==="Directory"?"Search projects or indexed plugin names":"Search name or author"} onChange={e=>{search(e.currentTarget.value);move(0);}}/></label></div>
         {tab!=="Directory"&&<div className="pd-choices" role="group" aria-label="Filter by add-on type">
-            {["All",...new Set(packages.map(p=>p.kind))].map(k=><button key={k} aria-pressed={kind===k} onClick={()=>filterKind(k)}>{k}</button>)}
+            {["All","New in 1.8",...new Set(packages.map(p=>p.kind))].map(k=><button key={k} aria-pressed={kind===k} onClick={()=>filterKind(k)}>{k}</button>)}
             <span>{cards.length} matching</span>
         </div>}
         {tab==="Directory"?<>

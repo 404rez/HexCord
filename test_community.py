@@ -44,6 +44,8 @@ with sync_playwright() as pw:
     click("Community plugins")
     assert not attempts
     search = page.get_by_label("Search community")
+    click("New in 1.8")
+    assert page.locator(".pd-community article").count()==len(assets)-60
     click("Palette")
     assert page.locator(".pd-community article").count()==22
     click("All")
@@ -161,6 +163,77 @@ with sync_playwright() as pw:
     expect(page.locator(".closeButton_ab")).to_be_visible()
     assert not page.locator("#interface-fixture [role=toolbar] button").count()
     assert not page.get_by_role("alert").count()
+    page.evaluate("""() => {
+        const area=document.createElement('section');
+        area.id='hc-test';
+        area.innerHTML='<div class="videoFrame_mock"></div><div class="membersWrap_mock">members</div><div style="--custom-gradient-color-1:red;--custom-gradient-color-2:blue"></div><button aria-label="Start Voice Call">Test call</button><a data-list-item-id="channels__12" href="/channels/1/12">Go</a>';
+        area.addEventListener("click",event=>{event.preventDefault();window.hits++});
+        window.hits=0;
+        document.body.append(area);
+    }""")
+    for name in ("StreamZoom","MessageFocus","NormaliseRoleColours","ConfirmBeforeCall","NavigateOnMouseDown"):
+        click("Enable "+name)
+        if name=="StreamZoom":
+            frame=page.locator(".videoFrame_mock")
+            frame.evaluate("""el=>{
+                el.dispatchEvent(new WheelEvent('wheel',{bubbles:true,ctrlKey:true,deltaY:-1}));
+                window.panStart=new DOMMatrix(el.style.transform).m41;
+                el.dispatchEvent(new MouseEvent('mousedown',{button:1,bubbles:true}));
+                document.dispatchEvent(new MouseEvent('mousemove',{buttons:4,clientX:23}));
+            }""")
+            assert "scale(1.05)" in frame.evaluate("e=>e.style.transform")
+            assert abs(frame.evaluate("e=>new DOMMatrix(e.style.transform).m41-panStart")-23)<0.01
+        if name=="MessageFocus":
+            page.keyboard.press("Control+Space")
+            expect(page.locator(".membersWrap_mock")).to_be_hidden()
+        if name=="NormaliseRoleColours":
+            assert page.locator("#hc-test div").nth(2).evaluate("e=>getComputedStyle(e).getPropertyValue('--custom-gradient-color-2')")=="red"
+        if name=="ConfirmBeforeCall":
+            page.once("dialog",lambda d:d.dismiss())
+            page.locator("#hc-test button").click()
+            assert page.evaluate("hits")==0
+            page.once("dialog",lambda d:d.accept())
+            page.locator("#hc-test button").click()
+            assert page.evaluate("hits")==1
+        if name=="NavigateOnMouseDown":
+            page.locator("#hc-test a").click()
+            assert page.evaluate("hits")==2
+        click("Disable "+name)
+    assert not frame.evaluate("e=>e.style.transform")
+    expect(page.locator(".membersWrap_mock")).to_be_visible()
+    names=[r["name"] for r in json.loads(Path("text18.json").read_text())]
+    for name in names:
+        click("Enable "+name)
+    page.evaluate("""() => {
+        const host=document.createElement('section');
+        document.body.append(host);
+        window.msg={id:"123",channel_id:"42",content:"Ratio 1/2"};
+        window.addEventListener("preview-refresh", ({detail})=>{
+            if(detail.join(",")==="42,123") window.unmount=mountAccessory(host,msg);
+        },{once:true});
+    }""")
+    metric=page.evaluate("""() => {
+        const menu=previewMenus.get("message");
+        const start=performance.now();
+        let rows;
+        for(let i=0;i<500;i++){
+            const children=[];
+            menu(children,{message:msg});
+            rows=children[0].props.children;
+        }
+        const ms=performance.now()-start;
+        rows.find(r=>r.props.id==="hc-preview-UnicodeFractions").props.action();
+        return [rows.length,ms];
+    }""")
+    print("12 tools, 500 menu builds (items, ms)",metric)
+    assert metric[0]==23
+    expect(page.get_by_text("Ratio ½",exact=True)).to_be_visible()
+    click("Disable UnicodeFractions")
+    expect(page.get_by_text("Ratio ½",exact=True)).to_have_count(0)
+    for name in names:
+        if name!="UnicodeFractions":click("Disable "+name)
+    assert page.evaluate("!window.previewRender && !previewMenus.has('message')")
+    page.evaluate("unmount()")
     click("Enable DiscordTeal")
     assert page.locator('style[data-hc-community="DiscordTeal"]').count()==1
     page.reload()

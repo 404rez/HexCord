@@ -1,6 +1,6 @@
 # Plugin selection
 
-698 HexCord additions and 168 upstream groups are present in source. 301 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+701 HexCord additions and 168 upstream groups are present in source. 298 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
 The original nine additions are described in the README. Patch entries adapt upstream code with attribution in the sources, family review notes and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
@@ -38,6 +38,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | AuditLogChannel | Open a searchable audit log with older entries directly from a server menu. | Kernixcord |
 | AutoAFK | Switch to invisible after inactivity outside calls. Restore presence on return. | nightcord |
 | AutoBanMenu | Browse server bans, export a private reason list and compare imported lists without applying bans. | TestCord |
+| AutoBump | Track DISBOARD confirmations in selected channels and get a two-hour reminder to bump manually while Discord stays open. | OpenCord |
 | AutoDisconnect | Right-click a user to leave your current call automatically if they join. Resets on leaving. | TestCord |
 | AutoJumpToMention | Jump to direct mentions while Discord is focused and the composer is idle. Excludes muted channels and blocked senders. | TestCord |
 | AutoJumpToMessage | Open the channel of an incoming notification unless muted. Only while unfocused by default. | Equicord |
@@ -338,6 +339,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | SteamStatusSync | Mirror Discord status changes to an installed Steam client using configurable status mappings. | Equicord |
 | StereoGuard | Temporarily silence sustained off-center stereo in browser voice calls. Skips mono and restores previous volume during quiet. | TestCord |
 | StereoScreenshareAudio | Request stereo Opus playback on new browser video sessions that offer two-channel audio. Defers to AntiStereo. | Illegalcord |
+| StickyMessages | Right-click the composer to keep a channel message visible locally, edit it or reuse it as a draft. | TestCord |
 | StreamingStatus | Shows a Streaming activity while you share your screen or a game in a voice call. | TestCord |
 | SupportKittycord | Review Kittycord supporter perks and check your own supporter status with a one-time request. | Kittycord |
 | TaskbarStatus | Set Discord status with four buttons in the Windows taskbar thumbnail preview. | TestCord |
@@ -356,6 +358,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | UsageStats | View local HexCord usage by day and version, including starts and minutes in focus. No telemetry leaves this device. | Kittycord |
 | UserNotes | Write, search, edit and delete account-specific local notes from a user menu. | TestCord |
 | UsesKittycord | Show a profile label for accounts in Kittycord's public user directory, loaded manually without registering your account. | Kittycord |
+| UwULock | Right-click users to show playful English and Russian readings below their messages locally, everywhere or per server. | TestCord |
 | VAnalyzer | Inspect attachment fingerprints locally and open a VirusTotal lookup by SHA-256 without uploading the file. | OpenCord |
 | VCOwnerDetector | Inspect explicit member permission grants on visible voice channels to identify possible room managers. | TestCord |
 | ValidSearch | Alt+Shift+Y searches cached users by username, nickname or ID and opens their profiles. | nightcord |

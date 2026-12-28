@@ -1,3 +1,9 @@
+export function saveFile(file: File){Object.assign(window,{previewFile:file});}
+export function addMessageAccessory(id:string,render:unknown){Object.assign(window,{previewRender:render});}
+export function removeMessageAccessory(id:string){Object.assign(window,{previewRender:null});}
+export function updateMessage(channel:string,id:string){
+    window.dispatchEvent(new CustomEvent("preview-refresh",{detail:[channel,id]}));
+}
 // Browser fixture only. Store test data under the preview origin.
 export async function get(key:string){return JSON.parse(localStorage.getItem(key)??"null");}
 export async function getMany(keys:string[]){return Promise.all(keys.map(get));}

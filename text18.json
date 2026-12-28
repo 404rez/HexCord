@@ -1,0 +1,98 @@
+[
+  {
+    "name": "EquiusTypingQuirk",
+    "description": "Copy with Equius typing rules. Strength substitutions and prefix.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/EquiusTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "b31276f271134f9ac808fbc52d408970c3cd82fdbd571a05c7dbe8a54ac9b93a",
+    "license": "Unlicense"
+  },
+  {
+    "name": "EridanTypingQuirk",
+    "description": "Copy with Eridan typing rules. Double V and W.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/EridanTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "fa15ccdbf37ba14b0f5386d62413120414831f49f7a8af99a127d26069ac5cae",
+    "license": "Unlicense"
+  },
+  {
+    "name": "FeferiTypingQuirk",
+    "description": "Copy with Feferi typing rules. Aquatic puns and emphasis.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/FeferiTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "059aa81534d51ccd8d759246d8c60c53c6e3b16c462b21025e46850af034d47b",
+    "license": "Unlicense"
+  },
+  {
+    "name": "GamzeeTypingQuirk",
+    "description": "Copy with Gamzee typing rules. Alternate letter case.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/GamzeeTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "b4b75f1deec2831bb84da914c5f25abacedb94ae6fc13d5d2ddcb7d3251291db",
+    "license": "Unlicense"
+  },
+  {
+    "name": "NepetaTypingQuirk",
+    "description": "Copy with Nepeta typing rules. Cat puns, prefix and double E.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/NepetaTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "d7fed541e5600bf38c1a0b5e1d23c2b4f495ea97f7ae212f0845a16b97a29a21",
+    "license": "Unlicense"
+  },
+  {
+    "name": "SolluxTypingQuirk",
+    "description": "Copy with Sollux typing rules. Double I and replace S and to.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/SolluxTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "53c5031c51469067336b30c9435ca97ee9da3dab07c897da8454ffe5a2506216",
+    "license": "Unlicense"
+  },
+  {
+    "name": "TereziTypingQuirk",
+    "description": "Copy with Terezi typing rules. Letter-to-digit swaps.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/TereziTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "16388ad894d2cd7fd63d326b9916c2b156938895cd6b0bb14040a92b863c4d3d",
+    "license": "Unlicense"
+  },
+  {
+    "name": "VriskaTypingQuirk",
+    "description": "Copy with Vriska typing rules. Eight soundalikes.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/VriskaTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "060f343949f802cc509ce75e11944fdd87782bf8578e9abde4cb91ac0936b1ee",
+    "license": "Unlicense"
+  },
+  {
+    "name": "UnicodeFractions",
+    "description": "Reduce numeric fractions and copy as Unicode.",
+    "path": "quincynyan/UnicodeFractions/db7119029973f56e16b56d08dc2161c19eb868d7/script.js",
+    "kind": "Text",
+    "sha": "c61d9b74d5986091c142fd577fc4dc184f400372a050013f10f95b37569fd769",
+    "license": "DBAD-1.1"
+  },
+  {
+    "name": "FixMessagePT",
+    "description": "Copy with Brazilian Portuguese accent and abbreviation corrections.",
+    "path": "Arthurdevon/fixMessage-vencord/124a8efbbce57c4cfd463789dc2751aa2c4fde2a/fixMessage/localCorrections.ts",
+    "kind": "Text",
+    "sha": "508d146d859de86f5b6ff526a8ef8bd7a47234acfe619750d9d24ef81108d6d1",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "Kaomoji",
+    "description": "Copy a random Discord-escaped face by category from the message menu.",
+    "path": "davidcralph/kaomoji/23b68cf6fba9e26a23563924ff0766da3b0b6fb8/src/emotes.json",
+    "kind": "Text",
+    "sha": "795c968e06fa66b90f8570cbce1c91bc258d89ffbb43eb1ad9599a3aff9f16d7",
+    "license": "MIT"
+  },
+  {
+    "name": "CartoonCussFilter",
+    "description": "Copy a message with profanity replaced by cartoon symbols.",
+    "path": "promiscuousLibertine/CartoonCussFilter/62a1e85a871795130b94c8b0a9dde452d7b0c03c/CartoonCussFilter.plugin.js",
+    "kind": "Text",
+    "sha": "9b938cd368402124c4cdc48ee2f538502914aad6f1a1bff6b6a5bd80e0662fcd",
+    "license": "Apache-2.0"
+  }
+]

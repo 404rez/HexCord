@@ -39,7 +39,7 @@ class InventoryTests(unittest.TestCase):
                 targets.remove(key)
                 decisions[key] = value
         self.assertFalse(targets)
-        for family in ("safe16", "media16", "catalog17"):
+        for family in ("safe16", "media16", "catalog17", "backlog18"):
             ports = json.loads((ROOT / f"{family}.json").read_text(encoding="utf8"))
             reviews = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
             decisions.update({n.lower(): None for n in ports})
@@ -48,7 +48,7 @@ class InventoryTests(unittest.TestCase):
             rows = list(csv.DictReader(stream))
         remaining = {row["catalog_key"]: [row["review"], row["reason"]] for row in rows}
         self.assertEqual(len(rows), len(remaining))
-        self.assertEqual(len(remaining), 301)
+        self.assertEqual(len(remaining), 298)
         related = json.loads((ROOT / "combined15.json").read_text())
         self.assertTrue(related.keys() <= remaining.keys())
         self.assertTrue(all(remaining[k][0] in ("overlap", "deferred") for k in related))
@@ -71,7 +71,10 @@ class InventoryTests(unittest.TestCase):
         self.assertTrue(all(repo.lower() in projects for repo in secondary))
         self.assertFalse({"/".join(p["path"].lower().split("/")[:2]) for p in packs} & projects)
         added = [item for f in ("action17","text17","interface17") for item in json.loads((ROOT / (f+".json")).read_text())]
-        self.assertEqual(packs[12:], added)
+        self.assertEqual(packs[12:60], added)
+        latest = [dict(item,generation=18) for f in ("action18","text18","interface18")
+                  for item in json.loads((ROOT / (f+".json")).read_text(encoding="utf8"))]
+        self.assertEqual(packs[60:], latest)
         self.assertEqual(len(packs), len({p["name"].lower() for p in packs}))
         self.assertEqual(len(packs), len({p["sha"] for p in packs}))
         for p in packs:
@@ -102,8 +105,8 @@ class InventoryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             groups=generate(Path(work))
             plugins=check_plugins([Path(work)/"userplugins"])
-        self.assertEqual(len(groups),698)
-        self.assertEqual(len(plugins),698)
+        self.assertEqual(len(groups),701)
+        self.assertEqual(len(plugins),701)
         inventory = json.loads((ROOT / "inventory.json").read_text())["plugins"]
         upstream = {k for k,v in inventory.items() if any(i["repo"]=="Vencord" for i in v)}
         self.assertEqual(set(plugins) & upstream, set())

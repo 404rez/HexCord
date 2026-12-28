@@ -9,7 +9,7 @@ import * as DataStore from "@api/DataStore";
 import { useState, useEffect } from "@webpack/common";
 type Entry = { day:string; version:string; starts:number; minutes:number; };
 const key = "hc-usage-stats-v1";
-const version = "1.7";
+const version = "1.8";
 let timer: ReturnType<typeof setInterval> | undefined;
 let failed = false;
 export function aggregate(history:Entry[], day:string, starting:boolean) {

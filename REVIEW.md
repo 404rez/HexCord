@@ -127,6 +127,12 @@ Of the [303 outstanding groups](https://github.com/404rez/PrismDock/blob/a4bb7e3
 
 FileSplitter and ProfileKeeper implement local file operations and visual profile snapshots without modifying account entitlements. [Review notes](catalog17.md) describe the narrower behavior, UserPFP overlap and the unresolved Tenor dependency.
 
-The [301 outstanding groups](backlog.csv) include 198 exclusions, 91 overlapping entries, five deferred, six unsupported and one empty entry. Three of the five deferred entries have a shared resolver in CustomDNS. These counts exclude downloaded community packages.
+The [301 outstanding groups](https://github.com/404rez/PrismDock/blob/5883004/backlog.csv) include 198 exclusions, 91 overlapping entries, five deferred, six unsupported and one empty entry. Three of the five deferred entries have a shared resolver in CustomDNS. These counts exclude downloaded community packages.
 
 Of the previous 2,898 source repositories, 34 now supply 48 additional installable downloads including palettes. The separate directory gained 287 repository paths after deduplication, filtering and moving package sources into Browse. Directory results remain unverified leads. The [community guide](COMMUNITY.md) explains coverage and installation.
+
+## 1.8 compatibility review
+
+Three [local adaptations](backlog18.md) bring coverage to 869 groups. Of the [298 remaining groups](backlog.csv), 195 are excluded, 91 overlap, five are deferred, six are unsupported and one lacks an implementation. The [reassessment](backlog18.review.json) documents four exclusions.
+
+Fifteen repositories from the previous directory now supply 22 optional downloads with pinned revisions. The 3,136 remaining repositories are search leads. A repository can contain multiple plugins. Community downloads do not count towards built-in coverage.

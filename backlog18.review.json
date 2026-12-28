@@ -1,0 +1,6 @@
+{
+  "timedelete": ["excluded", "OpenCord deletes every newly sent message while armed. SelfDestruct already handles a single chosen message with review at expiry."],
+  "forwardanywhere": ["excluded", "Both archived copies disable forwarding restrictions and silently repost blocked forwards. BetterForwards and SelfForward already cover unrestricted navigation and same-channel forwarding."],
+  "unlimitedfavoritegifs": ["excluded", "Three variants replace the native favorite size check. HeartGifs and GifTransfer already provide independent local favorites, import and export without modifying Discord limits."],
+  "quickmsg": ["excluded", "Both versions immediately send then delete the draft to evade visibility. QuickDelete already offers deliberate removal of your latest message."]
+}

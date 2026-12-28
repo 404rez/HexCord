@@ -1,0 +1,17 @@
+{
+  "StickyMessages": [
+    "Local",
+    "Right-click the composer to keep a channel message visible locally, edit it or reuse it as a draft.",
+    "TestCord"
+  ],
+  "UwULock": [
+    "Local",
+    "Right-click users to show playful English and Russian readings below their messages locally, everywhere or per server.",
+    "TestCord"
+  ],
+  "AutoBump": [
+    "Local",
+    "Track DISBOARD confirmations in selected channels and get a two-hour reminder to bump manually while Discord stays open.",
+    "OpenCord"
+  ]
+}

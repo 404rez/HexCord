@@ -1,0 +1,42 @@
+[
+  {
+    "name": "StreamZoom",
+    "description": "Ctrl + wheel over a stream to zoom. Middle-drag to pan and double middle-click to reset.",
+    "kind": "Interface",
+    "path": "Zam6969/StreamZoom/928eab76046127560fbcc264cb3719a6f95becb4/StreamZoom/index.ts",
+    "sha": "e1916348f031a8c47533e45368717d313217499d357c9fcf1bb0029bf5cc9318",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "MessageFocus",
+    "description": "Ctrl + Space toggles a message-only view, hiding side panels.",
+    "kind": "Interface",
+    "path": "Yeove/211_Discord_Vencord_Plugin_FocusMode/122dd7a40b6bc13fe7071f73494ea199bf8838a3/index.ts",
+    "sha": "a64835c2f426e78488db058f5fc5d509333c746f9050e50a79358a51feddfacb",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "NavigateOnMouseDown",
+    "description": "Open channels, DMs and servers on left press instead of release.",
+    "kind": "Interface",
+    "path": "Legend-Master/discord-navigate-on-mouse-down/2ea51c568649462a9703662430fac58b32372ec3/NavigateOnMouseDown.plugin.js",
+    "sha": "89007a425c9b5304afeb1e31087a5cebd5ee4819c800b7a3e579aabfd472048b",
+    "license": "MIT"
+  },
+  {
+    "name": "NormaliseRoleColours",
+    "description": "Replace role gradients with the first role color for easier reading.",
+    "kind": "Interface",
+    "path": "jRazzak/BetterDiscord_NormaliseRoleColours/51cd05497ac1eb4da767cae9b7158f4efc7a3a1f/NormaliseRoleColours.plugin.js",
+    "sha": "3995638522777f2471eb55046c9fa3b20c59fb1d093644d16762d021b31bea16",
+    "license": "MIT"
+  },
+  {
+    "name": "ConfirmBeforeCall",
+    "description": "Ask before starting a voice or video call using the English call buttons.",
+    "kind": "Interface",
+    "path": "overspend1/callbuttonmod/99d006978a1e1251ff9a164ac85f47d116d54aff/confirmBeforeCall/index.tsx",
+    "sha": "c775f884a228f51c5c8f75edac5ea78b55b0c342e921f0ac75385bc1e62e411f",
+    "license": "GPL-3.0-or-later"
+  }
+]

@@ -466,5 +466,203 @@
     "sha": "8c3c54e3e4a3c7be0223904d76ea20f3e4a2248451432009582e04260371fc38",
     "kind": "Interface",
     "license": "CC0-1.0"
+  },
+  {
+    "name": "CopyDMChannelID",
+    "description": "Copy an existing direct message channel ID from the user menu. No DM is created.",
+    "path": "GriefMoDz/copy-dm-channel-id/a5a8b024dedfc19850bdc68a34e5ef056f3a7388/index.js",
+    "kind": "Action",
+    "sha": "3ab12c342997bba659382a71bd944dfba40390194cda9fe88f5d341e7e1a505a",
+    "license": "MIT",
+    "generation": 18
+  },
+  {
+    "name": "CopyEmbed",
+    "description": "Right-click a message to copy all its embeds as plain text or JSON.",
+    "path": "SirTenzin/enmity-copy-embed/dc13a8a8c27af612f24da0da5301fc09fd37e4e2/src/index.tsx",
+    "kind": "Action",
+    "sha": "f11e1083437cfc9000aadc8548e5ddcde7fa04f7aa3cbef60d1d70fb038bd1ed",
+    "license": "GPL-3.0-only",
+    "generation": 18
+  },
+  {
+    "name": "AvatarDownloader",
+    "description": "Download global and server avatars at full resolution from the user menu, including animated GIFs.",
+    "path": "brainage04/AvatarDownloader/8dca38a93438b565765e95e5fef8019bd9afb70b/vencord/index.tsx",
+    "kind": "Action",
+    "sha": "795447dc0f255487c809fdb95563050b9512d76b45cc35a6614c6dcb93869e9b",
+    "license": "MIT",
+    "generation": 18
+  },
+  {
+    "name": "DestinyLFGJoinInviteCopier",
+    "description": "Right-click Destiny /join or /invite messages to copy commands in English, Spanish, French, Italian or German.",
+    "path": "bodaay/DestinyLFGJoinInviteCopier/3a20079c5634b6a4e333b015bc3043a2e2edf71e/DestinyLFGJoinInviteCopier.plugin.js",
+    "kind": "Action",
+    "sha": "c4bc194434f27b38bafa28fe39d46768539534b80ad24ff0b6bd32b6bd70672b",
+    "license": "MIT",
+    "generation": 18
+  },
+  {
+    "name": "UnifiedCopy",
+    "description": "Single-click inline code, embed descriptions and field values to copy them with basic Markdown.",
+    "path": "LoneDestroyer/vc-unifiedCopy/0590aab56c3153fdebf87e41315e2a4d654506a9/index.ts",
+    "kind": "Action",
+    "sha": "33a988129746d4c8734b263231f7268ed12e28a973d3eb15838e03e191508ca0",
+    "license": "GPL-3.0-or-later",
+    "generation": 18
+  },
+  {
+    "name": "EquiusTypingQuirk",
+    "description": "Copy with Equius typing rules. Strength substitutions and prefix.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/EquiusTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "b31276f271134f9ac808fbc52d408970c3cd82fdbd571a05c7dbe8a54ac9b93a",
+    "license": "Unlicense",
+    "generation": 18
+  },
+  {
+    "name": "EridanTypingQuirk",
+    "description": "Copy with Eridan typing rules. Double V and W.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/EridanTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "fa15ccdbf37ba14b0f5386d62413120414831f49f7a8af99a127d26069ac5cae",
+    "license": "Unlicense",
+    "generation": 18
+  },
+  {
+    "name": "FeferiTypingQuirk",
+    "description": "Copy with Feferi typing rules. Aquatic puns and emphasis.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/FeferiTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "059aa81534d51ccd8d759246d8c60c53c6e3b16c462b21025e46850af034d47b",
+    "license": "Unlicense",
+    "generation": 18
+  },
+  {
+    "name": "GamzeeTypingQuirk",
+    "description": "Copy with Gamzee typing rules. Alternate letter case.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/GamzeeTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "b4b75f1deec2831bb84da914c5f25abacedb94ae6fc13d5d2ddcb7d3251291db",
+    "license": "Unlicense",
+    "generation": 18
+  },
+  {
+    "name": "NepetaTypingQuirk",
+    "description": "Copy with Nepeta typing rules. Cat puns, prefix and double E.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/NepetaTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "d7fed541e5600bf38c1a0b5e1d23c2b4f495ea97f7ae212f0845a16b97a29a21",
+    "license": "Unlicense",
+    "generation": 18
+  },
+  {
+    "name": "SolluxTypingQuirk",
+    "description": "Copy with Sollux typing rules. Double I and replace S and to.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/SolluxTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "53c5031c51469067336b30c9435ca97ee9da3dab07c897da8454ffe5a2506216",
+    "license": "Unlicense",
+    "generation": 18
+  },
+  {
+    "name": "TereziTypingQuirk",
+    "description": "Copy with Terezi typing rules. Letter-to-digit swaps.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/TereziTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "16388ad894d2cd7fd63d326b9916c2b156938895cd6b0bb14040a92b863c4d3d",
+    "license": "Unlicense",
+    "generation": 18
+  },
+  {
+    "name": "VriskaTypingQuirk",
+    "description": "Copy with Vriska typing rules. Eight soundalikes.",
+    "path": "poff-null/discord-plugins/ceccc54ca7e230cbcd10ee71adbd1c522bae77e2/VriskaTypingQuirk.plugin.js",
+    "kind": "Text",
+    "sha": "060f343949f802cc509ce75e11944fdd87782bf8578e9abde4cb91ac0936b1ee",
+    "license": "Unlicense",
+    "generation": 18
+  },
+  {
+    "name": "UnicodeFractions",
+    "description": "Reduce numeric fractions and copy as Unicode.",
+    "path": "quincynyan/UnicodeFractions/db7119029973f56e16b56d08dc2161c19eb868d7/script.js",
+    "kind": "Text",
+    "sha": "c61d9b74d5986091c142fd577fc4dc184f400372a050013f10f95b37569fd769",
+    "license": "DBAD-1.1",
+    "generation": 18
+  },
+  {
+    "name": "FixMessagePT",
+    "description": "Copy with Brazilian Portuguese accent and abbreviation corrections.",
+    "path": "Arthurdevon/fixMessage-vencord/124a8efbbce57c4cfd463789dc2751aa2c4fde2a/fixMessage/localCorrections.ts",
+    "kind": "Text",
+    "sha": "508d146d859de86f5b6ff526a8ef8bd7a47234acfe619750d9d24ef81108d6d1",
+    "license": "GPL-3.0-or-later",
+    "generation": 18
+  },
+  {
+    "name": "Kaomoji",
+    "description": "Copy a random Discord-escaped face by category from the message menu.",
+    "path": "davidcralph/kaomoji/23b68cf6fba9e26a23563924ff0766da3b0b6fb8/src/emotes.json",
+    "kind": "Text",
+    "sha": "795c968e06fa66b90f8570cbce1c91bc258d89ffbb43eb1ad9599a3aff9f16d7",
+    "license": "MIT",
+    "generation": 18
+  },
+  {
+    "name": "CartoonCussFilter",
+    "description": "Copy a message with profanity replaced by cartoon symbols.",
+    "path": "promiscuousLibertine/CartoonCussFilter/62a1e85a871795130b94c8b0a9dde452d7b0c03c/CartoonCussFilter.plugin.js",
+    "kind": "Text",
+    "sha": "9b938cd368402124c4cdc48ee2f538502914aad6f1a1bff6b6a5bd80e0662fcd",
+    "license": "Apache-2.0",
+    "generation": 18
+  },
+  {
+    "name": "StreamZoom",
+    "description": "Ctrl + wheel over a stream to zoom. Middle-drag to pan and double middle-click to reset.",
+    "kind": "Interface",
+    "path": "Zam6969/StreamZoom/928eab76046127560fbcc264cb3719a6f95becb4/StreamZoom/index.ts",
+    "sha": "e1916348f031a8c47533e45368717d313217499d357c9fcf1bb0029bf5cc9318",
+    "license": "GPL-3.0-or-later",
+    "generation": 18
+  },
+  {
+    "name": "MessageFocus",
+    "description": "Ctrl + Space toggles a message-only view, hiding side panels.",
+    "kind": "Interface",
+    "path": "Yeove/211_Discord_Vencord_Plugin_FocusMode/122dd7a40b6bc13fe7071f73494ea199bf8838a3/index.ts",
+    "sha": "a64835c2f426e78488db058f5fc5d509333c746f9050e50a79358a51feddfacb",
+    "license": "GPL-3.0-or-later",
+    "generation": 18
+  },
+  {
+    "name": "NavigateOnMouseDown",
+    "description": "Open channels, DMs and servers on left press instead of release.",
+    "kind": "Interface",
+    "path": "Legend-Master/discord-navigate-on-mouse-down/2ea51c568649462a9703662430fac58b32372ec3/NavigateOnMouseDown.plugin.js",
+    "sha": "89007a425c9b5304afeb1e31087a5cebd5ee4819c800b7a3e579aabfd472048b",
+    "license": "MIT",
+    "generation": 18
+  },
+  {
+    "name": "NormaliseRoleColours",
+    "description": "Replace role gradients with the first role color for easier reading.",
+    "kind": "Interface",
+    "path": "jRazzak/BetterDiscord_NormaliseRoleColours/51cd05497ac1eb4da767cae9b7158f4efc7a3a1f/NormaliseRoleColours.plugin.js",
+    "sha": "3995638522777f2471eb55046c9fa3b20c59fb1d093644d16762d021b31bea16",
+    "license": "MIT",
+    "generation": 18
+  },
+  {
+    "name": "ConfirmBeforeCall",
+    "description": "Ask before starting a voice or video call using the English call buttons.",
+    "kind": "Interface",
+    "path": "overspend1/callbuttonmod/99d006978a1e1251ff9a164ac85f47d116d54aff/confirmBeforeCall/index.tsx",
+    "sha": "c775f884a228f51c5c8f75edac5ea78b55b0c342e921f0ac75385bc1e62e411f",
+    "license": "GPL-3.0-or-later",
+    "generation": 18
   }
 ]
