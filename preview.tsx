@@ -6,7 +6,7 @@ import data from "@data";
 import "./preview.css";
 
 function Example(){
-    const [tag,setTag]=useState("");
+    const [tag,setTag]=useState<string[]>([]);
     const [accent,onAccent]=useState("Silver");
     const [source,onSource]=useState("HexCord");
     const [search,onSearch]=useState("");
@@ -15,10 +15,10 @@ function Example(){
     const [selected,setSelected]=useState(["Calculator","Calendar","BoldText","WordCount"]);
     const rows=[...data,["CallTimer","Show elapsed call time."],["CommandsAPI","Required by commands."]];
     const cards:React.ReactNode[]=[],locked:React.ReactNode[]=[];
-    for(const [name,desc] of rows){
+    for(const [name,desc,tags=[]] of rows){
         const required=name==="CommandsAPI";
         const enabled=required||selected.includes(name);
-        if(tag && (tag==="Commands")!==desc.startsWith("/"))continue;
+        if(tag.some(t=>!tags.includes(t)))continue;
         if (!matchesSource(name,source)||!(name+" "+desc).toLowerCase().includes(search.toLowerCase()))continue;
         if ((status===1&&!enabled)||(status===2&&enabled))continue;
         (required?locked:cards).push(entry(name,<label className="vc-addon-card">
@@ -30,7 +30,7 @@ function Example(){
     return <><div className="test-label">Offline preview · Sample switches only</div>
         <PrismPanel {...{accent,onAccent,source,onSource,search,onSearch,status,onStatus,compact,setCompact,cards,locked}}
             statuses={["Show all","Show enabled","Show disabled"]} enabled={selected.length+1} total={rows.length}
-            changes={null} empty="No matches" controls={<span>Sample controls</span>} hostFilters={<select aria-label="Filter by tags" value={tag} onChange={e=>setTag(e.currentTarget.value)}><option value="">Filter by tags</option><option>Commands</option></select>}
-            onClear={()=>{setTag("");onSource("All");onSearch("");onStatus(0);}}/></>;
+            changes={null} empty="No matches" controls={<span>Sample controls</span>} tagOptions={HOST_TAGS} tags={tag} onTags={setTag}
+            onClear={()=>{setTag([]);onSource("All");onSearch("");onStatus(0);}}/></>;
 }
 createRoot(document.getElementById("root")!).render(<Example/>);

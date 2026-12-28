@@ -40,7 +40,8 @@ def check_plugins(folders):
 
 def panel(body):
     body = body.replace('import { Divider } from "@components/Divider";','import { entry, matchesSource, PrismPanel } from "./PrismPanel";')
-    body = body.replace('React, SearchableSelect, Select, TextInput, Tooltip','React, SearchableSelect, Tooltip')
+    body = body.replace('React, SearchableSelect, Select, TextInput, Tooltip','React, Tooltip')
+    body = body.replace('import ErrorBoundary from "@components/ErrorBoundary";','')
     body = body.replace('import { isTruthy } from "@utils/guards";','')
     body = body.replace('    const hasUserPlugins = useMemo(() => !IS_STANDALONE && Object.values(PluginMeta).some(m => m.userPlugin), []);','''    const [source, setSource] = useState("All");
     const [compact, setCompact] = useState(false);''')
@@ -70,14 +71,8 @@ def panel(body):
                 }}
                 changes={changes.hasChanges && <ReloadRequiredCard required />}
                 controls={<UIElementsButton />}
-                hostFilters={<ErrorBoundary noop>
-                    <SearchableSelect
-                        options={PluginTags.map(tag => ({ label:tag, value:tag }))}
-                        value={searchValue.tags}
-                        onChange={tags => setSearchValue(prev => ({ ...prev,tags }))}
-                        closeOnSelect={false} placeholder="Filter by tags" multi
-                    />
-                </ErrorBoundary>}
+                tagOptions={PluginTags} tags={searchValue.tags}
+                onTags={tags=>setSearchValue(prev=>({...prev,tags:PluginTags.filter(t=>tags.includes(t))}))}
                 cards={plugins} locked={requiredPlugins}
                 empty={<ExcludedPluginsList search={search} />}
             />
@@ -108,16 +103,21 @@ def stage(base):
             raise ValueError("Unexpected plugin set. Check the upstream revision.")
         tab = "src/components/settings/tabs/plugins/"
         files[tab+"index.tsx"] = panel(files[tab+"index.tsx"])
+        rows=json.loads((HERE/"catalog.js").read_text(encoding="utf8").split(" = ",1)[1].strip().rstrip(";"))
+        extra={normalized(n) for n in groups}
+        catalog=[[name,repos,"Built-in" if "Vencord" in repos else "HexCord" if key in extra else "Catalog only"] for key,name,repos,*_ in rows]
+        if len(set(r[0] for r in catalog))!=len(rows) or sum(r[2]=="HexCord" for r in catalog)!=len(groups):
+            raise ValueError("Check catalog mapping")
         for ext in ["tsx","css"]:
             file = "PrismPanel."+ext
             if (base/tab/file).exists():
                 raise FileExistsError(file)
-            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
+            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("/* PD_CATALOG */ []",json.dumps(catalog)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
         path = "src/plugins/_core/settings.tsx"
         files[path] = files[path].replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "General"')
                        .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
-                       .replace('Vencord $', 'HexCord 0.6 $')
+                       .replace('Vencord $', 'HexCord 0.7 $')
                        .replace('the Vencord settings', 'the HexCord settings')
                        .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
         tabdir = "src/components/settings/tabs/vencord/"

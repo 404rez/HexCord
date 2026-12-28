@@ -33,6 +33,10 @@ def adapters():
         code = 'tags: ["Utility"], contextMenus: { %s: copyMenu(%s, %s) }' % tuple(json.dumps(x) for x in (target,name,label))
         yield name, "Copy", description, imports, code, None
 
+    for name,description in read("interactions").items():
+        imports=IMPORT+'import { '+name+' } from "../../prismdock/interactions";'
+        yield name,"Local" if name=="MediaPlaybackSpeed" else "Style",description,imports,'tags: ["Utility"], ...'+name,None
+
     for name,(cmd,desc) in read("tools").items():
         imports=IMPORT+'import { makeTool } from "../../prismdock/library";'
         code='tags: ["Commands"], dependencies: ["CommandsAPI"], commands: [makeTool(%s, %s)]' % (json.dumps(cmd),json.dumps(desc))

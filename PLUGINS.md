@@ -1,6 +1,6 @@
 # Plugin selection
 
-126 HexCord additions and 168 upstream groups are present in source. 873 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+140 HexCord additions and 168 upstream groups are present in source. 859 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
 The original nine additions are described in the README. Patch entries adapt upstream code with attribution in each file and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
@@ -20,22 +20,33 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | --- | --- | --- |
 | BetterMutualServers | `/mutuals` · List cached mutual servers with a user. | Equicord |
 | BetterTimeMention | `/readtime` · Read a Discord timestamp in UTC. | Equicord |
+| BoostCounts | `/boosts` · Show total server boosts and the number of cached boosters. | Illegalcord |
 | Calculator | `/calc` · Evaluate arithmetic, e.g. (18 + 4) * 2. Local result. | Endcord |
 | Calendar | `/pdmonth` · Display a Monday-first calendar for YYYY-MM. Local result. | evencord |
+| ChannelGallery | `/gallery` · List links to the last 20 cached image messages here without opening attachments. | TestCord |
 | CleanChannelName | `/channelname` · Preview a lowercase channel slug. | Equicord |
 | DecodeBase64 | `/unpack64` · Decode UTF-8 base64 as inert text. Local result. | Equicord |
 | DeepLinks | `/deeplink` · Turn a Discord channel URL into a desktop link. | Kittycord |
 | DraftList | `/drafts` · List visible server channels with drafts. | Endcord |
 | FileConverter | `/filesize` · Display a byte count in KiB and MiB. | TestCord |
+| FindReply | `/findreply` · Link to the first cached reply to a message ID in this channel. | Equicord |
 | GoogleThat | `/googlethat` · Prepare a Google search URL without making a request. Local result. | Equicord |
+| InRole | `/inrole` · List cached members of a selected role. | Equicord |
+| MediaPlaybackSpeed | Alt + scroll on a video to change playback speed. Excludes live streams. | Equicord |
+| MessageStatistics | `/mystats` · Count your cached messages in this channel, including today's. | evencord |
+| MutualServerMembers | `/sharedmembers` · Count cached members shared with another server by ID. | Endcord |
 | NormalizeMessageLinks | `/fixlinks` · Convert PTB and Canary message links to standard URLs. Local result. | Equicord |
 | ProfileCommand | `/profile` · Open your profile or another user's profile. | Kernixcord |
 | SafeNumbers | `/digits` · Group long digit strings without losing precision. | TestCord |
 | ServerSearch | Open quick switcher from the server list. | Equicord |
+| ShipCalc | `/ship` · Enter two names separated by \| for a playful local score. | evencord |
 | SplitLargeMessages | `/splittext` · Preview chunks of up to 500 code points. Never sends automatically. | Equicord |
 | TimestampMaker | `/timestamp` · Build a relative Discord timestamp from Unix seconds. | OpenCord |
 | Timezones | `/pdtime` · Look up the current time in a zone such as Asia/Tokyo. Local result. | Equicord |
 | UnitConverter | `/convert` · Convert distance, mass, time or temperature. Try 5 mi to km. Local result. | Equicord |
+| Versions | `/versions` · Show HexCord and host versions and platform. | TestCord |
+| VibeCheck | `/vibe` · Suggest a random vaporwave mood for a topic locally. | evencord |
+| VoiceChannelSearch | `/voicefind` · Find visible voice channels across your servers by name. | Kittycord |
 | VoiceCount | `/voicecount` · Count listeners by visible voice and stage channel. | Kittycord |
 | WikiLookup | `/wiki` · Make a Wikipedia search link without contacting the site. | evencord |
 | ZeroWidthSanitizer | `/cleantext` · Remove zero-width spaces, word joiners and BOM. Local result. | evencord |
@@ -108,10 +119,12 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | BetterBios | Preserve line breaks and wrap long words in profile bios. | TestCord |
 | CRTEffect | Static scanlines behind the chat, without flicker. | Esharq |
 | ChannelWallpaper | Add a blue rippled backdrop to chat. | evencord |
+| ClickSparkles | Show a brief burst on clicks unless reduced motion is enabled. | Endcord |
 | CompactCompose | Keep the composer small and fade accessory buttons until focus. | OpenCord |
 | CompactMode | Tighten spacing between chat messages. | nightcord |
 | CustomCursor | Use a crosshair over media previews. | Endcord |
 | DisableAnimations | Minimize CSS animation and transition time in the app. | Illegalcord |
+| ElementHighlighter | Hold Alt + Shift and move the pointer to inspect element dimensions. | Equicord |
 | FocusMode | Dim sidebars until hovered or focused. | Endcord |
 | ForceMono | Use a monospace font in chat. | TestCord |
 | FullVCPFP | Fit entire camera-off avatars into voice tiles. | Equicord |
@@ -139,6 +152,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | SmartBidi | Isolate code and links in mixed right-to-left and left-to-right text. | Esharq |
 | SmoothMessages | Gently slide in the last chat row when motion is allowed. | Esharq |
 | SmoothUI | Ease the appearance of menus and tooltips when motion is allowed. | Endcord |
+| Snowfall | Animate light snowfall over the server rail unless reduced motion is enabled. | Equicord |
 | Starfield | Add a stationary star pattern to the channel list. | Esharq |
 | StickerBlocker | Collapse stickers to thumbnails until hover or focus. | Equicord |
 | Streamershield | Blur the DM list until hovered or focused. Visual effect only. | Endcord |

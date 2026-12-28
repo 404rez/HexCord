@@ -12,7 +12,9 @@ const local=[],clipboard=[],alerts=[];
 let serverButton;
 const events=[];
 const channel={id:"example",type:11,guild_id:"g",name:"general"};
+const interactions=Object.fromEntries(["ClickSparkles","ElementHighlighter","MediaPlaybackSpeed"].map(n=>[n,{start(){},stop(){}}]));
 const stubs = {
+    "../../prismdock/interactions":interactions,
     "@api/ServerList":{ServerListRenderPosition:{Above:1},addServerListElement:(_,fn)=>{serverButton=fn;},removeServerListElement:(_,fn)=>{assert.equal(serverButton,fn);serverButton=null;}},
     "@components/Icons":{SearchIcon:"svg"},
     "@utils/discord": {openUserProfile:id=>events.push(id),copyWithToast: value=>clipboard.push(value)},
@@ -22,10 +24,10 @@ const stubs = {
             getMutableGuildChannelsForGuild:()=>[channel,{type:2,name:"Talk",id:"v"},{type:2,name:"Hidden",id:"h"}]},
         PresenceStore:{getActivities:()=>[{type:4,state:"go https://example.org/"}]},
         GuildRoleStore:{getSortedRoles:()=>[{position:1,id:"1",name:"New"},{position:3,id:"2",name:"Owner"}]},
-        GuildStore:{getGuild:()=>({name:"Home"}),getGuilds:()=>[{id:"g",name:"Home"}]},
-        GuildMemberStore:{getMember:()=>({joinedAt:"2025-01-02",roles:["1","2"]})},
+        GuildStore:{getGuild:()=>({name:"Home",premiumSubscriberCount:5}),getGuilds:()=>({g:{id:"g",name:"Home"},other:{id:"other",name:"Elsewhere"}})},
+        GuildMemberStore:{getMembers:()=>[{nick:"Sam",userId:"1",premiumSince:"2020",roles:["r"]}],getMember:()=>({joinedAt:"2025-01-02",roles:["1","2"]})},
         RelationshipStore:{isFriend:()=>true,isBlocked:()=>false,getSince:()=>"2023-02-01"},
-        MessageStore:{getMessage:()=>({author:{username:"Alice"},messageReference:{channel_id:"example",message_id:"a"}})},
+        MessageStore:{getMessages:()=>({_array:[{id:"123",author:{id:"self"},timestamp:new Date(),attachments:[{filename:"a.png"}],messageReference:{channel_id:"example",message_id:"12345678901234567"}}]}),getMessage:()=>({author:{username:"Alice"},messageReference:{channel_id:"example",message_id:"a"}})},
         PermissionStore:{can:(_,c)=>c.id!=="h"},PermissionsBits:{VIEW_CHANNEL:1},
         VoiceStateStore:{getVoiceStatesForChannel:()=>({a:{},b:{}})},
         DraftStore:{getDraft:()=>"private"},DraftType:{ChannelMessage:1},
@@ -35,7 +37,7 @@ const stubs = {
         Menu:{MenuItem:props=>props}
     },
     "@api/Commands": {
-        ApplicationCommandOptionType:{USER:6},RequiredMessageOption:{}, findOption:(opts,name)=>opts[name],
+        ApplicationCommandOptionType:{USER:6,ROLE:8,STRING:3},RequiredMessageOption:{}, findOption:(opts,name)=>opts[name],
         ApplicationCommandInputType:{BUILT_IN:1,BUILT_IN_TEXT:2},
         sendBotMessage: (id,output)=>local.push(output.content)
     },
@@ -53,7 +55,7 @@ function load(path) {
     const code=read(path);
     assert(!/\b(fetch|XMLHttpRequest|WebSocket|eval|localStorage|navigator|document|child_process|getToken)\b/.test(code));
     const context = {
-        module:{exports:{}},create,TextDecoder,atob,URL,URLSearchParams,
+        module:{exports:{}},create,VERSION:"test-host",IS_WEB:false,TextDecoder,atob,URL,URLSearchParams,
         require(id){
             if (id === "./style.css?managed") return read(resolve(path,"../style.css"));
             assert(Object.hasOwn(stubs,id),id);
@@ -97,8 +99,8 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
         commands.set(cmd.name,cmd);
     }
 }
-assert.equal(registry.size,126);
-assert.equal(commands.size,40);
+assert.equal(registry.size,140);
+assert.equal(commands.size,50);
 assert.equal(accessories.size,19);
 function run(id,message){
     local.length=0;
@@ -122,6 +124,7 @@ for(const [id,message,expected] of send){
     assert.equal(local.length,0);
 }
 for(const [id,message,expected] of [
+    ["ship","Sky | Sun","Just for fun"],["vibe","Dream","Dream / "],
     ["channelname", "My Room", "my-room"],
     ["timestamp", "1700000000", "<t:1700000000:R>"],
     ["wiki", "ice cream", "ice%20cream"],
@@ -176,6 +179,17 @@ for(const [name,[content,expected,extra]] of Object.entries(cases)){
 }
 for(const [name,content] of [["LocalTimes","25:00 UTC"],["MessageColors","||#abcdef||"],["MarkdownTables","a|b\n---|---\nc"],["SuspiciousLinks","[a.org](https://a.org)"]])
     assert.equal(accessories.get("hc-"+name)({message:{content}}),null);
+for(const [name,args,expected] of [
+    ["versions",{},"test-host"],["inrole",{role:"r"},"Sam"],["boosts",{},"5"],
+    ["sharedmembers",{query:"other"},"servers · 1"],["sharedmembers",{query:"g"},"another server"],
+    ["voicefind",{query:"talk"},"Talk"],["voicefind",{query:"hidden"},"No matching"],
+    ["mystats",{},"1 today"],["gallery",{},"/g/example/123"],
+    ["findreply",{query:"12345678901234567"},"/g/example/123"],["findreply",{query:"abc"},"message ID"]
+]){
+    await commands.get(name).execute(args,{channel});
+    const result=local.pop();
+    assert(result.includes(expected),name+" "+result);
+}
 serverButton().onClick();
 assert.equal(events.pop(),"QUICKSWITCHER_SHOW");
 for(const [name,expected] of [["mutuals","Home"],["drafts","#general"],["voicecount","Talk"]]){
@@ -221,11 +235,11 @@ for(const p of registry.values())p.stop?.();
 assert.equal(accessories.size,0);
 assert.equal(serverButton,null);
 const css=[...registry.values()].filter(p=>p.managedStyle).map(p=>p.managedStyle);
-assert.equal(new Set(css).size,45);
+assert.equal(new Set(css).size,46);
 for(const style of css) assert(!/@import|url\s*\(|expression\s*\(/i.test(style));
 for(const path of ["renderer.js","extension.js","vencordDesktopRenderer.js"]){
     const bundle=read(join(base,"dist",path));
     for(const id of registry.keys())assert(bundle.includes(id),id+" missing from "+path);
     assert(bundle.includes("Filter by source or behavior") && bundle.includes("pd-shell"));
 }
-console.log("126 registrations · 40 commands, 19 annotations, 45 styles, server search, 6 clipboard actions, 15 patch definitions · 3 bundles checked");
+console.log("140 registrations · 50 commands, 19 annotations, 46 styles, 3 interactions, server search, 6 clipboard actions, 15 patch definitions · 3 bundles checked");

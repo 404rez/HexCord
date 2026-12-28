@@ -26,15 +26,15 @@
 .pd-tones button:before{display:block;content:"";width:16px;height:16px;border-radius:50%;background:var(--pd-accent)}
 .pd-tones button[aria-pressed=true]:before{outline:1px solid var(--pd-accent);outline-offset:3px}
 .pd-tools{flex-wrap:wrap}
-.pd-tools label,.pd-filters select{border:1px solid var(--pd-border);border-radius:10px;background:var(--pd-panel);padding-inline:13px;height:44px}
+.pd-tools label,.pd-filters .pd-trigger{border:1px solid var(--pd-border);border-radius:10px;background:var(--pd-panel);padding-inline:13px;height:44px}
 .pd-tools label{flex:1 1 220px;min-width:0;color:var(--pd-soft)}
 .pd-tools svg,.pd-byline svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;flex:none}
-.pd-tools input,.pd-filters select{font:inherit;font-size:14px;color:var(--pd-fg)}
+.pd-tools input,.pd-filters .pd-trigger{font:inherit;font-size:14px;color:var(--pd-fg)}
 .pd-tools input{background:none;min-width:0;flex:1;outline:none;border:none}
 .pd-tools input::placeholder{color:var(--pd-soft)}
 .pd-filters{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:8px;margin-top:8px}
-.pd-tags,.pd-filters select{min-width:0;width:100%}
-.pd-filters select{cursor:pointer;height:40px;padding-inline:10px}
+.pd-picker,.pd-filters .pd-trigger{min-width:0;width:100%}
+.pd-filters .pd-trigger{cursor:pointer;height:40px;padding-inline:10px}
 .pd-sub button{font:inherit;font-size:13px;cursor:pointer;border:none;background:none;color:var(--pd-soft);padding:5px 8px;min-height:32px;border-radius:7px}
 .pd-sub button:hover,.pd-options summary:hover{color:#fff;background:#292b30}
 .pd-sub button[aria-pressed=true]{background:var(--pd-accent);color:#111215;font-weight:650}
@@ -68,6 +68,7 @@
 }
 @container(max-width:408px){
     .pd-grid{grid-template-columns:minmax(0,1fr)}
+    .pd-filters{grid-template-columns:minmax(0,1fr)}
     .pd-tones{margin-left:0}
     .pd-sub{gap:1px}
     .pd-sub button{padding-inline:5px}
@@ -85,3 +86,25 @@
 
 .hc-search-server { display:grid; place-items:center; width:40px; height:40px; margin:0 auto 8px; border-radius:12px; color:var(--text-normal); background:var(--background-mod-subtle); cursor:pointer }
 .hc-search-server:hover { background:var(--background-mod-strong) }
+.pd-picker{position:relative;min-width:0}
+.pd-trigger,.pd-choice{display:flex;align-items:center;justify-content:space-between;gap:6px;cursor:pointer;width:100%;font:inherit;font-size:14px;color:var(--pd-fg);text-align:left}
+.pd-trigger span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pd-trigger svg{flex:none}
+.pd-trigger[aria-expanded=true] svg{transform:rotate(180deg)}
+.pd-trigger[aria-expanded=true],.pd-trigger:hover{border-color:var(--pd-accent)}
+.pd-popup{position:absolute;inset:calc(100% + 5px) 0 auto;z-index:20;max-height:min(310px,40vh);overflow-y:auto;overscroll-behavior:contain;border:1px solid #404146;border-radius:10px;padding:5px;background:#17181b;box-shadow:0 10px 24px #0008;scrollbar-width:thin;scrollbar-color:#55565c transparent}
+.pd-popup input:focus{outline:1px solid var(--pd-accent);outline-offset:-1px}
+.pd-popup input{position:sticky;top:0;width:100%;background:#101113;color:var(--pd-fg);font:inherit;font-size:14px;padding:8px;border:1px solid var(--pd-border);border-radius:6px;margin-bottom:4px}
+.pd-tags .pd-choice{scroll-margin-top:44px}
+.pd-choice{padding:9px 10px;min-height:36px;border-radius:6px;background:transparent;border:none}
+.pd-choice[aria-checked=true]{background:#292b30;color:var(--pd-accent);font-weight:600}
+.pd-choice:hover,.pd-shell .pd-choice:focus-visible{background:#36383f;outline-offset:-2px}
+.pd-choice i{font-style:normal;text-align:center;line-height:16px}
+.pd-tags .pd-choice i{width:18px;height:18px;border:1px solid #676970;border-radius:5px}
+.pd-tags .pd-choice[aria-checked=true] i{background:var(--pd-accent);color:#101113}
+.pd-catalog p{color:var(--pd-soft);font-size:14px;margin:12px 0}
+.pd-catalog>div:not([class]){display:grid;grid-template-columns:1fr auto;gap:5px 12px;border-top:1px solid var(--pd-border);padding:10px 0;overflow-wrap:anywhere;font-size:14px}
+.pd-catalog small{grid-column:1/-1;color:var(--pd-soft)}
+.pd-sub button:disabled{opacity:.5;cursor:default}
+.pd-top .pd-catalog-link{display:block;color:var(--pd-soft);padding:0;background:none;font-size:13px;border:0;cursor:pointer}
+.pd-catalog-link:hover{text-decoration:underline}

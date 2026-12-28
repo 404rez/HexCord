@@ -2,11 +2,11 @@
 
 # HexCord
 
-An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 126 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
+An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 140 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
 
 **Try it offline** — download the source, extract it, and open [index.html](index.html) in a recent Chromium browser. Toggle styles, export CSS, or search the source catalog. No account or package installation is required for the studio.
 
-## Windows installer (0.6)
+## Windows installer (0.7)
 
 Run HexCordInstaller.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install HexCord**. Reopen Discord and look for **HexCord → Plugins** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
 
@@ -20,9 +20,9 @@ Go to **Settings → HexCord → Plugins**. Search by name or command, select a 
 
 The screenshot uses the real panel with sample switches and data. Live cards and toggles come from Vencord. The standalone studio remains a preview of six styles.
 
-### What's in 0.6
+### What's in 0.7
 
-The [complete plugin list](PLUGINS.md) covers 45 styles, 19 message formatters, 21 local commands including an emoji metadata export, 19 chat annotations, six clipboard menu actions, server search and 15 optional patches. CopyStatusUrls replaces CopyProfileID, which overlapped the built-in profile link action. Cached results may be incomplete. All 126 additions default to off on a fresh profile. The [patch sources](overlay/ports.json) retain the original project, path and hash. These patches depend on specific Discord code and may stop working after updates. Other adaptations provide selected features and can be narrower than the originals.
+The [complete plugin list](PLUGINS.md) covers 46 styles, three interactive tools, 19 message formatters, 31 local commands including an emoji metadata export, 19 chat annotations, six clipboard menu actions, server search and 15 optional patches. CopyStatusUrls replaces CopyProfileID, which overlapped the built-in profile link action. Cached results may be incomplete. All 140 additions default to off on a fresh profile. The [patch sources](overlay/ports.json) retain the original project, path and hash. These patches depend on specific Discord code and may stop working after updates. Other adaptations provide selected features and can be narrower than the originals.
 
 Upgrading from PrismDock? Choose **Repair HexCord** on your existing client. The original data directory is retained for compatibility. Avoid running older installers after upgrading.
 
@@ -46,7 +46,7 @@ Upgrading from PrismDock? Choose **Repair HexCord** on your existing client. The
 
 The two formatting commands above produce message content. Use them only for text you intend to send. Unicode styling can be difficult to read with assistive technology. GlassPanels uses GPU blur and may reduce frame rates.
 
-The separate [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 126 HexCord additions and 873 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
+Use **Source catalog** beneath the plugin count to search all groups by name or project. The [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 140 HexCord additions and 859 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
 
 ## Before using a mod
 

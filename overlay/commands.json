@@ -163,5 +163,15 @@
     "checklist",
     "Turn semicolon-separated tasks into a checklist.",
     "send"
+  ],
+  "ShipCalc": [
+    "ship",
+    "Enter two names separated by | for a playful local score.",
+    "local"
+  ],
+  "VibeCheck": [
+    "vibe",
+    "Suggest a random vaporwave mood for a topic locally.",
+    "local"
   ]
 }

@@ -82,6 +82,13 @@ export const transforms: Record<string,(s:string)=>string> = {
     toneindicators:s=>s.replace(/(^|\s)\/(\w+)\b/g,(all,start,key)=>Object.hasOwn(tones,key)?start+"("+tones[key]+")":all),
     zerowidthsanitizer:s=>s.replace(/[\u200b\u2060\ufeff]/gu,""),
     normalizemessagelinks:s=>s.replace(/https:\/\/(?:ptb\.|canary\.)?discord(?:app)?\.com\/channels\/(?:@me|\d+)\/\d+\/\d+/g,link=>link.replace(/^https:\/\/[^/]+/,"https://discord.com")),
+    shipcalc:s=>{
+        const pair=s.split("|").map(n=>n.trim().toLowerCase()).sort();
+        if(pair.length!==2 || !pair[0])throw Error("Enter two names separated by |.");
+        const score=Array.from(pair.join("|")).reduce((v,c)=>(v*31+c.codePointAt(0)!)%101,0);
+        return "Just for fun: "+score+"%";
+    },
+    vibecheck:s=>s+" / "+["Midnight arcade","Neon coastline","Cassette sunset","Rainy skyline"][Math.floor(Math.random()*4)],
     googlethat:s=>"https://www.google.com/search?q="+encodeURIComponent(s),
 };
 export function runTransform(key:string,input:string) {

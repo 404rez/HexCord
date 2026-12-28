@@ -12,9 +12,44 @@ with sync_playwright() as pw:
     page.on("pageerror",lambda e: errors.append(str(e)))
     page.goto((qa/"index.html").as_uri())
     page.wait_for_selector(".pd-entry")
-    assert page.locator(".pd-entry").count()==126
-    page.get_by_label("Filter by source or behavior").select_option("All")
-    page.get_by_label("Filter by tags").select_option("Commands")
+    assert page.locator(".pd-entry").count()==140
+    def choose(label,value):
+        page.get_by_role("button",name=label,exact=True).click()
+        page.get_by_role("radio",name=value,exact=True).click()
+        assert page.locator(".pd-popup").count()==0
+    source="Filter by source or behavior"
+    page.set_viewport_size({"width":756,"height":810})
+    for label in ["Filter by status","Filter by tags",source]:
+        button=page.get_by_role("button",name=label,exact=True)
+        button.click()
+        menu=page.locator(".pd-popup")
+        b=button.bounding_box()
+        m=menu.bounding_box()
+        assert abs(b["x"]-m["x"])<1 and abs(b["width"]-m["width"])<1 and 2<m["y"]-b["y"]-b["height"]<9,(b,m)
+        assert menu.evaluate("el=>el.contains(document.elementFromPoint(el.getBoundingClientRect().x+20,el.getBoundingClientRect().y+25))")
+        page.keyboard.press("Escape")
+        assert menu.count()==0
+    page.get_by_role("button",name="Filter by status").click()
+    page.keyboard.press("ArrowDown")
+    page.keyboard.press("Enter")
+    assert page.locator(".pd-entry").count()==4
+    page.get_by_role("button",name="Reset filters").click()
+    page.get_by_role("button",name="Source catalog (1167)").click()
+    page.get_by_role("button",name="Next",exact=True).click()
+    page.get_by_label("Search catalog").fill("Catalog only")
+    assert page.get_by_role("status").inner_text()=="859 matches"
+    assert not page.locator(".pd-entry").count()
+    page.get_by_role("button",name="Back to plugins").click()
+    choose(source,"All types")
+    page.get_by_role("button",name="Filter by tags").click()
+    page.get_by_label("Search tags").fill("Comm")
+    page.keyboard.press("Enter")
+    page.get_by_label("Search tags").fill("")
+    page.get_by_role("checkbox",name="Chat",exact=True).click()
+    assert page.locator(".pd-entry .vc-addon-title").all_text_contents()==["BoldText"]
+    page.get_by_role("checkbox",name="Chat",exact=True).click()
+    page.locator(".pd-top h2").click()
+    assert not page.locator(".pd-popup").count()
     assert 0<page.locator(".pd-entry").count()<60
     page.get_by_role("button",name="Reset filters").click()
     page.get_by_role("searchbox").blur()
@@ -29,19 +64,19 @@ with sync_playwright() as pw:
     for tone in ["Crimson","Mint","Lavender","Silver"]:
         page.get_by_role("button",name=tone,exact=True).click()
         assert page.locator(".pd-shell").get_attribute("data-tone")==tone
-    for name,count in [("Sends",19),("Style",45),("Patch",15),("Chat",19),("Local",21),("Built-in",2),("Copy",7),("All",128)]:
-        page.get_by_label("Filter by source or behavior").select_option(name)
+    for name,count in [("Sends",19),("Style",48),("Patch",15),("Chat",19),("Local",32),("Built-in",2),("Copy",7),("All",142)]:
+        choose(source,"All types" if name=="All" else name)
         assert page.locator(".pd-entry").count()==count,name
-    page.get_by_role("searchbox").fill("calc")
+    page.get_by_role("searchbox").fill("calculator")
     assert page.locator(".pd-entry").count()==1
     page.keyboard.press("Escape")
     assert page.get_by_role("searchbox").input_value()==""
-    page.get_by_role("searchbox").fill("calc")
+    page.get_by_role("searchbox").fill("calculator")
     page.get_by_label("Calculator").uncheck()
-    page.get_by_label("Filter by status").select_option("1")
+    choose("Filter by status","Show enabled")
     assert page.get_by_text("No matches").is_visible()
     page.get_by_role("button",name="Reset filters").click()
-    assert page.locator(".pd-entry").count()==128
+    assert page.locator(".pd-entry").count()==142
     assert page.get_by_label("CommandsAPI").is_disabled()
     page.get_by_role("button",name="Compact view").click()
     assert page.locator(".vc-addon-note").first.is_hidden()
@@ -70,5 +105,39 @@ with sync_playwright() as pw:
         assert before!=value and current()==value,name
         style.evaluate("el=>el.remove()")
         assert current()==before
+    fixture.add_script_tag(path=str(qa/"effects.js"))
+    fixture.evaluate("effects.ClickSparkles.start()")
+    fixture.locator("button").click()
+    assert fixture.locator(".hc-spark").count()==6
+    fixture.wait_for_selector(".hc-spark",state="detached")
+    fixture.emulate_media(reduced_motion="reduce")
+    fixture.locator("button").click()
+    assert not fixture.locator(".hc-spark").count()
+    fixture.evaluate("effects.ClickSparkles.stop(); effects.ElementHighlighter.start()")
+    fixture.keyboard.down("Alt")
+    fixture.keyboard.down("Shift")
+    fixture.mouse.move(200,100)
+    fixture.locator("button").hover()
+    assert "BUTTON" in fixture.locator(".hc-inspector").text_content(timeout=1500)
+    fixture.evaluate("effects.ElementHighlighter.stop()")
+    assert not fixture.locator(".hc-inspector").count()
+    fixture.evaluate("""() => {
+        effects.MediaPlaybackSpeed.start();
+        const v=document.createElement("video");
+        document.body.append(v);
+        Object.defineProperty(v,"currentSrc",{value:"blob:fixture"});
+        v.playbackRate=1.5;
+        v.dispatchEvent(new WheelEvent("wheel",{altKey:true,deltaY:-5}));
+    }""")
+    assert fixture.locator("video").evaluate("v=>v.playbackRate")==1.75
+    fixture.evaluate("effects.MediaPlaybackSpeed.stop()")
+    assert fixture.locator("video").evaluate("v=>v.playbackRate")==1.5
+    fixture.emulate_media(reduced_motion="no-preference")
+    fixture.set_content('<div id="app-mount"><nav class="guilds_example"></nav></div>')
+    fixture.add_style_tag(content=visuals["Snowfall"][1])
+    animation="el=>getComputedStyle(el,'::after').animationName"
+    assert fixture.locator("nav").evaluate(animation)=="hcSnow"
+    fixture.emulate_media(reduced_motion="reduce")
+    assert fixture.locator("nav").evaluate(animation)=="none"
     browser.close()
     print("Panel filters, search, sample toggle, disabled dependency, density and responsive widths passed")

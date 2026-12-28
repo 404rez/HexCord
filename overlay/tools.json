@@ -18,5 +18,37 @@
   "VoiceCount": [
     "voicecount",
     "Count listeners by visible voice and stage channel."
+  ],
+  "BoostCounts": [
+    "boosts",
+    "Show total server boosts and the number of cached boosters."
+  ],
+  "InRole": [
+    "inrole",
+    "List cached members of a selected role."
+  ],
+  "MutualServerMembers": [
+    "sharedmembers",
+    "Count cached members shared with another server by ID."
+  ],
+  "VoiceChannelSearch": [
+    "voicefind",
+    "Find visible voice channels across your servers by name."
+  ],
+  "Versions": [
+    "versions",
+    "Show HexCord and host versions and platform."
+  ],
+  "MessageStatistics": [
+    "mystats",
+    "Count your cached messages in this channel, including today's."
+  ],
+  "FindReply": [
+    "findreply",
+    "Link to the first cached reply to a message ID in this channel."
+  ],
+  "ChannelGallery": [
+    "gallery",
+    "List links to the last 20 cached image messages here without opening attachments."
   ]
 }

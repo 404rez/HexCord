@@ -154,5 +154,9 @@
   "KeyboardNavigation": [
     "Make keyboard focus easier to follow throughout the app.",
     "#app-mount :focus-visible{outline:3px solid var(--text-default)!important;outline-offset:2px!important}"
+  ],
+  "Snowfall": [
+    "Animate light snowfall over the server rail unless reduced motion is enabled.",
+    "@media (prefers-reduced-motion:no-preference){@keyframes hcSnow{from{background-position:0 0,0 0}to{background-position:0 288px,0 384px}}#app-mount [class*='guilds_']::after{content:'';position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(circle at 20% 20%,#fff9 1px,transparent 2px),radial-gradient(circle at 70% 70%,#fff7 1px,transparent 2px);background-size:39px 72px,53px 96px;animation:hcSnow 16s linear infinite} }"
   ]
 }

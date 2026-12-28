@@ -43,6 +43,7 @@ def main():
         original[k[0].upper()+k[1:]]=desc
     commands.update(read("tools"))
     chat.update(read("details"))
+    chat.update(read("interactions"))
     chat["ServerSearch"]="Open quick switcher from the server list."
     for category in ("Local","Sends","Chat","Copy","Style","Patch"):
         lines += ["", "## "+category, "", "| Plugin | Behavior | Catalog source |", "| --- | --- | --- |"]

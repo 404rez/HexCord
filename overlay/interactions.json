@@ -1,0 +1,5 @@
+{
+  "ClickSparkles": "Show a brief burst on clicks unless reduced motion is enabled.",
+  "MediaPlaybackSpeed": "Alt + scroll on a video to change playback speed. Excludes live streams.",
+  "ElementHighlighter": "Hold Alt + Shift and move the pointer to inspect element dimensions."
+}

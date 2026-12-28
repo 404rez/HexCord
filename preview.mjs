@@ -4,6 +4,7 @@ import {readFileSync,writeFileSync} from "node:fs";
 
 const host=resolve(process.argv[2]),qa=resolve(process.argv[3]);
 const esbuild=createRequire(join(host,"package.json"))("esbuild");
+await esbuild.build({entryPoints:[join(host,"src/prismdock/interactions.ts")],bundle:true,format:"iife",globalName:"effects",outfile:join(qa,"effects.js")});
 const folder=join(host,"src/components/settings/tabs/plugins");
 const tab=join(folder,"PrismPanel.tsx");
 const raw=readFileSync(tab,"utf8");
@@ -13,14 +14,15 @@ const data=names.map(name=>{
     const dir=join(host,"src/userplugins",name);
     let code;
     try{code=readFileSync(join(dir,"index.ts"),"utf8");}catch{code=readFileSync(join(dir,"index.tsx"),"utf8");}
-    return [name,JSON.parse(code.match(/description: (".*"),/)[1])];
+    const tags=Array.from((code.match(/tags:\s*\[([^\]]*)\]/)?.[1]??"").matchAll(/"([^"]+)"/g),m=>m[1]);
+    return [name,JSON.parse(code.match(/description: (".*"),/)[1]),tags];
 });
 writeFileSync(join(qa,"items.json"),JSON.stringify(data));
 await esbuild.build({
     entryPoints:[resolve("preview.tsx")],bundle:true,outfile:join(qa,"preview.js"),
     nodePaths:[join(qa,"node_modules")],
     alias:{"@webpack/common":join(qa,"react.cjs"),"@panel":tab,"@data":join(qa,"items.json")},
-    define:{"process.env.NODE_ENV":'"production"'},
+    define:{HOST_TAGS:JSON.stringify([...readFileSync(join(host,"src/utils/types.ts"),"utf8").split("const PluginTags = [")[1].split("]")[0].matchAll(/"([^"]+)"/g)].map(m=>m[1])),"process.env.NODE_ENV":'"production"'},
     plugins:[{name:"offline-react",setup(build){
         build.onStart(()=>{writeFileSync(join(qa,"react.cjs"),'exports.React=require("react");');});
     }}]
