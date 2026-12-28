@@ -11,17 +11,18 @@ import zipfile
 
 ROOT = Path(__file__).resolve().parent
 REASONS = {
-    "overlap": """webcamstartnotifier reactionlogger idlepage timelessclips repeatmessages friendcodes morereact doubleclickedit copyprofileid talkinreverse autovaporwave recentdmswitcher
-                  imagesearch messagebookmarks savedmessages nonitroupsell pluginstars fulluserinchatbox""",
-    "credentials": """getmytoken mytoken tokendisplay loginwithtoken loginwithqr tokenimporter
+    "overlap": """spotifyactivitytoggle donotleak serverfoldericons followuser followvoiceuserextand voiceisolator
+                  kittytweaks deraculpanellayout webcamstartnotifier reactionlogger idlepage timelessclips repeatmessages friendcodes morereact doubleclickedit copyprofileid talkinreverse autovaporwave
+                  imagesearch messagebookmarks nonitroupsell pluginstars fulluserinchatbox""",
+    "credentials": """apisniper getmytoken mytoken tokendisplay loginwithtoken loginwithqr tokenimporter
                       tokenloginmanager importmultitokens dxtokenimporter""",
-    "bulk automation": """massdm dmbomb massmention messagesscrapper friendsscrapper gifspammer
+    "bulk automation": """everytwo floodpanel massdm dmbomb massmention messagesscrapper friendsscrapper gifspammer
                           screensharespammer sendtoalldms automessagesender automessagerepeater""",
-    "access or entitlement": """ageverificationbypass nsfwgatebypass nopushtotalk automodbypass
+    "access or entitlement": """directmessagebypass bigfileupload ageverificationbypass nsfwgatebypass nopushtotalk automodbypass
                                bypassblockedorignored nitrosniper nitrosnipernightyver golivebypass""",
     "code loading": """kernixcordremoteloader userplugininstaller customjs eval runinconsole
                        stereoinstaller stereoloader betterdiscordplugins""",
-    "deferred host integration": """voicemessagesinbackground settingsshortcuts betterbackreading ctrlentersave""",
+    "deferred host integration": """voicemessagesinbackground settingsshortcuts""",
 }
 
 

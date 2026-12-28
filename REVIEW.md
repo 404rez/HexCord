@@ -69,8 +69,16 @@ The registration test checks the generated plugin imports, registry bindings and
 
 ## 1.0 review
 
-Version 1.0 adds 80 optional plugins to the previous 428 groups. The [release guide](README.md#whats-in-10) links implementation notes for each family. Pinned upstream remains unchanged. The gear entry uses the HexCord name and keeps the existing settings route.
+Version 1.0 adds 80 optional plugins to the previous 428 groups. The [1.0 release guide](https://github.com/404rez/PrismDock/blob/e1ae121/README.md#whats-in-10) links implementation notes for each family. Pinned upstream remains unchanged. The gear entry uses the HexCord name and keeps the existing settings route.
 
-Of the [659 remaining candidates](backlog.csv), 602 await compatibility assessment, 18 overlap existing implementations and four need further host integration. The 35 exclusions for credentials, bulk automation, access restrictions and code loading remain. HideMutedCategories is now integrated. WebcamStartNotifier overlaps VideoStartNotifier, ReactionLogger overlaps ReactionTracker, IdlePage overlaps PrivacyCurtain and TimelessClips targets the same length choices as ClipsEnhancements.
+Of the 659 candidates remaining at 1.0, 602 await compatibility assessment, 18 overlap existing implementations and four need further host integration. The 35 exclusions for credentials, bulk automation, access restrictions and code loading remain. HideMutedCategories is now integrated. WebcamStartNotifier overlaps VideoStartNotifier, ReactionLogger overlaps ReactionTracker, IdlePage overlaps PrivacyCurtain and TimelessClips targets the same length choices as ClipsEnhancements.
 
 The batch checks compare all 80 new entry points to staging, check declarations and dependency names, check the plugin registry in three bundles and exercise selected behaviors in mock stores and offline Chromium. A source declaration does not prove that the patch still matches Discord or that a third-party endpoint is available. Canary validation is pending.
+
+## 1.1 review
+
+The [four guides](README.md#whats-in-11) describe 115 additions to the previous 508 groups. BetterBackreading and CtrlEnterSave now have implementations. RecentDMSwitcher offers directional navigation. SavedMessages uses a self chat, distinct from local bookmarks.
+
+The [544 remaining groups](backlog.csv) include 478 awaiting assessment, 24 overlaps, and two pending host integration (VoiceMessagesInBackground and SettingsShortcuts). The other 40 were excluded for credential handling (10), bulk automation (12), access or entitlement bypass (10) and code loading (8). Each row links a decision to an archive path. Unassessed entries carry no compatibility guarantee.
+
+Checks cover the entry points, default state and dependencies of the 1.0 and 1.1 batches, registration in three bundles and selected behaviors with offline fixtures. Discord selectors, patches, permissions, live voice, external endpoints and account changes still require Canary testing.

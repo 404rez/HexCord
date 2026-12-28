@@ -1,0 +1,117 @@
+{
+  "CtrlEnterSave": [
+    "Patch",
+    "Save pending settings changes with Ctrl+Enter or a custom shortcut.",
+    "Endcord"
+  ],
+  "BetterBackreading": [
+    "Patch",
+    "Load chat images and older messages earlier while scrolling through history.",
+    "Equicord"
+  ],
+  "RecentDMSwitcher": [
+    "Local",
+    "Hold Ctrl and press Tab or Shift+Tab to cycle recent DMs. Release Ctrl to jump.",
+    "Equicord"
+  ],
+  "StaffTag": [
+    "Patch",
+    "Show customizable staff crowns in voice channels and optionally in messages and member lists.",
+    "TestCord"
+  ],
+  "ServerPruner": [
+    "Local",
+    "Review joined servers by membership date and size, then confirm individual departures.",
+    "TestCord"
+  ],
+  "RelationshipPruner": [
+    "Local",
+    "Review friendships by age and shared servers, then individually confirm removals.",
+    "TestCord"
+  ],
+  "ServerBackup": [
+    "Local",
+    "Export visible server structure, roles and permission overrides to a JSON backup.",
+    "TestCord"
+  ],
+  "AuditLogChannel": [
+    "Local",
+    "Open a searchable audit log with older entries directly from a server menu.",
+    "Kernixcord"
+  ],
+  "ValidSearch": [
+    "Local",
+    "Alt+Shift+Y searches cached users by username, nickname or ID and opens their profiles.",
+    "nightcord"
+  ],
+  "CloseAllDMs": [
+    "Local",
+    "Review private DMs and close selected conversations without leaving group chats or deleting messages.",
+    "Kernixcord"
+  ],
+  "SavedMessages": [
+    "Local",
+    "Keep a local self-chat with typed notes and forwarded message text. Search, jump and remove entries.",
+    "nightcord"
+  ],
+  "IRememberYou": [
+    "Local",
+    "Keep a searchable local history of contacts and servers you send messages to, without storing message text.",
+    "Equicord"
+  ],
+  "StaffScanner": [
+    "Local",
+    "Find cached server members with a public Discord staff badge. No remote member requests.",
+    "TestCord"
+  ],
+  "MutualScanner": [
+    "Local",
+    "Find cached members with mutual friends in the selected server and open their profiles.",
+    "Kernixcord"
+  ],
+  "AutoNickname": [
+    "Local",
+    "Save a personal server nickname and restore it automatically if it changes, at most once per hour per server.",
+    "Esharq"
+  ],
+  "SecureBookmarks": [
+    "Local",
+    "Save bookmarks encrypted with a passphrase. Unlock locally to search, jump or remove entries.",
+    "nightcord"
+  ],
+  "MessageVault": [
+    "Local",
+    "Browse a session timeline of loaded messages across channels. Search by date, author or text. DMs are opt-in.",
+    "Endcord"
+  ],
+  "RolesNahuy": [
+    "Local",
+    "Choose a role to inspect allow and deny overrides across visible channels and their categories.",
+    "TestCord"
+  ],
+  "LeaveAllGroups": [
+    "Local",
+    "Review group chats, participants and owners in one place. Confirm each departure separately.",
+    "Kernixcord"
+  ],
+  "QuickChannDelete": [
+    "Local",
+    "Alt-click a manageable server channel to open a deletion review. Type its ID to confirm.",
+    "Argon"
+  ],
+  "Comfort": [
+    "Local",
+    "Switch between calm and focus presets for animations, blur, profile effects, avatar frames and nameplates.",
+    "Kittycord"
+  ],
+  "ServerProfilesToolbox": [
+    "Patch",
+    "Copy, paste or clear pending nickname, pronouns and supported bio fields in the server profile editor.",
+    "TestCord"
+  ],
+  "ServerKits": [
+    "Local",
+    "Create or review a server-specific file of recommended plugins with links to their settings.",
+    "Kittycord"
+  ]
+}

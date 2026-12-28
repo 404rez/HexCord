@@ -1,0 +1,7 @@
+body.hc-game-active :is(main, [class*="members_"], nav) * {
+    animation-duration: 1ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 1ms !important;
+}
+body.hc-game-compact [id^="chat-messages-"] [class*="groupStart_"] { margin-top: 6px !important; }
+body.hc-game-media [id^="chat-messages-"]:not(:hover,:focus-within) :is([class*="imageWrapper_"], [class*="embedMedia_"]) { visibility: hidden; }

@@ -1,0 +1,172 @@
+{
+  "ExpandedWidgets": [
+    "Patch",
+    "Enables setting multiple of the same tags for a game in your profile",
+    "Illegalcord"
+  ],
+  "LazyMessageRender": [
+    "Style",
+    "Keep message actions above neighboring chat rows on hover and focus.",
+    "TestCord"
+  ],
+  "HasStrip": [
+    "Style",
+    "Temporarily remove :has() rules from local themes and QuickCSS. Some styling will change.",
+    "TestCord"
+  ],
+  "AutoAFK": [
+    "Local",
+    "Switch to invisible after inactivity outside calls. Restore presence on return.",
+    "nightcord"
+  ],
+  "BetterActivities": [
+    "Style",
+    "Show activity icons and details in member rows with a configurable display limit.",
+    "TestCord"
+  ],
+  "AddNickname": [
+    "Local",
+    "Assign persistent local names from user menus and show them beside messages and members.",
+    "nightcord"
+  ],
+  "ProfileVisibility": [
+    "Local",
+    "Review and change profile visibility between friends only and friends plus servers.",
+    "TestCord"
+  ],
+  "StealthMode": [
+    "Style",
+    "Toggle HexCord chat and message action buttons with Ctrl+Shift+H.",
+    "nightcord"
+  ],
+  "PerformanceBoost": [
+    "Style",
+    "Switch to compact low-motion chat during games or manually from the toolbox.",
+    "OpenCord"
+  ],
+  "NewPluginsManager": [
+    "Local",
+    "See newly installed plugins and settings since the last acknowledged snapshot.",
+    "evencord"
+  ],
+  "KittycordDoctor": [
+    "Local",
+    "Check for inactive plugins, missing dependencies and restarts. Retry individual failed starts.",
+    "Kittycord"
+  ],
+  "ShareClientConfig": [
+    "Local",
+    "Export a JSON snapshot of cosmetic controls and preview individual changes before importing.",
+    "Illegalcord"
+  ],
+  "ClientDiagnostics": [
+    "Local",
+    "Measure renderer stalls, JavaScript heap and frame timing over a rolling one-minute window.",
+    "nightcord"
+  ],
+  "HtmlViewer": [
+    "Chat",
+    "Read formatted HTML attachments without scripts, external resources or active links.",
+    "TestCord"
+  ],
+  "PdfViewer": [
+    "Chat",
+    "Open PDF attachments up to 16 MiB inline with the built-in viewer where supported.",
+    "OpenCord"
+  ],
+  "Zip": [
+    "Chat",
+    "Search ZIP attachment directories and inspect entry sizes without extracting files.",
+    "OpenCord"
+  ],
+  "MetadataScanner": [
+    "Chat",
+    "Inspect JPEG, WebP and PNG metadata markers locally and export a flattened PNG copy.",
+    "OpenCord"
+  ],
+  "UncompressedImages": [
+    "Chat",
+    "Inspect the original Discord image at full resolution without proxy resizing or re-encoding.",
+    "nightcord"
+  ],
+  "BetterImageEditor": [
+    "Chat",
+    "Crop and rotate an attached image, compare recent edits and save the selected PNG.",
+    "Esharq"
+  ],
+  "FastPFP": [
+    "Chat",
+    "Preview an attached image and confirm a Discord avatar or banner update.",
+    "TestCord"
+  ],
+  "AutoZipper": [
+    "Local",
+    "Zip selected file types dropped into the composer before Discord shows the upload prompt.",
+    "Argon"
+  ],
+  "SongLink": [
+    "Chat",
+    "Open a track on another service through Songlink. The link is shared only on click.",
+    "Endcord"
+  ],
+  "EasyMusic": [
+    "Local",
+    "Play an ordered local playlist with previous, next and repeat controls from the toolbox.",
+    "TestCord"
+  ],
+  "ToastNotifications": [
+    "Local",
+    "Display a stack of clickable alerts for selected channels, mentions, friends and direct messages.",
+    "Equicord"
+  ],
+  "NotificationSounds": [
+    "Local",
+    "Add local sound cues for messages, replies and mentions with per-category controls.",
+    "TestCord"
+  ],
+  "AntiDMAll": [
+    "Local",
+    "Flag links from unfamiliar DM senders, silence local alerts and review recent matches.",
+    "nightcord"
+  ],
+  "ConsoleWatcher": [
+    "Local",
+    "Review local console warning and error frequencies by source without keeping message text.",
+    "OpenCord"
+  ],
+  "RPCEditor": [
+    "Local",
+    "Customize the name, details and state of local activities by application ID.",
+    "Endcord"
+  ],
+  "RPCStats": [
+    "Local",
+    "Publish your sent message count as Discord activity with a custom title and daily or session totals.",
+    "nightcord"
+  ],
+  "SpotifyStatus": [
+    "Local",
+    "Show the current non-local Spotify track as a configurable listening activity while playing.",
+    "Kittycord"
+  ],
+  "TextScreenshot": [
+    "Local",
+    "Render text with your display name and avatar as a PNG card and open the upload preview with /txtss.",
+    "OpenCord"
+  ],
+  "SaveProfile": [
+    "Local",
+    "Save local display name and bio snapshots and confirm individual field restores.",
+    "nightcord"
+  ],
+  "GifCollections": [
+    "Local",
+    "Organize GIF attachments into named local collections and return to the original message.",
+    "OpenCord"
+  ],
+  "KittycordWrapped": [
+    "Local",
+    "Build an annual activity card from your own local message counts and save a PNG.",
+    "Kittycord"
+  ]
+}

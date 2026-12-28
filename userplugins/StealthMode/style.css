@@ -1,0 +1,1 @@
+.hc-hide-actions :is(.vc-chatbar-button, [class*="buttons_"] [class^="vc-"][role="button"], [class*="buttons_"] button[class^="vc-"]) { display: none !important; }

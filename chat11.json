@@ -1,0 +1,142 @@
+{
+  "BetterForwards": [
+    "Patch",
+    "Stay in the original conversation after forwarding, with a Shift override.",
+    "Argon"
+  ],
+  "FastPing": [
+    "Chat",
+    "Insert a selected numeric user ID as a mention from the draft context menu.",
+    "Esharq"
+  ],
+  "AntiHackSpam": [
+    "Chat",
+    "Hide local rows combining mass mentions with suspicious links or attachment bursts.",
+    "TestCord"
+  ],
+  "AutoLanguageBlock": [
+    "Chat",
+    "Hide messages locally by a language keyword threshold without blocking accounts.",
+    "OpenCord"
+  ],
+  "LoadedMessageExporter": [
+    "Local",
+    "Save currently loaded messages to a local JSON file from the channel menu or /exportloadedmessages.",
+    "OpenCord"
+  ],
+  "CommandStudio": [
+    "Local",
+    "Expand personal command templates with /studio and arguments into local previews.",
+    "Kittycord"
+  ],
+  "EmbedBuilder": [
+    "Local",
+    "Create local embed JSON with /embedbuild or /embedfield for use with a bot.",
+    "Esharq"
+  ],
+  "RobloxFilter": [
+    "Chat",
+    "Check sends and edits for threats, phishing phrases and personal contact details.",
+    "OpenCord"
+  ],
+  "PolishWording": [
+    "Chat",
+    "Expand English contractions and polish selected draft text from the composer menu.",
+    "Argon"
+  ],
+  "SearchUtility": [
+    "Local",
+    "Open web searches from selected message text or /websearch with a choice of engines.",
+    "OpenCord"
+  ],
+  "ChatGPTWriting": [
+    "Sends",
+    "Add tone-matched emoji and kaomoji with a composer toggle. Uses local rules.",
+    "Endcord"
+  ],
+  "GoodPerson": [
+    "Sends",
+    "Turn selected English insults and slang into playful alternatives with a composer toggle.",
+    "OpenCord"
+  ],
+  "UniversalMention": [
+    "Chat",
+    "Find a cached user by selecting a name in the draft and insert a mention from its menu.",
+    "Argon"
+  ],
+  "ScamLinkDetector": [
+    "Chat",
+    "Flag suspect links locally using the Discord AntiScam domain list downloaded on enable.",
+    "Esharq"
+  ],
+  "TypingSettings": [
+    "Style",
+    "Customize the composer caret, scrollbar and new text animation with reduced motion support.",
+    "OpenCord"
+  ],
+  "DragFavoriteEmotes": [
+    "Chat",
+    "Reorder favorite emoji from settings by dragging them or using arrow buttons.",
+    "Argon"
+  ],
+  "TypingFriends": [
+    "Chat",
+    "See friends currently typing in channels on a composer indicator.",
+    "Illegalcord"
+  ],
+  "NativeTranslate": [
+    "Chat",
+    "Copy a casual translation of a message through your configured Translate provider.",
+    "OpenCord"
+  ],
+  "SurfaceTranslate": [
+    "Chat",
+    "Translate a channel name and topic on demand using the configured Translate provider.",
+    "Endcord"
+  ],
+  "ChineseWhispers": [
+    "Local",
+    "Run /whisperchain through several Google Translate languages and see the result locally.",
+    "OpenCord"
+  ],
+  "SlowmodeQueue": [
+    "Chat",
+    "Keep a session queue of drafts in slowmode channels and restore them manually.",
+    "TestCord"
+  ],
+  "MessageBurst": [
+    "Chat",
+    "Append a draft to your recent message through Discord’s edit preview from the composer menu.",
+    "Argon"
+  ],
+  "SedEnhanced": [
+    "Local",
+    "Preview substitutions in your latest editable message with /substitute or target a reply.",
+    "Argon"
+  ],
+  "Boo": [
+    "Chat",
+    "Show a ghost beside the latest loaded DM when your friend is waiting for a reply.",
+    "OpenCord"
+  ],
+  "AutoReplyContent": [
+    "Chat",
+    "Offer a draft reply below incoming messages matching a configured phrase.",
+    "OpenCord"
+  ],
+  "UserReact": [
+    "Chat",
+    "Suggest one-click reactions based on message content, channel or author rules.",
+    "OpenCord"
+  ],
+  "MiniGames": [
+    "Chat",
+    "Start a turn-based tic-tac-toe game in a DM from the composer menu. Moves create drafts.",
+    "Kittycord"
+  ],
+  "LocalMessageEditor": [
+    "Chat",
+    "Preview a clearly labeled local rewrite below a message for this session.",
+    "OpenCord"
+  ]
+}

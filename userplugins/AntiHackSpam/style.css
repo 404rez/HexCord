@@ -1,0 +1,1 @@
+[id^="chat-messages-"]:has(.hc-hide-spam) { display: none !important; }

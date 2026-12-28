@@ -2,9 +2,9 @@
 import { getUserSetting } from "@api/UserSettings";
 import { showToast, UserStore } from "@webpack/common";
 
-// Explicit timed choices win over quiet hours, then voice. Restore only our own changes.
-type Owner = "voice" | "quiet" | "command";
-const priorities: Owner[] = ["command", "quiet", "voice"];
+// Timed choices take priority over idle, quiet hours and voice. Restore only our own changes.
+type Owner = "away" | "voice" | "quiet" | "command";
+const priorities: Owner[] = ["command", "away", "quiet", "voice"];
 const requests = new Map<Owner, string>();
 let account = "", previous = "", applied = "";
 let queue = Promise.resolve();

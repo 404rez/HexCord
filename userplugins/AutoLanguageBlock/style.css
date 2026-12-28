@@ -1,0 +1,1 @@
+[id^="chat-messages-"]:has(.hc-language-filter) { display: none !important; }

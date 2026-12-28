@@ -1,0 +1,152 @@
+{
+  "StreamingCodecDisabler": [
+    "Patch",
+    "Disable video codecs of your choice for streaming and cameras.",
+    "Equicord"
+  ],
+  "VoiceButtons": [
+    "Patch",
+    "Open DMs and toggle local mute from participant controls in the voice panel.",
+    "Equicord"
+  ],
+  "VoiceServerInfo": [
+    "Local",
+    "Inspect current relay hostname, ping history, connection quality and packet loss from settings or the toolbox.",
+    "Illegalcord"
+  ],
+  "FollowVoiceUser": [
+    "Local",
+    "Follow a selected friend between accessible voice channels in the same server for one move.",
+    "Equicord"
+  ],
+  "FollowMajority": [
+    "Local",
+    "Offer to move with your call when a majority changes rooms in the same server. Optional automatic joining.",
+    "Kittycord"
+  ],
+  "SoloAudio": [
+    "Local",
+    "Right-click call participants to keep selected people audible and lower the rest locally.",
+    "TestCord"
+  ],
+  "GlobalVoiceMute": [
+    "Local",
+    "Locally mute new and current callers except your allowlist. Enable from the toolbox or settings for one call.",
+    "nightcord"
+  ],
+  "DecibelLimiter": [
+    "Local",
+    "Temporarily lower loud participants when Discord reports voice levels above a threshold.",
+    "TestCord"
+  ],
+  "ScreenRecorder": [
+    "Local",
+    "Record your screen locally from the toolbox or settings. Stop with the on-screen button to save.",
+    "Equicord"
+  ],
+  "RecordUrMic": [
+    "Local",
+    "Record your microphone locally from the toolbox or settings. Stop with the on-screen button to save.",
+    "Endcord"
+  ],
+  "NoDMWhileStreaming": [
+    "Style",
+    "Hide direct conversations in the sidebar while sharing your screen. Optionally hide group conversations.",
+    "evencord"
+  ],
+  "Animalese": [
+    "Local",
+    "Turn short chat messages into local speech-like chirps with adjustable pitch and pacing.",
+    "Equicord"
+  ],
+  "SoundTriggers": [
+    "Local",
+    "Play a local sound for words and emoji in your active chat. Configure separate low and high cue lists.",
+    "TestCord"
+  ],
+  "SoundStudio": [
+    "Local",
+    "Set individual message cues for people, channels and servers through context menus. Honors mute and DND.",
+    "Kittycord"
+  ],
+  "SoundPad": [
+    "Local",
+    "Load local audio clips and play them to a selected audio output, including an installed virtual cable.",
+    "Illegalcord"
+  ],
+  "WhitelistedEmojis": [
+    "Patch",
+    "Filter emoji autocomplete to selected emoji names. Right-click emoji in the picker to update the list.",
+    "Equicord"
+  ],
+  "Dragify": [
+    "Chat",
+    "Drag user avatars or server channels into the composer to insert a mention or ID as a draft.",
+    "Equicord"
+  ],
+  "ThemeCreator": [
+    "Style",
+    "Tint Discord\u2019s HSL palette families separately and export the generated variables as a CSS theme.",
+    "TestCord"
+  ],
+  "ThemeLibrary": [
+    "Style",
+    "Search installed themes by author, name or description. Mark favorites and toggle multiple themes independently.",
+    "Equicord"
+  ],
+  "ClassHighlighter": [
+    "Style",
+    "Toggle CSS inspection with Ctrl+Alt+I. Hover for class and computed style details. Click to copy the class selector.",
+    "TestCord"
+  ],
+  "PanelLayout": [
+    "Style",
+    "Customize sizes, spacing, shape and arrangement of account and call controls.",
+    "TestCord"
+  ],
+  "Lightcord": [
+    "Style",
+    "Simplify the friends view, member activities, reaction effects, soundboard animation and discovery controls.",
+    "nightcord"
+  ],
+  "VCOwnerDetector": [
+    "Local",
+    "Inspect explicit member permission grants on visible voice channels to identify possible room managers.",
+    "TestCord"
+  ],
+  "DynamicIslande": [
+    "Local",
+    "Keep a compact call controller at the top of Discord with mute, deafen, disconnect, participant count and stream timer.",
+    "Esharq"
+  ],
+  "EquiTweaks": [
+    "Patch",
+    "Choose camera mirroring, compact role icons, file download buttons and classic notification sounds independently.",
+    "Equicord"
+  ],
+  "OldTitleBar": [
+    "Style",
+    "Bring back history navigation, reload and available desktop window buttons in the chat header.",
+    "TestCord"
+  ],
+  "EnrichedHeader": [
+    "Style",
+    "Show server and channel breadcrumbs plus shortcuts to existing channel controls in the title bar.",
+    "TestCord"
+  ],
+  "CustomSounds": [
+    "Patch",
+    "Replace six classic voice cues with local MP3, WAV or Ogg files. Reset each sound separately.",
+    "OpenCord"
+  ],
+  "CustomAppIcons": [
+    "Patch",
+    "Set a local PNG as the in-app Home icon. Clear it to return to the original logo.",
+    "Kernixcord"
+  ],
+  "Modes": [
+    "Style",
+    "Save named combinations of installed themes and optional appearance plugins, then recall them from the toolbox.",
+    "Kittycord"
+  ]
+}
