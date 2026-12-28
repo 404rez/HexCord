@@ -7,7 +7,7 @@
 
 import { ApplicationCommandInputType, ApplicationCommandOptionType, sendBotMessage } from "@api/Commands";
 import definePlugin from "@utils/types";
-import { presence, resetPresence } from "../../prismdock/presence10";
+import { presence, resetPresence } from "../../hexcord/presence10";
 
 let timer: ReturnType<typeof setTimeout> | undefined;
 function cancel() {

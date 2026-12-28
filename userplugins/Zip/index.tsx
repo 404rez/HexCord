@@ -5,7 +5,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 import definePlugin from "@utils/types";
-import { preview, type PreviewProps } from "../../prismdock/files11";
+import { preview, type PreviewProps } from "../../hexcord/files11";
 import { TextInput, useMemo, useState } from "@webpack/common";
 export function directory(data: Uint8Array) {
     const v = new DataView(data.buffer, data.byteOffset, data.byteLength);

@@ -6,7 +6,7 @@
 // HexCord adaptation of Equicord · src/equicordplugins/messageNotifier/index.ts
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
-import { inspect, notify, resetAlerts } from "../../prismdock/alerts09";
+import { inspect, notify, resetAlerts } from "../../hexcord/alerts09";
 
 const settings = definePluginSettings({
     users: {

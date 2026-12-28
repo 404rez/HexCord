@@ -1,0 +1,13 @@
+{
+  "audio_effects_helper.exe": "81d6c9d68390c76947a38d02f334ce6c2e4fba148d380075f2039d892eb658f1",
+  "discord_voice.node": "9c461cdac675f2758c32984fcbcbaf1573c16843cb87ce1ef46f6be7e2c7b477",
+  "ffmpeg.dll": "7ef1108821eca5a8d64997e8fc84e5e39ca8a9b44cc3fa0aabc10de5b014ce19",
+  "gpu_encoder_helper.exe": "cf2dae0d84b8ab1bbebe5d6310291eaa153a753c7bec387db30c87ecc2d88112",
+  "index.js": "70e0e95dbedc397d8e535d271c1c7982e51ae081a6b94e7377ab5c4fd3564c83",
+  "manifest.json": "b5b8b049246b9e7ee2fb11117c9a5bd7921f4e1b31ab7a159326e90ff8086c8b",
+  "mediapipe.dll": "255591eb7433fdefb5bc210ebd0dce6b33b852a01ffd2533e11340ce09f2e7fe",
+  "openh264-2.2.0-win64.dll": "9b392bf05cff1199cc44af236fa672c717f484e79c99d35bf1bed153a423d2d0",
+  "package.json": "4f35fd6a3f2046e09ecc02576752378eeb7cd7b48db490d3358111c27e808866",
+  "selfie_segmentation.tflite": "9ee168ec7c8f2a16c56fe8e1cfbc514974cbbb7e434051b455635f1bd1462f5c",
+  "selfie_segmentation_landscape.tflite": "a77d03f4659b9f6b6c1f5106947bf40e99d7655094b6527f214ea7d451106edd"
+}

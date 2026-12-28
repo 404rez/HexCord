@@ -1,0 +1,6561 @@
+{
+  "AccountAgeBadge": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "inMemberList",
+      "includeBots",
+      "maxAgeDays"
+    ]
+  },
+  "CreationDate": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "AccountDetailsPlus": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "AvatarIconViewer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "AvatarUtil": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ViewProfilePicture": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "CopyProfileLink": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/contextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "CopyRoleColors": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "CopyTag": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/legacyToast",
+      "@utils/css",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "CopyUserID": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "CopyAsMarkdown": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/clipboard",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "includeAttachments",
+      "includeDate",
+      "includeLink"
+    ]
+  },
+  "CopyAll": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Styles",
+      "@utils/Logger",
+      "@utils/clipboard",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "QuickCopy": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FormattableMessageCopier": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChatUserIDsRedux": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "reinjectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "UserIDInfo": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "UserDetails": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/util",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "UserInsights": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "UserIntel": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/EwogI18n",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "UserLookup": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "UsernameDisplay": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/EwogI18n",
+      "@api/MemberListDecorators",
+      "@api/MessageDecorations",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/css",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "colorPriority",
+      "inChat",
+      "parentheses",
+      "relationshipColors"
+    ]
+  },
+  "UserSummary": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [
+      "@api/EwogI18n",
+      "@utils/Logger",
+      "@utils/constants",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "UserExporter": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/constants",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ShowUserName": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "enmity/api",
+      "enmity/managers",
+      "enmity/metro",
+      "enmity/modules",
+      "enmity/patcher"
+    ],
+    "upstreamSettings": []
+  },
+  "ShowNames": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "DisplayUsernames": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RemoveNicknames": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BotInfo": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ExpandedUserTags": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@api/Styles",
+      "@utils/constants",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ShowAllIDsAdvanced": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "LinkProfilePicture": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "OpenProfileImages": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ViewProfileImages": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "LinkProfileBanner": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "AvatarIconViewerV2": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "CustomizableAvatarDPI": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ColorIndicator": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ColorTooltips": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterRoleColors": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "OwnerTag": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RightClickRoleForID": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RoleInfo": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RoleMembersClick": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "RoleMentionFix": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "ServerDetails": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterServerDetails": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ServerInsights": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ServerTools": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "healthDays",
+      "healthMaxPerChannel",
+      "panel",
+      "requestInterval"
+    ]
+  },
+  "GuildData": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GuildProfile": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "DetailedServerTooltips": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterGuildTooltip": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GuildCounter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GuildTextList": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ServerSorter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChannelStats": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/HeaderBar",
+      "@utils/modal",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ChannelInsights": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ServerChannelMap": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/EwogI18n",
+      "@api/HeaderBar",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "LinkChannels": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChannelsPreview": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChannelHistory": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FavoriteChannels": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "flux",
+      "patches",
+      "start"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "RecentChannels": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "start"
+    ],
+    "imports": [
+      "@api/DataStore",
+      "@api/HeaderBar",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "count"
+    ]
+  },
+  "PinChannels": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChannelMediaGallery": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/ChatButtons",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "ChannelExporter": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/discord",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ChatExporter": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/Logger",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ChatExporterTXT": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChatArchive": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/EwogI18n",
+      "@utils/Logger",
+      "@utils/constants",
+      "@utils/css",
+      "@utils/misc",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ExportChat": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/MessageEvents",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "catboxUserhash",
+      "cfAccountId",
+      "cfApiToken",
+      "cfPagesProject",
+      "defaultMediaMode",
+      "fileExistsBehavior",
+      "saveLocation"
+    ]
+  },
+  "VisibleMessageExporter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "DExport": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MessageDump": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MessageExtractor": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MessageIndex": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "InspectMessages": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/Logger",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ViewRaw2": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/constants",
+      "@utils/discord",
+      "@utils/margins",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "QuickInspector": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MessagePreview": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MessageUtilities": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterMessageUtilities": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MessageLinkEmbed": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/util",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "PreviewMessageLinks": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ReplyChainViewer": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "maxDepth"
+    ]
+  },
+  "BetterReplies": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/components",
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/util",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "QuickReplies": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterQuoter": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "settings",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/util",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "CustomQuoter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Quoting": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "QuickText": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "QuickMessagesReborn": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "SavedTexts": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@api/Settings",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "dataTools",
+      "showPreview"
+    ]
+  },
+  "SnippetLibrary": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/DataStore",
+      "@utils/discord",
+      "@utils/modal",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "QuickNotes": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/ContextMenu",
+      "@api/index",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MessageNotes": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/MessagePopover",
+      "@api/ServerList",
+      "@api/index",
+      "@utils/Logger",
+      "@utils/constants",
+      "@utils/modal",
+      "@utils/react",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MessageTodos": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@api/HeaderBar",
+      "@utils/modal",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ChannelScratchpad": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@api/HeaderBar",
+      "@api/Notifications",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "hideEmptyButton",
+      "reminders",
+      "testNotification"
+    ]
+  },
+  "NotedUsers": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "start"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/Logger",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "list"
+    ]
+  },
+  "FriendNotes": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "ServerNotes": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus",
+      "start"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@utils/css",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "BookmarkTags": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@api/HeaderBar",
+      "@utils/clipboard",
+      "@utils/modal",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "PersonalPins": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HolyNotes": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/MessagePopover",
+      "@api/index",
+      "@utils/misc",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "UserMark": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MessagePlanner": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "RemindMeLater": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Reminders": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@api/Notifications",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "list"
+    ]
+  },
+  "Reminder": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Timer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Watertime": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities"
+    ],
+    "upstreamSettings": []
+  },
+  "FocusSessions": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@api/HeaderBar",
+      "@api/Notifications",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "hideServers",
+      "holdNotifications",
+      "minutes"
+    ]
+  },
+  "Alarm": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "DateViewer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterDateViewer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MessageTimestampsRedux": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "LastMessageDate": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "TimestampBuilder": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/Commands",
+      "@api/EwogI18n",
+      "@utils/constants",
+      "@utils/css",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "TimestampHelperbywoodbloom": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload",
+      "registerCommand"
+    ],
+    "imports": [
+      "@vendetta/commands",
+      "@vendetta/metro",
+      "@vendetta/ui"
+    ],
+    "upstreamSettings": []
+  },
+  "Timecord": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "Clock": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "WorldClock": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/HeaderBar",
+      "@api/Settings",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "hour12",
+      "zones"
+    ]
+  },
+  "DiscordClock": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChatClock": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ServerClock": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "flux",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/MemberListDecorators",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "extraAbbreviations",
+      "highlightNight",
+      "nightEnd",
+      "nightStart",
+      "overrides",
+      "showInMemberList",
+      "showInPopouts",
+      "showInProfiles",
+      "use24Hour"
+    ]
+  },
+  "TimestampFileNames": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "EmojiStatistics": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "EmojiUsageStats": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [
+      "@api/DataStore",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "top"
+    ]
+  },
+  "EmojiUtilities": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "EmojiShelf": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "EmojiDumper": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addContextMenuPatch",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "TaggedEmojis": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "SendStickersAsLinks": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChannelStickersRevenge": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload",
+      "settings"
+    ],
+    "imports": [
+      "@vendetta/metro"
+    ],
+    "upstreamSettings": []
+  },
+  "ReactionLibrary": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/DataStore",
+      "@utils/constants",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ShowImageDetails": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterFileViewer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FilePreviewer": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "flux",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "SmartAttachments": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/clipboard",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "expiry",
+      "externalUploads",
+      "sizePolicy",
+      "transferProvider"
+    ]
+  },
+  "AttachmentScanner": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "confirmDownload",
+      "includeArchives"
+    ]
+  },
+  "DownloadAllImages": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/Logger",
+      "@utils/types",
+      "@utils/web",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "SaveAllAttachments": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "SaveAllFiles": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ImageGallery": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ImageBrowser": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ImagePreview": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/Logger",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ImageUtilities": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ImageCompare": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/modal",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ImageFolder": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterImageViewer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterImagePopups": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MediaAlbum": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/EwogI18n",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/lazy",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "activeAlbum"
+    ]
+  },
+  "MediaFavorites": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MediaGallery": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus",
+      "patches"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "confirmDownload",
+      "defaultFilter",
+      "downloadConcurrency"
+    ]
+  },
+  "MediaGrab": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/ContextMenu",
+      "@api/MessageEvents",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MediaSaver": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/EwogI18n",
+      "@api/Settings",
+      "@utils/clipboard",
+      "@utils/constants",
+      "@utils/discord",
+      "@utils/types",
+      "@utils/web",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "enableLightboxFallback",
+      "enableProfileZoom",
+      "preferOriginalQuality"
+    ]
+  },
+  "MediaShortcut": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "MediaVault": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MediaViewer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "DirectDownload": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "QuickDownload": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Quicksave": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "CodeDownloader": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GifNames": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@api/Settings",
+      "@utils/discord",
+      "@utils/misc",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "customNames",
+      "displayFormat",
+      "displayStyle",
+      "showChat",
+      "showPicker"
+    ]
+  },
+  "GifBrowser": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "GIFtoChatInput": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": [
+      "insertGif"
+    ]
+  },
+  "GifAttachLink": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "channels",
+      "dms",
+      "guildList",
+      "guilds"
+    ]
+  },
+  "GifSaver": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GifVault": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "openMenuKeybind"
+    ]
+  },
+  "GifTags": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/ContextMenu",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "SaveChannelGIFs": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": [
+      "anyLink",
+      "maxMessages",
+      "otherFormats",
+      "parallel",
+      "saveMode",
+      "savedFirst",
+      "showWindow"
+    ]
+  },
+  "EmbedCopier": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/clipboard",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "EmbedMoreImages": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "LinkCards": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "bluesky",
+      "crates",
+      "discord",
+      "github",
+      "githubToken",
+      "google",
+      "kick",
+      "modrinth",
+      "npm",
+      "onlyVisible",
+      "panel",
+      "pypi",
+      "reddit",
+      "replaceEmbeds",
+      "roblox",
+      "steam",
+      "steamCountry",
+      "tiktok",
+      "twitch",
+      "twitter",
+      "wikipedia",
+      "youtube"
+    ]
+  },
+  "LinkEnricher": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/MessageEvents",
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "instagram",
+      "instagramDomain",
+      "tiktok",
+      "tiktokDomain",
+      "twitter",
+      "twitterDomain"
+    ]
+  },
+  "LinkSafety": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/renuxcord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "checkOwnMessages",
+      "flagShorteners"
+    ]
+  },
+  "LinkShield": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@api/EwogI18n",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/css",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "confirmRisky",
+      "quarantine",
+      "trusted",
+      "warnings"
+    ]
+  },
+  "URLBar": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "maxHeight",
+      "position",
+      "showHistory",
+      "showHome",
+      "showRefresh"
+    ]
+  },
+  "EmbedAudioLink": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VoiceMessage": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VideoSpeed": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "VideoPopout": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/PluginManager",
+      "@api/Styles",
+      "@utils/Logger",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MediaControls": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "hideAfterPausedMinutes",
+      "showAppName"
+    ]
+  },
+  "BetterMediaPlayer": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "HideMessage": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "SpoilerShield": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/MessageDecorations",
+      "@api/Settings",
+      "@utils/renuxcord",
+      "@utils/renuxcordMessages",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "blurMedia",
+      "strength",
+      "words"
+    ]
+  },
+  "HighlightSelf": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "StickyMessage": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@api/index",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "SpamCollapse": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "withinSeconds"
+    ]
+  },
+  "Uwuifier": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/http"
+    ],
+    "upstreamSettings": []
+  },
+  "UwUSpeak": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/Commands",
+      "@api/PluginManager",
+      "@utils/Logger",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "OwOcord": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Mock": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Mockify": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands"
+    ],
+    "imports": [
+      "enmity-api/commands",
+      "enmity-api/plugins"
+    ],
+    "upstreamSettings": []
+  },
+  "SarcasmConverter": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities"
+    ],
+    "upstreamSettings": []
+  },
+  "ZalgoFilter": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "maxMarks"
+    ]
+  },
+  "FancyText": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/ChatButtons",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "CustomVerticalWriter": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "applyOnEdit",
+      "enabled",
+      "paragraphGap",
+      "preserveParagraphs",
+      "rows"
+    ]
+  },
+  "TextFX": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@utils/discord",
+      "@utils/renuxcord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "EnhancedTexts": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "CleanURLs": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": [
+      "cleanLinks"
+    ]
+  },
+  "RemoveTrackingURL": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "LinkCleaner": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "CanaryLinks": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "OpenLinksInDiscord": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "Instagram": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@api/TitleBarButtons",
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "logout"
+    ]
+  },
+  "TikTok": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@api/TitleBarButtons",
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "logout"
+    ]
+  },
+  "AutoSilentMessage": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "AlwaysSilent": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/MessageEvents",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "LineNumbers": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterMarkdown": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "enableFootnotes",
+      "enableHeadings",
+      "enableHorizontalRules",
+      "enableMath",
+      "enableMermaid",
+      "enableNestedBlockquotes",
+      "enableTables",
+      "enableTaskLists",
+      "theme"
+    ]
+  },
+  "MarkdownPreview": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addMessageAccessory",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/MessageAccessories",
+      "@api/Styles",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "PasteHelper": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "CleanPastedCodeIndents": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "CsvTablePreview": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "maxRows",
+      "previewAttachments"
+    ]
+  },
+  "MarkdownTableRenderer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "SnowflakeInfo": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities"
+    ],
+    "upstreamSettings": []
+  },
+  "CharCounter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterCharCounter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ReadingTime": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "minWords",
+      "wordsPerMinute"
+    ]
+  },
+  "Statisticcounter": {
+    "framework": "Replugged",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "replugged"
+    ],
+    "upstreamSettings": []
+  },
+  "ChatAnalytics": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/EwogI18n",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "EncoderTools": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "Base64": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addContextMenuPatch",
+      "commands",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "JsonPrettify": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "expandDepth"
+    ]
+  },
+  "BetterCalculator": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities"
+    ],
+    "upstreamSettings": []
+  },
+  "MathHelper": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "TurkishTextFixer": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/EwogI18n",
+      "@api/MessageEvents",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/css",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "active",
+      "edits"
+    ]
+  },
+  "Shakespearean": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/MessageEvents",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "model"
+    ]
+  },
+  "AutoCatify": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "actions",
+      "catifyEdits",
+      "chance",
+      "extraSounds",
+      "mode",
+      "stretch"
+    ]
+  },
+  "Trollify": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "QuestionMarkReplacement": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/MessageEvents",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/i18n",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "replace"
+    ]
+  },
+  "ReadAloud": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "rate",
+      "voiceName"
+    ]
+  },
+  "TextToSpeech": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "start"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/discord",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "apiKey",
+      "voiceToUse"
+    ]
+  },
+  "BetterTTS": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GoogleIt": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities"
+    ],
+    "upstreamSettings": []
+  },
+  "GithubinDiscord": {
+    "framework": "Replugged",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "replugged",
+      "replugged/components",
+      "replugged/types"
+    ],
+    "upstreamSettings": []
+  },
+  "GoogleTranslateOption": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BingBilingualTranslator": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload",
+      "settings",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "QuickTranslate": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "stop"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/ContextMenu",
+      "@api/EwogI18n",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/css",
+      "@utils/discord",
+      "@utils/misc",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "incomingTargetLang",
+      "outgoingTargetLang",
+      "showChatBarButton"
+    ]
+  },
+  "GiphyGifSearch": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start"
+    ],
+    "imports": [
+      "@utils/css",
+      "@utils/discord",
+      "@utils/guards",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "BringBackTenor": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "SpotifyDiscovery": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "SpotifyToYTMusic": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "SpotifyLyrics": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/DataStore",
+      "@api/Settings",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "align",
+      "autoUpdate",
+      "bar",
+      "blur",
+      "brightness",
+      "buttons",
+      "coverAccent",
+      "coverFrame",
+      "coverShape",
+      "customColor",
+      "dcFrame",
+      "dcImage",
+      "dcOpacity",
+      "dcParticles",
+      "depth",
+      "design",
+      "eco",
+      "fontSize",
+      "frame",
+      "fxBg",
+      "fxCard",
+      "fxCorner",
+      "fxFont",
+      "fxLyric",
+      "fxPattern",
+      "history",
+      "hotkeys",
+      "karaoke",
+      "mascot",
+      "miniFree",
+      "miniLine",
+      "miniScale",
+      "miniWidth",
+      "miniX",
+      "miniY",
+      "offset",
+      "particleCount",
+      "particles",
+      "pillPosition",
+      "pillSize",
+      "pillStyle",
+      "radius",
+      "season",
+      "showTabs",
+      "showTools",
+      "showVolume",
+      "songToast",
+      "spin",
+      "tint",
+      "vinyl",
+      "windowBg",
+      "windowSize"
+    ]
+  },
+  "DiscordLyrics": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/DataStore",
+      "@api/Settings",
+      "@api/UserSettings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "enableRpc",
+      "fontStyle",
+      "loadingText",
+      "noLyricsText",
+      "pausedPrefix",
+      "resetToDefaults",
+      "rpcName",
+      "rpcShowAlbumArt",
+      "rpcShowWhenPaused",
+      "showWaitingDots",
+      "usePlainLyricsFallback"
+    ]
+  },
+  "YTSearch": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "YouTubeMusicPlayer": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "apiToken",
+      "discordAppId",
+      "showAlbumArt",
+      "showElapsedTime",
+      "showOpenButton",
+      "showPanel",
+      "showRichPresence",
+      "useListeningStatus",
+      "wsPort"
+    ]
+  },
+  "Weather": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/http"
+    ],
+    "upstreamSettings": []
+  },
+  "RedditMentions": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "RomajiTranslator": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "TiktokViewer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "QuickSearch": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/http"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterClock": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterUserDates": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterStats": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/DataStore",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "Clapify": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities"
+    ],
+    "upstreamSettings": []
+  },
+  "ClapMessage": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities"
+    ],
+    "upstreamSettings": []
+  },
+  "Emojifier": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "CodeBlockButton": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ColoredTextBuilder": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "SplitMessages": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterSplitLargeMessages": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "EmojiDL": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "EmojiStatsbywoodbloom": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload"
+    ],
+    "imports": [
+      "@vendetta/metro",
+      "@vendetta/patcher",
+      "@vendetta/plugin"
+    ],
+    "upstreamSettings": []
+  },
+  "TextReact": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "YouTubeLinkCollector": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "OpenInYouTube": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VoiceUserCount": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "VoiceUsersCounter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VoiceChatFinder": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VoiceUserSearch": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addContextMenuPatch",
+      "commands",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "autoJoinOnEnter",
+      "enableFuzzySearch",
+      "modalWidth",
+      "searchDelay",
+      "shortcut",
+      "showAvatars",
+      "showChannelMemberCount",
+      "showOfflineUsers"
+    ]
+  },
+  "VoiceChatMention": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@utils/discord",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "VoiceChannelLinker": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VoiceChannelPanel": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/Logger",
+      "@utils/css",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "logSize",
+      "offsetBottom",
+      "offsetLeft",
+      "popoutAlwaysOnTop",
+      "popoutFrameless",
+      "popoutTransparent",
+      "showJoins",
+      "showLog",
+      "width"
+    ]
+  },
+  "VoiceChatPanel": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VoiceQualityHUD": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "VoiceNetLab": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/EwogI18n",
+      "@utils/Logger",
+      "@utils/constants",
+      "@utils/css",
+      "@utils/discord",
+      "@utils/misc",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "VoiceUtilities": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VoiceChatUtils": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/Logger",
+      "@utils/clipboard",
+      "@utils/discord",
+      "@utils/misc",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "waitAfter",
+      "waitSeconds"
+    ]
+  },
+  "VoiceCockpit": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "stop"
+    ],
+    "imports": [
+      "@api/HeaderBar",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "dockSide",
+      "panelWidth",
+      "showActivityMeter",
+      "showSpeakers",
+      "showVoiceControls"
+    ]
+  },
+  "GetScreenShareLink": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterFriendCount": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FriendsSorter": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "sortBy"
+    ]
+  },
+  "FriendsSortAssistant": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FriendCloud": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@utils/Logger",
+      "@utils/constants",
+      "@utils/i18n",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "FriendNamesEverywhere": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ShowAllActivities": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ActivityCondenser": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "UserStatusDisplay": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "StatusEverywhere": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Displayonlinestatus": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "StatusAvatar": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/UserSettings",
+      "@utils/Logger",
+      "@utils/types",
+      "@utils/web",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterStatusIndicator": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "enmity/api",
+      "enmity/components",
+      "enmity/managers",
+      "enmity/metro",
+      "enmity/modules",
+      "enmity/patcher",
+      "enmity/utilities"
+    ],
+    "upstreamSettings": []
+  },
+  "ActivityIcons": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChannelMemberDisplayFix": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ShowServerCount": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ShowIDs": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "badgeColor",
+      "copiedColor",
+      "ignoreBots"
+    ]
+  },
+  "ShowAllRoles": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "RoleFilter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RoleChanges": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/DataStore",
+      "@api/EwogI18n",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "lookupActor",
+      "offline"
+    ]
+  },
+  "ViewRawEnhanced": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/discord",
+      "@utils/margins",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "autoFormat",
+      "cleanSensitiveData",
+      "clickMethod",
+      "defaultTab",
+      "enableDiff",
+      "enableEdit",
+      "enableExport",
+      "enablePreview",
+      "enableSearch",
+      "expandByDefault",
+      "exportFormat",
+      "indentSize",
+      "maxHistoryEntries",
+      "saveHistory",
+      "showMetadata",
+      "showTimestamps",
+      "syntaxHighlight",
+      "validateOnEdit",
+      "viewHistory"
+    ]
+  },
+  "SearchUserMessages": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addContextMenuPatch",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "searchCurrentChannel"
+    ]
+  },
+  "SearchExporter": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ThreadNavigator": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/misc",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ThreadFileReply": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "channelId1",
+      "channelId2",
+      "delayMs",
+      "enabled1",
+      "enabled2",
+      "includeFirstPost",
+      "reply1",
+      "reply2",
+      "replyToMessage",
+      "rulesJson",
+      "rulesPanel"
+    ]
+  },
+  "QuickLastMessage": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "QuickClips": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/Commands",
+      "@api/ContextMenu",
+      "@api/MessageEvents",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "FavouriteVideos": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FavouriteImages": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FavouriteMedia": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Styles",
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "FavouriteFiles": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FavouriteSnippets": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FavoriteServers": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "flux",
+      "patches",
+      "start"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "PinnedServers": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start"
+    ],
+    "imports": [
+      "@api/DataStore",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "FavoriteGifCollection": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addContextMenuPatch",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "defaultEmptyCollectionImage",
+      "exportGifs",
+      "importGifs"
+    ]
+  },
+  "GifSourcePlus": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GifTools": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus",
+      "patches"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "GifManager": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addContextMenuPatch",
+      "flux",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@api/index",
+      "@utils/constants",
+      "@utils/modal",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "alwaysAnimateStickers",
+      "backupExpressions",
+      "defaultEmptyCollectionImage",
+      "exportGifs",
+      "exprBackupStatus",
+      "gifPasteHint",
+      "importGifs",
+      "pickerHeight",
+      "pickerWidth",
+      "purgeTrash",
+      "showFormatOutlines"
+    ]
+  },
+  "StickerSnatcher": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "StickerHub": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "StickerBox": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@utils/Logger",
+      "@utils/css",
+      "@utils/types",
+      "@utils/web",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "LinkEmbedFixer": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "FixupSocialEmbeds": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@api/MessageEvents",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "hostReplacements"
+    ]
+  },
+  "GifVideoPlayer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VideoPlayer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VideoLooper": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "CountryInfo": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GoogleSearchReplace": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Countdown": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "FriendTimes": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/ContextMenu",
+      "@api/MessageDecorations",
+      "@api/PluginManager",
+      "@api/Settings",
+      "@utils/renuxcord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "clock",
+      "showInChat",
+      "zones"
+    ]
+  },
+  "TimezoneDB": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterProfile": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChatKeeper": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/modal",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "QuickSwitcherPins": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChatMacro": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Notes": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/modal",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "Notepad": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/ContextMenu",
+      "@api/DataStore",
+      "@api/Settings",
+      "@utils/discord",
+      "@utils/renuxcord",
+      "@utils/renuxcordHotkeys",
+      "@utils/renuxcordTime",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "hotkey"
+    ]
+  },
+  "FriendLink": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "registerCommand",
+      "startPlugin",
+      "unregisterCommand"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "FriendLinks": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "FavoriteGifs": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MediaFavourites": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/Logger",
+      "@utils/css",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "starButton"
+    ]
+  },
+  "QuickTools": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@utils/discord",
+      "@utils/renuxcord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "MessageBoard": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "HideAttachments": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/DataStore",
+      "@api/MessagePopover",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "HideCall": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "hiding"
+    ]
+  },
+  "HideCallButtons": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideChatIcons": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideClientBadges": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Badges",
+      "@api/PluginManager",
+      "@api/Settings",
+      "@utils/Logger",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "blockDonorLists",
+      "hideAll",
+      "hideEquicord",
+      "hideNitroBoost",
+      "hideOtherMods",
+      "hidePlugins",
+      "hideVencord",
+      "keepContributors",
+      "keepOwn"
+    ]
+  },
+  "HideDmList": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "stop"
+    ],
+    "imports": [
+      "@api/ChatButtons",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "HideEmbedLink": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideFriendRequestBadge": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addContextMenuPatch",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/index",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "HideFriends": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/Logger",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "hiddenList",
+      "hiddenUsers",
+      "hideFromActiveNow",
+      "hideFromDmList",
+      "hideFromFriendsList",
+      "showHiddenTab"
+    ]
+  },
+  "HideGifLabel": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "HideGiftIcon": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideGuildMenu": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideHelpButton": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideIconBadge": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideLockedEmojis": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideMediaEverywhere": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addContextMenuPatch",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "autoplayGifs",
+      "blockedUrls",
+      "dragToPeek",
+      "placeholderImage",
+      "placeholderUrl",
+      "showMediaFilename",
+      "urlHashMap"
+    ]
+  },
+  "HideMerchlinkinSettings": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideMutedServers": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideMutedVoiceIndicator": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "HideNitroUpsell": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideNitroUpsellfromchatboxes": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 9,
+    "hooks": [
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideNSFWChannels": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideQuests": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideRecordButton": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "enmity/managers",
+      "enmity/metro",
+      "enmity/modules",
+      "enmity/patcher",
+      "enmity/utilities"
+    ],
+    "upstreamSettings": []
+  },
+  "HideServersChannelsRedux": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HideUI": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "loadCSS",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities"
+    ],
+    "upstreamSettings": []
+  },
+  "Removeallembeds": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands"
+    ],
+    "imports": [
+      "enmity/api",
+      "enmity/components",
+      "enmity/managers",
+      "enmity/metro",
+      "enmity/patcher"
+    ],
+    "upstreamSettings": []
+  },
+  "RemoveBlockedMessages": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RemoveBlockedUsers": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RemoveChatButtons": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RemovePIPVideo": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RemoveNoRole": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "RemoveTemplateStageBadges": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "DisableStickerSuggestions": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "NoBulletPoints": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "NoLinkInvites": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "NoMirroredCamera": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "NoMoreClutter": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "noBadges",
+      "noGiftButton",
+      "noMutuals",
+      "noNitroButton",
+      "noPlayAgainTab",
+      "noProfileDecorations",
+      "noPronouns",
+      "noShopButton"
+    ]
+  },
+  "NoRipple": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "NoScreensharePreview": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "NoStoreUpsells": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "hideNitro",
+      "hideNitroUpsells",
+      "hideQuests",
+      "hideReferralPopups",
+      "hideShop"
+    ]
+  },
+  "NoTypingGradient": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "observerInterval",
+      "removeAtBottom",
+      "removeNotAtBottom"
+    ]
+  },
+  "NoTypingIndicators": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChatButtonsBegone": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterChatbox": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterChannelList": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterChatNames": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterBioText": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "enmity/api",
+      "enmity/managers",
+      "enmity/metro",
+      "enmity/modules",
+      "enmity/patcher"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterCodeblocks": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterCodeBlock": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/constants",
+      "@utils/dom",
+      "@utils/logger",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterDMs": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterEmbeds": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": [
+      "instagram",
+      "platform",
+      "reddit",
+      "tiktok",
+      "twitter",
+      "youtube"
+    ]
+  },
+  "BetterEmojis": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterEmoteSizes": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterGif": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterInbox": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Styles",
+      "@utils/Logger",
+      "@utils/css",
+      "@utils/discord",
+      "@utils/misc",
+      "@utils/react",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterNotesBox": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterNsfwTag": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterPiP": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterSearchPage": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Betterservertags": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "onUnload"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterSidebar": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@api/api",
+      "@api/interfaces",
+      "@utils/constants",
+      "@utils/dom",
+      "@utils/logger",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterSpotifyEmbed": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterStatusIndicators": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/components",
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/modal",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "BetterStreamZoom": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "crops",
+      "fillOnZoom"
+    ]
+  },
+  "BetterSyntax": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterTypingIndicator": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterTypingUsers": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterYouBar": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "settings",
+      "start"
+    ],
+    "imports": [],
+    "upstreamSettings": [
+      "showFavorites",
+      "showSettings"
+    ]
+  },
+  "BetterPrivacy": {
+    "framework": "Other",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BlurStreamer": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@api/Styles",
+      "@utils/css",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "blurAmount",
+      "blurContent",
+      "blurDMHeader",
+      "blurDMList",
+      "blurMessages",
+      "blurSenders",
+      "blurTimestamps",
+      "onlyInDMs",
+      "onlyInStreamerMode",
+      "revealOnHover"
+    ]
+  },
+  "CollapseLong": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "maxLines"
+    ]
+  },
+  "LongMessageCollapser": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "CollapsibleSidebar": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/DataStore",
+      "@api/Styles",
+      "@utils/css",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "ColorBlindModes": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "mode"
+    ]
+  },
+  "CustomTextGradients": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "backupActions",
+      "presetsJson"
+    ]
+  },
+  "DmMediaSpoiler": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/lazy",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "Enhancecodeblocks": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ExpressionPickerFocus": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "FontSwapper": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "FullScreenSearch": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "GifKiller": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "onLoad",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "HighContrastFocus": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "color",
+      "thickness"
+    ]
+  },
+  "HighlightCode": {
+    "framework": "Mobile",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [
+      "enmity/api",
+      "enmity/managers",
+      "enmity/metro",
+      "enmity/modules",
+      "enmity/patcher"
+    ],
+    "upstreamSettings": []
+  },
+  "ImprovedCodeBlocks": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MinimalCallBar": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "clickAction",
+      "displayMode",
+      "expandWhenViewing",
+      "hoverDelay",
+      "keepBarWhenExpanded",
+      "keybind_cycleMode",
+      "keybind_cycleMode_enabled",
+      "keybind_expandCollapse",
+      "keybind_expandCollapse_enabled",
+      "maxVisibleAvatars",
+      "responsiveAvatars",
+      "showCamera",
+      "showDeafen",
+      "showMic",
+      "showOverflow",
+      "showScreenshare",
+      "showVoiceTextChat",
+      "tooltipChannel",
+      "tooltipDuration",
+      "tooltipUsers"
+    ]
+  },
+  "MoreObviousDMs": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "MuteMentionBadge": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "mutedChannelIds",
+      "mutedChannelsList",
+      "mutedGuildIds",
+      "mutedGuildsList"
+    ]
+  },
+  "OldReply": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/MessageEvents",
+      "@api/Settings",
+      "@utils/discord",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "maxLength",
+      "mention"
+    ]
+  },
+  "PinnedMessageIcons": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "QuietBottomBar": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "Readability": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "font",
+      "fontScale",
+      "letterSpacing",
+      "lineHeight",
+      "maxWidth"
+    ]
+  },
+  "ScrollableAutocomplete": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/util",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "ServerShapes": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "SmoothChat": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "flux"
+    ],
+    "imports": [
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "SmoothServerList": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "SquareNotificationAvatars": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "WiderUserArea": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ServerLabels": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "autoCollapseFolder",
+      "behaviorHeader",
+      "fontColor",
+      "fontFamily",
+      "fontFamilyColorRow",
+      "fontSize",
+      "fontSizeWeightRow",
+      "fontWeight",
+      "labelRadius",
+      "labelRadiusWidthRow",
+      "labelStyleHeader",
+      "maxWidth",
+      "showTreeConnector",
+      "typographyHeader"
+    ]
+  },
+  "DiscordColumnResizer": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "injectCSS",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "StreamPrivacy": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/EwogI18n",
+      "@api/HeaderBar",
+      "@api/Notifications",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/lazy",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "blurAmount",
+      "blurMessages",
+      "blurServers",
+      "unblurOnHover"
+    ]
+  },
+  "StreamZoomFill": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@utils/constants",
+      "@utils/lazy",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": []
+  },
+  "StreamCropper": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "StreamGuard": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "contextMenus",
+      "flux",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "allowTyping",
+      "autoEnable",
+      "blurServers",
+      "blurStrength",
+      "failSafe",
+      "revealDuration",
+      "safetyMode",
+      "showIndicator",
+      "suppressNotifications"
+    ]
+  },
+  "StreamerModeHideGuilds": {
+    "framework": "Powercord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "pluginWillUnload",
+      "startPlugin"
+    ],
+    "imports": [
+      "powercord/entities",
+      "powercord/injector",
+      "powercord/webpack"
+    ],
+    "upstreamSettings": []
+  },
+  "CleanCord": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/Logger",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "autoClearMentions",
+      "debugMode",
+      "hiddenFolders",
+      "hiddenServers",
+      "hideInQuickSwitcher",
+      "onlyHideInStream",
+      "showOptions",
+      "suppressionMode"
+    ]
+  },
+  "Focus": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "commands",
+      "flux",
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Commands",
+      "@api/ServerList",
+      "@utils/types"
+    ],
+    "upstreamSettings": []
+  },
+  "CustomWordmark": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "ChatInputUI": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "floatingComposer",
+      "glassCodeblocks",
+      "modernReplies"
+    ]
+  },
+  "ImageZoom": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/native",
+      "@utils/types"
+    ],
+    "upstreamSettings": [
+      "invertScroll",
+      "nearestNeighbour",
+      "saveZoomValues",
+      "size",
+      "square",
+      "zoom",
+      "zoomSpeed"
+    ]
+  },
+  "ServerDeclutter": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "contextMenus",
+      "flux",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/ContextMenu",
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "archiveFolderName",
+      "deadDays",
+      "leaveInterval",
+      "panel",
+      "requestInterval",
+      "staleDays",
+      "tracking"
+    ]
+  },
+  "BadgeStyler": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches",
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "accountAgeProfiles",
+      "accountAgeTier",
+      "gameTimeProfiles",
+      "gameVarietyProfiles",
+      "gameVarietyTier",
+      "profilePreferencesMigrated",
+      "selectedTier",
+      "streamingProfiles",
+      "streamingTier"
+    ]
+  },
+  "ColorfulUsernames": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "DiscordFont": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterIcons": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterBottom": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "BetterSpotifyCard": {
+    "framework": "Vencord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "patches"
+    ],
+    "imports": [
+      "@api/Settings",
+      "@utils/constants",
+      "@utils/types",
+      "@webpack/common"
+    ],
+    "upstreamSettings": [
+      "artistSeparator",
+      "onlyShowMainArtist",
+      "showAlbumName"
+    ]
+  },
+  "UnreadBadgesRedux": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "settings",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "VoiceChatFocus": {
+    "framework": "BetterDiscord",
+    "syntaxErrors": 0,
+    "hooks": [
+      "addStyle",
+      "start",
+      "stop"
+    ],
+    "imports": [],
+    "upstreamSettings": []
+  },
+  "Roledividers": {
+    "framework": "Replugged",
+    "syntaxErrors": 0,
+    "hooks": [
+      "start",
+      "stop"
+    ],
+    "imports": [
+      "replugged"
+    ],
+    "upstreamSettings": []
+  }
+}

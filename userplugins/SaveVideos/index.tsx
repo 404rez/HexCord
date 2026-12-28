@@ -7,7 +7,7 @@
 import definePlugin from "@utils/types";
 import { Button } from "@components/Button";
 import { Menu, MessageStore, Modal, openModal, closeModal, SelectedChannelStore, UserStore, useState, useEffect } from "@webpack/common";
-import { attachmentUrl, readAttachment } from "../../prismdock/files11";
+import { attachmentUrl, readAttachment } from "../../hexcord/files11";
 import { saveFile } from "@utils/web";
 import { zipSync } from "fflate";
 import type { MessageAttachment } from "@vencord/discord-types";

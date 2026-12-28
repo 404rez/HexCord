@@ -5,7 +5,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 import definePlugin from "@utils/types";
-import { preview, type PreviewProps } from "../../prismdock/files11";
+import { preview, type PreviewProps } from "../../hexcord/files11";
 import { React, useMemo } from "@webpack/common";
 const allowed = new Set("p b i strong em pre code blockquote ul li ol h1 h2 h3 h4 h5 h6 small sub sup br hr div span table tbody tr th td".split(" "));
 function project(node: Node, depth: number, budget: { left: number; }): React.ReactNode {

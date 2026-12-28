@@ -1,4 +1,5 @@
 {
+  "src/plugins/_api/badges/index.tsx": "80df15886b6c0621cbf0797afb5bc861fdbf162ebf47ba6c469e5cc8f0c05bf3",
   "browser/manifest.json": "146ffb7504e5c486853cb1556ea7963ebc61bbc374b9dd512ef7be956023e8dc",
   "browser/manifestv2.json": "3c6a3ab3a981365575076a5f4dea0c867cdaba8cf5705dae129a17b56d731620",
   "src/api/Settings.ts": "feb80531c3abcf1b93b960a01a6b5febff735967f1c1f991c5e8fbd9f815a119",

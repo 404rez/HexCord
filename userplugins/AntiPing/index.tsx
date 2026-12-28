@@ -12,7 +12,7 @@ import definePlugin, { OptionType } from "@utils/types";
 import type { Guild, MessageJSON, User } from "@vencord/discord-types";
 import { ChannelStore, GuildMemberStore, Menu, RelationshipStore, showToast, UserStore } from "@webpack/common";
 
-import { localFilter } from "../../prismdock/filter09";
+import { localFilter } from "../../hexcord/filter09";
 
 const logger = new Logger("AntiPing");
 

@@ -6,7 +6,7 @@
  */
 import definePlugin from "@utils/types";
 import { Button } from "@components/Button";
-import { preview, type PreviewProps } from "../../prismdock/files11";
+import { preview, type PreviewProps } from "../../hexcord/files11";
 import { useState,useEffect } from "@webpack/common";
 export function wav(samples:Float32Array){
     const bytes=new Uint8Array(44+samples.length*2);

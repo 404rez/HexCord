@@ -1,0 +1,52 @@
+{
+  "ChromeTabs": [
+    "Chat",
+    "Keep a session list of message tabs and jump back to them.",
+    "TestCord"
+  ],
+  "CreateTheme": [
+    "Chat",
+    "Export a Discord CSS accent theme from a six-digit hex color.",
+    "OpenCord"
+  ],
+  "IdlePage": [
+    "Chat",
+    "Cover Discord with a local away screen until dismissed.",
+    "TestCord"
+  ],
+  "ServerCloner": [
+    "Chat",
+    "Export a reference blueprint of visible channels and categories. Does not create servers.",
+    "Illegalcord"
+  ],
+  "ServerFolderIcons": [
+    "Chat",
+    "Export a list of server icon URLs for organizing folders.",
+    "nightcord"
+  ],
+  "ExpressionCloner": [
+    "Chat",
+    "Save a server emoji reference sheet with CDN links.",
+    "Endcord"
+  ],
+  "SummarizeAI": [
+    "Chat",
+    "Extract representative sentences from loaded chat locally using word frequency.",
+    "Esharq"
+  ],
+  "PrivateBrowser": [
+    "Chat",
+    "Open a DuckDuckGo search for selected text. Uses the default browser session.",
+    "nightcord"
+  ],
+  "SelfReactCommand": [
+    "Chat",
+    "Draft a row of reaction emoji found on a message.",
+    "OpenCord"
+  ],
+  "TsundereTalk": [
+    "Chat",
+    "Draft a playful stammer and denial using the selected text.",
+    "Esharq"
+  ]
+}

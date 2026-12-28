@@ -8,7 +8,7 @@ import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
 import { Button } from "@components/Button";
 import { ChannelStore, MessageStore, NavigationRouter, RelationshipStore, UserStore, useState } from "@webpack/common";
-import { localFilter } from "../../prismdock/filter09";
+import { localFilter } from "../../hexcord/filter09";
 const settings = definePluginSettings({
     all: { type: OptionType.BOOLEAN, default: false, description: "Include unknown human senders as well as bots" },
     quiet: { type: OptionType.BOOLEAN, default: true, description: "Request silent delivery for matches on this device" }

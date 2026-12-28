@@ -1,0 +1,367 @@
+# canonical upstream key | local operation | data format | exact supported behavior
+accountagebadge preview days Show account age in days
+creationdate preview account Show account creation date
+accountdetailsplus preview profile Show account name, ID and creation date
+avatariconviewer open avatar Open full-size avatar
+avatarutil copy avatar Copy 2048px avatar URL
+viewprofilepicture open smallAvatar Open compact profile picture
+copyprofilelink copy userUrl Copy Discord profile URL
+copyrolecolors copy color Copy member color
+copyservericonurl copy serverIcon Copy server icon URL
+copytag copy guildTag Copy a public server tag
+copyuserid copy uid Copy user ID
+copycode copy code Copy first code block or inline code
+copyasmarkdown copy md+jump Copy as Markdown with author and source link
+copyall copy txt Copy text with channel, time, author and files
+quickcopy copy draft Copy message text
+formattablemessagecopier copy log Copy as a dated transcript line
+chatuseridsredux preview uid Show author ID
+useridinfo preview uid+account Show user ID with its creation time
+userdetails preview profile+joined Show account details and server join date
+userinsights preview days+joined Show account age and server join date
+userintel preview profile+bot Show public account details and bot status
+userlookup open userUrl Open Discord profile
+usernamedisplay preview username Show original username
+usersummary preview profile+roles Show user and role summary
+userexporter file authorMsg Export author and selected message as JSON
+showusername copy nickname Copy nickname and account names
+shownames preview nickname Show local and global names
+displayusernames copy username+uid Copy username and ID
+removenicknames preview userUrl+username Show account link and original username
+botinfo preview bot Show user, bot or webhook status
+expandedusertags preview bot+uid Identify author type and account ID
+extendedinfo preview profile+channel Show author and channel information
+showallidsadvanced copy uid+msgId+channelId+serverId Copy author, message, channel and server IDs
+linkprofilepicture copy avatarMd Copy Markdown profile image
+openprofileimages open banner Open profile banner when available
+viewprofileimages preview avatar+banner Show avatar and banner URLs
+linkprofilebanner copy banner Copy cached banner link
+avatariconviewerv2 copy smallAvatar Copy compact avatar URL
+customizableavatardpi preview smallAvatar+avatar Show compact and full resolution avatar links
+colorindicator preview rgb Show RGB from a hexadecimal color
+colortooltips copy rgb Copy hexadecimal color as RGB
+betterrolecolors preview roles+color Show assigned role mentions and role color
+ownertag preview owner Check whether author owns this server
+rightclickroleforid copy roleIds Copy assigned role IDs
+roleinfo preview roleIds+color Show author role IDs and color
+rolemembersclick preview nickname+roles Show this member's assigned roles
+rolementionfix copy roles Copy author role mentions
+serverdetails preview server Show server ID, creation date and description
+betterserverdetails preview server+serverIcon Show server details with icon link
+serverinsights preview serverDate+owner Show server creation time and owner check
+servertools copy server Copy server information
+guilddata file server Export server metadata
+guildprofile preview server+channelPath Show server profile and current channel
+detailedservertooltips preview server+serverIcon+channel Show a detailed server and channel card
+betterguildtooltip preview serverDate Show server creation time
+guildcounter preview servers Count joined servers
+guildtextlist preview serverList List joined servers alphabetically
+serversorter copy serverList Copy alphabetized server list
+channelstats preview channel Show channel name, topic, ID and creation time
+channelinsights preview channelDate Show channel creation date
+serverchannelmap copy channelPath Copy the server, channel and topic
+linkchannels copy channelMention Copy a channel mention
+channelspreview preview topic Preview channel topic
+channelhistory collection channelPath Collect a session history of chosen channels
+favoritechannels collection channel Save favorite channel details this session
+recentchannels collection channelId Save channel IDs in visit order
+pinchannels collection jump Pin channel return links for this session
+channelmediagallery collection images Collect image links from selected channel messages
+channelexporter file channel+txt Save channel metadata and this message
+chatexporter file jsonMsg Export one message as JSON
+chatexportertxt file txt Save one message as plain text with file links
+chatarchive collection log Archive selected transcript lines for this session
+exportchat file md Save one chat message as Markdown
+visiblemessageexporter file quoted Save a visible message as an attributed quote
+dexport file serverList Export joined server names as text
+messagedump file jsonMsg+links Save message record and extracted links
+messageextractor copy links Extract all distinct links
+messageindex collection urlMd Index selected message links by user and channel
+inspectmessages preview jsonMsg Inspect message JSON
+viewraw2 preview draft+files Inspect raw text and attachment URLs
+quickinspector preview msgId+uid+channelId Show message, author and channel IDs
+messagepreview preview draft Preview text without Discord formatting
+messageutilities copy msgId+jump Copy message ID and permalink
+bettermessageutilities copy log+jump Copy timestamped message and permalink
+messagelinkembed copy urlMd Copy labeled message link
+previewmessagelinks preview jump Show canonical message link
+replychainviewer preview reply Show the parent message link
+betterreplies copy reply Copy parent message URL
+quickreplies draft quote Insert quoted text in the active draft
+betterquoter draft quoted Draft a timestamped quote
+customquoter copy quoted Copy a quote with author and timestamp
+quoting draft quoteLink Draft a quote with a source link
+quicktext draft draft Insert selected text into the current draft
+quickmessagesreborn collection quote Save reusable quotes this session
+savedtexts collection draft Save reusable text snippets this session
+snippetlibrary collection code Collect code snippets this session
+quicknotes collection txt Keep selected messages as session notes
+messagenotes collection draft+jump Save message text with a return link
+messagetodos collection urlMd+draft Make a session task list from messages
+channelscratchpad collection channelPath+draft Keep selected notes with channel context
+notedusers collection profile Save public profile notes for this session
+friendnotes collection username+draft Collect notes from friends' messages
+servernotes collection server+draft Keep server-tagged notes this session
+bookmarktags collection channelPath+jump Bookmark messages by channel
+personalpins collection quoted+jump Keep personal pins this session
+holynotes collection md Collect selected Markdown notes
+userMark collection userUrl Mark profile links this session
+messageplanner timer 30 Remind me about this message in 30 minutes
+remindmelater timer 15 Remind me in 15 minutes
+reminders timer 60 Remind me in one hour
+reminder timer 10 Remind me in ten minutes
+timer timer 5 Start five-minute message timer
+watertime timer 45 Set a 45-minute water reminder
+focussessions timer 25 Start a 25-minute focus session
+alarm timer 20 Set a 20-minute reminder
+dateviewer preview stamp Show local message date and time
+betterdateviewer preview stamp+unix Show local and Unix timestamps
+messagetimestampsredux preview elapsed Show message age in seconds
+lastmessagedate preview stamp+username Show the selected message's time and author
+timestampbuilder draft local Insert full Discord timestamp
+timestamphelperbywoodbloom copy local Copy Discord timestamp
+timecord preview timestamp Preview local HH:MM as Discord time markup
+clock preview clock Show local clock
+worldclock preview world Show time in four cities
+discordclock copy clock Copy current local time
+chatclock draft clock Insert current local time
+serverclock copy utc Copy current UTC clock
+timestampfilenames copy unix+fileNames Copy timestamp and filenames
+emojistatistics preview emojiStats Count custom emoji and distinct IDs
+emojiusagestats preview emojiStats+emojiNames Show custom emoji usage and names
+emojiutilities copy emoji Copy custom emoji markup
+emojishelf collection emoji Collect custom emoji this session
+emojidumper file emoji Export custom emoji markup
+taggedemojis copy emojiNames Copy emoji name tags
+sendstickersaslinks draft sticker Insert sticker links into a draft
+stickersaver copy sticker Copy sticker image links
+channelstickersrevenge collection sticker Collect sticker URLs this session
+reactionlibrary collection react Keep reaction tallies this session
+showimagedetails preview imageSize Show dimensions of image attachments
+betterfileviewer preview fileSize Show attachment filenames and sizes
+filepreviewer preview fileNames+fileSize Show file list with sizes
+smartattachments copy attachmentMd Copy formatted attachment links
+attachmentscanner preview fileSize+files Inspect filenames, sizes and source URLs locally
+downloadallimages file images Save image URLs to a text file
+saveallattachments file files Save attachment URLs to a text file
+saveallfiles file fileNames+files Save file names and URLs
+saveallimages collection images Save selected image links for this session
+imagegallery collection imageSize+images Collect image links with dimensions
+imagebrowser open images Open first image attachment
+imagepreview preview images Preview image URLs
+imageutilities copy images Copy all image URLs
+imagecompare preview images+imageSize Compare image URLs and dimensions
+imagefolder collection attachmentMd Collect attachment links as Markdown
+imageemote draft images Insert image links into the draft
+betterimageviewer open images+files Open first image or attachment
+betterimagepopups open images+avatar Open first image or author avatar
+mediaalbum collection media Collect attachments and embedded media URLs
+mediafavorites collection files Save favorite attachments this session
+mediagallery preview media List media and embed URLs
+mediagrab copy media Copy media and embed URLs
+mediasaver file media Save media URL list
+mediashortcut open media Open first media link
+mediavault collection media+stamp Keep dated media URLs this session
+mediaviewer open files Open first attachment
+directdownload open files+fileNames Open attachment for browser download
+quickdownload open images+video Open first image or video
+quickSave collection fileNames+files Save filenames and links this session
+codedownloader file code Save first code snippet as text
+gifnames preview gif Show GIF URLs and filenames
+gifbrowser open gif Open first GIF
+giftochatinput draft gif Insert GIF URL into draft
+gifattachlink copy gif Copy GIF links
+gifsaver file gif Save GIF URL list
+gifvault collection gif Save GIF links this session
+giftags collection username+gif Save GIF links by author
+savechannelgifs collection channelPath+gif Save channel-tagged GIF links
+embedcopier copy embedText Copy embedded text and URLs
+embedmoreimages preview embedUrls Show embed destinations
+linkcards preview embedText Show a text preview of rich links
+linkenricher copy x Rewrite X or Twitter links to vxtwitter
+linksafety preview domains Inspect distinct hostnames locally
+linkshield copy domains Copy distinct hostnames
+quickopenlink open links Open first HTTPS link
+urlbar preview links Show message links
+embedaudiolink copy audio Copy audio attachment URLs
+voiceMessage open audio Open an audio attachment
+videoloop video loop Toggle looping on message video
+videospeed video speed Cycle playback speed from 1× to 2×
+videopopout video pip Open video in picture-in-picture
+videofitbeta video fit Toggle cover and contain
+mediacontrols video pause Toggle playback
+bettermediaplayer video mute Toggle video mute
+hidemeSSage mark hide Hide this message locally until disabled
+spoilershield mark blur Blur this message locally
+highlightself mark highlight Toggle local outline on a message
+stickymessage mark pin Mark this message with a gold bar
+spamcollapse mark fade Fade this message locally
+uwuifier preview uwu Preview soft consonants and an uwu suffix
+uwuspeak draft uwu Draft uwu speech
+owoify preview owo Preview an OwO transformation
+owocord copy owo Copy OwO text
+mock preview mock Alternate uppercase and lowercase
+mockify copy mock Copy alternating case
+sarcasmconverter draft sarcasm Add a sarcasm marker in the draft
+zalgofilter preview zalgo Strip stacked combining marks
+fancytext preview small Preview small capitals
+spacetyping draft spaced Space out each character
+customverticalwriter copy vertical Copy vertical text
+textfx preview bubble Preview circled letters
+enhancedtexts draft italic Draft mathematical italic letters
+cleanurls copy clean Strip common advertising parameters
+removetrackingurl preview clean Preview links without tracking fields
+linkcleaner copy strip Remove query strings and fragments
+canarylinks copy canary Convert Discord links to Canary
+openlinksindiscord copy stable Convert Canary and PTB channel links to stable
+instagram site instagram Open Instagram in a browser tab
+tiktok site tiktok Open TikTok in a browser tab
+autosilentmessage draft silent Draft a silent message
+alwayssilent copy silent Copy text prefixed with @silent
+spoileralert draft spoiler Draft text as a spoiler
+linenumbers preview numbered Number lines of text
+bettermarkdown copy raw Escape Markdown punctuation
+markdownpreview preview markdown Preview without common formatting markers
+betterformatting draft raw Insert escaped formatting in the draft
+pastehelper collection draft+username Collect reusable phrases with attribution
+cleanpastedcodeindents copy indent Remove common leading indentation
+csvtablepreview preview table Preview CSV or TSV as Markdown
+markdowntablerenderer preview align Align pipe-separated table columns
+snowflakeinfo preview age Show a selected Discord ID's creation time
+charcounter preview count Count Unicode characters
+bettercharcounter preview count+stat Show character, line, word and byte counts
+readingtime preview reading Estimate reading time
+statisticcounter preview stat Show basic text statistics
+chatanalytics preview reading+stat Show reading and message statistics
+encodertools copy encode Encode text for a URL
+base64 preview un64 Decode Base64 to UTF-8
+hex preview hex Show UTF-8 hexadecimal bytes
+jsonprettify preview json Pretty-print valid JSON
+bettercalculator preview maths Calculate one arithmetic expression
+mathhelper search wolfram Search selected formula on WolframAlpha
+turkishtextfixer copy turkish Repair common Turkish encoding errors
+shakespearean preview shake Preview archaic English substitutions
+autocatify draft cat Draft a cat-themed message
+trollify preview troll Preview leetspeak
+questionmarkreplacement copy question Replace question marks with emoji
+replacetimestampspowercord draft timestamp Insert local times as Discord timestamps
+readaloud speak 1 Read text using a local voice
+texttospeech speak 0.9 Speak slowly with a local voice
+bettertts speak 1.25 Read at 1.25× with a local voice
+googleit search google Search selected text on Google
+githubindiscord search github Search GitHub for selected text
+googletranslateoption search translate Translate selection to English on Google
+bingbilingualtranslator search bingTranslate Translate selection on Bing
+quicktranslate search deepl Translate selection in DeepL
+giphygifsearch search giphy Search selection on Giphy
+bringbacktenor search tenor Search selected text on Tenor
+spotifydiscovery search spotify Search selection on Spotify
+spotifytoytmusic track ytmusic Find embedded track title on YouTube Music
+spotifylyrics track lyrics Search Genius for an embedded song
+discordlyrics search lyrics Search selected lyrics on Genius
+ytsearch search youtube Search selection on YouTube
+youtubemusicplayer search ytmusic Find selected music on YouTube Music
+weather search weather Look up weather for selected city on Google
+twitchtools search twitch Search selected text on Twitch
+redditmentions search reddit Search Reddit for selected text
+romajitranslator search jisho Look up selected Japanese on Jisho
+tiktokviewer search tiktok Search selection on TikTok
+quicksearch search duck Search selected text on DuckDuckGo
+betterclock preview clock+utc Show local and UTC time together
+betteruserdates preview account+joined Show account creation and member join dates
+betterstats preview stat+emojiStats Count words, lines, bytes and emoji
+clapify copy clap Copy words separated by claps
+clapmessage draft clapcaps Draft uppercase words with claps
+emojifier draft regional Convert letters to regional indicator emoji
+codeblockbutton draft fenced Insert a fenced code block
+coloredtextbuilder copy ansi Copy cyan ANSI code block
+splitmessages preview split Preview 1900-character segments
+bettersplitlargemessages file split Save segmented text locally
+emojidl open dl Open first custom emoji on Discord CDN
+emojistatsbywoodbloom preview emojiCount Count custom emoji instances
+textreact copy regional Copy letters as regional emoji
+youtubelinkcollector collection youtube Collect YouTube links for this session
+openinyoutube open youtube Open first YouTube URL
+voiceusercount preview voiceCount Count current call participants
+voiceuserscounter preview voiceRoom+voiceCount Show current call name and count
+voicechatfinder preview voiceRoom Show current voice room
+voiceusersearch preview voiceNames List names in your current call
+voicechatmention draft voiceMention Draft a current voice channel mention
+voicechannellinker copy voiceLink Copy your current voice channel link
+voicechannelpanel preview voiceRoom+voiceNames List current voice room and participants
+voicechatpanel preview voiceRoom+voiceNames+voiceCount Show voice roster and total
+voicequalityhud preview ping Show current call ping
+voicenetlab preview voiceCount+ping Show call size and connection latency
+voiceutilities copy voiceRoom+voiceLink Copy current voice channel name and link
+voicechatutils copy voiceMention Copy current voice channel mention
+voicecockpit preview voiceRoom+ping Show call name and latency
+getScreenshareLink copy voiceLink+voiceRoom Copy current call URL and room name
+betterfriendcount preview friends Count current friends
+friendssorter preview friendList Show cached friends alphabetically
+friendssortassistant copy friendList Copy alphabetized friend names
+friendcloud preview friend+username Check friendship for selected author
+friendnameseverywhere preview friend+nickname Show friendship status and account names
+showallactivities preview activities List visible activities for this author
+activitycondenser preview username+activities Show a one-line activity summary with username
+userstatusdisplay preview status Show current presence status
+statuseverywhere preview username+status Show username and presence
+displayonlinestatus preview status+friend Show presence and friendship
+statusavatar preview status+avatar Show status and avatar URL
+betterstatusindicator preview status+activities Show status and public activities
+allactivities copy activities Copy public activity names
+activityicons preview activities+status Show active games and presence
+channelmemberdisplayfix preview nickname+joined Show cached member name and join date
+showservercount copy servers Copy the number of joined servers
+sortservers preview servers+serverList Show server count and alphabetical list
+showids preview uid+msgId+channelId+serverId Show user, message, channel and server IDs
+showallroles preview roleIds Show assigned role IDs
+rolefilter copy roles+roleIds Copy assigned roles with numeric IDs
+rolechanges collection username+roleIds Keep manual role snapshots this session
+viewrawenhanced preview jsonMsg+embedText Inspect selected message and embed fields
+searchusermessages copy replySearch Copy the search filter for this author
+searchexporter file log Save selected search result as a dated line
+threadnavigator copy channelPath+jump Copy thread path and message link
+threadfilereply draft attachmentMd Draft attachment links in Markdown
+quicklastmessage draft log Insert chosen message as a dated draft
+quickclips collection video Save video URLs this session
+favouritevideos collection video+username Save video links by author for this session
+favouriteimages collection images+username Collect image links by author this session
+favouritemedia collection media+username Save media links by author this session
+favouritefiles collection files+username Save attachment links by author this session
+favouritesnippets collection code+urlMd Collect code with source links for this session
+favoriteservers collection server Save chosen server details this session
+pinnedservers collection serverIcon+server Collect server information and icons this session
+favoritegifcollection collection gif+urlMd Save GIFs with source links for this session
+gifsourceplus copy gif+jump Copy GIF URLs with original message links
+giftools preview gif+imageSize Inspect GIF source and dimensions
+gifmanager collection gif+channelPath Group GIF links with channel context this session
+imageemote draft images Insert image URLs into a draft
+stickersnatcher open sticker Open sticker image on Discord CDN
+stickerhub preview sticker Show sticker URLs
+stickerbox collection sticker+username Save sticker links by author this session
+linkembedfixer copy ig Convert Instagram links for previews
+fixupsocialembeds copy tt Rewrite TikTok links for embedding
+gifvideoplayer open video Open attached video in browser
+videoplayer preview video Show message video links
+videolooper video loop Toggle video looping
+streamPictureInPicture video pip Request picture in picture for attached videos
+betterpip video pip Request floating video playback
+chattranslator search translate Translate selected text on Google
+countryinfo search wiki Look up a selected country on Wikipedia
+googleSearchReplace search bing Search selected text with Bing
+currencyconverter search wolfram Look up a selected currency conversion on WolframAlpha
+countdown timer 3 Start a three-minute countdown
+friendtimes preview world+clock Compare local time with four cities
+timezonedb preview world+utc Compare four time zones with UTC
+betterprofile preview nickname+avatar+banner Show profile names and image URLs
+chatkeeper collection draft+stamp Save selected text and date this session
+quickswitcherpins collection jump+channelPath Save channel jump links this session
+chatmacro collection draft+channelPath Store reusable channel phrases this session
+notes collection username+draft+jump Save notes with author and source link
+notepad collection stamp+quoted Store attributed quotes in session notepad
+friendlink copy userUrl+username Copy profile link and username
+friendlinks collection userUrl+username Save profile links for this session
+favoritegifs collection gif+stamp Collect GIF links with date
+mediafavourites collection media+urlMd Collect media with source links
+quicktools preview channel+profile+stamp Show channel, author and time
+messageboard collection urlMd+quoted Build a session board of quoted messages

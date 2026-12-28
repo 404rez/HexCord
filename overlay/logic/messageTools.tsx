@@ -53,7 +53,15 @@ const patch: NavContextMenuPatchCallback = (children, props) => {
         try { render(items, props); }
         catch { console.error("HexCord failed to build menu for " + name); }
     }
-    if (items.length) children.push(<Menu.MenuItem id={id} label="HexCord text tools">{items}</Menu.MenuItem>);
+    if (items.length > 40) {
+        const groups: typeof children = [];
+        for (let i = 0; i < items.length; i += 20) {
+            const part = items.slice(i, i + 20);
+            const first = String(part[0]?.props.label ?? "").split(" · ")[0];
+            groups.push(<Menu.MenuItem id={id + "-" + i} label={first + " … (" + part.length + ")"}>{part}</Menu.MenuItem>);
+        }
+        children.push(<Menu.MenuItem id={id} label="HexCord text tools">{groups}</Menu.MenuItem>);
+    } else if (items.length) children.push(<Menu.MenuItem id={id} label="HexCord text tools">{items}</Menu.MenuItem>);
 };
 
 export function registerMessageTool(name: string, render: NavContextMenuPatchCallback) {

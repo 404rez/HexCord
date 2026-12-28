@@ -6,7 +6,7 @@
  */
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
-import { inspect } from "../../prismdock/alerts09";
+import { inspect } from "../../hexcord/alerts09";
 import { ChannelStore, NavigationRouter, RelationshipStore, StreamerModeStore, UserStore } from "@webpack/common";
 const settings = definePluginSettings({
     dms: { type: OptionType.BOOLEAN, default: true, description: "Direct messages" },

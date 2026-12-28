@@ -1,0 +1,850 @@
+[
+  {
+    "name": "ChatCurtain",
+    "description": "Hide chat content until the pointer or keyboard focus returns to chat.",
+    "kind": "Interface",
+    "path": "AZIMHAN/HideAndShowChat/476a9cf55bd8a3d3f661a0877175c4eaa06ede10/HideAndShowChat.plugin.js",
+    "sha": "9d9acb42501b4d7b41dd2bc5e2a0da07ddbf5977e6f451bbf1a89ec99e8ceadb",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CurrentTime",
+    "description": "Display a local clock in the channel header.",
+    "kind": "Interface",
+    "path": "AkiVonAkira/VencordCurrentTime/30447bd92a9396d0645c14d64baa464651554a72/index.tsx",
+    "sha": "092c8cb72f1a18faa53ccab63e9bd966bebac74df53c3a3932308b72762a113e",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideMuteSoundboardIcon",
+    "description": "Hide muted soundboard glyphs throughout calls.",
+    "kind": "Interface",
+    "path": "Aristokratichno/HideMuteSoundboardIcon/14ae18221e3a783e7f631626b735d9f64f521299/index.tsx",
+    "sha": "7d06aa0038dc986dca1f2f89b3641b7828c03bf5273dbeb1a7b6ef0355a80b0f",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "NoModalAnimation",
+    "description": "Skip dialog entrance animations and transitions.",
+    "kind": "Interface",
+    "path": "AutumnVN/userplugins/585f67ddda7c064f42c31ea039958c5187c4a718/noModalAnimation.ts",
+    "sha": "198d7f42de2d463e9ab39c3a84111013c152a5648401d4ec75a2d784f0dd2cd7",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "RemoveGiftButton",
+    "description": "Hide the gift purchase button in the composer.",
+    "kind": "Interface",
+    "path": "Banaanae/Better-Discord-Plugins/8c38ad58cf5a55c2c2cfdf15e05ecf083c1026c3/RemoveGiftButton/RemoveGiftButton.plugin.js",
+    "sha": "ac90ccc23684b1c62f1099d437447e12b9cfef22f7a74b99e339764914f59c2d",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideBlockedMessages",
+    "description": "Hide collapsed blocked-message rows.",
+    "kind": "Interface",
+    "path": "BannerBomb/BetterDiscordThemes/c390ae8b183f13d67648ca3dfe454b29887be12d/plugins/HideBlockedMessages.plugin.js",
+    "sha": "562d2c17eea0eb3d419adb9112c0873dac2029402b5c99597c6a968a4ec4ee3b",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideVoiceVibes",
+    "description": "Hide voice channel status images in the channel list.",
+    "kind": "Interface",
+    "path": "Chryma/HideVoiceVibes/8b25d049bd9b355dc9ac30a30c88e97689ab9457/HideVoiceVibes.plugin.js",
+    "sha": "56c23d3079c738c60c89cdbf4881b4dbcb147d9d1cadb3c1befb495cf3a9f5a0",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CustomMessagePlaceholder",
+    "description": "Set your own composer placeholder on the Installed card for this session..",
+    "kind": "Interface",
+    "path": "CodeRadu/better-discord-plugins/b425f934358eff4a5693043f8c3939b40b76933e/CustomMessagePlaceholder/CustomMessagePlaceholder.plugin.js",
+    "sha": "1ec25660d4248dcbf03010b738e76ceed8732948b87b06d233aa8edc24abae63",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideTime",
+    "description": "Hide timestamps in chat messages.",
+    "kind": "Interface",
+    "path": "Drxvee/hidetime/b47313da571d797b6d7f883a5783f9ddab966955/HideTime.plugin.js",
+    "sha": "efeae464083824ab4410dc68abf37c549c26ccad445ffb02241a0326a6562695",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideAvatars",
+    "description": "Hide custom chat avatars for selected authors from the message menu.",
+    "kind": "Interface",
+    "path": "Everest3111/Vencord-hideAvatars/83c09dbe28d09fb4e04575d7e56c9a2516ec8cd5/index.tsx",
+    "sha": "100f1fb5d144036ad27c0e71e7ecb73ed8437128e9998bd96ffbaa7f15cebe57",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideSelectedFriends",
+    "description": "Hide selected friends with custom avatars in the Friends list using the user menu.",
+    "kind": "Interface",
+    "path": "HajiLight/hide-selected-friends/8c78f01d0ba7d4b59b328a6b7d7efe3208e15ef0/index.ts",
+    "sha": "6f0e6ee0a265cb43395793605cf805a80c21e3ab6870ac691c330cb8de54bac6",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideServersChannels",
+    "description": "Collapse server and channel navigation until hovered or focused.",
+    "kind": "Interface",
+    "path": "Hyperbot-one/hideServersChannels-plugin/6fd168aeb32a90d0117081ac8772e6faafcb53ba/hideServersChannels.plugin.js",
+    "sha": "e3ac63a3e2032c88f375c9b743cf8df6b5d5373fa1e5c49dc27f4013d7d9f86e",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "RemoveChatButtonsRedux",
+    "description": "Hide the composer GIF and sticker shortcuts.",
+    "kind": "Interface",
+    "path": "ITESaurabh/BetterDiscordPlugins/35664987430352b4d9fb764f935de8b16aefb94a/RemoveChatButtonsRedux/RemoveChatButtonsRedux.plugin.js",
+    "sha": "1abb3de840251eac0c7b74518e940a15be25b5dd4fdcb8b04b5db4e0fa9215ab",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideSidebarPro",
+    "description": "Collapse the channel sidebar until hovered or focused.",
+    "kind": "Interface",
+    "path": "JamesN-dev/HideSidebarPro/1f839b4365a5c831c31439cac27b0e494339dbc2/HideSidebarPro.plugin.js",
+    "sha": "3cf67a5389bf76281cd5367af80d154bbce7ec22d63cbfdace60fae91a7e3e18",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HighResProfileImages",
+    "description": "Open the message author's high resolution avatar from the message menu.",
+    "kind": "Interface",
+    "path": "Kawtious/HighResProfileImages/402830211b48dfd57ff4f4641722c29de2a9f279/HighResProfileImages.plugin.js",
+    "sha": "7f4189573fd5bad08e47e3c087bba279b05022e37ab28d7e343918dfecd1ebda",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideMemberStatus",
+    "description": "Hide activity lines in the server member list.",
+    "kind": "Interface",
+    "path": "KeplerXG/Hide-Member-Status/da0b7a6622c448232709fce504bff6167b14d1fd/HideMemberStatus.plugin.js",
+    "sha": "f6273e03029fab91a7c9ff4d13df5e91eff6a9cfde59fe7070b1647a9f20a1e3",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideMenuIcons",
+    "description": "Hide navigation icons in the private channel list.",
+    "kind": "Interface",
+    "path": "Kiyoshi-23/BD-Plugins/af7f71bc641709abf89b8b379867d7b9d143d00a/Hide-Menu-Icons/HideMenuIcons.plugin.js",
+    "sha": "0fd410f497e9354e87862807524819b5e8fc4f3661ae720ac8ed3d54e7c24034",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideServers",
+    "description": "Hide a server icon until disabled via its server menu.",
+    "kind": "Interface",
+    "path": "Klubuntu/BetterDiscordPlugins/79449b69132e555623d10af59e98b28bdecd43bd/HideServers.plugin.js",
+    "sha": "fe2cd3923e926317a5de7c559787726941be1603872790cdc35c9c3c918ffbe2",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "StreamBlur",
+    "description": "Blur DM messages until hovered or focused while this plugin is enabled.",
+    "kind": "Interface",
+    "path": "LilNesquuik/StreamBlur/59948f391bfb638d0b91c23f59e5944993b7f858/StreamBlur.js",
+    "sha": "1cd113cfe158cc8573dfcd5ee29fe1175dcdffc5353095c840006e42d42468f3",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "BiggerEmojis",
+    "description": "Enlarge inline and standalone emoji in messages.",
+    "kind": "Interface",
+    "path": "LuckyMika/BetterDiscordPlugins/540fbd2557d9a608c0f27e2f4a8dce6c2ed1a4a3/biggeremojis.plugin.js",
+    "sha": "8c4e96225fd78064175f3c858f013a70c51f7650eef1acf4d9f5723dfca0d529",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideDefaultGifCategories",
+    "description": "Keep favorites and custom folders while hiding standard GIF categories.",
+    "kind": "Interface",
+    "path": "Lumi-VRC/VencordPlugins/e14b64f1b0b2d0387fe6a41eca81a164ca7e6d92/HideDefaultGifCategories/index.ts",
+    "sha": "c85aac5d882e821263933e91ec03f55825b5fbcad707923cd5fa8b08a8943c7e",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "DashReplacer",
+    "description": "Show channel names with spaces in place of hyphens.",
+    "kind": "Interface",
+    "path": "MaixGit/BetterDiscordPlugins/3eb06fa5190327373206a839d4b272fbdcaf1071/DashReplacer/DashReplacer.plugin.js",
+    "sha": "7d692d7db69bd8e2794b6b327641efadad535cac14675dd28e495531a6283832",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "RemoveTitlebar",
+    "description": "Hide the app title text while preserving window controls.",
+    "kind": "Interface",
+    "path": "Pbg4444/BDRemoveTitlebars/cd7a058bdfb799e8dbd3c506013bb82971645e6c/RemoveTitlebar.plugin.js",
+    "sha": "f5233e7c8845548eaca28c2adb3b4037dcd781909177c80e08b4afee69154ea6",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "SidebarCollapso",
+    "description": "Collapse the member panel until hovered or focused.",
+    "kind": "Interface",
+    "path": "ProgrammerIn-wonderland/sidebar-collapso/dbb53aab2d331e11480a0b9aec76644d2bab4721/src/index.js",
+    "sha": "911e60060f0478cd395f3fc90ff66c0d4e013a26124ee96a76de15fada79ce5b",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideDisabledEmojis",
+    "description": "Hide unavailable emoji in the picker.",
+    "kind": "Interface",
+    "path": "Trexxxxxx/BetterDiscordPlugins/4ca7f4d2784852756501728b26070d191d02dd1e/HideDisabledEmojis.plugin.js",
+    "sha": "c1f82294b94b2e7586e7dfbfb641ec1bf83bc777196a43bad3caf6991a3746be",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "BlurMediasToggle",
+    "description": "Blur chat media until hovered or focused.",
+    "kind": "Interface",
+    "path": "Walkoud/VC-BlurMediasToggle/328b93f64d016e1122f9ea2772e305e9da678de0/index.tsx",
+    "sha": "19b7b858a378e13a36abc7856d703d8e40177ea3f92d276396f2b44fef1a09eb",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideGiftButton",
+    "description": "Hide gift controls in the composer and gift actions in message toolbars.",
+    "kind": "Interface",
+    "path": "Xaenny/VencordPlugins/38a5ed7bccce62a56f2d260faa7dc728e8f30e8c/HideGiftButton/index.ts",
+    "sha": "9c02cd2de93a612d89bd451fafb376cabfe2baa40d5119f0a2a0dd86c32feea8",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "ButtonFilter",
+    "description": "Hide composer app launcher and super reaction shortcuts.",
+    "kind": "Interface",
+    "path": "aaskjer/DPlugins/a8ba8821f2f1ac31b875a657071f45a73a9245cc/BetterDiscord/ButtonFilter/ButtonFilter.plugin.js",
+    "sha": "e40f73b1f60da81f4b6a6878e703af5aed38009c36d52dcdf90228e3cda799b5",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideOthersActivity",
+    "description": "Hide activity cards in member profiles and the Friends view.",
+    "kind": "Interface",
+    "path": "andresh3/HideOthersActivity-Plugin/088e039312a59d2eb9055691781cfab8853ae809/HideOthersActivity.plugin.js",
+    "sha": "b65375c0d3a395eadbf9c8360d71a3192ddf4f6ca8b3d920bf07be4f54306244",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "UsernameFontFix",
+    "description": "Restore the default chat username font while retaining colors.",
+    "kind": "Interface",
+    "path": "anytarseir67/UsernameFontFix/63404738099e1dadc27d632214198f5dd64399bc/index.ts",
+    "sha": "2934a9eacacfdb579dea70f050487e1e45864803917d7e84723d1fa216a40db7",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "ShowRealLink",
+    "description": "Display the destination beside masked message links.",
+    "kind": "Interface",
+    "path": "arminmiau/BetterDiscordPlugins/33e25ed6b332ecdc0f755b949b108a4645465c07/ShowRealLink/ShowRealLink.plugin.js",
+    "sha": "d7cdd6249c257017a59be65349ec20f547c741ceeab3b270dde7fe6a4ecd3c05",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "RemoveSidebar",
+    "description": "Hide the member sidebar while this plugin is enabled.",
+    "kind": "Interface",
+    "path": "danielhrds/remove-sidebar-betterdiscord-plugin/3b0a5291c1383cbc53282cea860949aac869b44d/remove-sidebar.plugin.js",
+    "sha": "709fa8f92599e9f098fe7a2ab08b5b0b8896f20b913c7b33b1c798dcdfd8e337",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "GreenText",
+    "description": "Color messages beginning with a greater-than sign green.",
+    "kind": "Interface",
+    "path": "danielz1111/discord-plugins/4c75da2d8e0875599f41c1b068588fbb99f5b0d3/greentext.plugin.js",
+    "sha": "d1cddc805bf2315ca0802f3ee17625164a4112fb9ec61626cbbc9eacd70e9a57",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideChannels",
+    "description": "Hide the channel list while keeping server navigation and voice controls.",
+    "kind": "Interface",
+    "path": "gruselhaus/bd-plugins/c301a8f7a4cf51b3ef802e1bd8926dc654e92610/HideChannels.plugin.js",
+    "sha": "906c17ee275bfa0ab3277d70b48e043d330949d6a2e0142ba92685f88858919e",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "PluneSpoiler",
+    "description": "Prevent pointer clicks from revealing concealed message spoilers.",
+    "kind": "Interface",
+    "path": "httxSereti/pluneSpoiler/6cd602172f4d4924e2a475ec16203266544645b0/index.ts",
+    "sha": "de233c463ab86867d4e18d3c2c4d18aef60e53db43440d701d426d6f22d1158f",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideSoundboardMuteIcon",
+    "description": "Hide muted soundboard glyphs specifically in voice channel rows.",
+    "kind": "Interface",
+    "path": "iiNothh/HideSoundboardMuteIcon/8141cb6941196383a05f27cde66af7928d640fed/index.ts",
+    "sha": "484da52f04b669c396239372dde8b2980e15cebf291be5a4abb713b17c36f44a",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CompactDMBar",
+    "description": "Narrow the direct message sidebar and tighten row spacing.",
+    "kind": "Interface",
+    "path": "itsmeares/vencord-userplugins/5e570f712b20bdf54eea1b146e64c8aa0a30afda/plugins/compactDMBar/index.tsx",
+    "sha": "8965ba51bb9d9d4721e29b0adb2012a19c96781782fc46e266f518d89b4033ab",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "MediaHider",
+    "description": "Hide chat attachments and inline media previews.",
+    "kind": "Interface",
+    "path": "k9ddo/MediaHider/92fa77f7385b78b30d5361e26a3bbe3725b6fa81/index.ts",
+    "sha": "920c340055d5e3198e83ccf46faa7b25b52cb261833656d2d1c7f29ae14a40df",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideStreamPreview",
+    "description": "Hide local stream preview tiles marked as your stream.",
+    "kind": "Interface",
+    "path": "killerfrienddk/BetterDiscordPlugins/7e7ed4860aa2d7a8dcb1733511253ff79c76c185/HideStreamPreview/HideStreamPreview.plugin.js",
+    "sha": "d72ba1cd74ce45b9f2d523838f0344c89f00754e48dac46792a6a036dcfc3b95",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CompactGuilds",
+    "description": "Reduce spacing and icon sizes in server navigation.",
+    "kind": "Interface",
+    "path": "kosshi-net/CompactGuilds-BD-plugin/5e22086d5e1e8b421bbee043e9432acc04e640ea/CompactGuilds.plugin.js",
+    "sha": "634798a3b3c7ae863bcc0d2342b5172576f6dc3272ba9a963076d8feeb29cabd",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideDMs",
+    "description": "Temporarily hide individual direct messages from the sidebar via the DM menu.",
+    "kind": "Interface",
+    "path": "madness-613/VCHideDMs/579496213eac50c01d17d1c3326bc99ad9b2d247/index.tsx",
+    "sha": "446f1e3515af5e7dab22b0f5d7a5dc9f691646b78d4b27440bbc81fceb7a1158",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "RemovableChatButtons",
+    "description": "Hide the emoji picker shortcut while keeping the other chat buttons.",
+    "kind": "Interface",
+    "path": "mahirox36/removableChatButtons/fa2afd65cd99980350ce1d3abba6777e91d30ebe/index.tsx",
+    "sha": "56f98ff83ca70ed5baee54ba4623d29f32bccc92665e5c2a4bcf930c396f2045",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideSidebarButton",
+    "description": "Hide Nitro and Shop navigation shortcuts.",
+    "kind": "Interface",
+    "path": "owoyi/vencord-userplugins/cbc90557f6f1efd7a0cf48e69287de69d3865ad1/HideSidebarButton/index.tsx",
+    "sha": "5b6cf0cf31d53a254191ec6e82aa6c46f0f6cb755ff2df836831814d1557a64c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideDiscordDecorations",
+    "description": "Hide avatar decorations and guild tags.",
+    "kind": "Interface",
+    "path": "pokemonrocks9/Hide-Discord-Decorations/a6de5dc26196fbee9a835af3dcf6c40bf2e57b4d/Plugin.js",
+    "sha": "acff244b5f9413e45bc0bf889dfd2bdd7f31281d140978bbdac4ec7a10a0997b",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideTyping",
+    "description": "Hide visible typing indicators locally. Outgoing typing events are unchanged.",
+    "kind": "Interface",
+    "path": "prodbystarz/hide-typing/308cf8c166b697964ca6bff9ff7e41259b1828bc/hidetyping.plugin.js",
+    "sha": "7f4f8f90a7decb49bdd1585ae9243251241eb1754416dfc691dc3d54ddd7d270",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideSystemMessages",
+    "description": "Hide system event rows and date dividers in chat.",
+    "kind": "Interface",
+    "path": "programmer2514/BetterDiscord-HideSystemMessages/c1edab770e1b3aba8525adf816ba8b840fd54f69/HideSystemMessages.plugin.js",
+    "sha": "ec3e448458c30919cb45b0f474e489a61a99493598a7e8f5ce3d14217a1e5e1c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideMutedDMs",
+    "description": "Hide muted conversations from the direct message list.",
+    "kind": "Interface",
+    "path": "raritytiks/HideMutedDMsBD/92861a7fcfdaa4c3a40c60d1d4d4fa379fcded72/HideMutedDMs.plugin.js",
+    "sha": "a34c81ce6af99c356ccbf389e9f9d7f5b3fcc1f621482f2c40c3c7dc809f89fd",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "BetterLinks",
+    "description": "Style message links as compact underlined chips.",
+    "kind": "Interface",
+    "path": "trashpanda027/BetterLinks-BD/d3fdb092be0de9b180dc0b01e9a4be14c7181da6/BetterLinks.plugin.js",
+    "sha": "b9d443d7ed6c2e1bdb541b224ada56fbd33c055a44bb9b881737e1ef232efb77",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "RemoveMentions",
+    "description": "Hide unread mention bars and numeric mention badges.",
+    "kind": "Interface",
+    "path": "unsigned-maki/remove-mentions/788eea63f07d7a5e7d82d28f6f95bed3812c7613/index.js",
+    "sha": "8828ac5e0c0f5ae6dc255a0cf1b352b003e71138570c7f4c54f7f7c3020b66e7",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "UsableEmojisOnly",
+    "description": "Hide disabled stickers and locked emoji in the expression picker.",
+    "kind": "Interface",
+    "path": "wacns/BetterDiscord-Plugins/f0eb659e719beed4110f99c9920ce4f08975a415/Plugins/UsableEmojisOnly/UsableEmojisOnly.plugin.js",
+    "sha": "0ea552f394aecd9b5938704138fead59affae1fe5681baae6a07a3c44ec12225",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CopyAvatarURL",
+    "description": "Copy the message author's avatar URL.",
+    "kind": "Action",
+    "path": "21Joakim/copy-avatar-url/bac9d2e9c1b9c153b5842934e6a89fe548452c58/index.js",
+    "sha": "b9925c173ce5745061fb9538652e8f60a25ff6e4e3d4c482f06d295fa6cf8340",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "DeepLTranslate",
+    "description": "Open the selected passage in DeepL on request.",
+    "kind": "Action",
+    "path": "72c/DeepLTranslate/be1ced98fa5b327d7c2924574f635b091d7f8572/index.tsx",
+    "sha": "2eb7be74eddb560a749bddc256190d802b762a503aeab40a1175af667f086a6f",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideMessageLocal",
+    "description": "Conceal a message locally until hovered. Disable to restore all.",
+    "kind": "Action",
+    "path": "Abodahem5/HideMessage/4ece5cbcb0b8235cdb5e80ab869577b2a329ef03/index.tsx",
+    "sha": "3d930859112d84b80cdd518be3d820be73312c12785a98ca5f9f8f7be6fc94f9",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "SpotifyLinks",
+    "description": "Open a Spotify track or album link in the Spotify desktop app.",
+    "kind": "Action",
+    "path": "Akkuya/BetterDiscordPlugins/020dd6105506759ee92858b98f7c72b6b6faf665/SpotifyLinks.plugin.js",
+    "sha": "a1b845253a85a33d9052273500bd79f91dafa1da165e5199b29d8bd8a00a99d8",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "BetterTimestamps",
+    "description": "Preview elapsed time and the message's exact local date.",
+    "kind": "Action",
+    "path": "AmineBouadaine/BetterTimestamps/627f9eeb64cd5608082b24c56049e7287bd9a880/BetterTimestamps.plugin.js",
+    "sha": "bc1820ab0f4e4d93409179801a933a6a09b14870e6f3df6b97c55262572f1e46",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "ProfileLink",
+    "description": "Copy the author's avatar and available banner URLs.",
+    "kind": "Action",
+    "path": "ConnorDoesDev/BetterDiscordPlugins/6c53cc50cdff7ebea41c2cb846e973d312275a14/plugins/profilelink/ProfileLink.plugin.js",
+    "sha": "1f681a4e882e45833f43064091f23df0762808fa515f2ec5d05f01462d84b87a",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "FixInstagramLinks",
+    "description": "Convert Instagram links to ddinstagram.com for copying.",
+    "kind": "Text",
+    "path": "Deniz1433/FixInstagramLinks/18cc477c0967b4f0308a84b28e74519b9e366dcb/index.js",
+    "sha": "f2395bc14e2de8f57bdb214c4fa059146454fc7e4804b6e5256a344c25ddf75c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "FixTwitterLinks",
+    "description": "Convert X links to fxtwitter.com for copying.",
+    "kind": "Text",
+    "path": "Deniz1433/FixTwitterLinks/43e60c4ff80eaf4ca6ca12693587a487c8a6b1fb/index.js",
+    "sha": "143d59f150b603e744f07d5cbd6afe4f848f97da8b939f3102d68709f534e8c3",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "SteamAppLinks",
+    "description": "Open a Steam store app link in the Steam desktop client.",
+    "kind": "Action",
+    "path": "DinoNuggyChan/SteamAppLinks/8f0f06bc8a6cc465bf483a1f71efc10de1826ef1/SteamAppLinks.plugin.js",
+    "sha": "f0a4bb4dd7774812149d1761f395fe26407fd31c43969c569c52569be4562c41",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CopyTextOnHighlight",
+    "description": "Copy just the highlighted passage through the message menu.",
+    "kind": "Action",
+    "path": "Eyevou/CopyTextOnHighlight/64bd4616f2da380fd5f63ff66211be2722216f0f/CopyTextOnHighlight.plugin.js",
+    "sha": "2b19e5bc279a92feae8c0b25bb10f76bebb87659e36119ec9d599b02b1bf8005",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "MessageHider",
+    "description": "Collapse a message body for this session via its message menu.",
+    "kind": "Action",
+    "path": "FC5570/powercord-message-hider/ea1167c5269cc5716bda260e0248a68f5c81688c/index.js",
+    "sha": "94c2a2c89c21371eb30c9ad2cadf8f1cae0466b22d175866f3ff467db2d9b5fd",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "TextNormalizer",
+    "description": "Normalize fullwidth ASCII characters and spaces.",
+    "kind": "Text",
+    "path": "LatencyBryer/TextNormalizer/68af23a40fe3cc987a9a3f416d3086f23fa90fe1/%EF%BC%B4%EF%BD%85%EF%BD%98%EF%BD%94Normalizer.plugin.js",
+    "sha": "432d71aa03b69b0d57a8c188425e9cf9ee66a7cb16a5832f833054843bfddf43",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "Emojify",
+    "description": "Convert letters and digits to Discord emoji shortcodes.",
+    "kind": "Text",
+    "path": "Luke-zhang-04/powercord-plugin-emojify/8713f048fb6da160cfdc7d2e7e7aa925eeaaf79e/src/index.ts",
+    "sha": "ad86f1febe5e20a98b94e415916719e9c7b55ff0dbabe7c227584e42f5dc8cde",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CopyChannelName",
+    "description": "Copy the current channel name from a message.",
+    "kind": "Action",
+    "path": "M0-kii/CopyChannelName/cce6636e5b3c8094d07662f8ad5bfe677875f81c/CopyChannelName.plugin.js",
+    "sha": "f21f872e4f1f65d368284457959adcfc78abc144b25c5ab7413facd1c3f001a0",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "QuickDateTime",
+    "description": "Convert a selected Unix seconds value to Discord date and time markup.",
+    "kind": "Text",
+    "path": "MercenaryUSA/QuickDateTime/51369c60aa272b4aca0ab6a5a0a4503836a4d84b/QuickDateTime.plugin.js",
+    "sha": "7c02e05dedafa1043f1bb6bc4ddbed7ee2f99577eba2f3043c263158a032d01a",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "RelativeTimestamps",
+    "description": "Copy relative timestamp markup for this message.",
+    "kind": "Action",
+    "path": "MrCakeguy123/RelativeTimestamps/0c578da85c3fcf4334fbaf563ca38adfe4e93360/RelativeTimestamps.plugin.js",
+    "sha": "fad3bae08cb9d337549c9f4493338c1b2e69762f8cb1bb0c792902af1a29caa8",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "BackToTop",
+    "description": "Scroll to the top of the loaded chat history.",
+    "kind": "Action",
+    "path": "NatuLe/back-to-top-button-in-text-area-better-discord/724c300ae4a6a2cd25298216ef56cc714783d70e/backtotop.plugin.js",
+    "sha": "648d10ac4603c69f4c438d7d3f13fe1e76c898f3fc79e4b76ca47bee4964eb0b",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CopyProfile",
+    "description": "Copy the author's display name, username and avatar link.",
+    "kind": "Action",
+    "path": "Naxiwow/copyProfile/f758d3b1f5377a6f84216914adcb880bd4dc0144/index.tsx",
+    "sha": "d4d278de5b4ecf67edf3698613eac0fb1eb48efea4d5b627e54e14a5ed5ef942",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "LinkGuard",
+    "description": "Inspect links for embedded credentials, misleading domains and internationalized hosts.",
+    "kind": "Action",
+    "path": "Paulnewbig2/LinkGuard/b325992647149d3df8771fe617f63b6a1470f4b3/LinkGuard.plugin.js",
+    "sha": "253a86d4b8777a44b0ebdcd6afefe07d8b7b0262ff47789f530b783591c9c2d7",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "SocialMediaLinkConverter",
+    "description": "Convert Threads, Twitch clips and Pixiv links for embedding.",
+    "kind": "Text",
+    "path": "SakurajimaMai-1202/SocialMediaLinkConverter.plugin.js/6e77692fa743b00c7cc4fa6b3913ad828534bef3/SocialMediaLinkConverterfork.plugin.js",
+    "sha": "5facfb26ca5acb3e26209fa2b4c35fbcd509bf0fc33c168bc93ff7edacccbaab",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideNicks",
+    "description": "Show the original username and global display name for a message.",
+    "kind": "Action",
+    "path": "SebbyLaw/hide-nicks/25e77e7e741e919a13f1c575720c943922cfdf61/index.js",
+    "sha": "133894a1cebc687c7039b006085cc5a3268942e8ae69576d216d7da0d8b63d88",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "MentionChannels",
+    "description": "Copy a clickable mention for the message channel.",
+    "kind": "Action",
+    "path": "Setloth/MentionChannels/1d3c9c750bd0164cb9d9503222714f042f6b8c1b/MentionChannels.plugin.js",
+    "sha": "fb5f60be607ccc741da333c8201ab20abd7d6081ecf30ecb2cdfd6a7de830017",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "ScrollToLatest",
+    "description": "Scroll to the newest loaded chat message.",
+    "kind": "Action",
+    "path": "Snusene/BetterDiscordPlugins/841c629f47935d68651827bd1772bb7530880f19/ScrollToLatest/ScrollToLatest.plugin.js",
+    "sha": "107d033682cc3335ee12e9925bccf37997e07fc248443672685c0bac679caecc",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "MessageTrimmer",
+    "description": "Remove 1, 3, 5 or 10 characters from the end of a passage.",
+    "kind": "Text",
+    "path": "SunnyFloppyDiskStudios/userplugins/931de30ffa2e5346dfffacfcf2b7c91b33b3c38a/messageTrimmer/index.tsx",
+    "sha": "9c526959f8c0c8f101cdfad7110bca6e91004ffc7fd21ef959518b4e73781b3c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "LinkSaver",
+    "description": "Save the first message link to a local text file.",
+    "kind": "Action",
+    "path": "ThatKoffe/LinkSaver/7fb282a224cad216fb09ee3124801a0d2d796d25/LinkSaver.plugin.js",
+    "sha": "fde832e3f5593bd8c94a74929133b69aef39752bf14c3f9b8facf856c5252806",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "KittenSpeak",
+    "description": "Transform a passage with soft consonants and a cat suffix.",
+    "kind": "Text",
+    "path": "TheAnnoying/VencordPlugins/fd3f6809a13de8c0e6abf25324583397a73b1ca6/index.tsx",
+    "sha": "3f666d1bc6ebe45ce8e0a666347cce1330fcc23d48a92fd3ca46400da4f0106b",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CopyWithFormatting",
+    "description": "Copy a formatted quote with author and source permalink.",
+    "kind": "Action",
+    "path": "TheGreenPig/BetterDiscordPlugins/bebab903d85204a6b9735b6925180af656736440/CopyWithFormatting/CopyWithFormatting.plugin.js",
+    "sha": "89647e2366d0ac4fb8b12c101f0d20a3781e6ba40824ad6320bc5422383c1077",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "SearchDuckDuckGo",
+    "description": "Search DuckDuckGo for selected text on request.",
+    "kind": "Action",
+    "path": "Tom-The-Geek/search-with-duckduckgo/3573698c26ccd349aa48d1ccef5a7a2809312408/index.js",
+    "sha": "2f68ecef44237337aed60667fb45fe34e5230bb15fd3ea6a932513ee0d72115a",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "LinkAvatar",
+    "description": "Open the message author's avatar in the browser.",
+    "kind": "Action",
+    "path": "TrapStoner/BetterDiscordPlugins/12a254bc90317bf0373951e4effd042357792111/LinkAvatar/LinkAvatar.plugin.js",
+    "sha": "d3e5409816f37c38b8508848f05f87bdb160d69f5b28ff8d59b9a1b8bd235ad4",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "BetterMorseCode",
+    "description": "Translate Latin letters and digits to Morse code or decode a Morse passage.",
+    "kind": "Text",
+    "path": "UwUdot/BetterDiscord/dc1f96bee830d11077d0a006cbd3083827daa049/BetterMorseCode.plugin.js",
+    "sha": "baf58e4473357af7b64fb03858e2ca4c30d388946a45dc0e62ebc22b99e2275c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "InsertTimestamps",
+    "description": "Copy current time markup in short or long format.",
+    "kind": "Action",
+    "path": "Vendicated/BetterDiscordPlugins/09bd7603c379b695102110ac838e59b4a1105ff4/Plugins/InsertTimestamps/InsertTimestamps.plugin.js",
+    "sha": "dc98490b45386f016f4f504b2fb16da823f6ec33da47a143f6861bb286bead61",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "YouTubeSearch",
+    "description": "Search YouTube for selected text on request.",
+    "kind": "Action",
+    "path": "XeynQ4/powercord-yt-search/52b12f8450663449ce3219c3a64726ffa7dd6c0f/index.js",
+    "sha": "5d4080ded9f8667134e74f40f27c5cdae64ad97393bb4960aca4a6a5106c32a1",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "EmbedCopy",
+    "description": "Copy cached message embeds as formatted JSON.",
+    "kind": "Action",
+    "path": "XxUnkn0wnxX/BDPlugins/00fa0f941f1d72b7650cdb77bfb9313ae9634222/EmbedCopy.plugin.js",
+    "sha": "7685f87a5bb11149ea1a719122cd5e2a6207d77410ed15683638e0741a2af09c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CopyRawMessage",
+    "description": "Copy raw message content including Discord markdown.",
+    "kind": "Action",
+    "path": "YabaDABonThem/betterdiscordplugins/e1b2dd41cc99cedee96ec4ab27f435b15a634424/CopyRawMessage.plugin.js",
+    "sha": "88ae32dfa8796ac33fe12b05c488eeae17f4da99d5088c3acbd2b6c8eed269bc",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "FixSocialMediaEmbeds",
+    "description": "Convert Reddit and Twitter URLs to vxreddit and fxtwitter.",
+    "kind": "Text",
+    "path": "Yoshoness/vc-FixSocialMediaEmbeds/3ae54d3d0d78cb5d62a576014aad43b3e82bec15/FixSocialMediaEmbeds/index.ts",
+    "sha": "861bf464703574982ebf966f12c1eb32fd4861924b2b47c9fbd695370b0bcd0c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CollapseEmbeds",
+    "description": "Collapse attachments and embeds for an individual message.",
+    "kind": "Action",
+    "path": "Zerthox/BetterDiscord-Plugins/b093d2ac4ba4d66216272978e5a69c0f56d7065c/dist/bd/CollapseEmbeds.plugin.js",
+    "sha": "6cb2c290dcd537249c7c666fabb24d3e9c800e76466865fd3554800149d87db7",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "SpotifySearch",
+    "description": "Open a Spotify search for selected text on request.",
+    "kind": "Action",
+    "path": "andruhan123YT/SpotifySearch/3da9a3ee1b65c04132e8542d99458c885111cba0/index.tsx",
+    "sha": "2ee210d1f96efa8f60dea73444afe889b781b79374cc71c7e5416da1cbc0b8bd",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "EmojiSaver",
+    "description": "Copy a list of downloadable custom emoji links.",
+    "kind": "Action",
+    "path": "bennyscripts/EmojiSaver/ac1a1245e9252dab3fffa016008d66c0787d6c07/index.js",
+    "sha": "715f24d7da0b3339c7f441183511a97418628d427619512015613ecfaebf0eac",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CopyGIFLink",
+    "description": "Copy the first GIF attachment or GIF link.",
+    "kind": "Action",
+    "path": "bottomtext228/BetterDiscord-Plugins/bc7249c9e4f2fd574bd37b1a63850df694a5365d/Plugins/CopyGIFLink/CopyGIFLink.plugin.js",
+    "sha": "8f3d323f6490f209de4250fd09c769c692b615f225c2795baa6d7e172ae8c874",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "HideForMe",
+    "description": "Hide previously loaded messages in this channel for this session. Disable to restore.",
+    "kind": "Action",
+    "path": "ccccri/hideforme-vencord/47fbf64cb9ffcfe2f3379f608537ed2feb67f110/hideForMe/index.tsx",
+    "sha": "ddf6e01cbe96357bf2c5f3df3f7415c6bed9df1f7009c5251b2035b1063e8620",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "ServerCounter",
+    "description": "Show the number of joined servers in a local preview.",
+    "kind": "Action",
+    "path": "detoxqt/betterdiscordplugins/6f95f4e4a45faf4456d99bcf7b862c6c90aaf6da/JKServerCounter.plugin.js",
+    "sha": "628cccae648e92ce16815ff96fc8a8497c47f216972956eda7274abd364f231f",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "SpotifyToAppleMusic",
+    "description": "Search Apple Music for the title of an embedded Spotify track.",
+    "kind": "Action",
+    "path": "faejr/userPlugins/38c2d534102360f8ae1ba9a5d4278fa7d5b3e159/apple-music/index.tsx",
+    "sha": "90b6ba7baac5adbd97828c050b71c906e7e509ee9f89131b24112a9d6fef4bf9",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "BetterRelativeTimestamps",
+    "description": "Preview a relative timestamp and copy its portable Discord markup.",
+    "kind": "Action",
+    "path": "goproslowyo/bd-plugins/d876b21b32aa5bbaf338f18862e6fa83dd1cb698/Plugins/BetterRelativeTimestamps/BetterRelativeTimestamps.plugin.js",
+    "sha": "1098b0c166ef0414ff9fab0f3a0632d51181b0868f8fc09831d905d15edaea6d",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CompleteTimestamps",
+    "description": "Copy the exact message date including milliseconds in UTC.",
+    "kind": "Action",
+    "path": "henpett1/bd_plugin-themes/d2f36a7e3407c471547e45dae0a5495a19e89aec/plugins/CompleteTimestamps.plugin.js",
+    "sha": "28ee626753b60460fbc59a343ae5ce4e119fe637e95b17fd9033908efc78bb3a",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "CopyReactions",
+    "description": "Copy reaction emoji and totals from the current message.",
+    "kind": "Action",
+    "path": "jericjan/CopyDiscordReactions/2c53bdbe0407da1182edcd4bb38383758b00f15e/copyReactions.plugin.js",
+    "sha": "bf9bd59d5bd86288ef656cac48420df7c0e1ff09ae5c85a94c864dcedeb8c0e8",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "EmbedFixer",
+    "description": "Convert Tumblr and DeviantArt URLs for embedding.",
+    "kind": "Text",
+    "path": "k33bs/EmbedFixer/bb6969e2e74158d9fdbbcd1177b3f3ce6ca239bc/EmbedFixer.plugin.js",
+    "sha": "65d43801d587c74d0359089db89826fbd0fd59523570398b2d56c06b0507923c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "FixLinkEmbeds",
+    "description": "Convert Bluesky and TikTok URLs to fxbsky and tnktok.",
+    "kind": "Text",
+    "path": "kikkudayo/fixLinkEmbeds/0ba822ebba0042324de97a4db51c2b54eba41981/index.ts",
+    "sha": "d6fe5119ce7206b6060164f3a63922965e541ea33fc3a46d5474b02da0e725a9",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "ReverseImageLookup",
+    "description": "Open a TinEye search for the first image attachment on request.",
+    "kind": "Action",
+    "path": "lorencerri/powercord-reverse-image-search/9a13f7d78d647f58ebd6489e93cda9a536766919/index.js",
+    "sha": "4d198039189249ff445c4746f8eca204f3d18100f9b8bca6617d7fd97f0ee127",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "SuppressEmbeds",
+    "description": "Hide link previews on one message locally while retaining attachments.",
+    "kind": "Action",
+    "path": "m4fn3/SuppressEmbeds/c645b6925e1f3098b0ca500a517024206d1d5ad6/src/index.tsx",
+    "sha": "ab582995cf0f361901c55e914176b0dc65a69a790fa659a1b44b9d41c1222be2",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "ExportToMarkdown",
+    "description": "Save the message, author, attachments and cached embed descriptions as Markdown.",
+    "kind": "Action",
+    "path": "mickroplastics/VencordExportToMarkdown/e6caa9fe9cead46cc30eebf17c47563143fe0716/index.tsx",
+    "sha": "979872027c42d3b2f2a4d440fcf3a4a18c1ec6b820519007204b2f720023159e",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "Zalgo",
+    "description": "Add combining marks to letters for a distorted text effect.",
+    "kind": "Text",
+    "path": "planetarian/BetterDiscordPlugins/c8177b8ac7929d3d301d2da5bd0a151f10b523b1/Zalgo.plugin.js",
+    "sha": "d991ec75bfef59bc6513f9f8e452df45f5bfd3826e2844ea0b49824ebc4a54c2",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "RemoveEmbed",
+    "description": "Wrap web links in angle brackets to suppress Discord previews.",
+    "kind": "Text",
+    "path": "renanlapazini/RemoveEmbed/df1e49722bf8aaadd56887720e8491f7bf70391e/RemoveEmbed.plugin.js",
+    "sha": "67ec7d914ba267929afe0d7b7ef5d8bb0ede0f1df9a9ea683c38b6fe46bc84fd",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "InsertTimestamp",
+    "description": "Copy Discord markup for a selected local date and time (YYYY-MM-DD HH:MM).",
+    "kind": "Action",
+    "path": "robustic94/Discord-InsertTimestamp/3c20617ad9c4826cd7ab5c98c91920e05d4fe6a7/InsertTimestamp.plugin.js",
+    "sha": "93f41826ffbc5d3bf7ef986a3a0c73d6e90966858cfecfbf4b6eeb3d4dce0a4c",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "UnicodeTextOptions",
+    "description": "Convert Latin letters into mathematical bold or monospace characters.",
+    "kind": "Text",
+    "path": "uboaaaa/UnicodeTextOptions/5741ee2704fe5d277223e483a7d6668475e7c3f5/UnicodeTextOptions.plugin.js",
+    "sha": "d5c1ec8c43d15afb247d5a1e19555c0bbc2ac7dd2f1dd0312e899656282ff4f0",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "FixSocialMediaEmbed",
+    "description": "Convert X and TikTok links to fixupx and kktiktok.",
+    "kind": "Text",
+    "path": "xo-xo-xo-xo/vencord-plugins/7b0605c92a359e2a772ada1b6c71785bf5c4b4cb/FixSocialMediaEmbed.ts",
+    "sha": "192ffdcd6cd301c39311b566065e8cf63bbb4f06ef3bc0a9dab9cafca49e52c4",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  },
+  {
+    "name": "ReverseImageGoogle",
+    "description": "Open Google Lens for the first image attachment on request.",
+    "kind": "Action",
+    "path": "yudangd-eng/Revenge-Reverse-Image/9cb6c52a1a068321f16a647fad732885738a0fdf/index.js",
+    "sha": "7853099fb3307a60d1238bab9a025b1dad204cc4894ea6581f06cbcf906fec45",
+    "license": "Local implementation \u00b7 see upstream for source terms"
+  }
+]

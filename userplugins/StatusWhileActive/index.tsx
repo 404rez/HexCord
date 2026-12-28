@@ -10,7 +10,7 @@ import { VoiceState } from "@vencord/discord-types";
 import definePlugin, { OptionType } from "@utils/types";
 import { UserStore, VoiceStateStore } from "@webpack/common";
 
-import { presence, resetPresence } from "../../prismdock/presence10";
+import { presence, resetPresence } from "../../hexcord/presence10";
 
 let connected = false;
 function sync() {

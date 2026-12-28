@@ -1,0 +1,127 @@
+# key | feature | local CSS
+hideattachments|Hide file attachments|[id^="chat-messages-"] [class*="attachment_"],[id^="chat-messages-"] [class*="messageAttachment_"]{display:none!important}
+hidecall|Hide the active call panel|[class*="callContainer_"]{display:none!important}
+hidecallbuttons|Hide DM call shortcuts|[role="toolbar"] :is([aria-label*="Voice Call"],[aria-label*="Video Call"]){display:none!important}
+hidechaticons|Remove composer shortcut icons|form [class*="buttons_"] button:not([type="submit"]){display:none!important}
+hideclientbadges|Suppress client modification badges|[class*="badge_"][aria-label*="cord" i],a[href*="vencord.dev"] img[class*="badge"]{display:none!important}
+hidedmlist|Collapse private conversation list until hovered|[class*="privateChannels_"]:not(:hover):not(:focus-within) li:has(a[href^="/channels/@me/"]){opacity:0!important}
+hideembedlink|Hide link text when a preview is present|[id^="chat-messages-"]:has([class*="embedWrapper_"]) [id^="message-content-"] a[href^="http"]{display:none!important}
+hidefriendrequestbadge|Hide the Friends notification count|a[href="/channels/@me"] [class*="numberBadge_"],[class*="peopleColumn_"] [class*="badge_"]{display:none!important}
+hidefriends|Hide the Friends shortcut|[class*="privateChannels_"] li:has(a[href="/channels/@me"]){display:none!important}
+hidegiflabel|Hide GIF corner tags|[class*="gifTag_"],[class*="gifBadge_"]{display:none!important}
+hidegifticon|Hide chat gift icons|form button[aria-label*="gift" i] svg{visibility:hidden!important}
+hideguildmenu|Hide the server header menu button|[class*="sidebar_"] header [class*="button_"][aria-label*="Server" i]{display:none!important}
+hidehelpbutton|Hide the Help toolbar shortcut|[role="toolbar"] [aria-label="Help"],a[href^="https://support.discord.com"]:has(svg){display:none!important}
+hideiconbadge|Hide server count badges|[class*="guilds_"] [class*="numberBadge_"]{display:none!important}
+hidelockedemojis|Hide locked emoji items|[class*="emojiItemDisabled_"],[class*="emojiItem_"]:has([class*="lockIcon_"]){display:none!important}
+hidemediaeverywhere|Conceal media previews in chat and profiles|:is([id^="chat-messages-"],[class*="userProfile"]) :is(video,[class*="imageWrapper_"],[class*="embedMedia_"]){visibility:hidden!important}
+hidemerchlinkinsettings|Hide links to the Discord merchandise store|a[href*="discordmerch.com"]{display:none!important}
+hidemutedservers|Hide muted servers with marked icons|[class*="guilds_"] [class*="listItem_"]:has([aria-label*="Muted" i]){display:none!important}
+hidemutedvoiceindicator|Hide muted microphone indicators in voice lists|[class*="voiceUser_"] [aria-label*="Muted" i]{visibility:hidden!important}
+hidenitroupsell|Hide Nitro promotion panels|[class*="nitroUpsell"],[class*="premiumUpsell"]{display:none!important}
+hidenitroupsellfromchatboxes|Hide premium offers by the composer|form :is([class*="upsell" i],[aria-label*="nitro" i]){display:none!important}
+hidensfwchannels|Hide age-restricted channels with marked icons|#channels li:has([aria-label*="Age-Restricted" i]){display:none!important}
+hidequests|Hide quest banners and navigation|[class*="questBar_"],[class*="questBanner_"],a[href="/quest-home"]{display:none!important}
+hiderecordbutton|Hide voice message recording shortcut|form :is([aria-label*="voice message" i],[aria-label*="record" i]){display:none!important}
+hideserverschannelsredux|Fade server and channel navigation until focused|:is([class*="guilds_"],[class*="sidebarList_"]):not(:hover):not(:focus-within){opacity:.12!important}
+hideui|Fade chat toolbar and composer until focused|:is([class*="chatContent_"] form,[class*="title_"] [role="toolbar"]):not(:hover):not(:focus-within){opacity:.08!important}
+removeallembeds|Hide all message embeds locally|[id^="chat-messages-"] [class*="embedWrapper_"]{display:none!important}
+removeblockedmessages|Hide blocked message group labels|[class*="blockedSystemMessage_"],[class*="blockedMessageText_"]{display:none!important}
+removeblockedusers|Hide rows marked as blocked|[class*="member_"]:has([aria-label*="Blocked"]),[class*="peopleListItem_"]:has([aria-label*="Blocked"]){display:none!important}
+removechatbuttons|Remove gift, GIF and app shortcuts|form button:is([aria-label*="gift" i],[aria-label*="GIF"],[aria-label*="Apps"]){display:none!important}
+removepipvideo|Hide floating video panels|[class*="pictureInPictureVideo_"]{display:none!important}
+removenorole|Hide the empty role placeholder|[class*="emptyRoles_"],[class*="noRoles_"]{display:none!important}
+removeTemplatestagebadges|Hide stage event badges|[class*="stageBadge_"],[class*="stageIcon_"]{display:none!important}
+disablestickersuggestions|Hide sticker suggestion popouts|[class*="stickerSuggestion"],[class*="suggestedStickers"]{display:none!important}
+nobulletpoints|Remove chat list bullets|[id^="message-content-"] ul{list-style:none!important;padding-inline-start:0!important}
+nolinkinvites|Hide embedded server invite cards|[id^="chat-messages-"] :is([class*="guildInvite"],[class*="inviteContainer_"]){display:none!important}
+nomirroredcamera|Remove mirroring on local preview videos|[class*="mirror_"] video,video[class*="mirror_"]{transform:none!important}
+nomoreclutter|Hide decorative shop shortcuts and premium banners|[class*="shopIcon_"],[class*="premiumBanner_"],[class*="giftCodeContainer_"]{display:none!important}
+noripple|Disable button ripple animations|[class*="ripple_"]{animation:none!important;transition:none!important;opacity:0!important}
+noscreensharepreview|Hide stream preview popovers|[class*="streamPreview_"],[class*="streamPreviewWrapper_"]{display:none!important}
+nostoreupsells|Hide store promotion tiles|[class*="shopCard_"],[class*="storePromotion_"],[class*="upsellContainer_"]{display:none!important}
+notypinggradient|Remove gradients around typing status|[class*="typing_"],[class*="typing_"]::before{background-image:none!important}
+notypingindicators|Hide chat typing indicators|[class*="typing_"]{visibility:hidden!important}
+chATbuttonsBegone|Hide composer accessory button group|form [class*="channelTextArea_"] [class*="buttons_"]{display:none!important}
+compactdiscord|Reduce chat message margins and padding|[id^="chat-messages-"]{margin-block:1px!important;padding-block:1px!important}
+betterchatbox|Increase composer height and contrast|[class*="channelTextArea_"] [role="textbox"]{min-height:56px;border:1px solid var(--text-link);border-radius:10px}
+betterchannellist|Increase channel row spacing and active contrast|#channels [class*="link_"]{min-height:36px}#channels [aria-current="page"]{box-shadow:inset 3px 0 var(--text-link)}
+betterchatnames|Make chat author names heavier|[id^="message-username-"]{font-weight:800!important;letter-spacing:.025em}
+betterbiotext|Expand profile biographies|[class*="bio_"],[class*="userBio_"]{max-height:unset!important;white-space:pre-wrap!important;-webkit-line-clamp:unset!important}
+bettercodeblocks|Wrap long code blocks and add a border|[id^="message-content-"] pre code{white-space:pre-wrap!important;overflow-wrap:anywhere;border-left:3px solid var(--text-link)}
+bettercodeblock|Widen code blocks and increase text size|[id^="message-content-"] pre{max-width:100%!important;font-size:15px!important}
+betterdms|Emphasize unread private channels|[class*="privateChannels_"] [class*="unread_"]{border-inline-start:3px solid var(--text-link);font-weight:700!important}
+betterembeds|Give media embeds more room|[class*="embedFull_"]{max-width:min(760px,85vw)!important}
+betteremojis|Enlarge custom emoji on hover|img.emoji:hover{transform:scale(1.65);position:relative;z-index:1}
+betteremotesizes|Enlarge standalone emoji|img.emoji.jumboable{width:68px!important;height:68px!important}
+bettergif|Increase GIF tile contrast on hover|[id="gif-picker"] [role="button"]:hover{outline:2px solid var(--text-link)}
+betterinbox|Widen the inbox panel|[class*="recentMentionsPopout_"],[class*="messagesPopoutWrap_"]{width:min(680px,80vw)!important}
+betternotesbox|Increase the profile notes area|[class*="note_"] textarea{min-height:110px!important;resize:vertical!important}
+betternsfwtag|Highlight age-restricted channel markers|#channels [aria-label*="Age-Restricted" i]{color:var(--text-danger,#e75a64)!important}
+betterpip|Allow resizing floating video windows|[class*="pictureInPicture_"]{resize:both!important;overflow:hidden!important}
+bettersearchpage|Widen message search results|[class*="searchResultsWrap_"]{width:min(600px,45vw)!important}
+betterservertags|Make server tags easier to read|[class*="clanTag_"]{font-size:13px!important;opacity:1!important}
+bettersidebar|Allow horizontal resizing of the sidebar|[class*="sidebarList_"]{resize:horizontal;overflow:hidden;min-width:180px;max-width:460px}
+betterspotifyembed|Increase Spotify player height|iframe[src*="open.spotify.com/embed"]{height:352px!important}
+betterstatusindicators|Make avatar status indicators brighter|[class*="avatar_"] [class*="status_"]{filter:saturate(1.5) brightness(1.2)}
+betterstreamzoom|Zoom stream tiles on hover|[class*="tile_"] video:hover{transform:scale(1.3)}
+bettersyntax|Improve monospace code line spacing|pre code.hljs{line-height:1.6!important;tab-size:4!important}
+bettertypingindicator|Increase typing status contrast|[class*="typing_"]{font-weight:700;color:var(--text-normal)!important}
+bettertypingusers|Highlight names of users who are typing|[class*="typing_"] strong{color:var(--text-link)!important}
+betteryoubar|Increase local account panel spacing|[class*="panels_"] [class*="avatarWrapper_"]{padding:8px!important;gap:8px}
+betterprivacy|Conceal usernames until hovered|[id^="message-username-"]:not(:hover){filter:blur(5px)}
+blurstreamer|Blur DM previews until hover|[class*="privateChannels_"] [class*="channel_"]:not(:hover){filter:blur(6px)}
+collapselong|Fold tall messages until hover|[id^="message-content-"]:not(:hover):not(:focus-within){max-height:12em;overflow:hidden}
+longmessagecollapser|Constrain long messages with inline scrolling|[id^="message-content-"]{max-height:30vh;overflow:auto}
+collapsiblesidebar|Reduce idle sidebar width|[class*="sidebarList_"]:not(:hover):not(:focus-within){max-width:54px!important;overflow:hidden}
+colorblindmodes|Increase status symbol contrast|[role="img"][aria-label*="Online"]{outline:2px dashed currentColor}
+coloredtyping|Tint the typing indicator|[class*="typing_"]{color:var(--text-link)!important}
+customtextgradients|Use a gradient for message headings|[id^="message-content-"] :is(h1,h2,h3){background:linear-gradient(110deg,#72dbff,#eba9ff);background-clip:text;color:transparent}
+dmmediaspoiler|Blur direct message attachments until hover|body:has([class*="privateChannels_"]) [class*="imageWrapper_"]:not(:hover){filter:blur(16px)}
+enhancecodeblocks|Limit code height and enable scrolling|[id^="message-content-"] pre{max-height:40vh;overflow:auto}
+expressionpickerfocus|Dim the background while the expression picker is open|body:has([class*="expressionPicker_"]) [class*="chatContent_"]{opacity:.6}
+fontswapper|Use the system font for message text|[id^="message-content-"]{font-family:system-ui!important}
+fullscreensearch|Expand search results to most of the chat width|[class*="searchResultsWrap_"]{width:75vw!important}
+gifkiller|Conceal GIF images until hovered|img[src*=".gif"]:not(:hover){opacity:.05}
+guildsscroller|Show a slim server-list scrollbar|[class*="guilds_"] [class*="scroller_"]{scrollbar-width:thin!important;overflow-y:auto!important}
+highcontrastfocus|Outline keyboard focus|#app-mount :focus-visible{outline:3px solid var(--text-link)!important;outline-offset:2px}
+highlightcode|Add contrast to inline code|[id^="message-content-"] code.inline{border:1px solid var(--text-link);font-weight:600}
+highlightself|Highlight direct mentions|[id^="message-content-"] [class*="mention_"]{outline:1px solid currentColor}
+improvedcodeblocks|Set code tab width and improve selection|pre code{tab-size:2;user-select:text!important}
+minimalcallbar|Compress the active call status panel|[class*="connection_"]{padding-block:2px!important;min-height:28px!important}
+moreobviousdms|Outline unread direct messages|[class*="privateChannels_"] li:has([class*="unread_"]){outline:2px solid var(--text-link)}
+mutementionbadge|Hide numeric mention badges on muted channels|#channels [class*="modeMuted_"] [class*="numberBadge_"]{display:none!important}
+oldreply|Use a compact reply header|[class*="repliedMessage_"]{font-size:12px!important;opacity:.8}
+pinnedmessageicons|Highlight pinned message indicators|[aria-label*="Pinned Message"] svg{color:#f2bb50!important}
+quietbottombar|Fade voice controls until hovered|[class*="panels_"]:not(:hover):not(:focus-within){opacity:.55}
+readability|Increase message line height|[id^="message-content-"]{line-height:1.65!important;letter-spacing:.015em}
+scrollableautocomplete|Limit autocomplete height and allow scrolling|[class*="autocomplete_"]{max-height:35vh;overflow-y:auto}
+servershapes|Use squared server icons|[class*="guilds_"] [class*="wrapper_"] foreignObject{mask:none!important;border-radius:6px}
+smoothchat|Enable smooth chat scrolling|[data-list-id="chat-messages"],[class*="messagesWrapper_"] [class*="scroller_"]{scroll-behavior:smooth}
+smoothserverlist|Smooth server-list scrolling|[class*="guilds_"] [class*="scroller_"]{scroll-behavior:smooth}
+squarecord|Square off avatar images across chat|[id^="chat-messages-"] img[class*="avatar_"]{border-radius:0!important}
+squarenotificationavatars|Square off notification avatars|[class*="notification_"] img{border-radius:0!important}
+wideruserarea|Increase minimum account controls width|[class*="panels_"] [class*="avatarWrapper_"]{min-width:155px!important}
+serverlabels|Connect icons inside server folders with branch marks|[class*="folderGroup_"] [class*="listItem_"]::before{content:"└";position:absolute;left:0;opacity:.6}
+discordcolumnresizer|Resize member list horizontally|[class*="membersWrap_"]{resize:horizontal;overflow:hidden;min-width:180px;max-width:480px}
+streamprivacy|Conceal stream tile labels until hovered|[class*="tile_"]:not(:hover) [class*="overlayTitle"]{filter:blur(6px)}
+streamzoomfill|Fill stream tiles by cropping video edges|[class*="tile_"] video{object-fit:cover!important}
+streamcropper|Crop call video to a centered widescreen frame|[class*="videoWrapper_"] video{aspect-ratio:16/9;object-fit:cover}
+streamguard|Blur inactive stream tiles until hover|[class*="tile_"]:not(:hover) video{filter:blur(15px)}
+streamermodehideguilds|Manually hide server icons until hover|[class*="guilds_"]:not(:hover):not(:focus-within){filter:blur(12px)}
+cleancord|Hide premium decorations and visual effects|[class*="premiumIcon_"],[class*="profileEffects_"],[class*="guildBoostIcon_"]{display:none!important}
+focus|Dim side panels until hovered|[class*="sidebar_"]:not(:hover):not(:focus-within),[class*="membersWrap_"]:not(:hover){opacity:.38}
+customwordmark|Render the HexCord name beside the app title|[class*="wordmark_"]::after{content:"HexCord";font-weight:bold;margin-inline-start:6px}
+chatinputui|Round composer corners and add accent outline on focus|[class*="channelTextArea_"]:focus-within{border-radius:18px;outline:1px solid var(--text-link)}
+scrollableautocomplete|Use smaller rows in scrollable autocomplete|[class*="autocomplete_"] [role="option"]{padding-block:2px}
+imagezoom|Zoom chat images on hover|[id^="chat-messages-"] [class*="imageWrapper_"] img:hover{transform:scale(1.35)}
+serverdeclutter|Conceal server event and boost shortcuts|#channels li:has(a[href$="/events"]),#channels [class*="boostContainer_"]{display:none!important}
+badgestyler|Add rounded outlines to profile badges|[class*="profileBadges_"] img{border-radius:50%;outline:1px solid var(--text-muted)}
+colorfulusernames|Emphasize chat usernames with accent underline|[id^="message-username-"]{text-decoration:underline var(--text-link)}
+discordfont|Set the chat typeface to Segoe UI|[id^="message-content-"]{font-family:"Segoe UI",sans-serif!important}
+bettericons|Increase toolbar icon size|[role="toolbar"] svg{width:24px;height:24px}
+betterbottom|Space out lower account controls|[class*="panels_"] [class*="buttons_"]{gap:6px}
+betterspotifycard|Round Spotify activity panel artwork|[class*="spotify" i] img{border-radius:12px}
+unreadbadgesredux|Increase contrast on unread badges|[class*="numberBadge_"]{font-weight:800!important;outline:1px solid var(--text-normal)}
+voicechatfocus|Emphasize the active speaker in a voice list|[class*="voiceUser_"]:has([class*="speaking_"]){background:var(--background-mod-strong)}
+roledividers|Separate member role groups with horizontal rules|[class*="membersGroup_"]{border-top:1px solid var(--text-muted);margin-top:6px}

@@ -5,7 +5,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 import definePlugin from "@utils/types";
-import { preview, type PreviewProps } from "../../prismdock/files11";
+import { preview, type PreviewProps } from "../../hexcord/files11";
 import { useMemo, useState, TextInput } from "@webpack/common";
 import { unzipSync } from "fflate";
 export function extract(data: Uint8Array) {

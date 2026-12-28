@@ -7,7 +7,7 @@
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
 import { ChannelStore, Menu, UserStore } from "@webpack/common";
-import { localFilter } from "../../prismdock/filter09";
+import { localFilter } from "../../hexcord/filter09";
 
 const settings = definePluginSettings({
     users: { type: OptionType.STRING, default: "", description: "User IDs separated by commas" }

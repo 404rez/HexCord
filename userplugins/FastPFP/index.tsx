@@ -6,7 +6,7 @@
  */
 import definePlugin from "@utils/types";
 import { Button } from "@components/Button";
-import { preview, type PreviewProps, useBlob } from "../../prismdock/files11";
+import { preview, type PreviewProps, useBlob } from "../../hexcord/files11";
 import { RestAPI, showToast, UserStore, useEffect, useRef, useState } from "@webpack/common";
 function imageMime(file: PreviewProps["file"]) {
     return /png$/i.test(file.filename) ? "image/png" : /webp$/i.test(file.filename) ? "image/webp" : "image/jpeg";

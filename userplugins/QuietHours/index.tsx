@@ -7,7 +7,7 @@
 
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
-import { presence, resetPresence } from "../../prismdock/presence10";
+import { presence, resetPresence } from "../../hexcord/presence10";
 
 let current = "";
 let timer: ReturnType<typeof setInterval> | null = null;

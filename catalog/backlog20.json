@@ -1,0 +1,32 @@
+{
+  "ViewRawVariant": [
+    "Chat",
+    "Preview message JSON with mention IDs masked and account metadata omitted.",
+    "TestCord"
+  ],
+  "Grammar": [
+    "Chat",
+    "Review English contractions, repeated words and punctuation inline without altering drafts.",
+    "TestCord"
+  ],
+  "RepeatMessages": [
+    "Chat",
+    "Insert a quoted copy of a message into the active draft for review.",
+    "Equicord"
+  ],
+  "MessageBookmarks": [
+    "Chat",
+    "Keep ten session-only bookmarks and jump to them from the same channel.",
+    "Esharq"
+  ],
+  "ImageSearch": [
+    "Chat",
+    "Send an individual image attachment URL to TinEye or Yandex from the message menu.",
+    "OpenCord"
+  ],
+  "BetterDownload": [
+    "Chat",
+    "Save an individual Discord attachment up to 16 MiB from the message menu.",
+    "TestCord"
+  ]
+}

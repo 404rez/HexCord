@@ -6,7 +6,7 @@
  */
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
-import { localFilter } from "../../prismdock/filter09";
+import { localFilter } from "../../hexcord/filter09";
 const settings = definePluginSettings({
     ids: { type: OptionType.STRING, default: "", description: "Application IDs separated by commas" },
     name: { type: OptionType.STRING, default: "", description: "Activity name. Use :name:, :details: or :state: for original values" },

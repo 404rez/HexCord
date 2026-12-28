@@ -7,7 +7,7 @@ import (
 	"testing"
 )
 
-func TestPrismDock(t *testing.T) {
+func TestHexCord(t *testing.T) {
 	must := func(err error) {
 		t.Helper()
 		if err != nil {
@@ -17,7 +17,7 @@ func TestPrismDock(t *testing.T) {
 	root := t.TempDir()
 	t.Setenv("LOCALAPPDATA", root)
 	t.Setenv("APPDATA", root)
-	baseDir = filepath.Join(root, "PrismDock")
+	baseDir = filepath.Join(root, "HexCord")
 	filesDir = filepath.Join(baseDir, "dist")
 	patcher = filepath.Join(filesDir, "patcher.js")
 	must(<-InitGithubDownloader())

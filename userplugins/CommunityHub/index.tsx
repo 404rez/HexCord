@@ -12,7 +12,7 @@ import { openPluginModal } from "@components/settings";
 import { Modal, closeModal, openModal, useEffect, useRef, useState } from "@webpack/common";
 
 const key = "hc-community";
-const repo = "https://github.com/404rez/PrismDock";
+const repo = "https://github.com/404rez/HexCord";
 const picks = ["ThemeCreator", "ThemeLibrary", "Modes", "HelloKittyTheme"];
 interface Update { sha: string; title: string; }
 const settings = definePluginSettings({ favorites: { type: OptionType.CUSTOM, default: [] as Update[] } });
@@ -32,7 +32,7 @@ function Panel() {
         const job = pending.current = new AbortController();
         say("Loading…");
         try {
-            const res = await fetch("https://api.github.com/repos/404rez/PrismDock/commits?per_page=8",
+            const res = await fetch("https://api.github.com/repos/404rez/HexCord/commits?per_page=8",
                 { credentials: "omit", redirect: "error", referrerPolicy: "no-referrer", signal: job.signal });
             if (!res.ok) throw Error();
             const list = parse(await res.json());

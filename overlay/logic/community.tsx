@@ -14,12 +14,21 @@ import { activateText18 } from "./text18";
 import { activateInterface19 } from "./interface19";
 import { activateAction19 } from "./action19";
 import { activateText19 } from "./text19";
+import { getPlaceholder, changePlaceholder } from "./interface20";
+import { activate20 } from "./community20";
+import { activate22, localPayload } from "./bridge22";
+import { activate21 } from "./bridge21";
+import { Picker } from "./Picker";
 import packages from "./packages.json";
 import directory from "./directory.json";
+import scanned from "./discovery21.json";
 import extracted from "./members17.json";
 
 const members: Record<string,string[]> = extracted;
-const leads = directory.map(([repo,label])=>({repo,label,terms:[repo,label,...members[repo]??[]].join(" ").toLowerCase()}));
+const leads = scanned.map(([repo,label,phase,count,...names])=>{
+    const entries=[...new Set([...names,...members[repo]??[]])];
+    return {repo,label,phase,count:Number(count),entries,terms:[repo,label,phase,...entries].join(" ").toLowerCase()};
+});
 
 type Pack = typeof packages[number];
 type Local = { source:string; enabled:boolean };
@@ -122,6 +131,9 @@ function filterElements(p:Pack,source:string){
     return ()=>{watcher.disconnect();style.remove();document.querySelectorAll("["+attr+"]").forEach(el=>el.removeAttribute(attr));};
 }
 function activate(p:Pack,source:string){
+    if(p.generation===22)return activate22(p.name,source);
+    if(p.generation===21)return activate21(p.name,source);
+    if(p.generation===20)return activate20(p.name,p.kind,source);
     if(p.generation===19){
         if(p.kind==="Action")return activateAction19(p.name,source);
         if(p.kind==="Text")return activateText19(p.name,source);
@@ -203,10 +215,13 @@ async function change(batch:Pack[],op:Operation){
         async function worker(){
             while(token===generation&&next<batch.length){
                 const p=batch[next++];
-                busy="Downloading · "+completed+" of "+batch.length+" complete";notify();
+                if(completed%10===0){
+                    busy="Downloading · "+completed+" of "+batch.length+" complete";
+                    notify();
+                }
                 try{
                     if(installed.has(p.name))continue;
-                    const response=await fetch("https://raw.githubusercontent.com/"+p.path,{
+                    const response=p.kind==="Local tool"?new Response(localPayload(p.name)):await fetch("https://raw.githubusercontent.com/"+p.path,{
                         credentials:"omit",redirect:"error",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(15000)
                     });
                     if(!response.ok||!response.body)throw Error("Download failed ("+response.status+")");
@@ -265,9 +280,14 @@ async function change(batch:Pack[],op:Operation){
 }
 
 function Source({p}:{p:Pack}){
+    if(p.kind==="Local tool")return <span>HexCord · Offline tool</span>;
     const [owner,repo,rev,...path]=p.path.split("/");
-    return <a target="_blank" rel="noreferrer" href={"https://github.com/"+owner+"/"+repo+"/blob/"+rev+"/"+path.join("/")}>Source by {owner} ↗</a>;
+    return <a target="_blank" rel="noreferrer" aria-label={"Source by "+owner} href={"https://github.com/"+owner+"/"+repo+"/blob/"+rev+"/"+path.join("/")}>{owner} ↗</a>;
 }
+const filters=["All plugins","External only","Exclude visual add-ons"];
+const pluginFilters=[...filters,...[...new Set(packages.map(p=>p.kind))].sort()];
+const repositoryFilters=["Remaining","Has adaptations","Unavailable or no source","All scanned projects"];
+
 export function Community(){
     const [,refresh]=React.useReducer((n:number)=>n+1,0);
     const [query,search]=React.useState("");
@@ -275,73 +295,127 @@ export function Community(){
     const [review,show]=React.useState<Pack[]|null>(null);
     const [ack,agree]=React.useState(false);
     const [tab,switchTab]=React.useState("Browse");
-    const [kind,filterKind]=React.useState("All");
+    const [kind,filterKind]=React.useState("All plugins");
     const [page,move]=React.useState(0);
+    const [scope,setScope]=React.useState("Remaining");
     const heading=React.useRef<HTMLHeadingElement>(null);
     const [summary,status]=React.useState("");
     React.useEffect(()=>{subscribers.add(refresh);refresh();return ()=>{subscribers.delete(refresh);};},[]);
     React.useEffect(()=>{heading.current?.focus();},[review]);
     const words=query.trim().toLowerCase().split(/\s+/);
     const matches=(s:string)=>words.every(w=>s.toLowerCase().includes(w));
-    const cards=packages.filter(p=>(kind==="All"||kind===p.kind||(kind==="New in 1.9"&&p.generation===19)||(kind==="New in 1.8"&&p.generation===18))&&matches([p.name,p.description,p.kind,p.path.split("/")[0]].join(" "))&&
+    const cards=packages.filter(p=>(kind==="All plugins"||kind===p.kind||
+        (kind==="Exclude visual add-ons"&&!["Style","Palette","Interface"].includes(p.kind))||
+        (kind==="External only"&&p.kind!=="Local tool"))&&matches([p.name,p.description,p.kind,p.path.split("/")[0],p.license??""].join(" "))&&
         (tab==="Installed"?installed.has(p.name):!installed.has(p.name)));
     const checked=new Set(selected);
     const batch=packages.filter(p=>checked.has(p.name)&&!installed.has(p.name));
     const visible=new Set(cards);
     const offscreen=batch.filter(p=>!visible.has(p)).length;
-    const sources=tab==="Directory"?leads.filter(item=>words.every(w=>item.terms.includes(w))):[];
+    const sources=tab==="Directory"?leads.filter(item=>
+        (scope==="All scanned projects" || (scope==="Remaining"?!item.count:scope==="Has adaptations"?item.count>0:!item.phase.startsWith("scanned")))&&
+        words.every(w=>item.terms.includes(w))):[];
+    const perPage=24;
+    const total=tab==="Directory"?sources.length:cards.length;
+    const pageCount=Math.max(1,Math.ceil(total/perPage));
+    const currentPage=Math.min(page,pageCount-1);
+    const start=currentPage*perPage;
+    function go(to:number){
+        move(to);
+        document.querySelector(".pd-market-title")?.scrollIntoView({block:"start"});
+    }
     function reset(){agree(false);show(null);}
     async function install(){
         if(!ack||busy||!review?.length)return;
         const batch=review;
         await change(batch,"Install");
         const failed=batch.filter(p=>!installed.has(p.name));
-        status("Installed "+(batch.length-failed.length)+" of "+batch.length+". New add-ons are off. Open Installed to enable them.");
+        move(0);status("Installed "+(batch.length-failed.length)+" of "+batch.length+". New add-ons are off. Open Installed to enable them.");
         select(prev=>[...new Set([...prev.filter(n=>!installed.has(n)),...failed.map(p=>p.name)])]);reset();
     }
     return <section className="pd-community" aria-label="Community plugins">
-        <h3 ref={heading} tabIndex={-1}>{review?"Review "+review.length+" selected add-ons":"Community plugins"}</h3>
-        <p className="pd-notice"><strong>Third-party software.</strong> These add-ons are made by independent authors, not HexCord. Review the source, permissions and author before installing. Only install add-ons you trust.</p>
+        {review&&<><h3 ref={heading} tabIndex={-1}>Review {review.length} selected add-ons</h3>
+        <p className="pd-notice"><strong>Third-party software.</strong> Check each author and source. Versions 2.0–2.2 run local adaptations limited to the features described here.</p></>}
         <p role="status">{busy||summary}</p>
         {[...failures].map(([name,why])=><p key={name} role="alert">{name} · {why}</p>)}
-        {review?<><p>Downloads come from GitHub. HexCord verifies each pinned version, stores it locally and leaves it disabled. A matching checksum does not guarantee safety.</p>
+        {review?<><p>External downloads come from GitHub. Offline tools use bundled definitions. HexCord verifies each pinned version, stores it locally and leaves it disabled. A matching checksum does not guarantee safety.</p>
             {review.map(p=><article key={p.name}><div><strong>{p.name}</strong> · {p.kind}<p>{p.description}</p>
                 <Source p={p}/> · {p.license??(p.kind==="Style"?"Changes Discord styling · Apache-2.0":p.kind==="Picker"?"Local adapter · MIT":"Local adapter · GPL-3.0-or-later")}</div></article>)}
             <label><input type="checkbox" disabled={!!busy} checked={ack} onChange={e=>agree(e.currentTarget.checked)}/> I reviewed the selected add-ons and trust their authors.</label>
-            <div className="pd-choices"><button disabled={!!busy} onClick={reset}>Cancel</button>
-                <button disabled={!ack||!!busy||!review.length} onClick={install}>Install selected ({review.length})</button></div></>:<>
-        <div className="pd-choices">{["Browse","Installed","Directory"].map(t=><button key={t} aria-pressed={t===tab} onClick={()=>{switchTab(t);filterKind("All");move(0);search("");status("");}}>
-            {t} ({t==="Installed"?installed.size:t==="Directory"?directory.length:packages.length-installed.size})</button>)}</div>
-        <div className="pd-tools"><label><input type="search" value={query} aria-label="Search community" placeholder={tab==="Directory"?"Search projects or indexed plugin names":"Search name or author"} onChange={e=>{search(e.currentTarget.value);move(0);}}/></label></div>
-        {tab!=="Directory"&&<div className="pd-choices" role="group" aria-label="Filter by add-on type">
-            {["All","New in 1.9","New in 1.8",...new Set(packages.map(p=>p.kind))].map(k=><button key={k} aria-pressed={kind===k} onClick={()=>filterKind(k)}>{k}</button>)}
-            <span>{cards.length} matching</span>
-        </div>}
+            <div className="pd-actions"><button disabled={!!busy} onClick={reset}>Cancel</button>
+                <button className="pd-primary" disabled={!ack||!!busy||!review.length} onClick={install}>Install selected ({review.length})</button></div></>:<>
+        <nav className="pd-tabs" aria-label="Community sections">{["Browse","Installed","Directory"].map(t=>{
+            const count=t==="Installed"?installed.size:t==="Directory"?directory.length:packages.length-installed.size;
+            return <button key={t} aria-label={t+" ("+count+")"} aria-pressed={t===tab} onClick={()=>{switchTab(t);filterKind("All plugins");move(0);search("");setScope("Remaining");status("");}}>
+                {t} <span>{count.toLocaleString()}</span></button>;
+        })}
+        {tab==="Browse"&&<div className="pd-bulk">
+            <button aria-label="Select all matching" disabled={!cards.length||!!busy} onClick={()=>select([...new Set([...selected,...cards.map(p=>p.name)])])}>Select all</button>
+            {!!batch.length&&<>
+                <button aria-label="Clear selection" disabled={!!busy} onClick={()=>select([])}>Clear</button>
+                <button className="pd-primary" disabled={!!busy} onClick={()=>show(batch)}>Review &amp; install ({batch.length})</button>
+                {offscreen>0&&<small>{offscreen} outside filter</small>}
+            </>}
+        </div>}</nav>
+        <div className="pd-tools">
+            <label><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+                <input type="search" value={query} aria-label="Search community" placeholder={tab==="Directory"?"Search projects":"Search plugins"} onChange={e=>{search(e.currentTarget.value);move(0);}}/></label>
+            {tab==="Directory"?
+                <Picker label="Repository status" items={repositoryFilters} selected={[scope]} choose={v=>{setScope(v);move(0);}}/>:
+                <Picker label="Filter plugins" items={pluginFilters} selected={[kind]} choose={v=>{filterKind(v);move(0);}}/>}
+        </div>
         {tab==="Directory"?<>
-            <p>Public repository leads only. These may contain multiple plugins, duplicates or incompatible code. Unreviewed projects cannot be installed here.</p>
-            <div className="pd-choices"><span>{sources.length} matches</span>
-                <button disabled={!page} onClick={()=>move(page-1)}>Previous</button>
-                <button disabled={(page+1)*25>=sources.length} onClick={()=>move(page+1)}>Next</button></div>
-            {sources.slice(page*25,page*25+25).map(({repo,label})=><article key={repo}>
-                <div><a href={"https://github.com/"+repo} target="_blank" rel="noreferrer">{repo} ↗</a>
-                    {members[repo]&&<p>{members[repo].filter(name=>!query.trim()||matches(name)||matches(repo+" "+label)).slice(0,12).join(" · ")}</p>}</div>
-                <span>{label} · Source only</span></article>)}
+            {!sources.length&&<p className="pd-empty">No repositories match this search and status.</p>}
+            <div className="pd-grid">{sources.slice(start,start+perPage).map(({repo,label,entries,phase,count})=>{
+                const [owner,project]=repo.split("/");
+                const names=entries.filter(n=>n.toLowerCase()!==project.toLowerCase()).sort((a,b)=>Number(matches(b))-Number(matches(a)));
+                return <article key={repo} className="pd-project">
+                    <div className="pd-card-meta"><Glyph kind="Repository"/>{label.replace(/ plugins$/i,"").replace(/^betterdiscord$/i,"BetterDiscord").replace(/^enmity$/i,"Enmity")}
+                        <span title={phase}>{count?count+" adapted":phase.startsWith("scanned")?"Source only":phase==="no supported source"?"No source":"Unavailable"}</span></div>
+                    <a className="pd-repo" href={"https://github.com/"+repo} target="_blank" rel="noreferrer"><span>{owner}/</span>{project}</a>
+                    {!!names.length&&<p>{names.slice(0,3).join(", ")}{names.length>3&&" +"+(names.length-3)}</p>}
+                </article>;
+            })}</div>
         </>:<>
-        {tab==="Browse"&&<div className="pd-choices">
-            <button disabled={!cards.length||!!busy} onClick={()=>select([...new Set([...selected,...cards.map(p=>p.name)])])}>Select all matching</button>
-            {offscreen>0&&<span>{offscreen} selected outside this filter</span>}
-            <button disabled={!selected.length||!!busy} onClick={()=>select([])}>Clear selection</button>
-            <button disabled={!batch.length||!!busy} onClick={()=>show(batch)}>Review &amp; install ({batch.length})</button></div>}
-        {!cards.length&&<p>{query?"No matches. Try another search.":tab==="Installed"?"No community add-ons installed.":"All available add-ons installed."}</p>}
-        {cards.map(p=>{
+        {!cards.length&&<p className="pd-empty">{query||kind!=="All plugins"?"No matches. Try another search.":tab==="Installed"?"No community add-ons installed.":"All available add-ons installed."}</p>}
+        <div className="pd-grid">{cards.slice(start,start+perPage).map(p=>{
             const local=installed.get(p.name);
-            return <article key={p.name}><div><label>{!local&&<input type="checkbox" checked={checked.has(p.name)} disabled={!!busy}
-                onChange={e=>select(e.currentTarget.checked?[...selected,p.name]:selected.filter(n=>n!==p.name))}/>} <strong>{p.name}</strong></label> · {p.kind}
-                <p>{p.description}</p><Source p={p}/></div>
-                {local?<div className="pd-choices"><button aria-label={(local.enabled?"Disable ":"Enable ")+p.name} disabled={!!busy} onClick={()=>change([p],local.enabled?"Disable":"Enable")}>{local.enabled?"Disable":"Enable"}</button>
-                    <button aria-label={"Remove "+p.name} disabled={!!busy} onClick={()=>change([p],"Remove")}>Remove</button></div>:
-                    <button disabled={!!busy} aria-label={"Review "+p.name} onClick={()=>show([p])}>Review</button>}</article>;
-        })}</>}
+            const title=p.kind==="Local tool"?p.name.replace(/^Local/,"").replace(/([a-z])([A-Z])/g,"$1 $2"):p.name;
+            return <article key={p.name} data-enabled={local?.enabled} data-selected={!local&&checked.has(p.name)}>
+                <div className="pd-card-meta"><Glyph kind={p.kind}/>{p.kind}
+                    {local?<><button className="pd-trash" title="Remove" aria-label={"Remove "+p.name} disabled={!!busy} onClick={()=>change([p],"Remove")}><Glyph kind="Remove"/></button>
+                        <button aria-label={(local.enabled?"Disable ":"Enable ")+p.name} aria-pressed={local.enabled} className="pd-power" disabled={!!busy} onClick={()=>change([p],local.enabled?"Disable":"Enable")}/></>:
+                        <input title="Select for installation" aria-label={"Select "+p.name} type="checkbox" checked={checked.has(p.name)} disabled={!!busy}
+                            onChange={e=>select(e.currentTarget.checked?[...selected,p.name]:selected.filter(n=>n!==p.name))}/>}
+                </div>
+                {local?<strong>{title}</strong>:<button className="pd-review" title={"Review "+title} disabled={!!busy} aria-label={"Review "+p.name} onClick={()=>show([p])}>{title}</button>}
+                <p>{p.description}</p>
+                {local?.enabled&&p.name==="CustomMessagePlaceholder"&&<label>Composer placeholder
+                    <input type="text" maxLength={120} defaultValue={getPlaceholder()} onChange={e=>changePlaceholder(e.currentTarget.value)}/>
+                </label>}
+            </article>;
+        })}</div></>}
+        {pageCount>1&&<div className="pd-actions"><span>{total.toLocaleString()} {tab==="Directory"?"repositories":"plugins"}</span>
+            <button disabled={!currentPage} onClick={()=>go(currentPage-1)}>Previous</button>
+            <small>{currentPage+1} / {pageCount}</small>
+            <button disabled={currentPage+1>=pageCount} onClick={()=>go(currentPage+1)}>Next</button></div>}
         </>}
     </section>;
+}
+
+const symbols:Record<string,string>={
+    Remove:"M4 6h16M9 6V3h6v3M6 6l1 15h10l1-15M10 10v7m4-7v7",
+    Repository:"M6 3h13v18H6a3 3 0 0 1-3-3V6a3 3 0 0 1 3-3Zm-3 15a3 3 0 0 1 3-3h13M8 7h6",
+    Menu:"M4 6h16M4 12h16M4 18h16",
+    Highlight:"m4 14 10-10 6 6-10 10H4Zm3-3 6 6M3 21h8",
+    Style:"M4 4h16v7H4zM16 11v4h-4v6",
+    Palette:"M12 2a10 10 0 1 0 0 20c4 0 0-6 4-6h2c6 0 5-14-6-14ZM7 10h1m3-4h1m4 3h1",
+    Lookup:"M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0Zm-2 5 6 6",
+    Interface:"M3 4h18v16H3zM3 9h18m-12 0v11",
+    Text:"M4 7V4h16v3M12 4v16m-4 0h8",
+    Collection:"M5 3h14v18l-7-5-7 5z",
+    Action:"m14 2-11 12h8l-1 8 11-13h-8z"
+};
+function Glyph({kind}:{kind:string}){
+    return <svg viewBox="0 0 24 24" aria-hidden="true"><path d={symbols[kind]??"M3 4h18v16H3zM7 9l3 3-3 3m6 0h4"}/></svg>;
 }

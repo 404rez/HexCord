@@ -9,7 +9,7 @@ import { Button } from "@components/Button";
 import { ChannelStore, DraftType, Menu, Modal, SelectedChannelStore, UploadHandler, UserStore, closeModal, openModal, showToast, useEffect, useRef, useState } from "@webpack/common";
 
 const key = "hc-invite-card";
-const url = "https://github.com/404rez/PrismDock";
+const url = "https://github.com/404rez/HexCord";
 export function recipient() {
     const c = ChannelStore.getChannel(SelectedChannelStore.getChannelId());
     if (c?.type !== 1) return;

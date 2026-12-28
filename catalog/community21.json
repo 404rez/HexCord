@@ -1,0 +1,3706 @@
+[
+  {
+    "name": "AccountAgeBadge",
+    "kind": "Action",
+    "description": "Show account age in days \u00b7 Local preview.",
+    "sha": "86f81710e9b26848c3effd05dad3316ab76c5e82072f439e7e7998502b01cfe6",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/accountAgeBadge/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CreationDate",
+    "kind": "Action",
+    "description": "Show account creation date \u00b7 Local preview.",
+    "sha": "81259df984d74dd3e834d522b275bfdc0f1684eae2685f6fafcfc2d8c49ef9c3",
+    "path": "Doomwhite/bd-plugins/03150a91b3a7432010cd470bd4cd5392dba1ccd2/CreationDate.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AccountDetailsPlus",
+    "kind": "Action",
+    "description": "Show account name, ID and creation date \u00b7 Local preview.",
+    "sha": "ccf1b333e7bbf80e883a5def844cc67193e18ce09c7cd7e4a45b6de549ed0203",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/AccountDetailsPlus.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AvatarIconViewer",
+    "kind": "Action",
+    "description": "Open full-size avatar",
+    "sha": "8a01604bbe09a655be4320509ebbc78bdc5a8fa712d11f70b532304118d192c2",
+    "path": "RIVAEROS/BetterDiscordPlugins/8bc613c099001ab345dfbf0f0e9d9d06f9462d2d/AvatarIconViewer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AvatarUtil",
+    "kind": "Action",
+    "description": "Copy 2048px avatar URL",
+    "sha": "f88e4bc7875c3f60cbae9ad2de0189c28bf774765b04ae4cc1c36c579ade1549",
+    "path": "NodjimbaMsa/BetterDCStuff/35bc613f943f9217a66da6ea5c10788a746f8f72/AvatarUtil/AvatarUtil.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ViewProfilePicture",
+    "kind": "Action",
+    "description": "Open compact profile picture",
+    "sha": "7b000948319d1dfa909eb02a932908289ac88ec0176c6e4c8a3ddae9532499d3",
+    "path": "Pxrson/BetterDiscord/d6f2eaf1366676609c7a5ab6205049b0d7befaf1/Plugins/ViewProfilePicture.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyProfileLink",
+    "kind": "Action",
+    "description": "Copy Discord profile URL",
+    "sha": "2bc71748456c806f9242c61df307a4a816a4bf66873ac90db4c9f1758046b538",
+    "path": "MajicCord/Majic/c1f8989855134832ad36a3795e5398fc89ecf7cc/src/plugins/copyProfileLink/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyRoleColors",
+    "kind": "Action",
+    "description": "Copy member color",
+    "sha": "6a092cfedc4c30b236081aab43079928687161d5940e1965bea9d9103c0a6fe6",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/CopyRoleColors.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyTag",
+    "kind": "Action",
+    "description": "Copy a public server tag",
+    "sha": "e739bfbb4b08ac0b77b63fd63fcf7280cb2d1e2770a7acb5413217efef9d4a5a",
+    "path": "Naxiwow/nightcord-plugins-equicord/780ef3bee406c6d862201a6e8a91a934c77645d6/plugins/copyTag/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyUserID",
+    "kind": "Action",
+    "description": "Copy user ID",
+    "sha": "988d8d16b29d1f5528d66859cea7478d075c6d35b3bf461d256db6048fd6dfce",
+    "path": "wojtas199/BetterDiscordPlugins/412c3981645d5f802af6dc36249f4939168fbb87/CopyUserID.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyAsMarkdown",
+    "kind": "Action",
+    "description": "Copy as Markdown with author and source link",
+    "sha": "50bdd4982452e7e397759fcc76ac72dfb58f9bc0e530f2e93756f7818869e1f2",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/copyAsMarkdown/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyAll",
+    "kind": "Action",
+    "description": "Copy text with channel, time, author and files",
+    "sha": "4dd15cffcd9d8d98f3b9a19e0d6d86f26f0892f2f1a23278d02100d57f318d4f",
+    "path": "HW1312/VoidCord/43767956ada8dc180c2d0d00e129f4f040805a3b/CopyAll/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickCopy",
+    "kind": "Action",
+    "description": "Copy message text",
+    "sha": "2e360d2d43ac9011beb361cc5376d1c862ed582d285c287588cf5a1750611b72",
+    "path": "romanpetrosyan201111-commits/grimm-plugins-Better-Discord/ebe991959b7f3e06a683ed6993201628f94b274f/QuickCopy.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FormattableMessageCopier",
+    "kind": "Action",
+    "description": "Copy as a dated transcript line",
+    "sha": "0960e94b1a4ee226d637ff218648f12da99dbca2bb7860b9c63b5c1ce8d370c7",
+    "path": "RIVAEROS/BetterDiscordPlugins/8bc613c099001ab345dfbf0f0e9d9d06f9462d2d/FormattableMessageCopier.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatUserIDsRedux",
+    "kind": "Action",
+    "description": "Show author ID \u00b7 Local preview.",
+    "sha": "fb7dfd3bd848e9b6c915bc10229fc8efeb95ce8ccfc4187379ea9e5dca423a35",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/ChatUserIDsRedux.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserIDInfo",
+    "kind": "Action",
+    "description": "Show user ID with its creation time \u00b7 Local preview.",
+    "sha": "4980a1eb3755d02586ed4d920bf1f8c4fab2d041e5411c038bdcba72f39508b4",
+    "path": "webtax-gh/userid-info/acdcddffbb11beea1166828db740e075e814d9ed/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserDetails",
+    "kind": "Action",
+    "description": "Show account details and server join date \u00b7 Local preview.",
+    "sha": "cf3c10247b75b9fb11fde3bd0cd479f49bee78233c90fd8d3916fbc8863a0aea",
+    "path": "Juby210/user-details/052e6a9942e285efbba5d7db05452a6314ec73d4/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserInsights",
+    "kind": "Action",
+    "description": "Show account age and server join date \u00b7 Local preview.",
+    "sha": "b808f3929f8a95acf257d3f694d47bbdbf06616eb8c1990fd34333b118e5f787",
+    "path": "lvmmkkj/userInsights/41423e6c3c624d1fba79fbf99daeb4fa68a0ff7c/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserIntel",
+    "kind": "Action",
+    "description": "Show public account details and bot status \u00b7 Local preview.",
+    "sha": "04779e97ade7afa669d47fe1f5777486cff4c8d22c4437ce83c6680ceea02bff",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/userIntel/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserLookup",
+    "kind": "Action",
+    "description": "Open Discord profile",
+    "sha": "22aea0d3df12e0a0266590887c8575fb654a55cf825661c9053fd1cec54b80e3",
+    "path": "smehk/vencord-userplugins/f368bae04bb71e7d2a390be86a4ad1a688268180/Lookup/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UsernameDisplay",
+    "kind": "Action",
+    "description": "Show original username \u00b7 Local preview.",
+    "sha": "da8c3bffe990d64c49c7bfbfda5c9ec64f366e333367a4b3b68b2f37d9de7a93",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/usernameDisplay/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserSummary",
+    "kind": "Action",
+    "description": "Show user and role summary \u00b7 Local preview.",
+    "sha": "4d305dc1ff6a058db2ba9f3eccfa401ffc2ad8638ef61e03deea8275be6df3ba",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/userSummary/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserExporter",
+    "kind": "Action",
+    "description": "Export author and selected message as JSON",
+    "sha": "4aad4dc601216a543d391426544a56e38027dd212ae2894d228acdba636fc3c5",
+    "path": "0xmortuex/Vencord/0a295284f11eec9e936d30b2c38c47758a4b854a/src/plugins/userExporter/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowUserName",
+    "kind": "Action",
+    "description": "Copy nickname and account names",
+    "sha": "7e8ea9533c63cfe7a7fa7579f20a18b559af6d3bf0a4861a689c751fe5cfb8aa",
+    "path": "m4fn3/ShowUserName/a3c0af9d5f0bcb0a4020de63496fd1a5a6d5eb3e/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowNames",
+    "kind": "Action",
+    "description": "Show local and global names \u00b7 Local preview.",
+    "sha": "aaac4d88c87026d58d293d339e907f45c145b7dfe30366134615a7471af66430",
+    "path": "GlitchQri/BetterDiscordPlugins/ab719fd2d6113f6a143533d7aa4ec3ed2a0598de/ShowNames.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DisplayUsernames",
+    "kind": "Action",
+    "description": "Copy username and ID",
+    "sha": "059f82e2ccff69c79d47163b6778c11a3451cd184d05e4a2ab582e3338fc1a33",
+    "path": "Pxrson/BetterDiscord/d6f2eaf1366676609c7a5ab6205049b0d7befaf1/Plugins/DisplayUsernames.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemoveNicknames",
+    "kind": "Action",
+    "description": "Show account link and original username \u00b7 Local preview.",
+    "sha": "a61ff3faef3bc63fdc78d22b29fd79c338c274d8cbf9b6306b780a73c55662c6",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/RemoveNicknames.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BotInfo",
+    "kind": "Action",
+    "description": "Show user, bot or webhook status \u00b7 Local preview.",
+    "sha": "e4c37c5f31eb20625391a60e49da178c5e3ab8648a6e0acacf56b166208e881a",
+    "path": "Inve1951/BetterDiscordStuff/73798454502652c0a996d637cb093bcc7578e672/plugins/botInfo.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ExpandedUserTags",
+    "kind": "Action",
+    "description": "Identify author type and account ID \u00b7 Local preview.",
+    "sha": "64ecb0db1b04f1a36bc76453a4c55b1130a6166947f55700ee1d40434d0fd1f3",
+    "path": "bestcordofficial/Bestcord/83935cc08fe956b381e4b4e4af4047a147d03597/src/equicordplugins/expandedUserTags/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowAllIDsAdvanced",
+    "kind": "Action",
+    "description": "Copy author, message, channel and server IDs",
+    "sha": "3fc696cc697f888a9381a0dbedc08c7a6674848f8ca6f05b0d3ad3c161a7cf4f",
+    "path": "LagDemone/Betterdiscord-plugins/7a4c4056ef624069a213190fcc428609c1d5258a/ShowAllIDsAdvanced.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkProfilePicture",
+    "kind": "Action",
+    "description": "Copy Markdown profile image",
+    "sha": "1d64c6595b567bc8f530f95b09b7acce64634283af42c8aca7a59af475957580",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/linkProfilePicture.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "OpenProfileImages",
+    "kind": "Action",
+    "description": "Open profile banner when available",
+    "sha": "30ce74b5d61184897fcebb8a45636aaf722f8fec709ce8e8bd6d83d377a195e8",
+    "path": "ioj4/shelter-plugins/0d39038d1a8a006acb859b4a6c857f272daeb52a/plugins/open-profile-images/index.jsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ViewProfileImages",
+    "kind": "Action",
+    "description": "Show avatar and banner URLs \u00b7 Local preview.",
+    "sha": "9d7f4f21a0e59def711a372d9ba657b8385f40cea27a7db733be0d61f1363a9e",
+    "path": "c10udburst-discord/Aliucord-RightNow-Plugins/177602cab0c75935e87e07be1bcad14575b7f571/ViewProfileImages/index.tsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkProfileBanner",
+    "kind": "Action",
+    "description": "Copy cached banner link",
+    "sha": "9b3015ad141727d1cf6aaf19d0f0efbd95feb1dda0cd7b1c3bec8a5f1f004f93",
+    "path": "soulsintertwined/linkProfileBanner/f06c229933a23e6a11a47702fdf8fa1d19f12f2b/linkProfileBanner.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AvatarIconViewerV2",
+    "kind": "Action",
+    "description": "Copy compact avatar URL",
+    "sha": "23fbb725246652cf355590765cfaba0701e7bd51d7a8520b7c01d44d219b7c0c",
+    "path": "Hampo/BetterDiscordPlugins/424727fedcb732543b203851993976458ef57234/AvatarIconViewerV2.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CustomizableAvatarDPI",
+    "kind": "Action",
+    "description": "Show compact and full resolution avatar links \u00b7 Local preview.",
+    "sha": "1a8b5710c6b7818e7f4b2c7bad4d198915ba716169e60eddb6bd7cd611e2465a",
+    "path": "RIVAEROS/BetterDiscordPlugins/8bc613c099001ab345dfbf0f0e9d9d06f9462d2d/CustomizableAvatarDPI.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ColorIndicator",
+    "kind": "Action",
+    "description": "Show RGB from a hexadecimal color \u00b7 Local preview.",
+    "sha": "f051cc445503a3fb902792e70487f24e397653187775436cb0d946e8c3e445df",
+    "path": "Pxrson/BetterDiscord/d6f2eaf1366676609c7a5ab6205049b0d7befaf1/Plugins/ColorIndicator.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ColorTooltips",
+    "kind": "Action",
+    "description": "Copy hexadecimal color as RGB",
+    "sha": "9821bdcb5d4de244cde0f749654ba852661efec5da9f4ec8ea977ff952877a62",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/ColorTooltips.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterRoleColors",
+    "kind": "Action",
+    "description": "Show assigned role mentions and role color \u00b7 Local preview.",
+    "sha": "43e2be1dd2f87cdee0bce038debe64c30cc4ab2d2b869db964d077edcbf8553c",
+    "path": "dequeues/BetterDiscordPlugins/43f2c38c23d870c8fbf42850b178f64989b1a4c9/BetterRoleColors.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "OwnerTag",
+    "kind": "Action",
+    "description": "Check whether author owns this server \u00b7 Local preview.",
+    "sha": "2af753dfa80bde449d3630e13f756e3b6c08c148162da41192eca4043cd19cf6",
+    "path": "c-marceau/BetterDiscord-css/cb45418f5df0add8d244712d165b62322ee9af8d/Plugins/OwnerTag.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RightClickRoleForID",
+    "kind": "Action",
+    "description": "Copy assigned role IDs",
+    "sha": "dfa1f653e1479a624623c08f99d5a709d2c024d6c5e698cbb89541fc2870691b",
+    "path": "Frost-ey/BetterDiscordPlugins/ebd6178acfd9e76e1ef5b81ecb7739e99ed2cd2f/Plugins/RightClickRoleForID/RightClickRoleForID.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RoleInfo",
+    "kind": "Action",
+    "description": "Show author role IDs and color \u00b7 Local preview.",
+    "sha": "187f85e8cc401c9bb5c585094b810a49f71dda3867c7f74815b2664a7372d9e3",
+    "path": "bobiXL/BetterDiscordPlugins/db1e8da4f10b5af959972f38f1e03492a0284d53/RoleInfo/RoleInfo.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RoleMembersClick",
+    "kind": "Action",
+    "description": "Show this member's assigned roles \u00b7 Local preview.",
+    "sha": "15a54a5f83cf7b956981d9796b7c3a753eb8b13c6ed67048e8dade313584e410",
+    "path": "ameelesam-byte/vencord-role-members-click/e286e7d0f526e43d08a1230ae295efd587bd8f08/src/userplugins/RoleMembersClick/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RoleMentionFix",
+    "kind": "Action",
+    "description": "Copy author role mentions",
+    "sha": "a5ee4adcc10a0f5fee973c4fcb775fbbc114d19001cea8a827c0bb2512ec6a4d",
+    "path": "Naxiwow/nightcord-plugins-equicord/780ef3bee406c6d862201a6e8a91a934c77645d6/plugins/roleMentionFix/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerDetails",
+    "kind": "Action",
+    "description": "Show server ID, creation date and description \u00b7 Local preview.",
+    "sha": "37278b646faf24bda30855a85f5b0aadedffccaa48389ec5adf37a0d44e02f85",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/ServerDetails.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterServerDetails",
+    "kind": "Action",
+    "description": "Show server details with icon link \u00b7 Local preview.",
+    "sha": "fef49bc1b86a12dff03ca181e3c48d2bc82a31c2951a99f9b161677231fab64c",
+    "path": "Pharaoh2k/BetterDiscordStuff/77a2d40b4d0645e1ae886611a4d268ca2c9703ea/Plugins/BetterServerDetails/BetterServerDetails.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerInsights",
+    "kind": "Action",
+    "description": "Show server creation time and owner check \u00b7 Local preview.",
+    "sha": "9407141dd9b7fa41f99c2c1f6d713ec8c22ad684a6229d567c986cb841123d0f",
+    "path": "lvmmkkj/serverInsights/c2811a4ddbbf524fb9948b8ea5c77a9521a3c47c/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerTools",
+    "kind": "Action",
+    "description": "Copy server information",
+    "sha": "f8f275a24f6e337610869d334d1495765385963b4e7dafd3921cc3f79caa322b",
+    "path": "HW1312/VoidCord/43767956ada8dc180c2d0d00e129f4f040805a3b/ServerTools/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GuildData",
+    "kind": "Action",
+    "description": "Export server metadata",
+    "sha": "9b28146c860bdbb39ee7c37e830577a02a98b04c8001b05a9d18fd8116893f52",
+    "path": "louiiss/GuildData/f3fc2920a7cf2ebe3b2620c3bac0a59cd6b2a728/GuildData.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GuildProfile",
+    "kind": "Action",
+    "description": "Show server profile and current channel \u00b7 Local preview.",
+    "sha": "7529c7ef4fd75c9ccf36d83b80bc4871b1cb0b17ec1531a4554c8d5163f02748",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/GuildProfile.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DetailedServerTooltips",
+    "kind": "Action",
+    "description": "Show a detailed server and channel card \u00b7 Local preview.",
+    "sha": "03fb1924c994d5f595da7fd8e3d7b4924a3deaaa03292d3f51f3b354f56fc008",
+    "path": "RIVAEROS/BetterDiscordPlugins/8bc613c099001ab345dfbf0f0e9d9d06f9462d2d/DetailedServerTooltips.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterGuildTooltip",
+    "kind": "Action",
+    "description": "Show server creation time \u00b7 Local preview.",
+    "sha": "6b4474a69b91b956744cbed7534081dc311f40e4d6bcace096bc1b91c673794a",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/BetterGuildTooltip.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GuildCounter",
+    "kind": "Action",
+    "description": "Count joined servers \u00b7 Local preview.",
+    "sha": "fe8317905163985542e41556de4bd958eec9cfa2cf01d7d3fc4e7b63ac553751",
+    "path": "RIVAEROS/BetterDiscordPlugins/8bc613c099001ab345dfbf0f0e9d9d06f9462d2d/GuildCounter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GuildTextList",
+    "kind": "Action",
+    "description": "List joined servers alphabetically \u00b7 Local preview.",
+    "sha": "f3ff064efdd9a7667cc0162f7fd58d64e2668a99e6000e0c96a16c07399c4f64",
+    "path": "fabiogaliano/discord-guild-as-text-list/6eb8e77917ec793da81d301040721b69da4ed101/plugins/guild-text-list/index.js",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerSorter",
+    "kind": "Action",
+    "description": "Copy alphabetized server list",
+    "sha": "471a47e895f3f7f7ed6e9ab27a481f05f769cada5baeac3055e46439fd6e4343",
+    "path": "MrJDubYou/BDPluginsUsed/60d70d3e313e9b53bd8b64b4bf00d4062dca32d0/plugins/ServerSorter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelStats",
+    "kind": "Action",
+    "description": "Show channel name, topic, ID and creation time \u00b7 Local preview.",
+    "sha": "eb1423d6594449fac2a92238962b39b2523817b33f0005bf06170e67e50a446d",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/channelStats/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelInsights",
+    "kind": "Action",
+    "description": "Show channel creation date \u00b7 Local preview.",
+    "sha": "99a93dcfcf1fff7159639bed0384df32153b6ad2af9869b34df41bc2c4023a0f",
+    "path": "lvmmkkj/channelInsights/cba602c2a1f474e24d1ea49acc0dca4584e9c8d7/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerChannelMap",
+    "kind": "Action",
+    "description": "Copy the server, channel and topic",
+    "sha": "d630077bfececc2b0dc6eb7d0a69d594a5b445a62ea81c783b9a6dec3ae3df6e",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/serverChannelMap/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkChannels",
+    "kind": "Action",
+    "description": "Copy a channel mention",
+    "sha": "c0fc6e5c3cc77c25c7ee936597db270a64d5670537db4d3b6b4dac34f9ded0e9",
+    "path": "c-marceau/BetterDiscord-css/cb45418f5df0add8d244712d165b62322ee9af8d/Plugins/LinkChannels.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelsPreview",
+    "kind": "Action",
+    "description": "Preview channel topic \u00b7 Local preview.",
+    "sha": "30ae6a611766d4bf5bbb1bcbdad04a478eefc87190decefefd6dd48969bc2015",
+    "path": "okdevme/DiscordPlugins/83d3b1d58f1a8b410dda9505df0c4c3a2e039ea6/ChannelsPreview/ChannelsPreview.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelHistory",
+    "kind": "Collection",
+    "description": "Collect a session history of chosen channels \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "9e8cceeb673a0e27376bfb78be9e41fc79e34c988fc8660dfd73b574cab7f2a6",
+    "path": "Inve1951/BetterDiscordStuff/73798454502652c0a996d637cb093bcc7578e672/plugins/channelHistory.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavoriteChannels",
+    "kind": "Collection",
+    "description": "Save favorite channel details this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "63f74fb0cdc0867084f8e59508bee2b603efa972dd3e4a68468aa0ca3fc91969",
+    "path": "ontisme/vencord-userplugins/e853250dfdd709477577f65ba514161988e0f58a/plugins/favoriteChannels/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RecentChannels",
+    "kind": "Collection",
+    "description": "Save channel IDs in visit order \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "d6bd9a2bedcc611f378e6c51595e721235b0785558999205cae143e5cf75d4a2",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/recentChannels/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PinChannels",
+    "kind": "Collection",
+    "description": "Pin channel return links for this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "d51c622e7e3259fbb3fc3722b0741fb7385777a5f3aab8d7c5c0d388eb4da7c3",
+    "path": "Farcrada/DiscordPlugins/8b3b2f766a645de5db9152df0c6c2830aacf092f/Pin-Channles/PinChannels.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelMediaGallery",
+    "kind": "Collection",
+    "description": "Collect image links from selected channel messages \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "0f8c86497f8f0e4dd223a6189942e79b9fe1120c02e65e9847a53c11bbdbb1fb",
+    "path": "guraiken/channelMediaGallery/ecde4419d4eb56fb1358bb65075737ebd4aa158a/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelExporter",
+    "kind": "Action",
+    "description": "Save channel metadata and this message",
+    "sha": "7bcd757f04b584112a1a16510cd9efc370ff9e364890b1c4b8971ccb65382882",
+    "path": "Rhylanscript/DiscordChannelExporter/01a6a1c951ea5c320023cda3f85cdd5100125623/channelExporter/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatExporter",
+    "kind": "Action",
+    "description": "Export one message as JSON",
+    "sha": "201fb0bfd1b9d7d607dc4d521c604c8f2a87900fe80eb119d105b8ea546fd665",
+    "path": "DohmBoy64Bit/chatExporter/ba4d8ffd384699d01cf779212a6ba8db4c5b8e02/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatExporterTXT",
+    "kind": "Action",
+    "description": "Save one message as plain text with file links",
+    "sha": "e5e00ced79b49a6de53fc1a5524f0ce9c6ee75a15cc0f18a0f538172255d5197",
+    "path": "mrkilot/ChatExporterTXT/edb8cd575cfd8090c5cf24f30c41f5acf4e5805b/ChatExporterTXT.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatArchive",
+    "kind": "Collection",
+    "description": "Archive selected transcript lines for this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "11606efaac5f2f7aefd661845c90411eb1e586439e02f7fe1acaa3d137606809",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/chatArchive/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ExportChat",
+    "kind": "Action",
+    "description": "Save one chat message as Markdown",
+    "sha": "8f819101230ea91d522fe9086cc87d4bc41256863427c03042b16f364c48a7a2",
+    "path": "3xyy/3xy-userplugins-vencord/51ee47d12f1901e77fb149b50a00127ce83870ad/exportChat/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VisibleMessageExporter",
+    "kind": "Action",
+    "description": "Save a visible message as an attributed quote",
+    "sha": "0347e576aa13dbb04b76bf990cf243fa0b7f6d316a8208a531df15d3166403a1",
+    "path": "RandomPotato247/VisibleMessageExporter/c81b2a66838346e3e46ae7924b39814660c5a505/VisibleMessageExporter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DExport",
+    "kind": "Action",
+    "description": "Export joined server names as text",
+    "sha": "cfc58c8378e1a6654929bb96d4c7da1da715b4f8a2ac81ff96df1f25a1d98091",
+    "path": "BaskingBall1/betterdiscord/b9b0b1f8593a9833d4a3d5a09974f3d39bd90b88/plugins/DExport.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageDump",
+    "kind": "Action",
+    "description": "Save message record and extracted links",
+    "sha": "636e3c79cdc730946ee2a6ffe662f13d3c1988250fc942e7934c20b537e412c9",
+    "path": "Everyx333/MessageDump/93a4604fad52417efd3a1085ec990eb7a2db7b38/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageExtractor",
+    "kind": "Action",
+    "description": "Extract all distinct links",
+    "sha": "9c800f3b72edbd6f0b941654066ff30b0c7c040dcf82aab581e81047ce1ec066",
+    "path": "maybeabhinav/vesktop-plugin-user-message-extraction/22016e0e2710c739bdc48e1a713e7da71592821b/vesktop-plugin/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageIndex",
+    "kind": "Collection",
+    "description": "Index selected message links by user and channel \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "42ef71f9da7900c102af74d31f3ece051bc4ca2c0480db6ab9c559180b1ce39d",
+    "path": "cm-admin-hermes/discord-message-index/d216798e4a2f6bf796d0d94b391e5623fde2ed2c/MessageIndex.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "InspectMessages",
+    "kind": "Action",
+    "description": "Inspect message JSON \u00b7 Local preview.",
+    "sha": "c2a9c51c3b6f7d3de94467cbb1ee8af3d13bf528b31a5f936821d84969a78a63",
+    "path": "reqonpublishes/vencord-custom-plugins/7271aa875b982e4d6ec8384deb8439403968b868/plugins/inspectMessages/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ViewRaw2",
+    "kind": "Action",
+    "description": "Inspect raw text and attachment URLs \u00b7 Local preview.",
+    "sha": "842577574e937629ae42d64142c5dac2105e240dbf60ccfef96508f42852163f",
+    "path": "Kyuuhachi/VencordPlugins/df2e143361fd9ce2ee72589b8310376ac1f12e0a/ViewRaw2/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickInspector",
+    "kind": "Action",
+    "description": "Show message, author and channel IDs \u00b7 Local preview.",
+    "sha": "9f65562b9bca4237faa899d8b6b38cd5804c0f81ffa6ae6f63e4c7c34803a2cb",
+    "path": "Strencher/BetterDiscordStuff/6180ad2b4ba97327880628ea79f9db33799c38f4/archive/QuickInspector/QuickInspector.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessagePreview",
+    "kind": "Action",
+    "description": "Preview text without Discord formatting \u00b7 Local preview.",
+    "sha": "abd1e1ac2768abbd3661c526d598cd1c274a7b547d137cb633a9c25ed7d876ef",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/messagePreview/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageUtilities",
+    "kind": "Action",
+    "description": "Copy message ID and permalink",
+    "sha": "ef132909c7eff604cc301f0c4eef17543653020d36be4ad134d190afe5ef0d5a",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/MessageUtilities.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterMessageUtilities",
+    "kind": "Action",
+    "description": "Copy timestamped message and permalink",
+    "sha": "e46b3f412d2b33aaa5b80bb823dd3755964e7a0bca8947d85f283c7027466da0",
+    "path": "Pharaoh2k/BetterDiscordStuff/77a2d40b4d0645e1ae886611a4d268ca2c9703ea/Plugins/BetterMessageUtilities/BetterMessageUtilities.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageLinkEmbed",
+    "kind": "Action",
+    "description": "Copy labeled message link",
+    "sha": "991738cf1e3c7ccf02a8b0749ea2aacf56acc54edcec05451dfba67e627fd990",
+    "path": "Juby210/message-link-embed/eb41fed1e749ffda391f9b0b0c8e2991175b1a57/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PreviewMessageLinks",
+    "kind": "Action",
+    "description": "Show canonical message link \u00b7 Local preview.",
+    "sha": "8e8f6531d3fec88bed7bc6ca1b62db3312b1e0b5c589f6ff27271165ecef0ca6",
+    "path": "dylan-dang/BetterDiscordPlugins/291585cbeac146768bc6ca94eff8004c5b784ff5/dist/PreviewMessageLinks/PreviewMessageLinks.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReplyChainViewer",
+    "kind": "Action",
+    "description": "Show the parent message link \u00b7 Local preview.",
+    "sha": "184ba545502179c86c7f00dfe70c8eb785ea6a3f421a08da6ac18cafa3f69bd4",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/replyChainViewer/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterReplies",
+    "kind": "Action",
+    "description": "Copy parent message URL",
+    "sha": "bd7bf19333d4bbf8b7e08b8af88f8d1a39f7ad3dcf43f2db66a1d52ba1ad2c40",
+    "path": "ayrigom/powercord-plugins/6f72fd5aba8948cf7f9675a607dd129ad5a8f644/better-replies/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickReplies",
+    "kind": "Action",
+    "description": "Insert quoted text in the active draft",
+    "sha": "f2b9fd1be32210d606d68365acfd533e597438e64c585eda113c8fae367cb05b",
+    "path": "DoesWager/QuickRepliesDiscordPlugin/f98196a070290a4abf0e17214e7c186378c106b2/QuickReplies.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterQuoter",
+    "kind": "Action",
+    "description": "Draft a timestamped quote",
+    "sha": "10ab795bd20ad87368e5eb1a83953df3f9267f8032c0d4b17b00c603b6f61a63",
+    "path": "Juby210/better-quoter/98aa7790f51def99354f938f5769b4ed8b82d7a2/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CustomQuoter",
+    "kind": "Action",
+    "description": "Copy a quote with author and timestamp",
+    "sha": "9222d6a184b812e8ac3799d21f5b28a477a7cb9fa9a2d40a808e368570df7641",
+    "path": "r0nis/betterdiscord/0ba3dcc86f19ac3f803117406c9cdcbacb57d27c/Plugins/CustomQuoter/CustomQuoter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Quoting",
+    "kind": "Action",
+    "description": "Draft a quote with a source link",
+    "sha": "99ce0e65fd0ff05e8651a5cd0c62504872542237c5cd68b79bb5339e62304937",
+    "path": "MrXCubes/BetterDiscord-Plugins/8b219a8d34907b000dc989eb9dd2d9f6cab2221d/Quoting.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickText",
+    "kind": "Action",
+    "description": "Insert selected text into the current draft",
+    "sha": "a75a836e6f956f166fea1e77297422083b9f302bddd2e8ab3637caa66038f7c5",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/quickText/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickMessagesReborn",
+    "kind": "Collection",
+    "description": "Save reusable quotes this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "9caddac4f5dd9849871a6afa0151c99f1ba616ccee791abe8024b595292e0f44",
+    "path": "Pharaoh2k/BetterDiscordStuff/77a2d40b4d0645e1ae886611a4d268ca2c9703ea/Plugins/QuickMessages-Reborn/QuickMessages-Reborn.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SavedTexts",
+    "kind": "Collection",
+    "description": "Save reusable text snippets this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "40b6e2dee1d4574bdbd0d29385aef947add922418cc4164274f1bf800bfc64f1",
+    "path": "horror69dev/saved-texts/12c4820e4503d32212e142adb8b2fb39cdc47407/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SnippetLibrary",
+    "kind": "Collection",
+    "description": "Collect code snippets this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "67519080982426371eedc246331787e6a279edf2f1179a45a365902840340aa6",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/snippetLibrary/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickNotes",
+    "kind": "Collection",
+    "description": "Keep selected messages as session notes \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "e5368bb5e91969095b58628dc3f63b28e51be904acac1d3e9d24bbc4f8c63d00",
+    "path": "0xmortuex/vencord-quicknotes/e5d6457d74dd2d6839d5db75cdd6770def570c7c/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageNotes",
+    "kind": "Collection",
+    "description": "Save message text with a return link \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "5508044e516d45f69808f13fad77526c3ca012afad6edbee541aa4f54f97e6f8",
+    "path": "nyakowint/vencord-plugins/c332614ef727c4f4615fd3f34a4b1db727e96e33/unfinished/messageNotes.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageTodos",
+    "kind": "Collection",
+    "description": "Make a session task list from messages \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "c7ddad1cc01f54a2d6449991303e5c6e8af6ccd52b206b3f99dcda1acaa5da29",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/messageTodos/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelScratchpad",
+    "kind": "Collection",
+    "description": "Keep selected notes with channel context \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "54cd106181bcfc93121b976af9743b67e38a9d2ac2c3ec709c35094a0650c0a9",
+    "path": "HENTUX/userplugins/2b74ad64579b671514250022f6f028effff0df15/userplugins/channelScratchpad/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NotedUsers",
+    "kind": "Collection",
+    "description": "Save public profile notes for this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "dfc77dbaed244e9a87d8e31cd879fd9ad2dfe11e473fe87df69b7c8fcfaa00b7",
+    "path": "elioflex/Discord-noted-users/accaefe5b4f4c10cf0df6018a69aac2cb7299e7b/NotedUsers.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendNotes",
+    "kind": "Collection",
+    "description": "Collect notes from friends' messages \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "8585ea9abece5511dc62c0a39c376997f3c91282043c8b000b786a47df21c944",
+    "path": "956zs/Equicord-Plugin/ff1e9efcbbf9d087e76191d6f6a00cfa9d69dae0/friendNotes/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerNotes",
+    "kind": "Collection",
+    "description": "Keep server-tagged notes this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "bf79ee106a9d2bac8e19c39d61b54189fec0c44759b24e7c2449ff1033de6e36",
+    "path": "lvmmkkj/serverNotes/3bf7b35d35930081a81516a2567ea647cd5cda36/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BookmarkTags",
+    "kind": "Collection",
+    "description": "Bookmark messages by channel \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "1a55baba304eb6c9212c30f0741b27e0ec7c58f7cd1321a374f3dd186ddc3ce6",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/bookmarkTags/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PersonalPins",
+    "kind": "Collection",
+    "description": "Keep personal pins this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "f5278087d4349d4485cf9a289da6e68c3fe6831c691898c2a9ab933d2c191752",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/PersonalPins.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HolyNotes",
+    "kind": "Collection",
+    "description": "Collect selected Markdown notes \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "db80de4692e1a6842ebb55c2c727f8d92fd7a723f6eb6e6e543d2fb93815e030",
+    "path": "BIurple/AzureNotes-VC/83bb033fe7ecff0ea6fc95f0e2dd9cc36364ed77/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserMark",
+    "kind": "Collection",
+    "description": "Mark profile links this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "71a6f8db8fc078da5ced889235faf74d2012672cb3e7448d21eafebb93ac8f1f",
+    "path": "xma1Soap/vencord-usermark/fa089e0b4cff85753801a99c9ff07d607c74038b/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessagePlanner",
+    "kind": "Action",
+    "description": "Remind me about this message in 30 minutes \u00b7 Session only.",
+    "sha": "4846538cbc70426d8a5ef72ed055e0446f658c4898abbc8b7c7dfc606f8a0605",
+    "path": "Naxiwow/nightcord-plugins-equicord/780ef3bee406c6d862201a6e8a91a934c77645d6/plugins/messagePlanner/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemindMeLater",
+    "kind": "Action",
+    "description": "Remind me in 15 minutes \u00b7 Session only.",
+    "sha": "f7c5d365ecdd688772329f4edaa23322f4503c3d23e4bb47c52b37304b566c99",
+    "path": "Microck/remind-me-later/20b7c4d73b8bda4119c27e293f505cb044913271/RemindMeLater.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Reminders",
+    "kind": "Action",
+    "description": "Remind me in one hour \u00b7 Session only.",
+    "sha": "779ea891be65e9546c09ca1ef929f39f386959de538ec9568e6ef07a40e68ba0",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/reminders/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Reminder",
+    "kind": "Action",
+    "description": "Remind me in ten minutes \u00b7 Session only.",
+    "sha": "a1c38e599e29c117eda774da8f59b8ebe9d6c23d1a93cfff6fe43a4804f0b256",
+    "path": "DevEvil99/Reminder-BetterDiscord-Plugin/54cf96b1efd38f75d6f73ca6078489e132fe56fc/Reminder.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Timer",
+    "kind": "Action",
+    "description": "Start five-minute message timer \u00b7 Session only.",
+    "sha": "9229a685a0578ae4f1a986a84cfe52f03c5af5399bc6a5c9f312fa565b7f2f7d",
+    "path": "KainEhrenmann/BetterDiscord/0fcbc030c7db08c900e33fd953b721b5bd02c407/plugins/Timer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Watertime",
+    "kind": "Action",
+    "description": "Set a 45-minute water reminder \u00b7 Session only.",
+    "sha": "a5ce3f2b1f1e2fb7151aa8abc3d940518457ef3801cd92cb7e13b4fdaa33b1b5",
+    "path": "felipebulcao/Watertime/8e28c76faf4ce30ddbd7f0766ca1c122a47461b7/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FocusSessions",
+    "kind": "Action",
+    "description": "Start a 25-minute focus session \u00b7 Session only.",
+    "sha": "3fa031628777e4dce0b7ee2388e24ea754696a1463dffcb46b7222fa66e8bc56",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/focusSessions/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Alarm",
+    "kind": "Action",
+    "description": "Set a 20-minute reminder \u00b7 Session only.",
+    "sha": "f62ef3106eef1df0850aacfdc1e75545d174a1f3eceadd9350463142ed15f273",
+    "path": "CactiNotch/DiscordAlarm/98524e0097d6a261f6bf68e566475755eb566ce7/Alarm.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DateViewer",
+    "kind": "Action",
+    "description": "Show local message date and time \u00b7 Local preview.",
+    "sha": "f0e9047ab91377dd2de815daa42aa48d2de049b77167b43db1276af005e7b67a",
+    "path": "Aurora-Aureus/bdstuff/fc1d6778b5589fdf344fa099d803c13c3a22f8cd/plugins/dateViewer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterDateViewer",
+    "kind": "Action",
+    "description": "Show local and Unix timestamps \u00b7 Local preview.",
+    "sha": "0c302217daed4e56d3bfe341e2c07af8c20a6d6850af73450f6d24b4ff0a9646",
+    "path": "ezeholz/BDStuff/3feb245431dc514037a32ae86575f97e43f81d61/Plugins/BetterDateViewer/BetterDateViewer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageTimestampsRedux",
+    "kind": "Action",
+    "description": "Show message age in seconds \u00b7 Local preview.",
+    "sha": "8a69031e4be5da9e8113a13a147015f08559a2407d39b5bd7f166ae582c607fe",
+    "path": "Arashiryuu/crap/f8291c99e4e6c3110cef8429060e94e8392f19d2/ToastIntegrated/MessageTimestampsRedux/MessageTimestampsRedux.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LastMessageDate",
+    "kind": "Action",
+    "description": "Show the selected message's time and author \u00b7 Local preview.",
+    "sha": "3412b75da407407a4d6ab9a21a310db649a4e700dae2226a1c0987f26e046300",
+    "path": "JustAuramo/betterdiscord-plugins/a49757c0ce8022964204aae78fb843fc11594c39/LastMessageDate.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TimestampBuilder",
+    "kind": "Action",
+    "description": "Insert full Discord timestamp",
+    "sha": "b1c3d5a5480eed0f97b08489e81cda378451cbce7f106a457fc55cd8c3634ed7",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/timestampBuilder/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TimestampHelperbywoodbloom",
+    "kind": "Action",
+    "description": "Copy Discord timestamp",
+    "sha": "d2057b256d1b3fadfdf4d8f2e88db68fc0604bf1ab7b76ea73389ad17704a193",
+    "path": "woodbloom/revenge-plugins/c22e714d016a316e241ad633b58d88a2fb50e04d/plugins/TimestampHelper/index.js",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Timecord",
+    "kind": "Action",
+    "description": "Preview local HH:MM as Discord time markup \u00b7 Local preview.",
+    "sha": "4cb6bc72b25145757ebab841747d59f3a11bc77af647d6023cf4b6a7fdfde89a",
+    "path": "Snupkindeker/timecord/8fcec8e1538ec4137f6b1455d60ffc1259b10715/app/src/pc/vencord-plugin/timecord/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Clock",
+    "kind": "Action",
+    "description": "Show local clock \u00b7 Local preview.",
+    "sha": "a713d16985c1da0fc8f48000919c65a0173c2210234327bd99f10d2cd0fcc2f9",
+    "path": "davidbo9omolov/BetterDiscord-Clock-Plugin/f92e02295e34db0cd8edf92c46a9b0abfb5928da/Timezone.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "WorldClock",
+    "kind": "Action",
+    "description": "Show time in four cities \u00b7 Local preview.",
+    "sha": "3762fffe3de1b0f3ab9eaa78f28aed242abb633b45fc31dd78c85855aa3942ba",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/worldClock/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DiscordClock",
+    "kind": "Action",
+    "description": "Copy current local time",
+    "sha": "efe8b86e4d4a44137bf3393cf3c0d1635f685f1730abffa6a30011d32ca37779",
+    "path": "HugoSanctorum/BetterDiscordPlugins/b1c7c6d912b24ff7c2d436eb0a377c4560e122fc/DiscordClock.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatClock",
+    "kind": "Action",
+    "description": "Insert current local time",
+    "sha": "4b861270735000aa602384cc0062d3e66ef7beced366b00d496e02e6d04e232e",
+    "path": "imaron85/BD-plugins/12519895a4cef6c8d517e3ed1c38b62713329e23/chatClock.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerClock",
+    "kind": "Action",
+    "description": "Copy current UTC clock",
+    "sha": "3f2a0c6c91ae2b59d6e8a16b42462ca2879e9ba1c5712775c72db8c71f10a21a",
+    "path": "0xmortuex/Vencord/0a295284f11eec9e936d30b2c38c47758a4b854a/src/plugins/serverClock/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TimestampFileNames",
+    "kind": "Action",
+    "description": "Copy timestamp and filenames",
+    "sha": "b476b43eef79cd534f566d8de52fc6e1efb5138ddd81eb6e79a4e6398e192366",
+    "path": "ioj4/shelter-plugins/0d39038d1a8a006acb859b4a6c857f272daeb52a/plugins/timestamp-file-names/index.js",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmojiStatistics",
+    "kind": "Action",
+    "description": "Count custom emoji and distinct IDs \u00b7 Local preview.",
+    "sha": "412a2353cb60c05581ece638da77e373d6a04e98e577564a7a04157c25284f5d",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/EmojiStatistics.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmojiUsageStats",
+    "kind": "Action",
+    "description": "Show custom emoji usage and names \u00b7 Local preview.",
+    "sha": "ee648862d4aeb80c186151a9627bf7a3150d6d5186183d10f05b21f625913fd7",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/emojiUsageStats/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmojiUtilities",
+    "kind": "Action",
+    "description": "Copy custom emoji markup",
+    "sha": "3845b98e359d917050246d16d47943e9277130b461918e06ffbe4302dd5d6d50",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/EmojiUtilities.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmojiShelf",
+    "kind": "Collection",
+    "description": "Collect custom emoji this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "02ecf7b383f3a34f852177b9d26d708320bc7aff3cdaf2d5cb43f3093a456467",
+    "path": "Cyanflower/Vencord-EmojiShelf/d0a562dec6df88ab17b37b845e63bbf13b1087fe/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmojiDumper",
+    "kind": "Action",
+    "description": "Export custom emoji markup",
+    "sha": "65874350943f2721947a20f88a97cc167f5ce4779aa127e1819512eef46294ff",
+    "path": "realdausita/Daucord/f4b263477cb9acda07d5b5d35db47cac4dccdf5b/src/plugins/emojiDumper/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TaggedEmojis",
+    "kind": "Action",
+    "description": "Copy emoji name tags",
+    "sha": "66f2a144b94d529e5285c5ef4df4e9b90ee33b6ce66c7726aa2373f8d8211614",
+    "path": "gustwindy/shelter-plugins/09f9ea8e02d9278e1ef99eb2d1ff85cd2e84e293/plugins/taggedEmojis/index.jsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SendStickersAsLinks",
+    "kind": "Action",
+    "description": "Insert sticker links into a draft",
+    "sha": "74d1fa1140d9c74d154c9d974cc3affeb1d635343e20a59c19b2102e72eaeb64",
+    "path": "headxdev/better-discord-plugins-and-themes/1d897a8b2f9742fc91bf4bd71c7dba8f1d43a273/plugins/SendStickersAsLinks.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelStickersRevenge",
+    "kind": "Collection",
+    "description": "Collect sticker URLs this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "207eb4c44c89458593d234569b18ce32ca15e782888da6990b32ce75be6e3c61",
+    "path": "ouqiting/ChannelStickers-Revenge/04dae1a1930d75bfce941188a11c8700316d4ef5/plugins/ChannelStickers/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReactionLibrary",
+    "kind": "Collection",
+    "description": "Keep reaction tallies this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "597ee99407d48d4bf9d77bbff7b6ef9a4732ed93e23185bb6dcdefc5251b0c64",
+    "path": "K0kai/reaction_library_plugin/3bdd6bfd0503b3fa57158a13d62f115357b7aee5/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowImageDetails",
+    "kind": "Action",
+    "description": "Show dimensions of image attachments \u00b7 Local preview.",
+    "sha": "4a96f09a7b76ca17e689728d8f003ae490046c8f1dc368fbabcff5f2f63d52d8",
+    "path": "Dewy2b/Disconf/90f61ed059df49cb7402c0fc142b7d4a793b58d1/plugins/ShowImageDetails.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterFileViewer",
+    "kind": "Action",
+    "description": "Show attachment filenames and sizes \u00b7 Local preview.",
+    "sha": "9d015076dc15f5eb50b555f5e360fe7fb880604214f827038f5bb422a049bfa9",
+    "path": "Pharaoh2k/BetterDiscordStuff/77a2d40b4d0645e1ae886611a4d268ca2c9703ea/Plugins/BetterFileViewer/BetterFileViewer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FilePreviewer",
+    "kind": "Action",
+    "description": "Show file list with sizes \u00b7 Local preview.",
+    "sha": "03f1f773e2be67c4a9e3b933b69f26cb4751e37deffa06e6f403aee304add76c",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/filePreviews/filePreviewer/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SmartAttachments",
+    "kind": "Action",
+    "description": "Copy formatted attachment links",
+    "sha": "e2fb2cf86c95b58e3fcfd8e841dd4c9ac18a39998d949c15a0844386bb38ee02",
+    "path": "CrusherD2/vencord-plugins/5123a3e502d0aa19ea0d751c0366e2b3da4ae076/plugins/smartAttachments.desktop/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AttachmentScanner",
+    "kind": "Action",
+    "description": "Inspect filenames, sizes and source URLs locally \u00b7 Local preview.",
+    "sha": "b8320a1fb6a30f88d2437362900eea686fef3f137ba02a863b1d71e318bc7af6",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/attachmentScanner/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DownloadAllImages",
+    "kind": "Action",
+    "description": "Save image URLs to a text file",
+    "sha": "b8aab63d139b5edef9a3c79164ff92552085650133d9d2e2c5544aed2f15c2aa",
+    "path": "CrusherD2/vencord-plugins/5123a3e502d0aa19ea0d751c0366e2b3da4ae076/plugins/downloadAllImages/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SaveAllAttachments",
+    "kind": "Action",
+    "description": "Save attachment URLs to a text file",
+    "sha": "f9833be45cc855d4ee3de944b8bb8cd531060a383e4dd11dde022306b4db2e7c",
+    "path": "300iqfemboy/SaveAll/b643448f0377121cb7b13310f685f447b7ae30da/SaveAllAttachments.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SaveAllFiles",
+    "kind": "Action",
+    "description": "Save file names and URLs",
+    "sha": "5242c1760c9f63d4ab405ab7a8d5123014a5782eab2b86924e759b5dd24b1978",
+    "path": "funnything1/SaveAllFiles/f4e6a788f7d53abc58ce5cef77dc20740d4f5ac6/SaveAllFiles.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImageGallery",
+    "kind": "Collection",
+    "description": "Collect image links with dimensions \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "981a2bce242224c644c10e1a8316eee61d4ee620f763ca214a5f91019579ee8b",
+    "path": "MrJDubYou/BDPluginsUsed/60d70d3e313e9b53bd8b64b4bf00d4062dca32d0/plugins/ImageGallery.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImageBrowser",
+    "kind": "Action",
+    "description": "Open first image attachment",
+    "sha": "7c1eed776435accb537203f06d0020266407039052c92e38a6cc7f65db2d7884",
+    "path": "RIVAEROS/BetterDiscordPlugins/8bc613c099001ab345dfbf0f0e9d9d06f9462d2d/ImageBrowser.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImagePreview",
+    "kind": "Action",
+    "description": "Preview image URLs \u00b7 Local preview.",
+    "sha": "aa6e3a61443794b6dad94a9bee3f7924190b5d00ef78f3c701c7e32164b5da7f",
+    "path": "bestcordofficial/Bestcord/83935cc08fe956b381e4b4e4af4047a147d03597/src/equicordplugins/imagePreview/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImageUtilities",
+    "kind": "Action",
+    "description": "Copy all image URLs",
+    "sha": "0d8b33c833d6331c61924629f3a29e6bf5656b86ef063116b642b26828627e9a",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/ImageUtilities.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImageCompare",
+    "kind": "Action",
+    "description": "Compare image URLs and dimensions \u00b7 Local preview.",
+    "sha": "bfed1e61c776ecc596457aabb19028623c897f08db049e76e65d2a35422c4cae",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/imageCompare/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImageFolder",
+    "kind": "Collection",
+    "description": "Collect attachment links as Markdown \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "f0b958f82e1c3f7c0bc961791cf39a2132c1499324605b018ba584fb46ef312f",
+    "path": "Pxrson/BetterDiscord/d6f2eaf1366676609c7a5ab6205049b0d7befaf1/Plugins/ImageFolder.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterImageViewer",
+    "kind": "Action",
+    "description": "Open first image or attachment",
+    "sha": "6315c6612bdfa4e4ca04d7d450734e89480c0ddca4b99c5c11555687fae6796b",
+    "path": "Legend-Master/discord-better-image-viewer/93edf7cda3cb863458c26bd6504d133a4110d1ec/BetterImageViewer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterImagePopups",
+    "kind": "Action",
+    "description": "Open first image or author avatar",
+    "sha": "3a5567748c18f23eab451d0ff45781d7e55d45b099d9b5d22e5290f6af5e9ef9",
+    "path": "MrJDubYou/BDPluginsUsed/60d70d3e313e9b53bd8b64b4bf00d4062dca32d0/plugins/BetterImagePopups.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaAlbum",
+    "kind": "Collection",
+    "description": "Collect attachments and embedded media URLs \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "a2216492c716bcefd41e5517734a10f41733f3cb41188ce66cadb7c363205055",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/mediaAlbum.desktop/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaFavorites",
+    "kind": "Collection",
+    "description": "Save favorite attachments this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "8135272fe850a8014c15caad48da7c9d46f404d42190e4bd92d3ef0bb023bd66",
+    "path": "Redastt/MediaFavorites/1a5125a09728f871144b13272b4accfbf77e4f11/MediaFavorites.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaGallery",
+    "kind": "Action",
+    "description": "List media and embed URLs \u00b7 Local preview.",
+    "sha": "b3d9cadd7c98f8ab448601fc28b9c2fa7cec15cca5d255cc012d98b471d0fb1f",
+    "path": "whiteexcellent/DiscordMediaGalleryVencord/8d5cafbdc37a58dc5630e2d843d3c1fd2c93e4c8/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaGrab",
+    "kind": "Action",
+    "description": "Copy media and embed URLs",
+    "sha": "d91fc9c3f3156895bd3f2f6b4e2a0ec19aad0c3dd1805ee4c5a6312bf2d5f431",
+    "path": "HW1312/VoidCord/43767956ada8dc180c2d0d00e129f4f040805a3b/MediaGrab/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaSaver",
+    "kind": "Action",
+    "description": "Save media URL list",
+    "sha": "b8459251c7220d63e0ade9e47acdcf86d9f13de38205f2cea134001cb84e4d68",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/mediaSaver/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaShortcut",
+    "kind": "Action",
+    "description": "Open first media link",
+    "sha": "19966a3dd6bd91be7244f20c45a64139b15f6e9d275fd08e1fb623e1e37a49e5",
+    "path": "Creveoolus/media-shortcut/7b20cfc92bfbca2bd2f546d602db510f7f0adfff/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaVault",
+    "kind": "Collection",
+    "description": "Keep dated media URLs this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "f1a0f59bd11aba6e66075b6cb66d5037f6653e61aaa2c30d638bfeacc30b7fe9",
+    "path": "AaronL2L/BetterDiscordPlugins/5934a4569f3021e3abf171774eb3cbe36bc19f17/MediaVault/MediaVault.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaViewer",
+    "kind": "Action",
+    "description": "Open first attachment",
+    "sha": "e0071dbe6539da2480c2425a6fde359111826f3d6aa4458d7bce14ee52162c98",
+    "path": "CodexManvik/discord-plugins/f92391b64be190b27466c19fcf2dd4211badcf75/plugins/MediaViewer/MediaViewer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DirectDownload",
+    "kind": "Action",
+    "description": "Open attachment for browser download",
+    "sha": "a978c5fa20224b88073f6ab104197d198733e6851fa29303b34852c6ecacc1c7",
+    "path": "DevBlocky/betterdiscord-plugins/2717e7e9083c61cf97a26866142417933a7cfe46/plugins/directDownload.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickDownload",
+    "kind": "Action",
+    "description": "Open first image or video",
+    "sha": "0f159f83b7c24981e0f94ad6f06c7f2f7b19f066e254fd6b4a1a585bff3241e5",
+    "path": "Martinz64/AliucordRN-Plugins/5089fac4ad7c397651bf3663a2e2ba74c71b7da4/QuickDownload/index.tsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Quicksave",
+    "kind": "Collection",
+    "description": "Save filenames and links this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "8f8850ebcfde9d3d43644b4482ed793befc46ac2912697bfdbcfcc6272bd05cc",
+    "path": "kosshi-net/Quicksave-BD-plugin/c4aa01f635bc5e6efdd649d94a934c172893896e/Quicksave.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CodeDownloader",
+    "kind": "Action",
+    "description": "Save first code snippet as text",
+    "sha": "e430a2f3e47686440525b96e02227dbfca627e1cffe002b4ea96644f45a38eef",
+    "path": "picocode1/CodeDownloader/4b3d8d40b6391e3eaa190c5349022ad88adfc165/CodeDownloader.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifNames",
+    "kind": "Action",
+    "description": "Show GIF URLs and filenames \u00b7 Local preview.",
+    "sha": "907fabe384f5db03776579612290eb283469c1a40734a46e0e7ade887fcbb36d",
+    "path": "jebbert/userplugins/6fa663935c1cf0ae1252aac4a9d6cf8aaaca2923/gifNames/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifBrowser",
+    "kind": "Action",
+    "description": "Open first GIF",
+    "sha": "747b2cbb04c51cb0208b5cd790e396ff80d16a877a1b7868e2f109faac82922c",
+    "path": "alessiodam/Vencord-GifBrowser/3fd95f9dd4b7d0f9b8325d2b44ea2e84bf29236a/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GIFtoChatInput",
+    "kind": "Action",
+    "description": "Insert GIF URL into draft",
+    "sha": "ba53b17a7143126d58eab1b622e9267ed02ecb4de037ab83babf542f9f4eea76",
+    "path": "Accentaro/SabiCord/05be0f7246f9680b37e4f67dc4313e34fc7e6949/plugins/gif-to-chat-input/index.ts",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifAttachLink",
+    "kind": "Action",
+    "description": "Copy GIF links",
+    "sha": "3711338b7d4c8811b41205b32a724d62b3c7e9c72eacddf2a8477d28235012ca",
+    "path": "sheduxdevworks/gif-attach-link/00862a25a9f24755cbdf1a21c353f090fadf749a/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifSaver",
+    "kind": "Action",
+    "description": "Save GIF URL list",
+    "sha": "3130e5b4513b3360455b28d0d026097129e448660af0999a5bec0baa099702e9",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/gifsaver.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifVault",
+    "kind": "Collection",
+    "description": "Save GIF links this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "ae2944aca24ce39604c5b30fb134d16f72c05315e94ae42cde9eb68376255ee4",
+    "path": "JumbleBumble/GifVault-Vencord/4ea6e4ddb07da84ce07fc521eef0992ff36fd2db/gifVault/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifTags",
+    "kind": "Collection",
+    "description": "Save GIF links by author \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "78360b3b8ee00b74baa5301988dd7e0eba88da0778239e36a03b75a3d994f610",
+    "path": "alessiodam/Vencord-GifTags/165ab9918bebc8b03b8990eedb51d97483c02eff/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SaveChannelGIFs",
+    "kind": "Collection",
+    "description": "Save channel-tagged GIF links \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "6d08612bd8b91e2e84b9357ea474bb3219bb9dd1aa25fe0be256d60eb9db86ea",
+    "path": "Neversleeper/amiricord-plugins/5957e7536228ab2a03f9fda47b189dc710e26f5d/plugins/SaveChannelGifs/index.ts",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmbedCopier",
+    "kind": "Action",
+    "description": "Copy embedded text and URLs",
+    "sha": "26c9e67644851660cefd311fcdcaa56784f248bf07cf2fa661ba0933ac34e9c3",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/embeds/embedCopier/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmbedMoreImages",
+    "kind": "Action",
+    "description": "Show embed destinations \u00b7 Local preview.",
+    "sha": "c21b557cefc6317de34b0d0c47a004b50d4293075e0378647f98d21bd79cf01f",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/EmbedMoreImages.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkCards",
+    "kind": "Action",
+    "description": "Show a text preview of rich links \u00b7 Local preview.",
+    "sha": "733bd0d64ddeb918f5f87af6069630a01e73e450c8ceb7b51902bbbb27adcbc0",
+    "path": "HW1312/VoidCord/43767956ada8dc180c2d0d00e129f4f040805a3b/LinkCards/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkEnricher",
+    "kind": "Action",
+    "description": "Rewrite X or Twitter links to vxtwitter",
+    "sha": "df1d3badbcb3a27c2bb845af4d2de696c51035c370f1641da50141af0d887314",
+    "path": "pickpocketingapickpocketer/vc-linkenricher/6188c5e495ae7bf2ee3769901f2f10331eafe010/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkSafety",
+    "kind": "Action",
+    "description": "Inspect distinct hostnames locally \u00b7 Local preview.",
+    "sha": "485aea0841748434792195bc7f531971a9a783f659667bb6c0223ce618b574b3",
+    "path": "Renuxchan/Renuxcord/ce4b4c16b6dd5e963a563e39b8c875eacf04eb59/src/plugins/linkSafety/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkShield",
+    "kind": "Action",
+    "description": "Copy distinct hostnames",
+    "sha": "37ff72f47e86f9e26596b654d9a13c15a74366f58d8daea10d41a3c39c6f6209",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/linkShield/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "URLBar",
+    "kind": "Action",
+    "description": "Show message links \u00b7 Local preview.",
+    "sha": "eb827c911d42ca1fc2c98f41807fd544f54d2124cdd261120aaa8dc283fd130d",
+    "path": "Bluscream/vencord-plugins/d1679479d83ad6be8da82e60ac95417fefa4cd7d/blu-urlBar/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmbedAudioLink",
+    "kind": "Action",
+    "description": "Copy audio attachment URLs",
+    "sha": "1d224d029a3542e174bcc73070725f9e2d591995e54365fa9b49534ff167818f",
+    "path": "Dastan21/BDAddons/9b224ccd7423fe09ce48a948b68c44f7689f24da/plugins/EmbedAudioLink/EmbedAudioLink.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceMessage",
+    "kind": "Action",
+    "description": "Open an audio attachment",
+    "sha": "6388520c420739ebaf7a79c3d0508fac4759d4a3ad75f092f9f2493f23463027",
+    "path": "NexionisJake/BetterDiscordPlugins/7138ae88183065be6763a5282de204986ea79275/VoiceMessage.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VideoSpeed",
+    "kind": "Action",
+    "description": "Cycle playback speed from 1\u00d7 to 2\u00d7",
+    "sha": "71ad042a6f0725764b842d0401229e01f4bdc8bae846e267437446d5fc738b1c",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/videoSpeed/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VideoPopout",
+    "kind": "Action",
+    "description": "Open video in picture-in-picture",
+    "sha": "3616b7433f208e669e23d565267ae4a00154ca3042c6db3bf60d1b8aae2e02ad",
+    "path": "HW1312/VoidCord/43767956ada8dc180c2d0d00e129f4f040805a3b/VideoPopout/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaControls",
+    "kind": "Action",
+    "description": "Toggle playback",
+    "sha": "35a94b4e0fd43191bdaea24d42e60d11d7bc39c372462b3aaf2017e56d85ebcb",
+    "path": "swagdotsh/mediacontrols/16de9cf7402fce548ea922186fc4b4008472eac4/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterMediaPlayer",
+    "kind": "Action",
+    "description": "Toggle video mute",
+    "sha": "fa97a3968088c0ff3fe7099eddc22dc2b6d9dc293f3e8225651152abe0a8a4be",
+    "path": "ayrigom/powercord-plugins/6f72fd5aba8948cf7f9675a607dd129ad5a8f644/BetterMediaPlayer/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideMessage",
+    "kind": "Action",
+    "description": "Hide this message locally until disabled \u00b7 Loaded row only.",
+    "sha": "1c67d5c27867acf9f0f761a51ac02cc8cfc3cc635b777f867fd96c7acdf21663",
+    "path": "Ambralin/Hide-Message-BD-plugin/9ca7bbbef9d164bb7e2ca3ed44d5aaeae2e5a0da/HideMessage.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SpoilerShield",
+    "kind": "Action",
+    "description": "Blur this message locally \u00b7 Loaded row only.",
+    "sha": "a4677ec3c99961ca47d553184b8d9a4e649fe8a55fde334b3417385c0f18f861",
+    "path": "Renuxchan/Renuxcord/ce4b4c16b6dd5e963a563e39b8c875eacf04eb59/src/plugins/spoilerShield/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HighlightSelf",
+    "kind": "Action",
+    "description": "Toggle local outline on a message \u00b7 Loaded row only.",
+    "sha": "b546b2dd4b6b8d080babd7667017f4dbae3a1c95576f37f39020fbdc7bf52cd5",
+    "path": "BarryAllen001/BetterDiscordBarry/c19bef8662f9d3a2695bcc63c506feacf776a0a5/plugins/HighlightSelf.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StickyMessage",
+    "kind": "Action",
+    "description": "Mark this message with a gold bar \u00b7 Loaded row only.",
+    "sha": "8af700757c33ad1be403fb7aa2b94b5de03379a3c4a428be2701f8cd20b4c51d",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/stickyMessage/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SpamCollapse",
+    "kind": "Action",
+    "description": "Fade this message locally \u00b7 Loaded row only.",
+    "sha": "35f02b22a76f6fd71b97b5323a37ef8b500334a74ad9812631803b51e1057156",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/spamCollapse/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Uwuifier",
+    "kind": "Action",
+    "description": "Preview soft consonants and an uwu suffix \u00b7 Local preview.",
+    "sha": "610932f6ee03e44ee49303c666573f003eaf396b37072f47c03cb7da615b5f1b",
+    "path": "arnldo/pc-uwuifier/c6ff5b62650f0e616624173a305a0c099c82e535/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UwUSpeak",
+    "kind": "Action",
+    "description": "Draft uwu speech",
+    "sha": "7a62761f812706404906b5a78fc23053828932f64f23949cd7d5ccfdf02731e7",
+    "path": "MagicCat3022/UwU_Speak/0efad58d3bb37665bd6ac56d0caf6e7050aafa0b/vencord/uwuSpeak/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "OwOcord",
+    "kind": "Action",
+    "description": "Copy OwO text",
+    "sha": "8348db5639148524606ad046990d3d542660cc72efa5d4ccff9d10719b2886ba",
+    "path": "PrinceBunBun981/BetterDiscordPlugins/83ab664cd9f191e521473ea05d98537470f4a46e/OwOcord.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Mock",
+    "kind": "Action",
+    "description": "Alternate uppercase and lowercase \u00b7 Local preview.",
+    "sha": "a7fa26dab921440f0858d391eccdebda57ce4ac9fb8e6e8fabc8bb4f265397f1",
+    "path": "DeadPumpkin/BetterDiscordPlugins/41f59fb2792472482da210903bfc61adb2ea2503/plugins/Mock.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Mockify",
+    "kind": "Action",
+    "description": "Copy alternating case",
+    "sha": "fda5ae3759bbfbeac9b458897503aadc237bee29834cefc6fdbb4c8cb31f7be0",
+    "path": "jackmthws/mockify/039e0f28c5623bce9a115b82e9d44bf402f49d54/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SarcasmConverter",
+    "kind": "Action",
+    "description": "Add a sarcasm marker in the draft",
+    "sha": "92cddf4c1d5be34af9a952ef90b092629105ea18aaac60a3f9cbedff525f904b",
+    "path": "aridevelopment-de/powercord-sarcasm/f92d9110a7280d812d8689895b8d8a5f121ae67f/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ZalgoFilter",
+    "kind": "Action",
+    "description": "Strip stacked combining marks \u00b7 Local preview.",
+    "sha": "f753cfa97815791ca3ea14b667eaa90316dc2afba5ed33dad415d0da53760a9f",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/zalgoFilter/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FancyText",
+    "kind": "Action",
+    "description": "Preview small capitals \u00b7 Local preview.",
+    "sha": "d4727feb55b0607354cfcd74c96df860871662611ad4faae33af2dffde5a72e8",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/textStyles/fancyText/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CustomVerticalWriter",
+    "kind": "Action",
+    "description": "Copy vertical text",
+    "sha": "a8b3d6566dc85f29e7574b06481a96b4941f23a15b09591923780eb7996d7ad2",
+    "path": "956zs/Equicord-Plugin/ff1e9efcbbf9d087e76191d6f6a00cfa9d69dae0/customVerticalWriter/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TextFX",
+    "kind": "Action",
+    "description": "Preview circled letters \u00b7 Local preview.",
+    "sha": "81314c27e2605f4fea64c8b3d3602f4bc123aebf664b1b5f82604deb9a1e9fa2",
+    "path": "Renuxchan/Renuxcord/ce4b4c16b6dd5e963a563e39b8c875eacf04eb59/src/plugins/textFX/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EnhancedTexts",
+    "kind": "Action",
+    "description": "Draft mathematical italic letters",
+    "sha": "d4ccf861a21cb4bcbfd15f49f5928e9dcf35827cf0d4118458c671aed51d53f0",
+    "path": "enossodev/EnhancedTexts/e025fc8b8e31d00f90cfbcf89ae6308eb692c5cf/EnhancedTexts.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CleanURLs",
+    "kind": "Action",
+    "description": "Strip common advertising parameters",
+    "sha": "c46926971ca308303e50149cb38018a564a403dd09528bcdbe720cb888b094a7",
+    "path": "Accentaro/SabiCord/05be0f7246f9680b37e4f67dc4313e34fc7e6949/plugins/clean-urls/index.ts",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemoveTrackingURL",
+    "kind": "Action",
+    "description": "Preview links without tracking fields \u00b7 Local preview.",
+    "sha": "207368e05a75629b427374d6764e2c264890e79aa7ffaa0869150587bc9687ab",
+    "path": "wotanut/DiscordStuff/025b643cff266d197b494f62eca2f714b26827ed/plugins/dist/removeTrackingURL.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkCleaner",
+    "kind": "Action",
+    "description": "Remove query strings and fragments",
+    "sha": "c97c695a1b4a97bff2426b6493e63e74c262528d3b102fae896ec2031cf027c9",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/linkCleaner/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CanaryLinks",
+    "kind": "Action",
+    "description": "Convert Discord links to Canary",
+    "sha": "8dfe040bcaa744b9cc9cdbdcbb104437d0dd19261e024e498cc74c43dd001971",
+    "path": "DeadPumpkin/BetterDiscordPlugins/41f59fb2792472482da210903bfc61adb2ea2503/plugins/CanaryLinks.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "OpenLinksInDiscord",
+    "kind": "Action",
+    "description": "Convert Canary and PTB channel links to stable",
+    "sha": "7733e19f686e466911b230d800eba519b34ab143bdfb3540c55d92d13052ebf4",
+    "path": "ploogins/powercord-openlinks/b7d5cb77d8f2cdcb1aa00f4f1cc4bb115d540d28/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Instagram",
+    "kind": "Action",
+    "description": "Open Instagram in a browser tab",
+    "sha": "f54d9200f3f545f19d9fde56067ccdeb67469b83c67c5778dcd21ecadeed3363",
+    "path": "DG-925/Dexcord/0a762662a4b864a308d3478a81fa15d8f7aa58e8/src/plugins/instagramWeb.desktop/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TikTok",
+    "kind": "Action",
+    "description": "Open TikTok in a browser tab",
+    "sha": "6f5148ce44dbc3c5fa6cb317276624b292651d9ac89e3457357df7ee1d722ce0",
+    "path": "DG-925/Dexcord/0a762662a4b864a308d3478a81fa15d8f7aa58e8/src/plugins/tiktokWeb.desktop/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AutoSilentMessage",
+    "kind": "Action",
+    "description": "Draft a silent message",
+    "sha": "c6422cf861492ec1eb9a41040fd333b5aa3d252dd7f9caaef6322496c6f5de62",
+    "path": "BiscuitCleaner/BetterDiscordPlugins/c011b402b927bcd9d091eda4d43bd263c5207e50/AutoSilentMessage.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AlwaysSilent",
+    "kind": "Action",
+    "description": "Copy text prefixed with @silent",
+    "sha": "8be3d72bee6190f18148d1672ad06039efe8d2e973fa264a098294ede13f2893",
+    "path": "Rikorik0/AlwaysSilent/d25c0b5532179ca57d64574de83e8edda3e7e1f2/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LineNumbers",
+    "kind": "Action",
+    "description": "Number lines of text \u00b7 Local preview.",
+    "sha": "2924e71dcd51d65084f3d012cdd3e82f0f26dd20a365814f5676d04b14e3b49b",
+    "path": "noodlebox/betterdiscord-plugins/ac57db2d7ed06b196535b5cd4fed641a6b9f350c/LineNumbers.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterMarkdown",
+    "kind": "Action",
+    "description": "Escape Markdown punctuation",
+    "sha": "9ee8f26466816614a9ff89ae7735d63a5ebd751b949beb33e41b5c68e72e6252",
+    "path": "farrrr/vencord-better-markdown/a741b0968cd6c9d3bece0d83745e48731248dc30/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MarkdownPreview",
+    "kind": "Action",
+    "description": "Preview without common formatting markers \u00b7 Local preview.",
+    "sha": "fdec797a3e0575b6c43fed94227263a85b6de17c7d9ab3a11216dd637b635c69",
+    "path": "isneru/vesktop-custom-plugins/a3464894b5464a19297f639f841390648eb6ecc9/markdown-preview/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PasteHelper",
+    "kind": "Collection",
+    "description": "Collect reusable phrases with attribution \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "d283593634d0dacfe40e9c8e88b0688d0031c9a707dc4e63dd95ae66b011d2a6",
+    "path": "clankw33dmuffin/PasteHelper/fe21ab18d6a8a68ce6630f8c404bf9fd4c4aad37/helper.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CleanPastedCodeIndents",
+    "kind": "Action",
+    "description": "Remove common leading indentation",
+    "sha": "83f69529ffadb2b2ad40a16d2977846838496477811c3a57406a702838b5ca9a",
+    "path": "PurelyAndy/bdplugins/c94cf3353a08dbf8cce69b06ec88af24da7f5630/CleanPastedCodeIndents/CleanPastedCodeIndents.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CsvTablePreview",
+    "kind": "Action",
+    "description": "Preview CSV or TSV as Markdown \u00b7 Local preview.",
+    "sha": "ff46de3b9f1239ccba7a19f0d5a480a8a1171823ea618d6a827b93d3640a6a52",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/csvTablePreview/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MarkdownTableRenderer",
+    "kind": "Action",
+    "description": "Align pipe-separated table columns \u00b7 Local preview.",
+    "sha": "dcf748f4e898fa3d97de2e3583d1659dd157f0b0676ddf40a4d941259822b8c7",
+    "path": "leavingme/MarkdownTableRenderer/99187d0c95a57768ed14fd4d08a5bc38de5d4b2e/MarkdownTableRenderer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SnowflakeInfo",
+    "kind": "Action",
+    "description": "Show a selected Discord ID's creation time \u00b7 Local preview.",
+    "sha": "d5e2648bd0a3b3d98e9272c108a368fe545d71ab3c7eef2cf7507a66d12a7d54",
+    "path": "NurMarvin/SnowflakeInfo/9e34cfa8e50d9083c66d0ee7149f6395a8e8847e/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CharCounter",
+    "kind": "Action",
+    "description": "Count Unicode characters \u00b7 Local preview.",
+    "sha": "0cdcc5989296beac74596227b371d85f6fee9230656de80a18305bd72ad7efab",
+    "path": "Doomwhite/bd-plugins/03150a91b3a7432010cd470bd4cd5392dba1ccd2/CharCounter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterCharCounter",
+    "kind": "Action",
+    "description": "Show character, line, word and byte counts \u00b7 Local preview.",
+    "sha": "96861d35cbb818ac88d5e661483336f55a941c68fe6258234f7941d4c05ee966",
+    "path": "Pharaoh2k/BetterDiscordStuff/77a2d40b4d0645e1ae886611a4d268ca2c9703ea/Plugins/BetterCharCounter/BetterCharCounter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReadingTime",
+    "kind": "Action",
+    "description": "Estimate reading time \u00b7 Local preview.",
+    "sha": "54a31aa53cbfd06c2fc41b4f93b19f7bb9facff4234bf66fcb1e792e2ac88d47",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/readingTime/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Statisticcounter",
+    "kind": "Action",
+    "description": "Show basic text statistics \u00b7 Local preview.",
+    "sha": "291d29ba005db42ae0278cead82353ecd0b3426e70545f4306322c389dd4fc7b",
+    "path": "GriefMoDz/statistic-counter/6ad678721e79037517a6bcaca6af23ac02fe8b5b/src/index.tsx",
+    "license": "Replugged \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatAnalytics",
+    "kind": "Action",
+    "description": "Show reading and message statistics \u00b7 Local preview.",
+    "sha": "e718839e7de8335edfa0c8ec979aab284d22da1939166c1fd8cd6bd9e647abb5",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/chatAnalytics/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EncoderTools",
+    "kind": "Action",
+    "description": "Encode text for a URL",
+    "sha": "a4532ba3aa1e6d47da6b62f5cb04a2787db3018f9335c84b3c99d9abe83ec073",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/encoderTools/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Base64",
+    "kind": "Action",
+    "description": "Decode Base64 to UTF-8 \u00b7 Local preview.",
+    "sha": "d71fa20fa5c0d3913bb545e34b8377bf0ed02c20a0edd32930bd72b2840b787b",
+    "path": "Deltara3/vencord-plugins/0abf40026347e828f98211f993e2111ff7594cec/base64.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "JsonPrettify",
+    "kind": "Action",
+    "description": "Pretty-print valid JSON \u00b7 Local preview.",
+    "sha": "71ab2296c78392b12e7c39933f3d38e350a8b90adfa68a416d693a3353d0b10d",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/jsonPrettify/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterCalculator",
+    "kind": "Action",
+    "description": "Calculate one arithmetic expression \u00b7 Local preview.",
+    "sha": "70a43390ee143c3078922e26f2e0401cf534d1c0bada53308cf709b5337e45ff",
+    "path": "hostdavies-12425/powercord-calculator/a428c496887f7dea04dcace55f8ab55a5eb36bd6/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MathHelper",
+    "kind": "Lookup",
+    "description": "Search selected formula on WolframAlpha",
+    "sha": "e8a8da812f029f74b5de0ecb8822e4acf28304fc7d4c2c77d5d628a248f2d937",
+    "path": "Mattwmaster58/BetterDiscordPlugins/ef042a642f11b43090130d4a8a8b3ba15aafb2bc/MathHelper.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TurkishTextFixer",
+    "kind": "Action",
+    "description": "Repair common Turkish encoding errors",
+    "sha": "ae2d4c3a5f8e645615711b1ce99521f6a09b372ea8fdd8bd7de7a199c6d05f10",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/turkishTextFixer/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Shakespearean",
+    "kind": "Action",
+    "description": "Preview archaic English substitutions \u00b7 Local preview.",
+    "sha": "750acda4eb27ed4138cb022fe6e6045b6a1eaa9f9e696e145c847e085537ca39",
+    "path": "bestcordofficial/Bestcord/83935cc08fe956b381e4b4e4af4047a147d03597/src/equicordplugins/shakeSpearean.dev/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AutoCatify",
+    "kind": "Action",
+    "description": "Draft a cat-themed message",
+    "sha": "47f3dc4ce250ca695b856a47d70e14f95941b9aa4f748137f1d307d5d31e3638",
+    "path": "burningrichs/autocatify/311972146c59d4dbe0b044b48623b1a5bd8f946d/autocatify/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Trollify",
+    "kind": "Action",
+    "description": "Preview leetspeak \u00b7 Local preview.",
+    "sha": "72654c70e5b6ffc35b738328c9176d5c4fcd4e19485775249ab07ba66c12adf0",
+    "path": "cozyGalvinism/BetterDiscordAddons/16a757955660755c4728859007f718336f9561cd/Trollify.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuestionMarkReplacement",
+    "kind": "Action",
+    "description": "Replace question marks with emoji",
+    "sha": "83c4cd2426b86a45805fa7c59d47c6b31e8d3898cd8e8b93bf260e7e662c9393",
+    "path": "realdausita/Daucord/f4b263477cb9acda07d5b5d35db47cac4dccdf5b/src/plugins/questionMarkReplacement/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReadAloud",
+    "kind": "Action",
+    "description": "Read text using a local voice",
+    "sha": "b34bfcc5d3c7f57f6e967bd6f9761628518e7e9a2a80c6c53f2132a640c97d5f",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/readAloud/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TextToSpeech",
+    "kind": "Action",
+    "description": "Speak slowly with a local voice",
+    "sha": "48d46a489120aa13ad194d670552ea781c08f592a0b4cd5dd3cb5c8a2430f38e",
+    "path": "bestcordofficial/Bestcord/83935cc08fe956b381e4b4e4af4047a147d03597/src/equicordplugins/textToSpeech/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterTTS",
+    "kind": "Action",
+    "description": "Read at 1.25\u00d7 with a local voice",
+    "sha": "cd298afc0f8288bbcd1b1254fa6f7b7bc876fe2120fd1115e4c7af7d5970571f",
+    "path": "nicola02nb/BetterDiscord-Stuff/55c275ee9ad28938c24489b3d649857bf84e377f/Plugins/BetterTTS/BetterTTS.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GoogleIt",
+    "kind": "Lookup",
+    "description": "Search selected text on Google",
+    "sha": "4d22bcad0ac4e58102b75fe00eaa99454a319c38daf60b9e3c88e48bceb35d9e",
+    "path": "isXander/GoogleIt/c8d1dd563c296b81e3e7be5c12f18ae9d44f89e9/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GithubinDiscord",
+    "kind": "Lookup",
+    "description": "Search GitHub for selected text",
+    "sha": "8f89b5da607a0f043f191ab75040c9e9df3d5db8d111313888249c8442b987a9",
+    "path": "E-boi/replugged-plugins/ea13c45b9ec7f625fc28b8ed5bcd092e0784816f/plugins/githubindiscord/index.tsx",
+    "license": "Replugged \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GoogleTranslateOption",
+    "kind": "Lookup",
+    "description": "Translate selection to English on Google",
+    "sha": "ebe2a27457f0a0534227e6327682fe4f858864fdb36f81100d78207c09105578",
+    "path": "RadiantNate/BDDiscordPlugins/c7412de7e7d099dc9f7ee857fe0be28aa3232154/GoogleTranslateOption.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BingBilingualTranslator",
+    "kind": "Lookup",
+    "description": "Translate selection on Bing",
+    "sha": "e366874a8db8412fa5a1f7b5f6cb9e523176356c1e68c4dc6e4dd2d1d6fd9c75",
+    "path": "3311718265-hue/revenge-classic-bing-translator/3f2eab78d83e39268bbe4747a5e912fe5c957247/bing-translator/index.js",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickTranslate",
+    "kind": "Lookup",
+    "description": "Translate selection in DeepL",
+    "sha": "1fee1c59172ff9e77e01e4405e9da096b318c636e05e574e6ae64a6b8f68f432",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/quickTranslate/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GiphyGifSearch",
+    "kind": "Lookup",
+    "description": "Search selection on Giphy",
+    "sha": "6eb5c7e115ba2295cc2d259eeb60fbbe5501fb55d7204ebd18e3f86fe3ddbc92",
+    "path": "caffeinepx/GiphyGifSearch/cc1898043cd0279c737d84ee1c6f8b0949bd787c/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BringBackTenor",
+    "kind": "Lookup",
+    "description": "Search selected text on Tenor",
+    "sha": "4e98f8353d5dabdc9bed4e843cb53de85f4f0e9fde1fab69bd291fba10918a98",
+    "path": "PurelyAndy/bdplugins/c94cf3353a08dbf8cce69b06ec88af24da7f5630/BringBackTenor/BringBackTenor.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SpotifyDiscovery",
+    "kind": "Lookup",
+    "description": "Search selection on Spotify",
+    "sha": "88e9a3d6b3e96d6a025f132e07d0ab656c060b79076fe0912caa1dfe16716ae3",
+    "path": "ShiroBlank/Soxcord/1d4182f36f9f3e3bc28dd38b7c3c1b0302321670/SpotifyDiscovery.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SpotifyToYTMusic",
+    "kind": "Lookup",
+    "description": "Find embedded track title on YouTube Music",
+    "sha": "de8ce5d7061280fff16dd4876b05c0db17d4da71b20248ee3e03b1ce96cd41ac",
+    "path": "AlexInABox/BetterDiscordPlugins/3222463afb1acb3d481a7541f83fd6a714462f4a/SpotifyToYTMusic.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SpotifyLyrics",
+    "kind": "Lookup",
+    "description": "Search Genius for an embedded song",
+    "sha": "43e14c762cd0d4e979ab5adc8a2e1ec1d0af7992d19426acb00ace7805bf4e7b",
+    "path": "Overtime09991/vencord-spotify-lyrics/ea2b4251174b3cb1a5c5be13a27d1a85023c2dcd/spotifyLyrics/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DiscordLyrics",
+    "kind": "Lookup",
+    "description": "Search selected lyrics on Genius",
+    "sha": "24bad9fe089824dd1cb7f95ca46a538c1cb41a7dab260090bad60d74341f6a88",
+    "path": "reinshit/DiscordLyrics/81ab0d193da68a964050364aa9a54254d68e4556/dist/vencord/spotifyLyricsStatus/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "YTSearch",
+    "kind": "Lookup",
+    "description": "Search selection on YouTube",
+    "sha": "534560d12257d789e70ea41c64dc27eabe30ba01941f6ade7a5b93480ebb9056",
+    "path": "NexionisJake/BetterDiscordPlugins/7138ae88183065be6763a5282de204986ea79275/YTSearch.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "YouTubeMusicPlayer",
+    "kind": "Lookup",
+    "description": "Find selected music on YouTube Music",
+    "sha": "45110495bf96e8ebb2eb0ca9d222e51f55e1da7a59427154da1dc50b43462189",
+    "path": "raghavatgit/vencord-ytm-player/9738f9060a4d6174d95826c3e7ad5b45c4597069/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Weather",
+    "kind": "Lookup",
+    "description": "Look up weather for selected city on Google",
+    "sha": "191d7250d53dedd603491111c1385b67dbfa4a1709beadedce18037f8c487515",
+    "path": "fratik/powercord-weather/f902878ad8e374c3b40fc26441b6d3c79fbe36d0/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RedditMentions",
+    "kind": "Lookup",
+    "description": "Search Reddit for selected text",
+    "sha": "ba762f085406981b66d5d6cf13ef42c3ecd256fac8ba3295ea7376b1606ffc3e",
+    "path": "NurMarvin/reddit-parser/262c34ff605e3f39a13c8dd74854af88dc5caeae/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RomajiTranslator",
+    "kind": "Lookup",
+    "description": "Look up selected Japanese on Jisho",
+    "sha": "15052d5e6769bb4bc966f75220756e8ce7dafe80918bf1616daa1e9553610f32",
+    "path": "adithya28/DiscordRomajiToJPPlugin/2f5022609a12011347dc57b9219d3fab9a6b638f/RomajiToJP.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TiktokViewer",
+    "kind": "Lookup",
+    "description": "Search selection on TikTok",
+    "sha": "4649b33bcf849a2364dbb8b9b697ef785369902b76870bc0ff8d158cefb59916",
+    "path": "Just253/BetterDiscordPlugins/fc2bf9ff45fdc1ef8a75bdc4d549fc299879d672/Plugins/TiktokViewer/TiktokViewer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickSearch",
+    "kind": "Lookup",
+    "description": "Search selected text on DuckDuckGo",
+    "sha": "3fb1d5c306f1541d10285b1c691e7ad43addb2968f68b431569a8054043dc724",
+    "path": "Juby210/quick-search/dcd3999fd04c944ed9d547f3abeee9aa9d3e4025/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterClock",
+    "kind": "Action",
+    "description": "Show local and UTC time together \u00b7 Local preview.",
+    "sha": "fad0f43c1c307a8b3694e7b85634ff2ac7c879c6a1f19478596a257bb0487c74",
+    "path": "spthiel/BetterClock/c7b4903d29b0ea57cfac63ffe2018f0680d6f701/BetterClock.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterUserDates",
+    "kind": "Action",
+    "description": "Show account creation and member join dates \u00b7 Local preview.",
+    "sha": "2f06b1aaf59f34071df27b75ccaa295b48fdad8d9f5f2809218e59edc9109855",
+    "path": "Strencher/BetterDiscordStuff/6180ad2b4ba97327880628ea79f9db33799c38f4/archive/BetterUserDates/index.jsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterStats",
+    "kind": "Action",
+    "description": "Count words, lines, bytes and emoji \u00b7 Local preview.",
+    "sha": "dca0e2a60c6ffdca96d913b117522008587a32efb5b36533111c985190da1985",
+    "path": "shxdes69/Better_Stats_for_Vencord/48bf803f7994cf2cfad3a0f50597094123d7c369/BetterStats.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Clapify",
+    "kind": "Action",
+    "description": "Copy words separated by claps",
+    "sha": "a03f493eb70eccc7f0395580c7f64116ff92880cd05f9359b7b3099d4d8d5fb9",
+    "path": "Swishilicous/clapify/b1821045fc4ac18c527827a2591ffe06daaa0706/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ClapMessage",
+    "kind": "Action",
+    "description": "Draft uppercase words with claps",
+    "sha": "0a8e1b828f05f87041101ed3aa4850568a1847b7e73dacdb1974c86adde1af09",
+    "path": "keanuplayz/PC-Clap/bc5c62e337499e6cc3d752f8960a3b607e923831/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Emojifier",
+    "kind": "Action",
+    "description": "Convert letters to regional indicator emoji",
+    "sha": "fa837551151d264f3cb7ce1d7601d7529cdf251c4c3a6262c8763d33ae751310",
+    "path": "TheEpicFace007/emojify/b621e3fe86596c40b8290109d184b4878db66a65/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CodeBlockButton",
+    "kind": "Action",
+    "description": "Insert a fenced code block",
+    "sha": "2b1b62658bcf6cbeedfb67c20ff0bbe2e962f6983084aa3f1e8ea771612b26ef",
+    "path": "Plyxen/discord-rice/6eb40133d946d5716e1cc88ba19189db3b642a85/betterdiscord/CodeBlockButton.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ColoredTextBuilder",
+    "kind": "Action",
+    "description": "Copy cyan ANSI code block",
+    "sha": "9d08c41b65f6f896c1ae1a9309abe7c115f511eb1185540037e4a7abe5eaa2b4",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/textStyles/coloredText/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SplitMessages",
+    "kind": "Action",
+    "description": "Preview 1900-character segments \u00b7 Local preview.",
+    "sha": "b9b0cf1c3074412be4629352ffcad1537dfb45727a1f49bfdacfc9c1d4795375",
+    "path": "Tomideas101/BetterDiscordPlugins/908e2c1af7636cbc07f359dcd72090f4353c6a57/SplitMessages/SplitMessages.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterSplitLargeMessages",
+    "kind": "Action",
+    "description": "Save segmented text locally",
+    "sha": "04421d17410f30cc4de1ef590f9fb4d5f9441d9a95b8e14b923733b2eca99fbd",
+    "path": "Pharaoh2k/BetterDiscordStuff/77a2d40b4d0645e1ae886611a4d268ca2c9703ea/Plugins/BetterSplitLargeMessages/BetterSplitLargeMessages.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmojiDL",
+    "kind": "Action",
+    "description": "Open first custom emoji on Discord CDN",
+    "sha": "86304e732fc529996e6d91bb4da7484b97f1b1fabce2c5202cbef01ad4aece3a",
+    "path": "PreciousWarrior/BetterDiscordPlugins/7c53f771599dc1e0e60914668b3e51c19687fa83/plugins/Emoji-DL/Emoji-DL.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmojiStatsbywoodbloom",
+    "kind": "Action",
+    "description": "Count custom emoji instances \u00b7 Local preview.",
+    "sha": "6f665e40013162176361536f0d39e8af734fa68aaf59ddfd4738e382f27ca799",
+    "path": "woodbloom/revenge-plugins/c22e714d016a316e241ad633b58d88a2fb50e04d/plugins/EmojiStats/index.js",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TextReact",
+    "kind": "Action",
+    "description": "Copy letters as regional emoji",
+    "sha": "7154aebfd558f7952a9e2873d030b33f793b9455ef29567eb784c847499055eb",
+    "path": "MahdeenSky/BDPlugins/f4f378a556433079cd9e33272f94ad765c05e4a0/TextReact/TextReact.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "YouTubeLinkCollector",
+    "kind": "Collection",
+    "description": "Collect YouTube links for this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "bddf5da6690309ca357ad9c5a4fdff441cb63e8fdf9214172f725d1ab01f38b0",
+    "path": "ProGraMajster/BetterDiscord-YouTubeLinkCollector/45666f85a986d1d80e90033e8be08c10c3828d66/YouTubeLinkCollector.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "OpenInYouTube",
+    "kind": "Action",
+    "description": "Open first YouTube URL",
+    "sha": "2a5b73ff170838940da9cb7f96324b7e6734a27fa79e174abf4fa9670f08d1f4",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/OpenInYouTube.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceUserCount",
+    "kind": "Action",
+    "description": "Count current call participants \u00b7 Local preview.",
+    "sha": "49a41218e8a78746aafcc0b86ed1f22906e9e919a61de925eb1cd83b7db38aca",
+    "path": "ayrigom/powercord-plugins/6f72fd5aba8948cf7f9675a607dd129ad5a8f644/voice-user-count/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceUsersCounter",
+    "kind": "Action",
+    "description": "Show current call name and count \u00b7 Local preview.",
+    "sha": "190debff63d27601aca2b325938d57eb1c1f52e31ffa0f50fa927d2d8e7921a3",
+    "path": "c-marceau/BetterDiscord-css/cb45418f5df0add8d244712d165b62322ee9af8d/Plugins/VoiceUsersCounter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChatFinder",
+    "kind": "Action",
+    "description": "Show current voice room \u00b7 Local preview.",
+    "sha": "9362c69d85eabf11a18434b92771ae342cf01bf3da9eb5ea90fbaefe5cba3d7c",
+    "path": "Acelogic/VoiceChatFinder/06cecad60982b1766a62afe5a6a66e2e905aace5/VoiceChatFinder.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceUserSearch",
+    "kind": "Action",
+    "description": "List names in your current call \u00b7 Local preview.",
+    "sha": "e71107feeabe693b26839140c1ed793748a19947af1ec1c44fea502bd260cb19",
+    "path": "TOTO-sys28/VoiceUserSearch/6282521ed56eb0710d0f2e19f883495288d06393/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChatMention",
+    "kind": "Action",
+    "description": "Draft a current voice channel mention",
+    "sha": "0a7de3804e37170f02d34da5369d2d0c2423eb03b3a9f46d4b6bb05a3ca66589",
+    "path": "PrinceBunBun981/VencordPlugins/de3f58b9f7d135f988c4c27a5c7e03a0176461ea/voiceChatMention/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChannelLinker",
+    "kind": "Action",
+    "description": "Copy your current voice channel link",
+    "sha": "e58f9b5211be97396ec4b520f6fa6f4784d65b76511d04135b62a2adb60c23d7",
+    "path": "MasterScott/BD-Plugins/e9ae974cc0de94daa150793c181ffe074e812a99/VoiceChannel-Linker.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChannelPanel",
+    "kind": "Action",
+    "description": "List current voice room and participants \u00b7 Local preview.",
+    "sha": "54a04cdb1d9f2517dd927822c25d978479a7ea46250c0aa7dcab8889260d4072",
+    "path": "AkashAppari/vencord-voice-panel/2582fdd437e452ea27c111bb1d37dd165fcc73cb/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChatPanel",
+    "kind": "Action",
+    "description": "Show voice roster and total \u00b7 Local preview.",
+    "sha": "782bb17dc96d959976cb64d73788c05f43bb3dfbfa00e92b7e920cabde6e2cbf",
+    "path": "RIVAEROS/BetterDiscordPlugins/8bc613c099001ab345dfbf0f0e9d9d06f9462d2d/VoiceChatPanel.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceQualityHUD",
+    "kind": "Action",
+    "description": "Show current call ping \u00b7 Local preview.",
+    "sha": "b5768307edca81a7337c0cd89a99c77bbba401b7906e3c35eae8a6927a127547",
+    "path": "Zykoraa/vencord-plugins/892e00a7024a11f3528f979880a0e5ea3520492e/voiceQualityHUD/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceNetLab",
+    "kind": "Action",
+    "description": "Show call size and connection latency \u00b7 Local preview.",
+    "sha": "65b5430183f487bc6139e9d1fdfd86753ade03cbba905185faa451a2933c5fe9",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/voiceNetLab/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceUtilities",
+    "kind": "Action",
+    "description": "Copy current voice channel name and link",
+    "sha": "008c97061027480f7d3d8fb2d0fc5308e1dbd419784bd0e38e3c3c79dab6fd95",
+    "path": "Taimoor-Tariq/BetterDiscordStuff/2dfac5668b7ed411c0f50055faf2c0645661d1fd/Plugins/VoiceUtilities/VoiceUtilities.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChatUtils",
+    "kind": "Action",
+    "description": "Copy current voice channel mention",
+    "sha": "4e04fea85c0db8ee8b1a567af2b3e8a8286cfa58196ccb409ebf98bbfff1e398",
+    "path": "Sablinova/equicord-sunbird/82bbe359a0a7af281b602afd714e96e868b479d0/src/plugins/voiceChatUtils/src/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceCockpit",
+    "kind": "Action",
+    "description": "Show call name and latency \u00b7 Local preview.",
+    "sha": "f2b078e00ed8405baaff2353aee503550a31b5d5108356b06093d7df5f44ef9f",
+    "path": "EchoSpring-max/Nexora/a1dc8f0236d6d41ce4bc4c23ef8f97dbeaa578eb/src/equicordplugins/voiceCockpit/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GetScreenShareLink",
+    "kind": "Action",
+    "description": "Copy current call URL and room name",
+    "sha": "80429490b2c0be05ee3877c21039d46a4b994c1910c32cf5153570a5e4a62130",
+    "path": "NawaNae/GetScreenSharingLink/18f26c3d1f41a70e24b489860dd00047075426c8/GetScreenShareLink.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterFriendCount",
+    "kind": "Action",
+    "description": "Count current friends \u00b7 Local preview.",
+    "sha": "5fc8526555cd16197a830f1f485bc941cc527425da876eb2e90ec4755722050b",
+    "path": "RadiantNate/BDDiscordPlugins/c7412de7e7d099dc9f7ee857fe0be28aa3232154/BetterFriendCount.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendsSorter",
+    "kind": "Action",
+    "description": "Show cached friends alphabetically \u00b7 Local preview.",
+    "sha": "50f08122fc938b6ae795fd485ed6b5a9b8a4b6c2c5d8d08b043cc806c6b8ed84",
+    "path": "DG-925/Dexcord/0a762662a4b864a308d3478a81fa15d8f7aa58e8/src/plugins/friendsSorter/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendsSortAssistant",
+    "kind": "Action",
+    "description": "Copy alphabetized friend names",
+    "sha": "b2e3749a73a25be50f9f5636f00a2b8e06687fc39a1c2eb929bd7cea0e0ae744",
+    "path": "AaronL2L/BetterDiscordPlugins/5934a4569f3021e3abf171774eb3cbe36bc19f17/FriendsSortAssistant/FriendsSortAssistant.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendCloud",
+    "kind": "Action",
+    "description": "Check friendship for selected author \u00b7 Local preview.",
+    "sha": "bde557dca6379a0b06a9c37b178421a4bcb861705e7aa7fb88880a90d56ed53e",
+    "path": "realdausita/Daucord/f4b263477cb9acda07d5b5d35db47cac4dccdf5b/src/plugins/friendCloud/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendNamesEverywhere",
+    "kind": "Action",
+    "description": "Show friendship status and account names \u00b7 Local preview.",
+    "sha": "f44c1eb3d7198bad8a0bb94bdee0c2fdc19f4c49316e860bf95f7c111e2512c5",
+    "path": "Minheur2000/friendNamesEverywhere/2dcfc50f1d6c8e86dc59d113918bcf81b224164d/FriendNamesEverywhere.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowAllActivities",
+    "kind": "Action",
+    "description": "List visible activities for this author \u00b7 Local preview.",
+    "sha": "a1be0f5db9e3d40ca46df755af8b6b4d471e7273c1e6caa6c16851d211357611",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/ShowAllActivities.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ActivityCondenser",
+    "kind": "Action",
+    "description": "Show a one-line activity summary with username \u00b7 Local preview.",
+    "sha": "91dcd4650a4c04ae498431ac79e122d6201ded68cdac2a7ae69a9556bf2d7248",
+    "path": "Fefedu973/Activity-Condenser-Plugin-For-Better-Discord/4115d8ac3a0fa9bff6d9e90d1ef56b0e5eae3fed/activity-condenser.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserStatusDisplay",
+    "kind": "Action",
+    "description": "Show current presence status \u00b7 Local preview.",
+    "sha": "e6793a05a36ca83b6f996fd68feca02bb26d31e18d75ca85335dd15c74158953",
+    "path": "niqqudim/vencord-plugin-test/2a56c7773d7a5140fe4dbb10c84ef213535a6268/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StatusEverywhere",
+    "kind": "Action",
+    "description": "Show username and presence \u00b7 Local preview.",
+    "sha": "312f7cae10a0eec7be29710124b7b24172d22d6931e8485945d6b85fcb36f33e",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/StatusEverywhere.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Displayonlinestatus",
+    "kind": "Action",
+    "description": "Show presence and friendship \u00b7 Local preview.",
+    "sha": "af7140e715e03158cb6a1e723cbd4a2f50402360ac9e5e5d35141d5ce841f68b",
+    "path": "ArowShot/display-online-status/87410446151f6159f12a44c99a436f960e6d68cc/display-online-status.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StatusAvatar",
+    "kind": "Action",
+    "description": "Show status and avatar URL \u00b7 Local preview.",
+    "sha": "d7343d7d555c9046fad66033e5fd747bb30f38a0e3bfda8098649c6faa3e15ef",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/profileTools/statusAvatar/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterStatusIndicator",
+    "kind": "Action",
+    "description": "Show status and public activities \u00b7 Local preview.",
+    "sha": "1ce4d8d7a084050618c6d0579d2ec99571822ba242784ef35cdf11a2d9867913",
+    "path": "m4fn3/BetterStatusIndicator/a279eb5cf80d08ea320c03441a9c7562825f1953/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ActivityIcons",
+    "kind": "Action",
+    "description": "Show active games and presence \u00b7 Local preview.",
+    "sha": "7903238b8b907100e875b0b2094212a626300883d60c3c1ce590ee67453ddc26",
+    "path": "Kritiqual/BetterDiscord/c6547778bbc866c20a02559b3ad51f58812e4100/plugins/ActivityIcons.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelMemberDisplayFix",
+    "kind": "Action",
+    "description": "Show cached member name and join date \u00b7 Local preview.",
+    "sha": "671427fa413b86c5e5db11ff038ce83692eade620d662afe6c87e27a21c41fe2",
+    "path": "sKiLdUsT/ChannelMemberDisplayFix/95965672f17d111ab248e96498436107314f1ff8/ChannelMemberDisplayFix.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowServerCount",
+    "kind": "Action",
+    "description": "Copy the number of joined servers",
+    "sha": "ab7206cf9602261bcd673a061f30eaa851412c0d906d086c6648d276651af2c1",
+    "path": "The0Show/BetterDiscordPlugins/f64240250207438877739cb019c91e45f3be3a5d/ShowServerCount/ShowServerCount.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowIDs",
+    "kind": "Action",
+    "description": "Show user, message, channel and server IDs \u00b7 Local preview.",
+    "sha": "adf2901d01b92caa32089f89e2a1bef95bbdac0436047f4c39322a6e5c51ff14",
+    "path": "unveilborne/Equicord-ShowIDs-Plugin/64a09f89068fb823acf16a27f1fbe2a581980a75/showUserIDs/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowAllRoles",
+    "kind": "Action",
+    "description": "Show assigned role IDs \u00b7 Local preview.",
+    "sha": "fee185a9468a991070c4285974273967fe8687f6056de559f1aade2c1f1f1f41",
+    "path": "realdausita/Daucord/f4b263477cb9acda07d5b5d35db47cac4dccdf5b/src/plugins/showAllRoles/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RoleFilter",
+    "kind": "Action",
+    "description": "Copy assigned roles with numeric IDs",
+    "sha": "9e1a66dd9822f4552c5b6c669108397c721ffe88f71f918d2c0f7cc1f83c3434",
+    "path": "yourselvs/RoleFilter/6148c56d40305c243a9abd210c2647346b760b8d/release/RoleFilter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RoleChanges",
+    "kind": "Collection",
+    "description": "Keep manual role snapshots this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "bb8592180e4949f1c66a1346c8738f3660ea7db7d1054a640fb70aa3bd58a56c",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/roleChanges/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ViewRawEnhanced",
+    "kind": "Action",
+    "description": "Inspect selected message and embed fields \u00b7 Local preview.",
+    "sha": "6b1603555e779c8aee87497f94d4762762e0a6b2227e4ba36e43b315632510bb",
+    "path": "HENTUX/userplugins/2b74ad64579b671514250022f6f028effff0df15/userplugins/viewRawEnhanced/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SearchUserMessages",
+    "kind": "Action",
+    "description": "Copy the search filter for this author",
+    "sha": "aeddbf3c77944b289a63898483e56a9dab299bd1c3d96c21e36a0284bd4d9803",
+    "path": "ph34rar5on/EquicordPlus/447fbbe4c0d4aeb9d7b4da6d09fe92733bd2cfae/src/temp_plugins/searchUserMessages/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SearchExporter",
+    "kind": "Action",
+    "description": "Save selected search result as a dated line",
+    "sha": "a66c0733c09269ea26c5d92bf7b198575be038db1ba3c45d16ddc6352f4f4c20",
+    "path": "Qubzy/DiscordSearchExporter/8f2de8fbbdd6c9068bdd5a9ccba4ef90894c26f9/plugin/SearchExporter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ThreadNavigator",
+    "kind": "Action",
+    "description": "Copy thread path and message link",
+    "sha": "c8d93103eca5706356a182af28260978bab5d4e192187dbfdc1fa536962355b9",
+    "path": "echo4eva/discord-plugins/0c2902639e815597ca9fc41bcc00df5d2d86629c/vencord/threadNavigator/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ThreadFileReply",
+    "kind": "Action",
+    "description": "Draft attachment links in Markdown",
+    "sha": "c26ef3cd077c5cd0f695ac7578aaab32607f50ec2cd43184f653f2f76a1d399a",
+    "path": "prueba74848-wq/MyVencordPlugins/c59df7614e3cfa7c022af7cf69d3feface76dc37/threadFileReply/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickLastMessage",
+    "kind": "Action",
+    "description": "Insert chosen message as a dated draft",
+    "sha": "58f3ae8e660b4836083f701ad304fe1a89e4be2cc9dbb77511a1b1b2d2e1b3a9",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/QuickLastMessage.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickClips",
+    "kind": "Collection",
+    "description": "Save video URLs this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "d61e642f56e175350e2e250a6eb6472779601139d33912151108e8ba89138411",
+    "path": "Mitchiikatsu/vencord-plugins/a4d397956f14f1ec0a65018296d392dc8a24af14/quickClips/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavouriteVideos",
+    "kind": "Collection",
+    "description": "Save video links by author for this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "86c1392020577756f132e8599e330290fb99197f58c50926e6616b9eca18fb9b",
+    "path": "CodexManvik/discord-plugins/f92391b64be190b27466c19fcf2dd4211badcf75/plugins/FavouriteVideos/FavouriteVideos.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavouriteImages",
+    "kind": "Collection",
+    "description": "Collect image links by author this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "91bb93cccc3ac59fe6d1b82a8e36ebde56e3073d7b87a92b6721d1f615383c66",
+    "path": "CodexManvik/discord-plugins/f92391b64be190b27466c19fcf2dd4211badcf75/plugins/FavouriteImages/FavouriteImages.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavouriteMedia",
+    "kind": "Collection",
+    "description": "Save media links by author this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "2b82274478f252c378a7349c4d2db776d8e2ced6f7c55452de1e54235c98ca41",
+    "path": "KLIKEARUSSIAN/vencord-plugins/61b2222a067b484cecc82d0e5746458c918c7cf8/userplugins/favouriteMedia/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavouriteFiles",
+    "kind": "Collection",
+    "description": "Save attachment links by author this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "01c417c3db4a1315234fe707daf0569db71f77a7ca6407b763b7568ec2faf671",
+    "path": "CodexManvik/discord-plugins/f92391b64be190b27466c19fcf2dd4211badcf75/plugins/FavouriteFiles/FavouriteFiles.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavouriteSnippets",
+    "kind": "Collection",
+    "description": "Collect code with source links for this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "f2c8ef9a2e8435aee9ff84bed489f65d5e26bd5ec87571b72dd8e210257f876e",
+    "path": "CodexManvik/discord-plugins/f92391b64be190b27466c19fcf2dd4211badcf75/plugins/FavouriteSnippets/FavouriteSnippets.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavoriteServers",
+    "kind": "Collection",
+    "description": "Save chosen server details this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "734b56228c67012110c7d6aba66acae9601af99ca34dbe050686d594930f240f",
+    "path": "ontisme/vencord-userplugins/e853250dfdd709477577f65ba514161988e0f58a/plugins/favoriteServers/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PinnedServers",
+    "kind": "Collection",
+    "description": "Collect server information and icons this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "eedc5c90cb08dbb8477fc6c1d67edc59dcd3e7b4e94b7ad2f53a6a2287ebcbbd",
+    "path": "leoallday/pinnedServers/6f759f7c2ff87b921d3d6860ba6540bac194d6dd/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavoriteGifCollection",
+    "kind": "Collection",
+    "description": "Save GIFs with source links for this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "10c993e93ee8a65c7fa249070fd749cfa687cb50bcfca8e76c54a8b385df1bed",
+    "path": "hexa0/vcpatcher/649de0aa4eaa211e0cfa0053a5133150b45a9fc1/install/built-in/vc-gif-collections/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifSourcePlus",
+    "kind": "Action",
+    "description": "Copy GIF URLs with original message links",
+    "sha": "624a13dcf8be41198c32c50a680d11133aed38f973d672b3f5ed41941a711adf",
+    "path": "isimsizman09/GifSourcePlus/0189344bdc7be4192934af9bbe5efe1b8eff74aa/GifSourcePlus.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifTools",
+    "kind": "Action",
+    "description": "Inspect GIF source and dimensions \u00b7 Local preview.",
+    "sha": "21114bf57bdb0c08bc699f82adce545998a6a00a77fbebb7cef27ffa3fdd68d2",
+    "path": "yoraudev/gifTools/1fcfb9467b7962fcea06aac863a30ca0bd1c4408/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifManager",
+    "kind": "Collection",
+    "description": "Group GIF links with channel context this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "25a4d627a3a70b5b333f55f2974c75d94530b99805bbc86a94aa1ddc5fa7fe3b",
+    "path": "max2fly/VencordGifManager/5428720da7f474d833f8461f8d4a81206cb9584b/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StickerSnatcher",
+    "kind": "Action",
+    "description": "Open sticker image on Discord CDN",
+    "sha": "cee2ab72fea2d8ba91e1d140f72685b0bdbfb612ff7865c3dea9304e5c77cf7a",
+    "path": "DownLyfter/Discord-Settings/3664244d1dfbb392e7b1eb70f138ec450850b20c/plugins/StickerSnatcher.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StickerHub",
+    "kind": "Action",
+    "description": "Show sticker URLs \u00b7 Local preview.",
+    "sha": "2a47e2f2a2bfa751867238f61aaea554bd28fb7a9ebc56ae3b8036305e3c6b67",
+    "path": "OmenOfTheRaven/BetterDiscord/d735b7c7f479fde3e11dc769d1e257e99fb0f5a8/Plugins/StickerHub/StickerHub.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StickerBox",
+    "kind": "Collection",
+    "description": "Save sticker links by author this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "cea893b8937b570a145f1f8ed11cce51656e0f0f5dc9dd34bd086536f089ccb8",
+    "path": "John99101/VencordPlugin/083a69e10a65b1d8611da72fec547ff6a2cd2217/src/stickerBox/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkEmbedFixer",
+    "kind": "Action",
+    "description": "Convert Instagram links for previews",
+    "sha": "052244da35266035de9cccbd1a640674c03c076aebe9cb613908c7e237007f08",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/linkEmbedFixer/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FixupSocialEmbeds",
+    "kind": "Action",
+    "description": "Rewrite TikTok links for embedding",
+    "sha": "6e28d7c91edfc3c72bf3146503b2df9f98eef294740f0cd92577dc748f4f13e8",
+    "path": "mia-cx/equicord-plugins/2c491eb12a2001aee7b06e6519ebf569d4a29560/fixupSocialEmbeds/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifVideoPlayer",
+    "kind": "Action",
+    "description": "Open attached video in browser",
+    "sha": "99a9bdb7e468ba3af7a8d5ca9bca29cf76bbcf3e34eaab8ffc376e021a17c5a0",
+    "path": "Dastan21/BDAddons/9b224ccd7423fe09ce48a948b68c44f7689f24da/plugins/GifVideoPlayer/GifVideoPlayer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VideoPlayer",
+    "kind": "Action",
+    "description": "Show message video links \u00b7 Local preview.",
+    "sha": "ca4ff258b10fff280c537299d54ea11fa4b7af12feea9edb56e8757b7b2f95ec",
+    "path": "spthiel/BetterDiscord/573035a182f4b7d9abc4b2ea0ee4b87bba505a7b/Plugins/YouTubePlayer/VideoPlayer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VideoLooper",
+    "kind": "Action",
+    "description": "Toggle video looping",
+    "sha": "900ad2269529825f3e2fb47b10f44cdfc70b5c8d594b5ebc05624915480a2de4",
+    "path": "Terevenen2/videoLooper/7c84bfb141780d8637fc3fc5ab3873d73672a590/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CountryInfo",
+    "kind": "Lookup",
+    "description": "Look up a selected country on Wikipedia",
+    "sha": "a973f21d2947501c29d7136a50837ae797617826a6c7c0bb815fedc16b0509bd",
+    "path": "Endcord/endcord-mobile/7115d86206c8f8a4c2d0459d2388dbd537474574/bundle/src/plugins/countryInfo/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GoogleSearchReplace",
+    "kind": "Lookup",
+    "description": "Search selected text with Bing",
+    "sha": "30bc26b520746167311e306640462f190380fcde04ac0ab190f4a35753c8d8f6",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/GoogleSearchReplace.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Countdown",
+    "kind": "Action",
+    "description": "Start a three-minute countdown \u00b7 Session only.",
+    "sha": "0f9ef6ca19d0ce6733cfcec987055d5697b58a3e6aedd464ab4268ed17b803f6",
+    "path": "Endcord/endcord-mobile/7115d86206c8f8a4c2d0459d2388dbd537474574/bundle/src/plugins/countdown/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendTimes",
+    "kind": "Action",
+    "description": "Compare local time with four cities \u00b7 Local preview.",
+    "sha": "db595c4546fbd190c05e8804c98a2cf44bd7a3f4dd8e9aebbba50d8751ba9ab6",
+    "path": "Renuxchan/Renuxcord/ce4b4c16b6dd5e963a563e39b8c875eacf04eb59/src/plugins/friendTimes/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TimezoneDB",
+    "kind": "Action",
+    "description": "Compare four time zones with UTC \u00b7 Local preview.",
+    "sha": "b2d8567fa407d6925e6619cf4bfca23a42d0a9cd3379a601727da27680364761",
+    "path": "Maallly/shelter-plugins/4f16eecb7096e6287dff97d3051a74684e12d7c0/plugins-ts/timezoneDb/index.tsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterProfile",
+    "kind": "Action",
+    "description": "Show profile names and image URLs \u00b7 Local preview.",
+    "sha": "e291d9ac819a212d354ad3400ed402b51b5aa1c76005b27ea6461b276320b527",
+    "path": "zeintry4/BetterProfile/9c73308b17460bb7baf91a5a74c7fc3b206e4123/BetterProfile.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatKeeper",
+    "kind": "Collection",
+    "description": "Save selected text and date this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "330e6681e40b4db1101196a5af70504d8276a13f735d8c953a4aad4da78f8599",
+    "path": "NouNouDz/Chat-Keeper/3a68a8ec514d89a70130c6e345614c0c81917670/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickSwitcherPins",
+    "kind": "Collection",
+    "description": "Save channel jump links this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "9adac6e4efa451180f78122a93981d1852dda80176c13ea3644bd3dd45c24ed1",
+    "path": "PurelyAndy/bdplugins/c94cf3353a08dbf8cce69b06ec88af24da7f5630/QuickSwitcherPins/QuickSwitcherPins.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatMacro",
+    "kind": "Collection",
+    "description": "Store reusable channel phrases this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "41fd57f1b4be062f753f2b316c829d94f6f4a03c482b3fbef84e778d1f0299d5",
+    "path": "BaskingBall1/betterdiscord/b9b0b1f8593a9833d4a3d5a09974f3d39bd90b88/plugins/ChatMacro.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Notes",
+    "kind": "Collection",
+    "description": "Save notes with author and source link \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "1e3182311855dd2eac7f121c58577faa76e41738329038165dbc5fa7ba9744da",
+    "path": "NurMarvin/Notes/dfa033e967bba404fd6ce287cd94b53c492dcd47/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Notepad",
+    "kind": "Collection",
+    "description": "Store attributed quotes in session notepad \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "b43a870a4eb1374e3f1faad5d4ce3ac6bb3eb4c4b2fc2e542072df67af819d60",
+    "path": "Renuxchan/Renuxcord/ce4b4c16b6dd5e963a563e39b8c875eacf04eb59/src/plugins/notepad/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendLink",
+    "kind": "Action",
+    "description": "Copy profile link and username",
+    "sha": "1f801680c9b24a9f377428a43704cedf5643fa844d14f868dc1043fe3f117e52",
+    "path": "yoon4027/poweRcord-friend-link/74b4086bc69965b09eef2da4cf6b274d4a940cb9/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendLinks",
+    "kind": "Collection",
+    "description": "Save profile links for this session \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "5c2bbb9e4dd06e992698106da66628858c40d2529f7d7b8b7a6c47fce7891a1a",
+    "path": "LinuxFrance/Vencord-Patcher/7ad89f5f3e22695a81d87fbcb0e1869f5e7f9ee3/userplugins/friendLink/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavoriteGifs",
+    "kind": "Collection",
+    "description": "Collect GIF links with date \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "c317a8d1b05f35e809a087e3537bbfca2ff3f4d42fd23aac6fd64a0cee8b139d",
+    "path": "isneru/vesktop-custom-plugins/a3464894b5464a19297f639f841390648eb6ecc9/favorite-gifs/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MediaFavourites",
+    "kind": "Collection",
+    "description": "Collect media with source links \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "c5b972f2fd531e9305adffdd6729312e760be189d9b21116a8050bf35f6001b1",
+    "path": "Sehatan/MediaFavourites-Vencord/87517ea7563ccde00a78eba71fae31deeb4077c0/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuickTools",
+    "kind": "Action",
+    "description": "Show channel, author and time \u00b7 Local preview.",
+    "sha": "1c3b4377884b928cea1f3a777c171f18d3be976c56c5c5bfce085fdd5d449c4a",
+    "path": "Renuxchan/Renuxcord/ce4b4c16b6dd5e963a563e39b8c875eacf04eb59/src/plugins/quickTools/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageBoard",
+    "kind": "Collection",
+    "description": "Build a session board of quoted messages \u00b7 Last 50 items, cleared when disabled.",
+    "sha": "18958c3b761f4a5a00d6b6cdc4708ab2b67e576e8fe1a6a1a1c7def7d2f46ec0",
+    "path": "ontisme/vencord-userplugins/e853250dfdd709477577f65ba514161988e0f58a/plugins/messageBoard/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideAttachments",
+    "kind": "Interface",
+    "description": "Hide file attachments",
+    "sha": "7c945342bbbd381cc20eafd17e139ad63e2212db8330de44cdb88fb3c71dec6c",
+    "path": "junepark678/Vencord/0b63945285fe60f9f67f6d038923ca68bfcbf94c/src/plugins/hideAttachments.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideCall",
+    "kind": "Interface",
+    "description": "Hide the active call panel",
+    "sha": "af3b9a056afcbb7a88dd314f0769d651ab1ca099c0146a9815a697d30512d195",
+    "path": "reqonpublishes/vencord-custom-plugins/7271aa875b982e4d6ec8384deb8439403968b868/plugins/hideCall/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideCallButtons",
+    "kind": "Interface",
+    "description": "Hide DM call shortcuts",
+    "sha": "c6155af2dea56dee053e6feee2821166219f024177bd89c362fb635f9e039337",
+    "path": "leap0x7b/AliucordRN-Plugins/865884f1153268828f1f1bb30c3938870b72bc89/HideCallButtons/index.ts",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideChatIcons",
+    "kind": "Interface",
+    "description": "Remove composer shortcut icons",
+    "sha": "628c3ff035b7dac2e78a02f3b8f2b0dae99cc0157ae83dd5dc56a89d591b45cf",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/HideChatIcons.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideClientBadges",
+    "kind": "Interface",
+    "description": "Suppress client modification badges",
+    "sha": "cc34a7c4d54a60f2733f4e052840aba06d7efb58ec145cf04aea198b52bdaa38",
+    "path": "realdausita/Daucord/f4b263477cb9acda07d5b5d35db47cac4dccdf5b/src/plugins/hideClientBadges/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideDmList",
+    "kind": "Interface",
+    "description": "Collapse private conversation list until hovered",
+    "sha": "df09d9bc257eb213bbefaee4872e1bc3ac8fddd93e33fc30a24b69d8b57229e0",
+    "path": "Va1bhav512/HideDmList/d7239f25b75b843b33df0361decfacba34bec30b/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideEmbedLink",
+    "kind": "Interface",
+    "description": "Hide link text when a preview is present",
+    "sha": "9a7c7b5285e2e0b4b7945cc3ac01c7d8353302714096f158b8ca3ad3cc523bd4",
+    "path": "Dastan21/BDAddons/9b224ccd7423fe09ce48a948b68c44f7689f24da/plugins/HideEmbedLink/HideEmbedLink.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideFriendRequestBadge",
+    "kind": "Interface",
+    "description": "Hide the Friends notification count",
+    "sha": "bd71610965a739856a6e3a9b4a1e883d6dc57a88d3ccca3196bc84fd207fbd3d",
+    "path": "Clement-Dev60/vencord-plugins/753d0bf7b60452f31da43438d7dca8bd11c5fcaf/hideFriendRequestBadge/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideFriends",
+    "kind": "Interface",
+    "description": "Hide the Friends shortcut",
+    "sha": "f11cf0fbe19eb6f42ed5170c687384eed6ad81ed53e50af716f7cae53117b56c",
+    "path": "TheUnknownMurda/HideFriends-Vencord/ed8600d86dff67d0948dd8f81bb916bb28be133c/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideGifLabel",
+    "kind": "Interface",
+    "description": "Hide GIF corner tags",
+    "sha": "e88aea1cc281c1b3cdbaa600a54e0ab2ecba3fc5fa11572c8909e158d1867fea",
+    "path": "Syncxv/hide-gif-label/b4d7c1be6c4f7525b69482e5b52dc4df704ec471/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideGiftIcon",
+    "kind": "Interface",
+    "description": "Hide chat gift icons",
+    "sha": "5bc965cf013b193f4e93f2d0ca76ff85356ac5ba0a79def0d28855937b54479e",
+    "path": "Cats1337/VencordStuff/7ca1e12d8f4c38aa087d01df62d4296eea7a78fa/HideGiftButton.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideGuildMenu",
+    "kind": "Interface",
+    "description": "Hide the server header menu button",
+    "sha": "f56d073c7282e1d5820c7d262d5aa7fafa8b106640e72e8d100e62efcc5d0178",
+    "path": "Bonkeyzz/HideGuildsMenu/ff3f457452e2265766ce8872350bdf1ea8bf3011/HideGuildMenu.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideHelpButton",
+    "kind": "Interface",
+    "description": "Hide the Help toolbar shortcut",
+    "sha": "856396a8cdf151e8fe114059e49eb793dfb5d8c153af701f3c6b384501b22b77",
+    "path": "yungsamd17/BetterDiscordAddons/1b7c90202773e811d6858d18bce185464ba41fcc/Plugins/HideHelpButton/HideHelpButton.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideIconBadge",
+    "kind": "Interface",
+    "description": "Hide server count badges",
+    "sha": "d9fb649f673f7c3632a26da7e5e9362d8533f96c5da4c91f21707ecf9a8a8854",
+    "path": "JustAuramo/betterdiscord-plugins/a49757c0ce8022964204aae78fb843fc11594c39/HideIconBadge.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideLockedEmojis",
+    "kind": "Interface",
+    "description": "Hide locked emoji items",
+    "sha": "36c56843f4eac01ba21035257771737b86be55788594e076ef2d33c40976c810",
+    "path": "CodexManvik/discord-plugins/f92391b64be190b27466c19fcf2dd4211badcf75/plugins/HideLockedEmojis/HideLockedEmojis.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideMediaEverywhere",
+    "kind": "Interface",
+    "description": "Conceal media previews in chat and profiles",
+    "sha": "5f67f790b28ef94531643ce26a3008b74732ab534787523d0584353451134023",
+    "path": "agustinfuentes1/HideMediaEverywhere/601103eac99e7c0adaaadbccdc51b4ccf4fffee3/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideMerchlinkinSettings",
+    "kind": "Interface",
+    "description": "Hide links to the Discord merchandise store",
+    "sha": "8abc15919e34c57dc4174ef9c4ca863e9dede82efae6b311ea8ee51b04a6471c",
+    "path": "yungsamd17/BetterDiscordAddons/1b7c90202773e811d6858d18bce185464ba41fcc/Plugins/HideMerchInSettings/HideMerchInSettings.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideMutedServers",
+    "kind": "Interface",
+    "description": "Hide muted servers with marked icons",
+    "sha": "0aa73eb1b99fe823648efff64d74a6711fb9550fdda0173475b165975cdb5f43",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/HideMutedServers.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideMutedVoiceIndicator",
+    "kind": "Interface",
+    "description": "Hide muted microphone indicators in voice lists",
+    "sha": "2b2d043d3c1e6d61522305ec52ffda46b2862dac234d2ad29b7311b50c02d988",
+    "path": "realdausita/Daucord/f4b263477cb9acda07d5b5d35db47cac4dccdf5b/src/plugins/hideMutedVoiceIndicator/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideNitroUpsell",
+    "kind": "Interface",
+    "description": "Hide Nitro promotion panels",
+    "sha": "f28f87ceec1185ccbfa848a1fa66cd38c1feae9b7c4c6d3a6bc973d865a12be1",
+    "path": "yungsamd17/BetterDiscordAddons/1b7c90202773e811d6858d18bce185464ba41fcc/Plugins/HideNitroUpsell/HideNitroUpsell.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideNitroUpsellfromchatboxes",
+    "kind": "Interface",
+    "description": "Hide premium offers by the composer",
+    "sha": "72e6fe755bf7d5496ac8ccb7ee1b95b4555cd27d78ef2853701938c77c6f7be6",
+    "path": "rauko23385/BetterDiscordAddons/86ee388e2916473c4c25d9d3d4668aeb8ace3475/Plugins/HideNitroUpsell.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideNSFWChannels",
+    "kind": "Interface",
+    "description": "Hide age-restricted channels with marked icons",
+    "sha": "afa93afddf7bfbc5e821d7b5cd51bcd9ffda9dea736c5a47fcb39b2c54d7efc5",
+    "path": "Farcrada/DiscordPlugins/8b3b2f766a645de5db9152df0c6c2830aacf092f/Hide-NSFW-Channels/HideNSFWChannels.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideQuests",
+    "kind": "Interface",
+    "description": "Hide quest banners and navigation",
+    "sha": "6cf3319d673676f6700311446a8f066814fda62895f659c63d6a541bf60c34bb",
+    "path": "M0nkeyPr0grammer/M0nkeyPr0grammers-BetterDiscordAddons/ca1e055d92ed7a8a96b6b20c4469d21bb845f6af/Plugins/HideQuests/HideQuests.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideRecordButton",
+    "kind": "Interface",
+    "description": "Hide voice message recording shortcut",
+    "sha": "89af23beadcbb0056fac6098e900913370900d3946c8d233b466fd27635e22c7",
+    "path": "m4fn3/HideRecordButton/314a4802e601f19b166fa62cb3e6ca158da1511e/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideServersChannelsRedux",
+    "kind": "Interface",
+    "description": "Fade server and channel navigation until focused",
+    "sha": "664431ec1c6927905e4c74b653cec0c5961edd12138c2827a0f298ef6424021f",
+    "path": "MrJDubYou/BDPluginsUsed/60d70d3e313e9b53bd8b64b4bf00d4062dca32d0/plugins/HideServersChannelsRedux.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HideUI",
+    "kind": "Interface",
+    "description": "Fade chat toolbar and composer until focused",
+    "sha": "71db6e085b5f0928a8aee3754c6a1a0c24a8d87c20d8131670db407a2e84198b",
+    "path": "hayden-droid/powercord-hideui/761b6030009aaf553863309e8bca4edab7e3cc0f/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Removeallembeds",
+    "kind": "Interface",
+    "description": "Hide all message embeds locally",
+    "sha": "51d8dc3aa907887a8c8eeb1fda59eabcf02bc1ee2ef933de15ddad938672d350",
+    "path": "imyanice/remove-all-embeds/437534820df357e674a442ecfb7ccc53eea0527b/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemoveBlockedMessages",
+    "kind": "Interface",
+    "description": "Hide blocked message group labels",
+    "sha": "833e055de6ddcd77ea9c3412fdfbe92dfc5bfc5ed8f37324bf9c50838b98a8dc",
+    "path": "BarryAllen001/BetterDiscordBarry/c19bef8662f9d3a2695bcc63c506feacf776a0a5/plugins/RemoveBlockedMessages.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemoveBlockedUsers",
+    "kind": "Interface",
+    "description": "Hide rows marked as blocked",
+    "sha": "80de16d7518eb7cdce3431a9b090c18757e1279ad3e4479c0578884d8e7984be",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/RemoveBlockedUsers.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemoveChatButtons",
+    "kind": "Interface",
+    "description": "Remove gift, GIF and app shortcuts",
+    "sha": "1da92730140f6955ad02f3092628bfa4ce0810894f184cbeec4df182739373db",
+    "path": "DeadPumpkin/BetterDiscordPlugins/41f59fb2792472482da210903bfc61adb2ea2503/plugins/RemoveChatButtons.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemovePIPVideo",
+    "kind": "Interface",
+    "description": "Hide floating video panels",
+    "sha": "c6a860b6c197170717dbb0fd0fb9e471a6623a630b14e7628f5e319e7fde6394",
+    "path": "txj-xyz/BetterDiscordAddons/f6775bc2865309f36c24c83c5f6895953c0ab5cd/plugins/RemovePIPVideo/RemovePIPVideo.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemoveNoRole",
+    "kind": "Interface",
+    "description": "Hide the empty role placeholder",
+    "sha": "ac37ba4689dc2a0cf0f6e62867a031ac2b1bbe88cdcf03a3674c65b28f851754",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/Removenorole.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RemoveTemplateStageBadges",
+    "kind": "Interface",
+    "description": "Hide stage event badges",
+    "sha": "15384bc4d226ed834fa04adcc2c020d0f39767e7d83ede4fa7df20928e9f3607",
+    "path": "AntiSlang/BetterDiscordPlugins/a4e70c52afb061df4ca9e1ebe0107fafe00799a0/RemoveTemplateStageBadges/RemoveTemplateStageBadges.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DisableStickerSuggestions",
+    "kind": "Interface",
+    "description": "Hide sticker suggestion popouts",
+    "sha": "9323fa04fd25f0f5b8993a61e8f737f33e597c3ddf64ab6bcffbc9ba9de32a6f",
+    "path": "Netiox/BetterPlugins/281761d23b792f51f16684e93519918eaa4dc684/DisableStickerSuggestions.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoBulletPoints",
+    "kind": "Interface",
+    "description": "Remove chat list bullets",
+    "sha": "e9b57b3e0992234e8b9e296becdb45be979edc921b23187eba511e5b2e865949",
+    "path": "realdausita/Daucord/f4b263477cb9acda07d5b5d35db47cac4dccdf5b/src/plugins/noBulletPoints/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoLinkInvites",
+    "kind": "Interface",
+    "description": "Hide embedded server invite cards",
+    "sha": "22dec6a6822087734fc05dcff0058def18405888e5053915aa853bd171054dde",
+    "path": "Kyza/Khub/dd7491854c4b29c75324b311e7aa46907089a004/Plugins/NoLinkInvites/NoLinkInvites.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoMirroredCamera",
+    "kind": "Interface",
+    "description": "Remove mirroring on local preview videos",
+    "sha": "21a46d41182d62da168626ea0b0013be3887faffb954cd62573842cf92248e7a",
+    "path": "realdausita/Daucord/f4b263477cb9acda07d5b5d35db47cac4dccdf5b/src/plugins/noMirroredCamera/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoMoreClutter",
+    "kind": "Interface",
+    "description": "Hide decorative shop shortcuts and premium banners",
+    "sha": "0a01bd0e048c7f8824d342e46aab0172881ef75d247b918a81e25b46f38a479a",
+    "path": "3x1b/vencord-plugins/9fc18ba030c628ebd4f7b099f68f1728e64d17e4/plugins/noMoreClutter/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoRipple",
+    "kind": "Interface",
+    "description": "Disable button ripple animations",
+    "sha": "d862f5aecce72de260ba11a62db48734479e7713159e221d20f5a4b9fbcbadb3",
+    "path": "Martinz64/AliucordRN-Plugins/5089fac4ad7c397651bf3663a2e2ba74c71b7da4/NoRipple/index.tsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoScreensharePreview",
+    "kind": "Interface",
+    "description": "Hide stream preview popovers",
+    "sha": "d96bbd3a770b71e906b058d4aee46569b007b01c0590e62e849980192dfa323a",
+    "path": "junepark678/Vencord/0b63945285fe60f9f67f6d038923ca68bfcbf94c/src/plugins/noScreensharePreview.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoStoreUpsells",
+    "kind": "Interface",
+    "description": "Hide store promotion tiles",
+    "sha": "297bf677757bbd7fbfc315d26d799f75ea00e5c4f7963a3871d9aeb0a60576da",
+    "path": "ccccri/no-store-upsells/5447860e571b93edab2876c58b956dd2c8775db0/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoTypingGradient",
+    "kind": "Interface",
+    "description": "Remove gradients around typing status",
+    "sha": "aae7a64a4b0ca1fca632716a19ad26635ae8d5d33d00005eacd6e6766735c5d2",
+    "path": "max2fly/discord-refresh-ui-improvements-helper/a5aa8f70e2c16de802342a946aa3be79ff0f0071/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NoTypingIndicators",
+    "kind": "Interface",
+    "description": "Hide chat typing indicators",
+    "sha": "4e1883108391b2f1dc9d7da94182e4ee188a07eea638cad87dbccd5eee46f0b2",
+    "path": "TheNickm2/no-typing-indicators-bd/b46671559f6a8811b32bc76391850545f33bbdd7/release/NoTypingIndicators.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatButtonsBegone",
+    "kind": "Interface",
+    "description": "Hide composer accessory button group",
+    "sha": "05ab9f46df430c10e6b47160518707d5a815175326f35c720de5cefa9c83f541",
+    "path": "LancersBucket/ChatButtonsBegone/00f65de521be4c5571e66d5c222efe6a9ea2c683/ChatButtonsBegone.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterChatbox",
+    "kind": "Interface",
+    "description": "Increase composer height and contrast",
+    "sha": "505ee296d1f6d7ab71e20626f9cd464b51a5538376dc2f5890b392d9a6107b0b",
+    "path": "Accentaro/SabiCord/05be0f7246f9680b37e4f67dc4313e34fc7e6949/plugins/better-chatbox/index.tsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterChannelList",
+    "kind": "Interface",
+    "description": "Increase channel row spacing and active contrast",
+    "sha": "4f132a64f83017c850a2c5eb7abfcd5b9335174e4d7e204e5e81964384102bf0",
+    "path": "okdevme/DiscordPlugins/83d3b1d58f1a8b410dda9505df0c4c3a2e039ea6/BetterChannelList/BetterChannelList.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterChatNames",
+    "kind": "Interface",
+    "description": "Make chat author names heavier",
+    "sha": "ccccf9b2d7da3612e0b800e072d1259b20a6df6b53fcb7fb6be30c3ee8dd88ea",
+    "path": "JustAuramo/betterdiscord-plugins/a49757c0ce8022964204aae78fb843fc11594c39/BetterChatNames.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterBioText",
+    "kind": "Interface",
+    "description": "Expand profile biographies",
+    "sha": "eb14b01143d31504ca2c4815dd2ed671251c7ba054ef84dab853c41b4bf3e4e4",
+    "path": "m4fn3/BetterBioText/4378c8366a52ea74ddac189bb0e1ad45767e021d/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterCodeblocks",
+    "kind": "Interface",
+    "description": "Wrap long code blocks and add a border",
+    "sha": "72f3e6b7d35f97c9039cf7561a24c2eb991cbe7e1f7f006d23b46978d07ea6b4",
+    "path": "Aurora-Aureus/bdstuff/fc1d6778b5589fdf344fa099d803c13c3a22f8cd/plugins/BetterCodeblocks.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterCodeBlock",
+    "kind": "Interface",
+    "description": "Widen code blocks and increase text size",
+    "sha": "f977ba757326b4d9c181888e91a95e49bd0c853e445d2a08866446bfbc9a1d0c",
+    "path": "whopastoo/Grokness/fffe6583e94ccd56840401f00ce77d4dbf2f0876/src/plugins/betterCodeBlock/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterDMs",
+    "kind": "Interface",
+    "description": "Emphasize unread private channels",
+    "sha": "3e6e35c7753d1c1f1f7e57d5ad897e2c5578277bdeb2bf7c262bbe99531adfa2",
+    "path": "AaronL2L/BetterDiscordPlugins/5934a4569f3021e3abf171774eb3cbe36bc19f17/BetterDMs/BetterDMs.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterEmbeds",
+    "kind": "Interface",
+    "description": "Give media embeds more room",
+    "sha": "67027930a948c99a015ff02d66a0d1ddc05b03d98f95307ca62fae1bcd9be127",
+    "path": "Accentaro/SabiCord/05be0f7246f9680b37e4f67dc4313e34fc7e6949/plugins/better-embeds/index.tsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterEmojis",
+    "kind": "Interface",
+    "description": "Enlarge custom emoji on hover",
+    "sha": "2b3abf46e565510fa7a90e47904b4544d3a4230e36fea9c1f93bfeacc0a785e8",
+    "path": "malte9799/BetterEmojis/daac6e1d5da68edee7a2a8e93920a9d605f2adbb/BetterEmojis.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterEmoteSizes",
+    "kind": "Interface",
+    "description": "Enlarge standalone emoji",
+    "sha": "86846128fa976b859f261fbb5625b6a8e133d0d8bdd3733e2bab0c7cacd02a38",
+    "path": "RIVAEROS/BetterDiscordPlugins/8bc613c099001ab345dfbf0f0e9d9d06f9462d2d/BetterEmoteSizes.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterGif",
+    "kind": "Interface",
+    "description": "Increase GIF tile contrast on hover",
+    "sha": "7b7e5b250fc4bd80fbfdedfb2a5a8380413df9a74369972bfff3515f072b6c11",
+    "path": "N1neKitsune/BetterGif/97e318f6671e87acdf61dad6d3fd3db13c6b482d/BetterGif.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterInbox",
+    "kind": "Interface",
+    "description": "Widen the inbox panel",
+    "sha": "9a5b4ccce5fbc1c41c23baeb50daf91949b4fa7604d3eade664adeafca6dc6da",
+    "path": "ELJoOker2004/My-Discord-Plugins/7760a2ffaf793c025aa90605ff88028d5d650657/BetterInbox/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterNotesBox",
+    "kind": "Interface",
+    "description": "Increase the profile notes area",
+    "sha": "e943e96736d7c2a263d5bd2627a2498b7f16bbfb550490015a156f71fe0fd528",
+    "path": "junepark678/Vencord/0b63945285fe60f9f67f6d038923ca68bfcbf94c/src/plugins/betterNotes.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterNsfwTag",
+    "kind": "Interface",
+    "description": "Highlight age-restricted channel markers",
+    "sha": "131127b754edac0a64c0c585fb3401ced8655438907036674c836d1b1e0e2be7",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/BetterNsfwTag.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterPiP",
+    "kind": "Interface",
+    "description": "Allow resizing floating video windows",
+    "sha": "8fce0cd7084d1f28866f14dd2a60f3c8fb81ac4ad86c964dd10bce89251b8ecb",
+    "path": "Edwfur/BetterDiscordAddons/ba91859db6d2c8f71fff8218185eff8e7a4a128a/Plugins/BetterPiP/BetterPiP.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterSearchPage",
+    "kind": "Interface",
+    "description": "Widen message search results",
+    "sha": "2d5cbf2aece6e2acf062a78141b7320ef31048e81b7d69d069c4df270d17a845",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/BetterSearchPage.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Betterservertags",
+    "kind": "Interface",
+    "description": "Make server tags easier to read",
+    "sha": "c9a404faea8428ef765e41aeea53e8130e5c50b4c33b0a2734728ad501ef424b",
+    "path": "Maallly/shelter-plugins/4f16eecb7096e6287dff97d3051a74684e12d7c0/plugins-ts/betterServerTags/index.ts",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterSidebar",
+    "kind": "Interface",
+    "description": "Allow horizontal resizing of the sidebar",
+    "sha": "ae249804e912c682dda53072f40c08e419521ee233c5a074169833f308d8afe4",
+    "path": "whopastoo/Grokness/fffe6583e94ccd56840401f00ce77d4dbf2f0876/src/plugins/betterSidebar/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterSpotifyEmbed",
+    "kind": "Interface",
+    "description": "Increase Spotify player height",
+    "sha": "a56a0a2af0329ccc90b39df8e3a7ff5ce5a80b053bab5852dfb442ab6659aa56",
+    "path": "GlitchQri/BetterDiscordPlugins/ab719fd2d6113f6a143533d7aa4ec3ed2a0598de/BetterSpotifyEmbed.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterStatusIndicators",
+    "kind": "Interface",
+    "description": "Make avatar status indicators brighter",
+    "sha": "db63e9b4c5c27f53acdf553fd8f7de0ea9e2335e1e8374cbe6df90b7eb3fd485",
+    "path": "GriefMoDz/better-status-indicators/096b5233112da60949e1514379ddd4c160f3f3f0/index.jsx",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterStreamZoom",
+    "kind": "Interface",
+    "description": "Zoom stream tiles on hover",
+    "sha": "fb309f90525fa342097023d6d21288e6d61eaa5a421cae259502b90f7ee6d0f8",
+    "path": "lsscrnls/betterStreamZoom/986db9641cb0bcd5b5518c94d0b94ecd19d44047/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterSyntax",
+    "kind": "Interface",
+    "description": "Improve monospace code line spacing",
+    "sha": "207abc342bd6f38c0d31f9ec7197d15eef05596f338b59b5a73db96701be4ce8",
+    "path": "ByPikod/my-betterdiscord-plugins/8c22474dcf3cbfcf4bfa7283f5fd26cd85f0a938/BetterSyntax.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterTypingIndicator",
+    "kind": "Interface",
+    "description": "Increase typing status contrast",
+    "sha": "830830917062894be96aa1cc9ec51557c900b68dbb886edee99ef0317decb828",
+    "path": "Pharaoh2k/BetterDiscordStuff/77a2d40b4d0645e1ae886611a4d268ca2c9703ea/Plugins/BetterTypingIndicator/BetterTypingIndicator.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterTypingUsers",
+    "kind": "Interface",
+    "description": "Highlight names of users who are typing",
+    "sha": "5fedd2c8454ce8bc02b78e0462187d578f509fa8ffcb9e1f1d230561ae36f2ad",
+    "path": "BarryAllen001/BetterDiscordBarry/c19bef8662f9d3a2695bcc63c506feacf776a0a5/plugins/BetterTypingUsers.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterYouBar",
+    "kind": "Interface",
+    "description": "Increase local account panel spacing",
+    "sha": "dd9366d62abaf5a861589727ef1372656516ef34d78147139b14b7d643743c0e",
+    "path": "Accentaro/SabiCord/05be0f7246f9680b37e4f67dc4313e34fc7e6949/plugins/better-you-bar/index.tsx",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterPrivacy",
+    "kind": "Interface",
+    "description": "Conceal usernames until hovered",
+    "sha": "f60f300cc8c02f153e31cf93b74793e8a5ed94d5161a2f8aa74fabf04a2a331e",
+    "path": "orietai/BetterPrivacy/d3e82e3d7cf1562f53a374a57b2011a9d5fbe49d/src/index.ts",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BlurStreamer",
+    "kind": "Interface",
+    "description": "Blur DM previews until hover",
+    "sha": "e36351838b78195e124ab458a6129c8ada973efbe524c7e2c9a34906790555db",
+    "path": "Shelf22/mephedrone/959c30f158423a7ad7da002d480df566fdeb69a4/src/communityplugins/BlurStreamer/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CollapseLong",
+    "kind": "Interface",
+    "description": "Fold tall messages until hover",
+    "sha": "3866efaea1a1f82d6137778dba2293a3147d400a584e0a35a8bcc8713aa8bc45",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/collapseLong/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LongMessageCollapser",
+    "kind": "Interface",
+    "description": "Constrain long messages with inline scrolling",
+    "sha": "fa2405c1aa0466db69fc0520c520e1d910cb1c91275f77b403f95397f96337ff",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/longMessageCollapser/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CollapsibleSidebar",
+    "kind": "Interface",
+    "description": "Reduce idle sidebar width",
+    "sha": "8d7dab48eb88fd5c1c868848614c0e87acae2a5a14cea6d3f9d0acb4e46d3e63",
+    "path": "Demonjane-jpg/Vencord-CollapsibleSidebar/8815005f0b00c1e94a627844a284f7a66ab13231/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ColorBlindModes",
+    "kind": "Interface",
+    "description": "Increase status symbol contrast",
+    "sha": "a7548a00ca024b4a0b3bdf774bf14e2022e1ab1e183a6c2a69db4376f543c1c2",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/colorBlindModes/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CustomTextGradients",
+    "kind": "Interface",
+    "description": "Use a gradient for message headings",
+    "sha": "2120bb2b55b38de3697c36ae8908909301141250f1a1346014c8f46a5d2c2e18",
+    "path": "Maxxxxior/Vencord-Custom-Text-Gradients-Plugin/5ebb7c0ba13ac804f334a165f7263afdc42d9ff3/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DmMediaSpoiler",
+    "kind": "Interface",
+    "description": "Blur direct message attachments until hover",
+    "sha": "1bc7d9eec299b0b183215acb8e52f7842c89862904377db38b0461769f968678",
+    "path": "bluscream-vencord-plugins/dmMediaSpoiler/15d0a3dcfbf2e085f687f49d6aea0e998e0c905f/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Enhancecodeblocks",
+    "kind": "Interface",
+    "description": "Limit code height and enable scrolling",
+    "sha": "b89fcb423b91dfdc7de71d33610e7cb6d37c016e6ed2addd612f7e42aa000171",
+    "path": "doggybootsy/enhancecodeblocks/8cb627c1b879d02accc614dc6492da8866062702/dist/EnhanceCodeBlocks.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ExpressionPickerFocus",
+    "kind": "Interface",
+    "description": "Dim the background while the expression picker is open",
+    "sha": "184fc5fe87bae5ea17fefbe7a55c7912728d74d56ca543e9a2b128ec9b1eb089",
+    "path": "956zs/Equicord-Plugin/ff1e9efcbbf9d087e76191d6f6a00cfa9d69dae0/expressionPickerFocus/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FontSwapper",
+    "kind": "Interface",
+    "description": "Use the system font for message text",
+    "sha": "6b350b746ab2ff39c63b897266b85215648785be518893195bd5acef7833fe44",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/appearance/fontSwapper/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FullScreenSearch",
+    "kind": "Interface",
+    "description": "Expand search results to most of the chat width",
+    "sha": "2e36f58c2002307f1166e259406486805558cbbc8c3c84842dc60cf74ab329ff",
+    "path": "MrJDubYou/BDPluginsUsed/60d70d3e313e9b53bd8b64b4bf00d4062dca32d0/plugins/FullScreenSearch.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifKiller",
+    "kind": "Interface",
+    "description": "Conceal GIF images until hovered",
+    "sha": "a6710134070c3d49a53143e2cff363aa5c39b36d66e8f16989efeeb425218420",
+    "path": "midnighter32/GifKiller/c2e320ca58a006836a538da6dc091d6cca8910ad/GifKiller.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HighContrastFocus",
+    "kind": "Interface",
+    "description": "Outline keyboard focus",
+    "sha": "979a7532a43d980b9e95769ed1d90c31fc9966dee8b8c4de27e47fa0751c45c9",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/highContrastFocus/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HighlightCode",
+    "kind": "Interface",
+    "description": "Add contrast to inline code",
+    "sha": "6270993977a2e27385dfbcfd2157087e39118666f6a72f9f50c704039958ceaf",
+    "path": "m4fn3/HighlightCode/b93874b74c3fe72c7b07de27c416b10a631a3f74/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImprovedCodeBlocks",
+    "kind": "Interface",
+    "description": "Set code tab width and improve selection",
+    "sha": "4a48624a9468d052ed7deb5f92fd26825a11c4ac741a45c2b70d64a5f23c7f72",
+    "path": "Taimoor-Tariq/BetterDiscordStuff/2dfac5668b7ed411c0f50055faf2c0645661d1fd/Plugins/ImprovedCodeBlocks/ImprovedCodeBlocks.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MinimalCallBar",
+    "kind": "Interface",
+    "description": "Compress the active call status panel",
+    "sha": "efff10954304b554a93a576caeda9754e3ccf0f119c6120ab3f17afaf94837a2",
+    "path": "Shelf22/mephedrone/959c30f158423a7ad7da002d480df566fdeb69a4/src/communityplugins/minimalCallBar/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MoreObviousDMs",
+    "kind": "Interface",
+    "description": "Outline unread direct messages",
+    "sha": "98337100f8fa64b9aa541122e3a1dcbd9a8c63a37c9c6db9d0cab135e7211e11",
+    "path": "Inve1951/BetterDiscordStuff/73798454502652c0a996d637cb093bcc7578e672/plugins/moreObviousDMs.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MuteMentionBadge",
+    "kind": "Interface",
+    "description": "Hide numeric mention badges on muted channels",
+    "sha": "4f7a3839610b7fbae0c83878579159bd9f5cfbc7bdd0732d0da01e788ce8f11f",
+    "path": "Thiteago/vencord-mute-mention-badge/191ee8971bf04e1f9c1736affec8d0fa57511649/muteMentionBadge/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "OldReply",
+    "kind": "Interface",
+    "description": "Use a compact reply header",
+    "sha": "52dc743399c71b787fd8ca5005e662d701523fcc22535657a958985b7af9e98d",
+    "path": "itzKiwiSky/OldReply/4e7bb5b59be048a4d863ee5f2ec7aa06d3876079/src/userplugins/oldReply/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PinnedMessageIcons",
+    "kind": "Interface",
+    "description": "Highlight pinned message indicators",
+    "sha": "0fb74c182bbcdb789c7cdf639b5c8fec66b1b4aa8d385b6e29b986a64b0f5326",
+    "path": "Neodymium7/BetterDiscordStuff/b65fe64a6a4f59ed74c17df0e32256edd0fbceb2/PinnedMessageIcons/PinnedMessageIcons.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "QuietBottomBar",
+    "kind": "Interface",
+    "description": "Fade voice controls until hovered",
+    "sha": "7f78a817b6bc244254dd991a3dedce2279c320214f806954cbe4e29fc62a758b",
+    "path": "Darkenl/quiet-grey/aa5ff26624ebae6bde337ca771e748c3a8415596/plugins/quietBottomBar.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Readability",
+    "kind": "Interface",
+    "description": "Increase message line height",
+    "sha": "672454b16d5f2a895ac642905a83c6f5c3ae25e24a1da6b186c4b114e330f86d",
+    "path": "bliper2/Bazinga/4443f8f98e3c3506262a2c299e10834cd36f1201/plugins/readability/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ScrollableAutocomplete",
+    "kind": "Interface",
+    "description": "Limit autocomplete height and allow scrolling",
+    "sha": "f70e8c5b98fb71006e3fe95e94fd49d0a50cf6c17c6694844b02ebf35e7ea7bf",
+    "path": "GriefMoDz/scrollable-autocomplete/050869105d30c840424f29c2768f29b3cb4cb59a/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerShapes",
+    "kind": "Interface",
+    "description": "Use squared server icons",
+    "sha": "25fb67006c2df1e7d781bb69c6564c98d5ad90691c1a0792ef6826bdb4a8c014",
+    "path": "Zykoraa/vencord-plugins/892e00a7024a11f3528f979880a0e5ea3520492e/serverShapes/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SmoothChat",
+    "kind": "Interface",
+    "description": "Enable smooth chat scrolling",
+    "sha": "e5c016debf92ceeb7fa1e35f96f00a4c6f1b786e013046d4b552e6492e09d574",
+    "path": "hurtpk/sonata/8bb1e91c0b477df44663974677a871bb125d878f/features/appearance/smoothChat/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SmoothServerList",
+    "kind": "Interface",
+    "description": "Smooth server-list scrolling",
+    "sha": "ef27350770760e5fb593ee8c89d149e6dd8ce0e064997dc76e231b46a73df14d",
+    "path": "jordanw0204-rgb/vencord-smooth-server-list/447a2a8c0fb115bfa7ffe46f95f37f89df6c645a/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SquareNotificationAvatars",
+    "kind": "Interface",
+    "description": "Square off notification avatars",
+    "sha": "9335c6265119363f657be094615404a8154b461eb46ed4e4cde8903c8001c77f",
+    "path": "myuwi/vencord-plugins/35350155aeee6dbd650cc145ee598a5cadcf7019/plugins/squareNotificationAvatars.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "WiderUserArea",
+    "kind": "Interface",
+    "description": "Increase minimum account controls width",
+    "sha": "4e34087b3f369128b98b41d6139d1b8cb58b4d366193d45e19cb5cbb76963258",
+    "path": "DogancanYr/DiscordWiderUserArea/0f6a875b2ef22a1f38c6e6d561536ee611e40a53/build/WiderUserArea.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerLabels",
+    "kind": "Interface",
+    "description": "Connect icons inside server folders with branch marks",
+    "sha": "8668b7175fb44af9aaa177ba3cae013e8e537a2f1569189d3c3723aed325aa12",
+    "path": "davidchill/ServerLabels-for-Vencord/9b62ae7ded5ecabdf5522b4308820f7b1a37c5c9/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DiscordColumnResizer",
+    "kind": "Interface",
+    "description": "Resize member list horizontally",
+    "sha": "f7bc768b8735826401b43f3a59e6ec5797b68085b70ee9a93777594994f4a1e2",
+    "path": "NiklasRichter2222/DiscordColumnResizer/ea1921a54d09081f7f1339dae2a4331f263ad176/DiscordColumnResizer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StreamPrivacy",
+    "kind": "Interface",
+    "description": "Conceal stream tile labels until hovered",
+    "sha": "d236381684e4deacd9ba74e00b254b33a7197e9ce6b905125f8c56934dbee324",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/streamPrivacy/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StreamZoomFill",
+    "kind": "Interface",
+    "description": "Fill stream tiles by cropping video edges",
+    "sha": "9f9b928fdfcf0f1373d1445d7fe3a19914a4f33dbe69e9c429cc76a968e4d34a",
+    "path": "naystie/vc-streamZoomFill/0316d4d9151771243730feca8024af78e1f0064a/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StreamCropper",
+    "kind": "Interface",
+    "description": "Crop call video to a centered widescreen frame",
+    "sha": "d75b35c26b96a093baec60ffb7bed17ae53775aa335d9295dd4a6b47ad0f2f45",
+    "path": "msftMyt/StreamCropper/1aca38b7e1478dfda078a9ad3d6c1b9a4d39f591/StreamCropper.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StreamGuard",
+    "kind": "Interface",
+    "description": "Blur inactive stream tiles until hover",
+    "sha": "5e464d051eff5fb2b738fd95c6858413b2d60c655056603c764a89e41b3babf8",
+    "path": "d12w/streamguard-plugin/cc84513acc6eff14b586968891ea8bfe0b3607cf/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StreamerModeHideGuilds",
+    "kind": "Interface",
+    "description": "Manually hide server icons until hover",
+    "sha": "fca7d6a38d7380baa2cb01dda7a0c00b6f0698948cd04e65f2e333d5fbeba9e1",
+    "path": "Syncxv/hide-server-on-streamer-mode/abb31043e79bc1db64b2a705f6c6537a1d4c5e16/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CleanCord",
+    "kind": "Interface",
+    "description": "Hide premium decorations and visual effects",
+    "sha": "53b165002628ea2cac6df46706b94ff434133d02410b207d6e0dec47657bd82c",
+    "path": "TetraSsky/cleanCord/7d643b7e27dffa777e9bd3f6b4900e7e7ffb3a03/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Focus",
+    "kind": "Interface",
+    "description": "Dim side panels until hovered",
+    "sha": "adb5cfde84a231faf56856f4915747dcff2bf81c1b637ce5272849b44d4d554a",
+    "path": "Z0CC0/THE-CORD/a3c81ef9c95eb3efaa61909ec930c1680385a3bd/src/thecordplugins/focus/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CustomWordmark",
+    "kind": "Interface",
+    "description": "Render the HexCord name beside the app title",
+    "sha": "b62652677fb2196a6f572c96892cefe0dbb2fb485e9a563764b755eb76e209d5",
+    "path": "KingGamingYT/AddonScraps/8bb1fa4a78a2b2543085f50390ab40496781df01/CustomWordmark.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatInputUI",
+    "kind": "Interface",
+    "description": "Round composer corners and add accent outline on focus",
+    "sha": "eb11301e0ad3024b1851e21d33dea442c99b7c18e18b7e87b6bf633b6f505e8c",
+    "path": "Gorkem-Taha/Ewog/4bd0cf9f2cbe2ae893d23d3ac772bc764c1ee287/src/userplugins/chatInputUi/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImageZoom",
+    "kind": "Interface",
+    "description": "Zoom chat images on hover",
+    "sha": "1beb3155dcbab6b1007b7372762a8add7edf84ce4637ec8073256e4a4ba76ed1",
+    "path": "Kefisto/okcord/b1db062f36acc6e44b89b919c3598260b58af581/plugins/imageZoom/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerDeclutter",
+    "kind": "Interface",
+    "description": "Conceal server event and boost shortcuts",
+    "sha": "15b8d976e0c32cbee37019aa38ac3ef60d2b61140e781b845be9b8ed122696e8",
+    "path": "HW1312/VoidCord/43767956ada8dc180c2d0d00e129f4f040805a3b/ServerDeclutter/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BadgeStyler",
+    "kind": "Interface",
+    "description": "Add rounded outlines to profile badges",
+    "sha": "8d06e66881cdb6e277496682763c0b3d590dc8cce5cf48fd9cedb60a488b841e",
+    "path": "justxaviix/BadgeStyler/939e7b0f8aa4e211822a22feff3bd6a9e920d415/src/badgeStyler/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ColorfulUsernames",
+    "kind": "Interface",
+    "description": "Emphasize chat usernames with accent underline",
+    "sha": "5d6a0a87970d8d6f8c21353df16805dc20a3d66a78341e074ef160d03fa81b98",
+    "path": "Havkz/colorful-usernames/68ecdce5cd8709f4d76f0d65b67e02462dfb6360/ColorfulUsernames.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DiscordFont",
+    "kind": "Interface",
+    "description": "Set the chat typeface to Segoe UI",
+    "sha": "5e56146977a75e770bfa7a2a1b4e7bc48310b6a859e50ff1f641a94d29c403bd",
+    "path": "MsDysphoria/DiscordFont/2f7d3297639254a2519989374fb1a094614e1e11/DiscordFont.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterIcons",
+    "kind": "Interface",
+    "description": "Increase toolbar icon size",
+    "sha": "bb129ce2d55c985c36eb441a34512b5c86eaf49f4f87759283f1d08d209afce0",
+    "path": "wotanut/DiscordStuff/025b643cff266d197b494f62eca2f714b26827ed/plugins/dist/BetterIcons.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterBottom",
+    "kind": "Interface",
+    "description": "Space out lower account controls",
+    "sha": "3ec4c512dc3fc48d79240c955b52887b24ae7a7023178a3e748274c8020a08f2",
+    "path": "GlitchQri/BetterDiscordPlugins/ab719fd2d6113f6a143533d7aa4ec3ed2a0598de/BetterBottom.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterSpotifyCard",
+    "kind": "Interface",
+    "description": "Round Spotify activity panel artwork",
+    "sha": "859d9bdddc7ab48e1a3b3c255962929408980f338c8d932b34e2e4dbe54d549c",
+    "path": "Shelf22/mephedrone/959c30f158423a7ad7da002d480df566fdeb69a4/src/communityplugins/BetterSpotifyCard/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UnreadBadgesRedux",
+    "kind": "Interface",
+    "description": "Increase contrast on unread badges",
+    "sha": "29ce9b0feb164889c0b46e81dea332140f44fc17419a0b6e687b0365351a0707",
+    "path": "1Lighty/BetterDiscordPlugins/d2c0b3393f95c706a47eeec5d8e56eea3f09a7e2/Plugins/UnreadBadgesRedux/UnreadBadgesRedux.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChatFocus",
+    "kind": "Interface",
+    "description": "Emphasize the active speaker in a voice list",
+    "sha": "d954d3954fcf05c9858a78bc3330f9a0e101572196d6b7bf0d7b6831b82543f2",
+    "path": "Kawtious/VoiceChatFocus/1b9e3aaba42a6e546086b1fbd1fb45eaf31b89c0/VoiceChatFocus.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Roledividers",
+    "kind": "Interface",
+    "description": "Separate member role groups with horizontal rules",
+    "sha": "f7411e041d3c1cc8da3c995292fd17819f3c6623e7504454937a890e47c60354",
+    "path": "asportnoy/role-dividers/e2a0a8f16260321568659ae979cc7a6b33f65f39/src/index.tsx",
+    "license": "Replugged \u00b7 Local adaptation, upstream source terms apply"
+  }
+]

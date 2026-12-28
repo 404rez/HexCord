@@ -1,0 +1,3817 @@
+{
+  "VoiceChannelBlacklist": {
+    "op": "filter",
+    "value": "room",
+    "label": "Exclude matching lines from visible voice rooms with occupancy"
+  },
+  "VoiceChannelSearch": {
+    "op": "search",
+    "value": "room",
+    "label": "Search all terms and exact phrases in visible voice rooms with occupancy"
+  },
+  "Eqsplitlargemessages": {
+    "op": "split",
+    "value": "long",
+    "label": "Split into draft-sized sections for large messages over 500 characters"
+  },
+  "VoiceChannelLog": {
+    "op": "history",
+    "value": "room",
+    "label": "Keep session snapshots of visible voice rooms with occupancy"
+  },
+  "StupidHighlighter": {
+    "op": "highlight",
+    "value": "keyword",
+    "label": "Highlight matching terms in messages matching a term"
+  },
+  "MessageStatistics": {
+    "op": "stats",
+    "value": "message",
+    "label": "Measure frequency and unique values for message text with jump links"
+  },
+  "DisplayLargeMessages": {
+    "op": "browse",
+    "value": "long",
+    "label": "Browse and filter large messages over 500 characters"
+  },
+  "ScheduledMessage": {
+    "op": "timer",
+    "value": "message",
+    "label": "Set session reminders for selected message text with jump links"
+  },
+  "ActivityStatistics": {
+    "op": "stats",
+    "value": "activity",
+    "label": "Measure frequency and unique values for public activity details"
+  },
+  "SendTimestamps": {
+    "op": "draft",
+    "value": "timestamp",
+    "label": "Prepare a draft with selected Discord dates in local time"
+  },
+  "UsernameHistoryplugin": {
+    "op": "history",
+    "value": "name",
+    "label": "Keep session snapshots of display names and handles"
+  },
+  "StatusCountdown": {
+    "op": "timer",
+    "value": "status",
+    "label": "Set session reminders for selected visible author statuses"
+  },
+  "MessageHistoryplugin": {
+    "op": "history",
+    "value": "message",
+    "label": "Keep session snapshots of message text with jump links"
+  },
+  "SendLargeMessages": {
+    "op": "draft",
+    "value": "long",
+    "label": "Prepare a draft with selected large messages over 500 characters"
+  },
+  "Eqexportmessages": {
+    "op": "download",
+    "value": "message",
+    "label": "Export a JSON file of message text with jump links"
+  },
+  "IgnoreActivities": {
+    "op": "filter",
+    "value": "activity",
+    "label": "Exclude matching lines from public activity details"
+  },
+  "ActivityTracker": {
+    "op": "history",
+    "value": "activity",
+    "label": "Keep session snapshots of public activity details"
+  },
+  "FirstMessage": {
+    "op": "first",
+    "value": "message",
+    "label": "Find each group\u2019s earliest entry for message text with jump links"
+  },
+  "ImageToClipboard": {
+    "op": "copy",
+    "value": "image",
+    "label": "Copy selected rows of image attachments and dimensions"
+  },
+  "CountingPlugin": {
+    "op": "count",
+    "value": "number",
+    "label": "Count and rank numbers in chat"
+  },
+  "MessageBookmarks": {
+    "op": "save",
+    "value": "message",
+    "label": "Save session selections of message text with jump links"
+  },
+  "SortReactions": {
+    "op": "sort",
+    "value": "reaction",
+    "label": "Arrange alphabetically or numerically by reaction totals per message"
+  },
+  "ProfileWatcher": {
+    "op": "watch",
+    "value": "profile",
+    "label": "Notify on changes to profile cards with ID and creation date"
+  },
+  "MessageManager": {
+    "op": "manage",
+    "value": "message",
+    "label": "Pick, reorder and combine message text with jump links"
+  },
+  "Eqspotifysharecommands": {
+    "op": "draft",
+    "value": "spotify",
+    "label": "Prepare a draft with selected Spotify tracks and albums"
+  },
+  "KRPChannelTracker": {
+    "op": "history",
+    "value": "channel",
+    "label": "Keep session snapshots of visible channel links"
+  },
+  "MemberCounter": {
+    "op": "count",
+    "value": "member",
+    "label": "Count and rank cached server members"
+  },
+  "NcPreviewMessage": {
+    "op": "browse",
+    "value": "message",
+    "label": "Browse and filter message text with jump links"
+  },
+  "BetterChannelSearch": {
+    "op": "search",
+    "value": "channel",
+    "label": "Search all terms and exact phrases in visible channel links"
+  },
+  "ReactionTracker": {
+    "op": "history",
+    "value": "reaction",
+    "label": "Keep session snapshots of reaction totals per message"
+  },
+  "FriendFolders": {
+    "op": "folder",
+    "value": "friend",
+    "label": "Organize into session folders for friend list with status"
+  },
+  "ClickToCopyUsername": {
+    "op": "copy",
+    "value": "name",
+    "label": "Copy selected rows of display names and handles"
+  },
+  "Eqdownloadallattachments": {
+    "op": "download",
+    "value": "attachment",
+    "label": "Export a JSON file of attachment links"
+  },
+  "VoiceHistory": {
+    "op": "history",
+    "value": "voice",
+    "label": "Keep session snapshots of current voice participants"
+  },
+  "SaveProfile": {
+    "op": "save",
+    "value": "profile",
+    "label": "Save session selections of profile cards with ID and creation date"
+  },
+  "CopyStickerLinks": {
+    "op": "copy",
+    "value": "sticker",
+    "label": "Copy selected rows of sticker IDs and names"
+  },
+  "ServerListIndicators": {
+    "op": "watch",
+    "value": "server",
+    "label": "Notify on changes to joined server links"
+  },
+  "ServerSearch": {
+    "op": "search",
+    "value": "server",
+    "label": "Search all terms and exact phrases in joined server links"
+  },
+  "KeywordNotifications": {
+    "op": "watch",
+    "value": "keyword",
+    "label": "Notify on changes to messages matching a term"
+  },
+  "StreamWatcherIndicator": {
+    "op": "watch",
+    "value": "stream",
+    "label": "Notify on changes to active screen shares in your call"
+  },
+  "ServerBackup": {
+    "op": "download",
+    "value": "server",
+    "label": "Export a JSON file of joined server links"
+  },
+  "DisplayNotifsplugin": {
+    "op": "browse",
+    "value": "notification",
+    "label": "Browse and filter recent incoming posts"
+  },
+  "ChannelNotes": {
+    "op": "note",
+    "value": "channel",
+    "label": "Annotate session selections of visible channel links"
+  },
+  "StickerPaste": {
+    "op": "draft",
+    "value": "sticker",
+    "label": "Prepare a draft with selected sticker IDs and names"
+  },
+  "SaveStatus": {
+    "op": "save",
+    "value": "status",
+    "label": "Save session selections of visible author statuses"
+  },
+  "AdvancedFriendList": {
+    "op": "browse",
+    "value": "friend",
+    "label": "Browse and filter friend list with status"
+  },
+  "MessageTags": {
+    "op": "note",
+    "value": "message",
+    "label": "Annotate session selections of message text with jump links"
+  },
+  "GreetStickerPicker": {
+    "op": "manage",
+    "value": "sticker",
+    "label": "Pick, reorder and combine sticker IDs and names"
+  },
+  "MessageNotifier": {
+    "op": "watch",
+    "value": "message",
+    "label": "Notify on changes to message text with jump links"
+  },
+  "NewUserIndicator": {
+    "op": "watch",
+    "value": "author",
+    "label": "Notify on changes to authors and their profile links"
+  },
+  "ProfileInsight": {
+    "op": "stats",
+    "value": "profile",
+    "label": "Measure frequency and unique values for profile cards with ID and creation date"
+  },
+  "VoiceServerIndicators": {
+    "op": "watch",
+    "value": "voice",
+    "label": "Notify on changes to current voice participants"
+  },
+  "Eqcopyusermention": {
+    "op": "copy",
+    "value": "mention",
+    "label": "Copy selected rows of mentions"
+  },
+  "Eqguildpickerdumper": {
+    "op": "manage",
+    "value": "server",
+    "label": "Pick, reorder and combine joined server links"
+  },
+  "Eqrandomvoice": {
+    "op": "random",
+    "value": "voice",
+    "label": "Draw random entries from current voice participants"
+  },
+  "VoiceNarratorNatural": {
+    "op": "read",
+    "value": "voice",
+    "label": "Read aloud with a local voice for current voice participants"
+  },
+  "SearchReply": {
+    "op": "search",
+    "value": "reply",
+    "label": "Search all terms and exact phrases in replies and parent IDs"
+  },
+  "FriendNotifications": {
+    "op": "watch",
+    "value": "friend",
+    "label": "Notify on changes to friend list with status"
+  },
+  "SimplifiedProfileNotes": {
+    "op": "note",
+    "value": "profile",
+    "label": "Annotate session selections of profile cards with ID and creation date"
+  },
+  "Eqvoicestats": {
+    "op": "stats",
+    "value": "voice",
+    "label": "Measure frequency and unique values for current voice participants"
+  },
+  "ActiveMembersFilterplugin": {
+    "op": "filter",
+    "value": "member",
+    "label": "Exclude matching lines from cached server members"
+  },
+  "CodeShelf": {
+    "op": "folder",
+    "value": "code",
+    "label": "Organize into session folders for fenced code snippets"
+  },
+  "RoleSearch": {
+    "op": "search",
+    "value": "role",
+    "label": "Search all terms and exact phrases in server roles with colors"
+  },
+  "VoiceMessagesPlus": {
+    "op": "history",
+    "value": "note",
+    "label": "Keep session snapshots of voice notes and durations"
+  },
+  "DraftManager": {
+    "op": "manage",
+    "value": "draft",
+    "label": "Pick, reorder and combine drafts in visible server channels"
+  },
+  "ReorderAttachments": {
+    "op": "sort",
+    "value": "attachment",
+    "label": "Arrange alphabetically or numerically by attachment links"
+  },
+  "WebcamStartNotifier": {
+    "op": "watch",
+    "value": "camera",
+    "label": "Notify on changes to video participant names"
+  },
+  "BlacklistEmojis": {
+    "op": "filter",
+    "value": "emoji",
+    "label": "Exclude matching lines from custom emoji links"
+  },
+  "Eqshowbadgesinchat": {
+    "op": "browse",
+    "value": "badge",
+    "label": "Browse and filter public user flag numbers"
+  },
+  "Equservoiceshow": {
+    "op": "browse",
+    "value": "voice",
+    "label": "Browse and filter current voice participants"
+  },
+  "YouTubePanelplugin": {
+    "op": "browse",
+    "value": "youtube",
+    "label": "Browse and filter YouTube videos"
+  },
+  "KeywordTracker": {
+    "op": "history",
+    "value": "keyword",
+    "label": "Keep session snapshots of messages matching a term"
+  },
+  "GifCollections": {
+    "op": "folder",
+    "value": "gif",
+    "label": "Organize into session folders for GIF links"
+  },
+  "ServerInfo": {
+    "op": "detail",
+    "value": "server",
+    "label": "Inspect raw records for joined server links"
+  },
+  "SortFriends": {
+    "op": "sort",
+    "value": "friend",
+    "label": "Arrange alphabetically or numerically by friend list with status"
+  },
+  "LocalMuteManager": {
+    "op": "manage",
+    "value": "mute",
+    "label": "Pick, reorder and combine participant mute states"
+  },
+  "VoiceServerInfo": {
+    "op": "detail",
+    "value": "voice",
+    "label": "Inspect raw records for current voice participants"
+  },
+  "StatusWatch": {
+    "op": "watch",
+    "value": "status",
+    "label": "Notify on changes to visible author statuses"
+  },
+  "ServerDiff": {
+    "op": "diff",
+    "value": "server",
+    "label": "Compare snapshots of joined server links"
+  },
+  "UserPopoutImagePaste": {
+    "op": "draft",
+    "value": "image",
+    "label": "Prepare a draft with selected image attachments and dimensions"
+  },
+  "ChatAliases": {
+    "op": "note",
+    "value": "alias",
+    "label": "Annotate session selections of server aliases"
+  },
+  "ChannelAlertPro": {
+    "op": "watch",
+    "value": "channel",
+    "label": "Notify on changes to visible channel links"
+  },
+  "ReactionNotificationsplugin": {
+    "op": "watch",
+    "value": "reaction",
+    "label": "Notify on changes to reaction totals per message"
+  },
+  "ChannelCounter": {
+    "op": "count",
+    "value": "channel",
+    "label": "Count and rank visible channel links"
+  },
+  "GIFBlacklist": {
+    "op": "filter",
+    "value": "gif",
+    "label": "Exclude matching lines from GIF links"
+  },
+  "GifRoulette": {
+    "op": "random",
+    "value": "gif",
+    "label": "Draw random entries from GIF links"
+  },
+  "SearchLink": {
+    "op": "search",
+    "value": "link",
+    "label": "Search all terms and exact phrases in web addresses"
+  },
+  "RoleManager": {
+    "op": "manage",
+    "value": "role",
+    "label": "Pick, reorder and combine server roles with colors"
+  },
+  "GifOrganizer": {
+    "op": "sort",
+    "value": "gif",
+    "label": "Arrange alphabetically or numerically by GIF links"
+  },
+  "ServerPinner": {
+    "op": "save",
+    "value": "server",
+    "label": "Save session selections of joined server links"
+  },
+  "LocalChatExport": {
+    "op": "download",
+    "value": "chat",
+    "label": "Export a JSON file of channel transcript with times"
+  },
+  "Eqshowrolesinchat": {
+    "op": "browse",
+    "value": "role",
+    "label": "Browse and filter server roles with colors"
+  },
+  "Eqviewicons": {
+    "op": "browse",
+    "value": "icon",
+    "label": "Browse and filter available server icons"
+  },
+  "SendEmbeds": {
+    "op": "draft",
+    "value": "embed",
+    "label": "Prepare a draft with selected embed titles and destinations"
+  },
+  "StreakTracker": {
+    "op": "history",
+    "value": "streak",
+    "label": "Keep session snapshots of distinct posting days per author"
+  },
+  "PluginBrowser": {
+    "op": "browse",
+    "value": "plugin",
+    "label": "Browse and filter community add-ons and authors"
+  },
+  "StickyNotes": {
+    "op": "note",
+    "value": "noteText",
+    "label": "Annotate session selections of checklist and reminder lines"
+  },
+  "SmartPingFilters": {
+    "op": "filter",
+    "value": "ping",
+    "label": "Exclude matching lines from messages addressing you"
+  },
+  "FileViewer": {
+    "op": "browse",
+    "value": "file",
+    "label": "Browse and filter filenames and sizes"
+  },
+  "SlashFavorites": {
+    "op": "save",
+    "value": "command",
+    "label": "Save session selections of command-like lines"
+  },
+  "MentionCount": {
+    "op": "count",
+    "value": "mention",
+    "label": "Count and rank mentions"
+  },
+  "FastGifPicker": {
+    "op": "manage",
+    "value": "gif",
+    "label": "Pick, reorder and combine GIF links"
+  },
+  "CopyMediaLink": {
+    "op": "copy",
+    "value": "media",
+    "label": "Copy selected rows of embedded media links"
+  },
+  "MutualFinder": {
+    "op": "search",
+    "value": "mutual",
+    "label": "Search all terms and exact phrases in shared servers with this author"
+  },
+  "Eqmoreusertags": {
+    "op": "note",
+    "value": "author",
+    "label": "Annotate session selections of authors and their profile links"
+  },
+  "StaffTag": {
+    "op": "note",
+    "value": "staff",
+    "label": "Annotate session selections of cached members with staff-like role names"
+  },
+  "DragFavoriteEmotes": {
+    "op": "save",
+    "value": "emoji",
+    "label": "Save session selections of custom emoji links"
+  },
+  "FavoriteMedia": {
+    "op": "save",
+    "value": "media",
+    "label": "Save session selections of embedded media links"
+  },
+  "ShareMedia": {
+    "op": "draft",
+    "value": "media",
+    "label": "Prepare a draft with selected embedded media links"
+  },
+  "ToDoList": {
+    "op": "browse",
+    "value": "noteText",
+    "label": "Browse and filter checklist and reminder lines"
+  },
+  "FavoriteGifBackup": {
+    "op": "download",
+    "value": "gif",
+    "label": "Export a JSON file of GIF links"
+  },
+  "UserTracker": {
+    "op": "history",
+    "value": "author",
+    "label": "Keep session snapshots of authors and their profile links"
+  },
+  "DraftList": {
+    "op": "browse",
+    "value": "draft",
+    "label": "Browse and filter drafts in visible server channels"
+  },
+  "WordCount": {
+    "op": "count",
+    "value": "word",
+    "label": "Count and rank words of four or more characters"
+  },
+  "Userinfo": {
+    "op": "detail",
+    "value": "author",
+    "label": "Inspect raw records for authors and their profile links"
+  },
+  "MultiMessageCopy": {
+    "op": "copy",
+    "value": "message",
+    "label": "Copy selected rows of message text with jump links"
+  },
+  "BetterGifSearch": {
+    "op": "search",
+    "value": "gif",
+    "label": "Search all terms and exact phrases in GIF links"
+  },
+  "CopyUserURLs": {
+    "op": "copy",
+    "value": "author",
+    "label": "Copy selected rows of authors and their profile links"
+  },
+  "FriendTags": {
+    "op": "note",
+    "value": "friend",
+    "label": "Annotate session selections of friend list with status"
+  },
+  "CustomRPCShare": {
+    "op": "draft",
+    "value": "activity",
+    "label": "Prepare a draft with selected public activity details"
+  },
+  "BoostCounts": {
+    "op": "count",
+    "value": "boost",
+    "label": "Count and rank cached server boosters"
+  },
+  "ChatFilter": {
+    "op": "filter",
+    "value": "chat",
+    "label": "Exclude matching lines from channel transcript with times"
+  },
+  "PfpWatcher": {
+    "op": "watch",
+    "value": "avatar",
+    "label": "Notify on changes to author avatars"
+  },
+  "DMArchive": {
+    "op": "download",
+    "value": "dm",
+    "label": "Export a JSON file of loaded direct message links"
+  },
+  "GifCache": {
+    "op": "save",
+    "value": "gif",
+    "label": "Save session selections of GIF links"
+  },
+  "LinkDigest": {
+    "op": "summary",
+    "value": "link",
+    "label": "Generate a keyword digest of web addresses"
+  },
+  "HashTagging": {
+    "op": "note",
+    "value": "tag",
+    "label": "Annotate session selections of hashtags"
+  },
+  "SaveVideos": {
+    "op": "save",
+    "value": "video",
+    "label": "Save session selections of video attachments and dimensions"
+  },
+  "GifPaste": {
+    "op": "draft",
+    "value": "gif",
+    "label": "Prepare a draft with selected GIF links"
+  },
+  "BetterPollDetails": {
+    "op": "detail",
+    "value": "poll",
+    "label": "Inspect raw records for poll questions and choices"
+  },
+  "IconExport": {
+    "op": "download",
+    "value": "icon",
+    "label": "Export a JSON file of available server icons"
+  },
+  "PinDMs": {
+    "op": "save",
+    "value": "dm",
+    "label": "Save session selections of loaded direct message links"
+  },
+  "SaveAllImagesplugin": {
+    "op": "save",
+    "value": "image",
+    "label": "Save session selections of image attachments and dimensions"
+  },
+  "ReplyAlert": {
+    "op": "watch",
+    "value": "reply",
+    "label": "Notify on changes to replies and parent IDs"
+  },
+  "ExactChatHistory": {
+    "op": "history",
+    "value": "chat",
+    "label": "Keep session snapshots of channel transcript with times"
+  },
+  "ClipboardGIFSend": {
+    "op": "copy",
+    "value": "gif",
+    "label": "Copy selected rows of GIF links"
+  },
+  "DirectMessageOpener": {
+    "op": "browse",
+    "value": "dm",
+    "label": "Browse and filter loaded direct message links"
+  },
+  "WordFilter": {
+    "op": "filter",
+    "value": "word",
+    "label": "Exclude matching lines from words of four or more characters"
+  },
+  "PinPlugins": {
+    "op": "save",
+    "value": "plugin",
+    "label": "Save session selections of community add-ons and authors"
+  },
+  "FileSizeOnPickerLegacy": {
+    "op": "manage",
+    "value": "file",
+    "label": "Pick, reorder and combine filenames and sizes"
+  },
+  "ConversationNavigator": {
+    "op": "browse",
+    "value": "chat",
+    "label": "Browse and filter channel transcript with times"
+  },
+  "ShowSpoilers": {
+    "op": "browse",
+    "value": "spoiler",
+    "label": "Browse and filter spoiler blocks"
+  },
+  "ShowImageLinks": {
+    "op": "browse",
+    "value": "image",
+    "label": "Browse and filter image attachments and dimensions"
+  },
+  "TrackEdit": {
+    "op": "history",
+    "value": "edited",
+    "label": "Keep session snapshots of edited messages and edit times"
+  },
+  "VoiceChatUtilities": {
+    "op": "detail",
+    "value": "room",
+    "label": "Inspect raw records for visible voice rooms with occupancy"
+  },
+  "Snippets": {
+    "op": "browse",
+    "value": "code",
+    "label": "Browse and filter fenced code snippets"
+  },
+  "SmartServerNavigator": {
+    "op": "sort",
+    "value": "server",
+    "label": "Arrange alphabetically or numerically by joined server links"
+  },
+  "PersistentThreads": {
+    "op": "save",
+    "value": "thread",
+    "label": "Save session selections of linked threads"
+  },
+  "DiscordActivities": {
+    "op": "watch",
+    "value": "activity",
+    "label": "Notify on changes to public activity details"
+  },
+  "DMEmoji": {
+    "op": "search",
+    "value": "emoji",
+    "label": "Search all terms and exact phrases in custom emoji links"
+  },
+  "CustomEmojis": {
+    "op": "draft",
+    "value": "emoji",
+    "label": "Prepare a draft with selected custom emoji links"
+  },
+  "BetterInvites": {
+    "op": "browse",
+    "value": "invite",
+    "label": "Browse and filter server invite links"
+  },
+  "GitHubRepos": {
+    "op": "browse",
+    "value": "github",
+    "label": "Browse and filter github.com references"
+  },
+  "Quotes": {
+    "op": "save",
+    "value": "quote",
+    "label": "Save session selections of quoted passages"
+  },
+  "EmoteLedger": {
+    "op": "count",
+    "value": "emoji",
+    "label": "Count and rank custom emoji links"
+  },
+  "ReplyChain": {
+    "op": "first",
+    "value": "reply",
+    "label": "Find each group\u2019s earliest entry for replies and parent IDs"
+  },
+  "StaffScanner": {
+    "op": "watch",
+    "value": "staff",
+    "label": "Notify on changes to cached members with staff-like role names"
+  },
+  "DiscordCakeDay": {
+    "op": "browse",
+    "value": "account",
+    "label": "Browse and filter account creation dates"
+  },
+  "SiteCheck": {
+    "op": "count",
+    "value": "domain",
+    "label": "Count and rank linked domains"
+  },
+  "LocalMentionSearch": {
+    "op": "search",
+    "value": "mention",
+    "label": "Search all terms and exact phrases in mentions"
+  },
+  "LocalPingSearch": {
+    "op": "search",
+    "value": "ping",
+    "label": "Search all terms and exact phrases in messages addressing you"
+  },
+  "LocalQuoteSearch": {
+    "op": "search",
+    "value": "quote",
+    "label": "Search all terms and exact phrases in quoted passages"
+  },
+  "LocalStickerSearch": {
+    "op": "search",
+    "value": "sticker",
+    "label": "Search all terms and exact phrases in sticker IDs and names"
+  },
+  "LocalReactionSearch": {
+    "op": "search",
+    "value": "reaction",
+    "label": "Search all terms and exact phrases in reaction totals per message"
+  },
+  "LocalPollSearch": {
+    "op": "search",
+    "value": "poll",
+    "label": "Search all terms and exact phrases in poll questions and choices"
+  },
+  "LocalImageSearch": {
+    "op": "search",
+    "value": "image",
+    "label": "Search all terms and exact phrases in image attachments and dimensions"
+  },
+  "LocalVideoSearch": {
+    "op": "search",
+    "value": "video",
+    "label": "Search all terms and exact phrases in video attachments and dimensions"
+  },
+  "LocalAudioSearch": {
+    "op": "search",
+    "value": "audio",
+    "label": "Search all terms and exact phrases in audio files and durations"
+  },
+  "LocalNoteSearch": {
+    "op": "search",
+    "value": "note",
+    "label": "Search all terms and exact phrases in voice notes and durations"
+  },
+  "LocalMediaSearch": {
+    "op": "search",
+    "value": "media",
+    "label": "Search all terms and exact phrases in embedded media links"
+  },
+  "LocalAttachmentSearch": {
+    "op": "search",
+    "value": "attachment",
+    "label": "Search all terms and exact phrases in attachment links"
+  },
+  "LocalFileSearch": {
+    "op": "search",
+    "value": "file",
+    "label": "Search all terms and exact phrases in filenames and sizes"
+  },
+  "LocalUploadSearch": {
+    "op": "search",
+    "value": "upload",
+    "label": "Search all terms and exact phrases in upload size and content type"
+  },
+  "LocalEmbedSearch": {
+    "op": "search",
+    "value": "embed",
+    "label": "Search all terms and exact phrases in embed titles and destinations"
+  },
+  "LocalInviteSearch": {
+    "op": "search",
+    "value": "invite",
+    "label": "Search all terms and exact phrases in server invite links"
+  },
+  "LocalGithubSearch": {
+    "op": "search",
+    "value": "github",
+    "label": "Search all terms and exact phrases in github.com references"
+  },
+  "LocalTwitterSearch": {
+    "op": "search",
+    "value": "twitter",
+    "label": "Search all terms and exact phrases in X and Twitter posts"
+  },
+  "LocalTiktokSearch": {
+    "op": "search",
+    "value": "tiktok",
+    "label": "Search all terms and exact phrases in TikTok links"
+  },
+  "LocalYoutubeSearch": {
+    "op": "search",
+    "value": "youtube",
+    "label": "Search all terms and exact phrases in YouTube videos"
+  },
+  "LocalSpotifySearch": {
+    "op": "search",
+    "value": "spotify",
+    "label": "Search all terms and exact phrases in Spotify tracks and albums"
+  },
+  "LocalTenorSearch": {
+    "op": "search",
+    "value": "tenor",
+    "label": "Search all terms and exact phrases in Tenor results"
+  },
+  "LocalSteamSearch": {
+    "op": "search",
+    "value": "steam",
+    "label": "Search all terms and exact phrases in Steam links"
+  },
+  "LocalTwitchSearch": {
+    "op": "search",
+    "value": "twitch",
+    "label": "Search all terms and exact phrases in Twitch links"
+  },
+  "LocalMusicSearch": {
+    "op": "search",
+    "value": "music",
+    "label": "Search all terms and exact phrases in music links"
+  },
+  "LocalDomainSearch": {
+    "op": "search",
+    "value": "domain",
+    "label": "Search all terms and exact phrases in linked domains"
+  },
+  "LocalCodeSearch": {
+    "op": "search",
+    "value": "code",
+    "label": "Search all terms and exact phrases in fenced code snippets"
+  },
+  "LocalMarkdownSearch": {
+    "op": "search",
+    "value": "markdown",
+    "label": "Search all terms and exact phrases in formatted passages"
+  },
+  "LocalSpoilerSearch": {
+    "op": "search",
+    "value": "spoiler",
+    "label": "Search all terms and exact phrases in spoiler blocks"
+  },
+  "LocalTimestampSearch": {
+    "op": "search",
+    "value": "timestamp",
+    "label": "Search all terms and exact phrases in Discord dates in local time"
+  },
+  "LocalKeywordSearch": {
+    "op": "search",
+    "value": "keyword",
+    "label": "Search all terms and exact phrases in messages matching a term"
+  },
+  "LocalLongSearch": {
+    "op": "search",
+    "value": "long",
+    "label": "Search all terms and exact phrases in large messages over 500 characters"
+  },
+  "LocalEditedSearch": {
+    "op": "search",
+    "value": "edited",
+    "label": "Search all terms and exact phrases in edited messages and edit times"
+  },
+  "LocalPinSearch": {
+    "op": "search",
+    "value": "pin",
+    "label": "Search all terms and exact phrases in pinned messages"
+  },
+  "LocalBotSearch": {
+    "op": "search",
+    "value": "bot",
+    "label": "Search all terms and exact phrases in bot posts"
+  },
+  "LocalWebhookSearch": {
+    "op": "search",
+    "value": "webhook",
+    "label": "Search all terms and exact phrases in webhook posts"
+  },
+  "LocalTagSearch": {
+    "op": "search",
+    "value": "tag",
+    "label": "Search all terms and exact phrases in hashtags"
+  },
+  "LocalCommandSearch": {
+    "op": "search",
+    "value": "command",
+    "label": "Search all terms and exact phrases in command-like lines"
+  },
+  "LocalThreadSearch": {
+    "op": "search",
+    "value": "thread",
+    "label": "Search all terms and exact phrases in linked threads"
+  },
+  "LocalMessageSearch": {
+    "op": "search",
+    "value": "message",
+    "label": "Search all terms and exact phrases in message text with jump links"
+  },
+  "LocalChatSearch": {
+    "op": "search",
+    "value": "chat",
+    "label": "Search all terms and exact phrases in channel transcript with times"
+  },
+  "LocalAuthorSearch": {
+    "op": "search",
+    "value": "author",
+    "label": "Search all terms and exact phrases in authors and their profile links"
+  },
+  "LocalNameSearch": {
+    "op": "search",
+    "value": "name",
+    "label": "Search all terms and exact phrases in display names and handles"
+  },
+  "LocalAliasSearch": {
+    "op": "search",
+    "value": "alias",
+    "label": "Search all terms and exact phrases in server aliases"
+  },
+  "LocalAccountSearch": {
+    "op": "search",
+    "value": "account",
+    "label": "Search all terms and exact phrases in account creation dates"
+  },
+  "LocalAvatarSearch": {
+    "op": "search",
+    "value": "avatar",
+    "label": "Search all terms and exact phrases in author avatars"
+  },
+  "LocalProfileSearch": {
+    "op": "search",
+    "value": "profile",
+    "label": "Search all terms and exact phrases in profile cards with ID and creation date"
+  },
+  "LocalActivitySearch": {
+    "op": "search",
+    "value": "activity",
+    "label": "Search all terms and exact phrases in public activity details"
+  },
+  "LocalGameSearch": {
+    "op": "search",
+    "value": "game",
+    "label": "Search all terms and exact phrases in visible game titles"
+  },
+  "LocalFriendSearch": {
+    "op": "search",
+    "value": "friend",
+    "label": "Search all terms and exact phrases in friend list with status"
+  },
+  "LocalCategorySearch": {
+    "op": "search",
+    "value": "category",
+    "label": "Search all terms and exact phrases in visible channel categories"
+  },
+  "LocalMemberSearch": {
+    "op": "search",
+    "value": "member",
+    "label": "Search all terms and exact phrases in cached server members"
+  },
+  "LocalJoinedSearch": {
+    "op": "search",
+    "value": "joined",
+    "label": "Search all terms and exact phrases in member join dates"
+  },
+  "LocalStaffSearch": {
+    "op": "search",
+    "value": "staff",
+    "label": "Search all terms and exact phrases in cached members with staff-like role names"
+  },
+  "LocalBoostSearch": {
+    "op": "search",
+    "value": "boost",
+    "label": "Search all terms and exact phrases in cached server boosters"
+  },
+  "LocalIconSearch": {
+    "op": "search",
+    "value": "icon",
+    "label": "Search all terms and exact phrases in available server icons"
+  },
+  "LocalBannerSearch": {
+    "op": "search",
+    "value": "banner",
+    "label": "Search all terms and exact phrases in available server banners"
+  },
+  "LocalDmSearch": {
+    "op": "search",
+    "value": "dm",
+    "label": "Search all terms and exact phrases in loaded direct message links"
+  },
+  "LocalDraftSearch": {
+    "op": "search",
+    "value": "draft",
+    "label": "Search all terms and exact phrases in drafts in visible server channels"
+  },
+  "LocalExpressionSearch": {
+    "op": "search",
+    "value": "expression",
+    "label": "Search all terms and exact phrases in custom server emoji"
+  },
+  "LocalFolderSearch": {
+    "op": "search",
+    "value": "folder",
+    "label": "Search all terms and exact phrases in channels grouped by category"
+  },
+  "LocalPluginSearch": {
+    "op": "search",
+    "value": "plugin",
+    "label": "Search all terms and exact phrases in community add-ons and authors"
+  },
+  "LocalReplyNote": {
+    "op": "note",
+    "value": "reply",
+    "label": "Annotate session selections of replies and parent IDs"
+  },
+  "LocalMentionNote": {
+    "op": "note",
+    "value": "mention",
+    "label": "Annotate session selections of mentions"
+  },
+  "LocalPingNote": {
+    "op": "note",
+    "value": "ping",
+    "label": "Annotate session selections of messages addressing you"
+  },
+  "LocalQuoteNote": {
+    "op": "note",
+    "value": "quote",
+    "label": "Annotate session selections of quoted passages"
+  },
+  "LocalEmojiNote": {
+    "op": "note",
+    "value": "emoji",
+    "label": "Annotate session selections of custom emoji links"
+  },
+  "LocalStickerNote": {
+    "op": "note",
+    "value": "sticker",
+    "label": "Annotate session selections of sticker IDs and names"
+  },
+  "LocalReactionNote": {
+    "op": "note",
+    "value": "reaction",
+    "label": "Annotate session selections of reaction totals per message"
+  },
+  "LocalPollNote": {
+    "op": "note",
+    "value": "poll",
+    "label": "Annotate session selections of poll questions and choices"
+  },
+  "LocalGifNote": {
+    "op": "note",
+    "value": "gif",
+    "label": "Annotate session selections of GIF links"
+  },
+  "LocalImageNote": {
+    "op": "note",
+    "value": "image",
+    "label": "Annotate session selections of image attachments and dimensions"
+  },
+  "LocalVideoNote": {
+    "op": "note",
+    "value": "video",
+    "label": "Annotate session selections of video attachments and dimensions"
+  },
+  "LocalAudioNote": {
+    "op": "note",
+    "value": "audio",
+    "label": "Annotate session selections of audio files and durations"
+  },
+  "LocalNoteNote": {
+    "op": "note",
+    "value": "note",
+    "label": "Annotate session selections of voice notes and durations"
+  },
+  "LocalMediaNote": {
+    "op": "note",
+    "value": "media",
+    "label": "Annotate session selections of embedded media links"
+  },
+  "LocalAttachmentNote": {
+    "op": "note",
+    "value": "attachment",
+    "label": "Annotate session selections of attachment links"
+  },
+  "LocalFileNote": {
+    "op": "note",
+    "value": "file",
+    "label": "Annotate session selections of filenames and sizes"
+  },
+  "LocalUploadNote": {
+    "op": "note",
+    "value": "upload",
+    "label": "Annotate session selections of upload size and content type"
+  },
+  "LocalLinkNote": {
+    "op": "note",
+    "value": "link",
+    "label": "Annotate session selections of web addresses"
+  },
+  "LocalEmbedNote": {
+    "op": "note",
+    "value": "embed",
+    "label": "Annotate session selections of embed titles and destinations"
+  },
+  "LocalInviteNote": {
+    "op": "note",
+    "value": "invite",
+    "label": "Annotate session selections of server invite links"
+  },
+  "LocalGithubNote": {
+    "op": "note",
+    "value": "github",
+    "label": "Annotate session selections of github.com references"
+  },
+  "LocalTwitterNote": {
+    "op": "note",
+    "value": "twitter",
+    "label": "Annotate session selections of X and Twitter posts"
+  },
+  "LocalTiktokNote": {
+    "op": "note",
+    "value": "tiktok",
+    "label": "Annotate session selections of TikTok links"
+  },
+  "LocalYoutubeNote": {
+    "op": "note",
+    "value": "youtube",
+    "label": "Annotate session selections of YouTube videos"
+  },
+  "LocalSpotifyNote": {
+    "op": "note",
+    "value": "spotify",
+    "label": "Annotate session selections of Spotify tracks and albums"
+  },
+  "LocalTenorNote": {
+    "op": "note",
+    "value": "tenor",
+    "label": "Annotate session selections of Tenor results"
+  },
+  "LocalSteamNote": {
+    "op": "note",
+    "value": "steam",
+    "label": "Annotate session selections of Steam links"
+  },
+  "LocalTwitchNote": {
+    "op": "note",
+    "value": "twitch",
+    "label": "Annotate session selections of Twitch links"
+  },
+  "LocalMusicNote": {
+    "op": "note",
+    "value": "music",
+    "label": "Annotate session selections of music links"
+  },
+  "LocalDomainNote": {
+    "op": "note",
+    "value": "domain",
+    "label": "Annotate session selections of linked domains"
+  },
+  "LocalCodeNote": {
+    "op": "note",
+    "value": "code",
+    "label": "Annotate session selections of fenced code snippets"
+  },
+  "LocalMarkdownNote": {
+    "op": "note",
+    "value": "markdown",
+    "label": "Annotate session selections of formatted passages"
+  },
+  "LocalSpoilerNote": {
+    "op": "note",
+    "value": "spoiler",
+    "label": "Annotate session selections of spoiler blocks"
+  },
+  "LocalTimestampNote": {
+    "op": "note",
+    "value": "timestamp",
+    "label": "Annotate session selections of Discord dates in local time"
+  },
+  "LocalKeywordNote": {
+    "op": "note",
+    "value": "keyword",
+    "label": "Annotate session selections of messages matching a term"
+  },
+  "LocalLongNote": {
+    "op": "note",
+    "value": "long",
+    "label": "Annotate session selections of large messages over 500 characters"
+  },
+  "LocalEditedNote": {
+    "op": "note",
+    "value": "edited",
+    "label": "Annotate session selections of edited messages and edit times"
+  },
+  "LocalPinNote": {
+    "op": "note",
+    "value": "pin",
+    "label": "Annotate session selections of pinned messages"
+  },
+  "LocalBotNote": {
+    "op": "note",
+    "value": "bot",
+    "label": "Annotate session selections of bot posts"
+  },
+  "LocalWebhookNote": {
+    "op": "note",
+    "value": "webhook",
+    "label": "Annotate session selections of webhook posts"
+  },
+  "LocalCommandNote": {
+    "op": "note",
+    "value": "command",
+    "label": "Annotate session selections of command-like lines"
+  },
+  "LocalThreadNote": {
+    "op": "note",
+    "value": "thread",
+    "label": "Annotate session selections of linked threads"
+  },
+  "LocalChatNote": {
+    "op": "note",
+    "value": "chat",
+    "label": "Annotate session selections of channel transcript with times"
+  },
+  "LocalNameNote": {
+    "op": "note",
+    "value": "name",
+    "label": "Annotate session selections of display names and handles"
+  },
+  "LocalAccountNote": {
+    "op": "note",
+    "value": "account",
+    "label": "Annotate session selections of account creation dates"
+  },
+  "LocalAvatarNote": {
+    "op": "note",
+    "value": "avatar",
+    "label": "Annotate session selections of author avatars"
+  },
+  "LocalActivityNote": {
+    "op": "note",
+    "value": "activity",
+    "label": "Annotate session selections of public activity details"
+  },
+  "LocalGameNote": {
+    "op": "note",
+    "value": "game",
+    "label": "Annotate session selections of visible game titles"
+  },
+  "LocalMutualNote": {
+    "op": "note",
+    "value": "mutual",
+    "label": "Annotate session selections of shared servers with this author"
+  },
+  "LocalServerNote": {
+    "op": "note",
+    "value": "server",
+    "label": "Annotate session selections of joined server links"
+  },
+  "LocalCategoryNote": {
+    "op": "note",
+    "value": "category",
+    "label": "Annotate session selections of visible channel categories"
+  },
+  "LocalRoomNote": {
+    "op": "note",
+    "value": "room",
+    "label": "Annotate session selections of visible voice rooms with occupancy"
+  },
+  "LocalMemberNote": {
+    "op": "note",
+    "value": "member",
+    "label": "Annotate session selections of cached server members"
+  },
+  "LocalJoinedNote": {
+    "op": "note",
+    "value": "joined",
+    "label": "Annotate session selections of member join dates"
+  },
+  "LocalRoleNote": {
+    "op": "note",
+    "value": "role",
+    "label": "Annotate session selections of server roles with colors"
+  },
+  "LocalBoostNote": {
+    "op": "note",
+    "value": "boost",
+    "label": "Annotate session selections of cached server boosters"
+  },
+  "LocalIconNote": {
+    "op": "note",
+    "value": "icon",
+    "label": "Annotate session selections of available server icons"
+  },
+  "LocalBannerNote": {
+    "op": "note",
+    "value": "banner",
+    "label": "Annotate session selections of available server banners"
+  },
+  "LocalDmNote": {
+    "op": "note",
+    "value": "dm",
+    "label": "Annotate session selections of loaded direct message links"
+  },
+  "LocalDraftNote": {
+    "op": "note",
+    "value": "draft",
+    "label": "Annotate session selections of drafts in visible server channels"
+  },
+  "LocalExpressionNote": {
+    "op": "note",
+    "value": "expression",
+    "label": "Annotate session selections of custom server emoji"
+  },
+  "LocalFolderNote": {
+    "op": "note",
+    "value": "folder",
+    "label": "Annotate session selections of channels grouped by category"
+  },
+  "LocalPluginNote": {
+    "op": "note",
+    "value": "plugin",
+    "label": "Annotate session selections of community add-ons and authors"
+  },
+  "LocalReplyDownload": {
+    "op": "download",
+    "value": "reply",
+    "label": "Export a JSON file of replies and parent IDs"
+  },
+  "LocalMentionDownload": {
+    "op": "download",
+    "value": "mention",
+    "label": "Export a JSON file of mentions"
+  },
+  "LocalPingDownload": {
+    "op": "download",
+    "value": "ping",
+    "label": "Export a JSON file of messages addressing you"
+  },
+  "LocalQuoteDownload": {
+    "op": "download",
+    "value": "quote",
+    "label": "Export a JSON file of quoted passages"
+  },
+  "LocalEmojiDownload": {
+    "op": "download",
+    "value": "emoji",
+    "label": "Export a JSON file of custom emoji links"
+  },
+  "LocalStickerDownload": {
+    "op": "download",
+    "value": "sticker",
+    "label": "Export a JSON file of sticker IDs and names"
+  },
+  "LocalReactionDownload": {
+    "op": "download",
+    "value": "reaction",
+    "label": "Export a JSON file of reaction totals per message"
+  },
+  "LocalPollDownload": {
+    "op": "download",
+    "value": "poll",
+    "label": "Export a JSON file of poll questions and choices"
+  },
+  "LocalImageDownload": {
+    "op": "download",
+    "value": "image",
+    "label": "Export a JSON file of image attachments and dimensions"
+  },
+  "LocalVideoDownload": {
+    "op": "download",
+    "value": "video",
+    "label": "Export a JSON file of video attachments and dimensions"
+  },
+  "LocalAudioDownload": {
+    "op": "download",
+    "value": "audio",
+    "label": "Export a JSON file of audio files and durations"
+  },
+  "LocalNoteDownload": {
+    "op": "download",
+    "value": "note",
+    "label": "Export a JSON file of voice notes and durations"
+  },
+  "LocalMediaDownload": {
+    "op": "download",
+    "value": "media",
+    "label": "Export a JSON file of embedded media links"
+  },
+  "LocalFileDownload": {
+    "op": "download",
+    "value": "file",
+    "label": "Export a JSON file of filenames and sizes"
+  },
+  "LocalUploadDownload": {
+    "op": "download",
+    "value": "upload",
+    "label": "Export a JSON file of upload size and content type"
+  },
+  "LocalLinkDownload": {
+    "op": "download",
+    "value": "link",
+    "label": "Export a JSON file of web addresses"
+  },
+  "LocalEmbedDownload": {
+    "op": "download",
+    "value": "embed",
+    "label": "Export a JSON file of embed titles and destinations"
+  },
+  "LocalInviteDownload": {
+    "op": "download",
+    "value": "invite",
+    "label": "Export a JSON file of server invite links"
+  },
+  "LocalGithubDownload": {
+    "op": "download",
+    "value": "github",
+    "label": "Export a JSON file of github.com references"
+  },
+  "LocalTwitterDownload": {
+    "op": "download",
+    "value": "twitter",
+    "label": "Export a JSON file of X and Twitter posts"
+  },
+  "LocalTiktokDownload": {
+    "op": "download",
+    "value": "tiktok",
+    "label": "Export a JSON file of TikTok links"
+  },
+  "LocalYoutubeDownload": {
+    "op": "download",
+    "value": "youtube",
+    "label": "Export a JSON file of YouTube videos"
+  },
+  "LocalSpotifyDownload": {
+    "op": "download",
+    "value": "spotify",
+    "label": "Export a JSON file of Spotify tracks and albums"
+  },
+  "LocalTenorDownload": {
+    "op": "download",
+    "value": "tenor",
+    "label": "Export a JSON file of Tenor results"
+  },
+  "LocalSteamDownload": {
+    "op": "download",
+    "value": "steam",
+    "label": "Export a JSON file of Steam links"
+  },
+  "LocalTwitchDownload": {
+    "op": "download",
+    "value": "twitch",
+    "label": "Export a JSON file of Twitch links"
+  },
+  "LocalMusicDownload": {
+    "op": "download",
+    "value": "music",
+    "label": "Export a JSON file of music links"
+  },
+  "LocalDomainDownload": {
+    "op": "download",
+    "value": "domain",
+    "label": "Export a JSON file of linked domains"
+  },
+  "LocalCodeDownload": {
+    "op": "download",
+    "value": "code",
+    "label": "Export a JSON file of fenced code snippets"
+  },
+  "LocalMarkdownDownload": {
+    "op": "download",
+    "value": "markdown",
+    "label": "Export a JSON file of formatted passages"
+  },
+  "LocalSpoilerDownload": {
+    "op": "download",
+    "value": "spoiler",
+    "label": "Export a JSON file of spoiler blocks"
+  },
+  "LocalTimestampDownload": {
+    "op": "download",
+    "value": "timestamp",
+    "label": "Export a JSON file of Discord dates in local time"
+  },
+  "LocalKeywordDownload": {
+    "op": "download",
+    "value": "keyword",
+    "label": "Export a JSON file of messages matching a term"
+  },
+  "LocalLongDownload": {
+    "op": "download",
+    "value": "long",
+    "label": "Export a JSON file of large messages over 500 characters"
+  },
+  "LocalEditedDownload": {
+    "op": "download",
+    "value": "edited",
+    "label": "Export a JSON file of edited messages and edit times"
+  },
+  "LocalPinDownload": {
+    "op": "download",
+    "value": "pin",
+    "label": "Export a JSON file of pinned messages"
+  },
+  "LocalBotDownload": {
+    "op": "download",
+    "value": "bot",
+    "label": "Export a JSON file of bot posts"
+  },
+  "LocalWebhookDownload": {
+    "op": "download",
+    "value": "webhook",
+    "label": "Export a JSON file of webhook posts"
+  },
+  "LocalTagDownload": {
+    "op": "download",
+    "value": "tag",
+    "label": "Export a JSON file of hashtags"
+  },
+  "LocalCommandDownload": {
+    "op": "download",
+    "value": "command",
+    "label": "Export a JSON file of command-like lines"
+  },
+  "LocalThreadDownload": {
+    "op": "download",
+    "value": "thread",
+    "label": "Export a JSON file of linked threads"
+  },
+  "LocalAuthorDownload": {
+    "op": "download",
+    "value": "author",
+    "label": "Export a JSON file of authors and their profile links"
+  },
+  "LocalNameDownload": {
+    "op": "download",
+    "value": "name",
+    "label": "Export a JSON file of display names and handles"
+  },
+  "LocalAliasDownload": {
+    "op": "download",
+    "value": "alias",
+    "label": "Export a JSON file of server aliases"
+  },
+  "LocalAccountDownload": {
+    "op": "download",
+    "value": "account",
+    "label": "Export a JSON file of account creation dates"
+  },
+  "LocalAvatarDownload": {
+    "op": "download",
+    "value": "avatar",
+    "label": "Export a JSON file of author avatars"
+  },
+  "LocalProfileDownload": {
+    "op": "download",
+    "value": "profile",
+    "label": "Export a JSON file of profile cards with ID and creation date"
+  },
+  "LocalActivityDownload": {
+    "op": "download",
+    "value": "activity",
+    "label": "Export a JSON file of public activity details"
+  },
+  "LocalGameDownload": {
+    "op": "download",
+    "value": "game",
+    "label": "Export a JSON file of visible game titles"
+  },
+  "LocalFriendDownload": {
+    "op": "download",
+    "value": "friend",
+    "label": "Export a JSON file of friend list with status"
+  },
+  "LocalMutualDownload": {
+    "op": "download",
+    "value": "mutual",
+    "label": "Export a JSON file of shared servers with this author"
+  },
+  "LocalChannelDownload": {
+    "op": "download",
+    "value": "channel",
+    "label": "Export a JSON file of visible channel links"
+  },
+  "LocalCategoryDownload": {
+    "op": "download",
+    "value": "category",
+    "label": "Export a JSON file of visible channel categories"
+  },
+  "LocalRoomDownload": {
+    "op": "download",
+    "value": "room",
+    "label": "Export a JSON file of visible voice rooms with occupancy"
+  },
+  "LocalMemberDownload": {
+    "op": "download",
+    "value": "member",
+    "label": "Export a JSON file of cached server members"
+  },
+  "LocalJoinedDownload": {
+    "op": "download",
+    "value": "joined",
+    "label": "Export a JSON file of member join dates"
+  },
+  "LocalRoleDownload": {
+    "op": "download",
+    "value": "role",
+    "label": "Export a JSON file of server roles with colors"
+  },
+  "LocalStaffDownload": {
+    "op": "download",
+    "value": "staff",
+    "label": "Export a JSON file of cached members with staff-like role names"
+  },
+  "LocalBoostDownload": {
+    "op": "download",
+    "value": "boost",
+    "label": "Export a JSON file of cached server boosters"
+  },
+  "LocalBannerDownload": {
+    "op": "download",
+    "value": "banner",
+    "label": "Export a JSON file of available server banners"
+  },
+  "LocalDraftDownload": {
+    "op": "download",
+    "value": "draft",
+    "label": "Export a JSON file of drafts in visible server channels"
+  },
+  "LocalExpressionDownload": {
+    "op": "download",
+    "value": "expression",
+    "label": "Export a JSON file of custom server emoji"
+  },
+  "LocalFolderDownload": {
+    "op": "download",
+    "value": "folder",
+    "label": "Export a JSON file of channels grouped by category"
+  },
+  "LocalPluginDownload": {
+    "op": "download",
+    "value": "plugin",
+    "label": "Export a JSON file of community add-ons and authors"
+  },
+  "LocalReplySave": {
+    "op": "save",
+    "value": "reply",
+    "label": "Save session selections of replies and parent IDs"
+  },
+  "LocalMentionSave": {
+    "op": "save",
+    "value": "mention",
+    "label": "Save session selections of mentions"
+  },
+  "LocalPingSave": {
+    "op": "save",
+    "value": "ping",
+    "label": "Save session selections of messages addressing you"
+  },
+  "LocalStickerSave": {
+    "op": "save",
+    "value": "sticker",
+    "label": "Save session selections of sticker IDs and names"
+  },
+  "LocalReactionSave": {
+    "op": "save",
+    "value": "reaction",
+    "label": "Save session selections of reaction totals per message"
+  },
+  "LocalPollSave": {
+    "op": "save",
+    "value": "poll",
+    "label": "Save session selections of poll questions and choices"
+  },
+  "LocalAudioSave": {
+    "op": "save",
+    "value": "audio",
+    "label": "Save session selections of audio files and durations"
+  },
+  "LocalNoteSave": {
+    "op": "save",
+    "value": "note",
+    "label": "Save session selections of voice notes and durations"
+  },
+  "LocalAttachmentSave": {
+    "op": "save",
+    "value": "attachment",
+    "label": "Save session selections of attachment links"
+  },
+  "LocalFileSave": {
+    "op": "save",
+    "value": "file",
+    "label": "Save session selections of filenames and sizes"
+  },
+  "LocalUploadSave": {
+    "op": "save",
+    "value": "upload",
+    "label": "Save session selections of upload size and content type"
+  },
+  "LocalLinkSave": {
+    "op": "save",
+    "value": "link",
+    "label": "Save session selections of web addresses"
+  },
+  "LocalEmbedSave": {
+    "op": "save",
+    "value": "embed",
+    "label": "Save session selections of embed titles and destinations"
+  },
+  "LocalInviteSave": {
+    "op": "save",
+    "value": "invite",
+    "label": "Save session selections of server invite links"
+  },
+  "LocalGithubSave": {
+    "op": "save",
+    "value": "github",
+    "label": "Save session selections of github.com references"
+  },
+  "LocalTwitterSave": {
+    "op": "save",
+    "value": "twitter",
+    "label": "Save session selections of X and Twitter posts"
+  },
+  "LocalTiktokSave": {
+    "op": "save",
+    "value": "tiktok",
+    "label": "Save session selections of TikTok links"
+  },
+  "LocalYoutubeSave": {
+    "op": "save",
+    "value": "youtube",
+    "label": "Save session selections of YouTube videos"
+  },
+  "LocalSpotifySave": {
+    "op": "save",
+    "value": "spotify",
+    "label": "Save session selections of Spotify tracks and albums"
+  },
+  "LocalTenorSave": {
+    "op": "save",
+    "value": "tenor",
+    "label": "Save session selections of Tenor results"
+  },
+  "LocalSteamSave": {
+    "op": "save",
+    "value": "steam",
+    "label": "Save session selections of Steam links"
+  },
+  "LocalTwitchSave": {
+    "op": "save",
+    "value": "twitch",
+    "label": "Save session selections of Twitch links"
+  },
+  "LocalMusicSave": {
+    "op": "save",
+    "value": "music",
+    "label": "Save session selections of music links"
+  },
+  "LocalDomainSave": {
+    "op": "save",
+    "value": "domain",
+    "label": "Save session selections of linked domains"
+  },
+  "LocalCodeSave": {
+    "op": "save",
+    "value": "code",
+    "label": "Save session selections of fenced code snippets"
+  },
+  "LocalMarkdownSave": {
+    "op": "save",
+    "value": "markdown",
+    "label": "Save session selections of formatted passages"
+  },
+  "LocalSpoilerSave": {
+    "op": "save",
+    "value": "spoiler",
+    "label": "Save session selections of spoiler blocks"
+  },
+  "LocalTimestampSave": {
+    "op": "save",
+    "value": "timestamp",
+    "label": "Save session selections of Discord dates in local time"
+  },
+  "LocalKeywordSave": {
+    "op": "save",
+    "value": "keyword",
+    "label": "Save session selections of messages matching a term"
+  },
+  "LocalLongSave": {
+    "op": "save",
+    "value": "long",
+    "label": "Save session selections of large messages over 500 characters"
+  },
+  "LocalEditedSave": {
+    "op": "save",
+    "value": "edited",
+    "label": "Save session selections of edited messages and edit times"
+  },
+  "LocalPinSave": {
+    "op": "save",
+    "value": "pin",
+    "label": "Save session selections of pinned messages"
+  },
+  "LocalBotSave": {
+    "op": "save",
+    "value": "bot",
+    "label": "Save session selections of bot posts"
+  },
+  "LocalWebhookSave": {
+    "op": "save",
+    "value": "webhook",
+    "label": "Save session selections of webhook posts"
+  },
+  "LocalTagSave": {
+    "op": "save",
+    "value": "tag",
+    "label": "Save session selections of hashtags"
+  },
+  "LocalChatSave": {
+    "op": "save",
+    "value": "chat",
+    "label": "Save session selections of channel transcript with times"
+  },
+  "LocalAuthorSave": {
+    "op": "save",
+    "value": "author",
+    "label": "Save session selections of authors and their profile links"
+  },
+  "LocalNameSave": {
+    "op": "save",
+    "value": "name",
+    "label": "Save session selections of display names and handles"
+  },
+  "LocalAliasSave": {
+    "op": "save",
+    "value": "alias",
+    "label": "Save session selections of server aliases"
+  },
+  "LocalAccountSave": {
+    "op": "save",
+    "value": "account",
+    "label": "Save session selections of account creation dates"
+  },
+  "LocalAvatarSave": {
+    "op": "save",
+    "value": "avatar",
+    "label": "Save session selections of author avatars"
+  },
+  "LocalActivitySave": {
+    "op": "save",
+    "value": "activity",
+    "label": "Save session selections of public activity details"
+  },
+  "LocalGameSave": {
+    "op": "save",
+    "value": "game",
+    "label": "Save session selections of visible game titles"
+  },
+  "LocalFriendSave": {
+    "op": "save",
+    "value": "friend",
+    "label": "Save session selections of friend list with status"
+  },
+  "LocalMutualSave": {
+    "op": "save",
+    "value": "mutual",
+    "label": "Save session selections of shared servers with this author"
+  },
+  "LocalChannelSave": {
+    "op": "save",
+    "value": "channel",
+    "label": "Save session selections of visible channel links"
+  },
+  "LocalCategorySave": {
+    "op": "save",
+    "value": "category",
+    "label": "Save session selections of visible channel categories"
+  },
+  "LocalRoomSave": {
+    "op": "save",
+    "value": "room",
+    "label": "Save session selections of visible voice rooms with occupancy"
+  },
+  "LocalMemberSave": {
+    "op": "save",
+    "value": "member",
+    "label": "Save session selections of cached server members"
+  },
+  "LocalJoinedSave": {
+    "op": "save",
+    "value": "joined",
+    "label": "Save session selections of member join dates"
+  },
+  "LocalRoleSave": {
+    "op": "save",
+    "value": "role",
+    "label": "Save session selections of server roles with colors"
+  },
+  "LocalStaffSave": {
+    "op": "save",
+    "value": "staff",
+    "label": "Save session selections of cached members with staff-like role names"
+  },
+  "LocalBoostSave": {
+    "op": "save",
+    "value": "boost",
+    "label": "Save session selections of cached server boosters"
+  },
+  "LocalIconSave": {
+    "op": "save",
+    "value": "icon",
+    "label": "Save session selections of available server icons"
+  },
+  "LocalBannerSave": {
+    "op": "save",
+    "value": "banner",
+    "label": "Save session selections of available server banners"
+  },
+  "LocalDraftSave": {
+    "op": "save",
+    "value": "draft",
+    "label": "Save session selections of drafts in visible server channels"
+  },
+  "LocalExpressionSave": {
+    "op": "save",
+    "value": "expression",
+    "label": "Save session selections of custom server emoji"
+  },
+  "LocalFolderSave": {
+    "op": "save",
+    "value": "folder",
+    "label": "Save session selections of channels grouped by category"
+  },
+  "LocalReplyCount": {
+    "op": "count",
+    "value": "reply",
+    "label": "Count and rank replies and parent IDs"
+  },
+  "LocalPingCount": {
+    "op": "count",
+    "value": "ping",
+    "label": "Count and rank messages addressing you"
+  },
+  "LocalStickerCount": {
+    "op": "count",
+    "value": "sticker",
+    "label": "Count and rank sticker IDs and names"
+  },
+  "LocalReactionCount": {
+    "op": "count",
+    "value": "reaction",
+    "label": "Count and rank reaction totals per message"
+  },
+  "LocalGifCount": {
+    "op": "count",
+    "value": "gif",
+    "label": "Count and rank GIF links"
+  },
+  "LocalImageCount": {
+    "op": "count",
+    "value": "image",
+    "label": "Count and rank image attachments and dimensions"
+  },
+  "LocalVideoCount": {
+    "op": "count",
+    "value": "video",
+    "label": "Count and rank video attachments and dimensions"
+  },
+  "LocalAudioCount": {
+    "op": "count",
+    "value": "audio",
+    "label": "Count and rank audio files and durations"
+  },
+  "LocalAttachmentCount": {
+    "op": "count",
+    "value": "attachment",
+    "label": "Count and rank attachment links"
+  },
+  "LocalFileCount": {
+    "op": "count",
+    "value": "file",
+    "label": "Count and rank filenames and sizes"
+  },
+  "LocalUploadCount": {
+    "op": "count",
+    "value": "upload",
+    "label": "Count and rank upload size and content type"
+  },
+  "LocalLinkCount": {
+    "op": "count",
+    "value": "link",
+    "label": "Count and rank web addresses"
+  },
+  "LocalEmbedCount": {
+    "op": "count",
+    "value": "embed",
+    "label": "Count and rank embed titles and destinations"
+  },
+  "LocalInviteCount": {
+    "op": "count",
+    "value": "invite",
+    "label": "Count and rank server invite links"
+  },
+  "LocalEditedCount": {
+    "op": "count",
+    "value": "edited",
+    "label": "Count and rank edited messages and edit times"
+  },
+  "LocalBotCount": {
+    "op": "count",
+    "value": "bot",
+    "label": "Count and rank bot posts"
+  },
+  "LocalWebhookCount": {
+    "op": "count",
+    "value": "webhook",
+    "label": "Count and rank webhook posts"
+  },
+  "LocalTagCount": {
+    "op": "count",
+    "value": "tag",
+    "label": "Count and rank hashtags"
+  },
+  "LocalCommandCount": {
+    "op": "count",
+    "value": "command",
+    "label": "Count and rank command-like lines"
+  },
+  "LocalMessageCount": {
+    "op": "count",
+    "value": "message",
+    "label": "Count and rank message text with jump links"
+  },
+  "LocalChatCount": {
+    "op": "count",
+    "value": "chat",
+    "label": "Count and rank channel transcript with times"
+  },
+  "LocalAuthorCount": {
+    "op": "count",
+    "value": "author",
+    "label": "Count and rank authors and their profile links"
+  },
+  "LocalNameCount": {
+    "op": "count",
+    "value": "name",
+    "label": "Count and rank display names and handles"
+  },
+  "LocalActivityCount": {
+    "op": "count",
+    "value": "activity",
+    "label": "Count and rank public activity details"
+  },
+  "LocalGameCount": {
+    "op": "count",
+    "value": "game",
+    "label": "Count and rank visible game titles"
+  },
+  "LocalStatusCount": {
+    "op": "count",
+    "value": "status",
+    "label": "Count and rank visible author statuses"
+  },
+  "LocalRoleCount": {
+    "op": "count",
+    "value": "role",
+    "label": "Count and rank server roles with colors"
+  },
+  "LocalJoinedCount": {
+    "op": "count",
+    "value": "joined",
+    "label": "Count and rank member join dates"
+  },
+  "LocalTimeCount": {
+    "op": "count",
+    "value": "time",
+    "label": "Count and rank local posting times"
+  },
+  "LocalDayCount": {
+    "op": "count",
+    "value": "day",
+    "label": "Count and rank posting dates"
+  },
+  "LocalStreakCount": {
+    "op": "count",
+    "value": "streak",
+    "label": "Count and rank distinct posting days per author"
+  },
+  "LocalReplyGroup": {
+    "op": "group",
+    "value": "reply",
+    "label": "Group by author or category for replies and parent IDs"
+  },
+  "LocalMentionGroup": {
+    "op": "group",
+    "value": "mention",
+    "label": "Group by author or category for mentions"
+  },
+  "LocalPingGroup": {
+    "op": "group",
+    "value": "ping",
+    "label": "Group by author or category for messages addressing you"
+  },
+  "LocalEmojiGroup": {
+    "op": "group",
+    "value": "emoji",
+    "label": "Group by author or category for custom emoji links"
+  },
+  "LocalStickerGroup": {
+    "op": "group",
+    "value": "sticker",
+    "label": "Group by author or category for sticker IDs and names"
+  },
+  "LocalReactionGroup": {
+    "op": "group",
+    "value": "reaction",
+    "label": "Group by author or category for reaction totals per message"
+  },
+  "LocalGifGroup": {
+    "op": "group",
+    "value": "gif",
+    "label": "Group by author or category for GIF links"
+  },
+  "LocalImageGroup": {
+    "op": "group",
+    "value": "image",
+    "label": "Group by author or category for image attachments and dimensions"
+  },
+  "LocalVideoGroup": {
+    "op": "group",
+    "value": "video",
+    "label": "Group by author or category for video attachments and dimensions"
+  },
+  "LocalAudioGroup": {
+    "op": "group",
+    "value": "audio",
+    "label": "Group by author or category for audio files and durations"
+  },
+  "LocalAttachmentGroup": {
+    "op": "group",
+    "value": "attachment",
+    "label": "Group by author or category for attachment links"
+  },
+  "LocalFileGroup": {
+    "op": "group",
+    "value": "file",
+    "label": "Group by author or category for filenames and sizes"
+  },
+  "LocalUploadGroup": {
+    "op": "group",
+    "value": "upload",
+    "label": "Group by author or category for upload size and content type"
+  },
+  "LocalLinkGroup": {
+    "op": "group",
+    "value": "link",
+    "label": "Group by author or category for web addresses"
+  },
+  "LocalEmbedGroup": {
+    "op": "group",
+    "value": "embed",
+    "label": "Group by author or category for embed titles and destinations"
+  },
+  "LocalInviteGroup": {
+    "op": "group",
+    "value": "invite",
+    "label": "Group by author or category for server invite links"
+  },
+  "LocalDomainGroup": {
+    "op": "group",
+    "value": "domain",
+    "label": "Group by author or category for linked domains"
+  },
+  "LocalWordGroup": {
+    "op": "group",
+    "value": "word",
+    "label": "Group by author or category for words of four or more characters"
+  },
+  "LocalEditedGroup": {
+    "op": "group",
+    "value": "edited",
+    "label": "Group by author or category for edited messages and edit times"
+  },
+  "LocalBotGroup": {
+    "op": "group",
+    "value": "bot",
+    "label": "Group by author or category for bot posts"
+  },
+  "LocalWebhookGroup": {
+    "op": "group",
+    "value": "webhook",
+    "label": "Group by author or category for webhook posts"
+  },
+  "LocalTagGroup": {
+    "op": "group",
+    "value": "tag",
+    "label": "Group by author or category for hashtags"
+  },
+  "LocalCommandGroup": {
+    "op": "group",
+    "value": "command",
+    "label": "Group by author or category for command-like lines"
+  },
+  "LocalMessageGroup": {
+    "op": "group",
+    "value": "message",
+    "label": "Group by author or category for message text with jump links"
+  },
+  "LocalChatGroup": {
+    "op": "group",
+    "value": "chat",
+    "label": "Group by author or category for channel transcript with times"
+  },
+  "LocalAuthorGroup": {
+    "op": "group",
+    "value": "author",
+    "label": "Group by author or category for authors and their profile links"
+  },
+  "LocalNameGroup": {
+    "op": "group",
+    "value": "name",
+    "label": "Group by author or category for display names and handles"
+  },
+  "LocalActivityGroup": {
+    "op": "group",
+    "value": "activity",
+    "label": "Group by author or category for public activity details"
+  },
+  "LocalGameGroup": {
+    "op": "group",
+    "value": "game",
+    "label": "Group by author or category for visible game titles"
+  },
+  "LocalStatusGroup": {
+    "op": "group",
+    "value": "status",
+    "label": "Group by author or category for visible author statuses"
+  },
+  "LocalRoleGroup": {
+    "op": "group",
+    "value": "role",
+    "label": "Group by author or category for server roles with colors"
+  },
+  "LocalJoinedGroup": {
+    "op": "group",
+    "value": "joined",
+    "label": "Group by author or category for member join dates"
+  },
+  "LocalTimeGroup": {
+    "op": "group",
+    "value": "time",
+    "label": "Group by author or category for local posting times"
+  },
+  "LocalDayGroup": {
+    "op": "group",
+    "value": "day",
+    "label": "Group by author or category for posting dates"
+  },
+  "LocalStreakGroup": {
+    "op": "group",
+    "value": "streak",
+    "label": "Group by author or category for distinct posting days per author"
+  },
+  "LocalReplyStats": {
+    "op": "stats",
+    "value": "reply",
+    "label": "Measure frequency and unique values for replies and parent IDs"
+  },
+  "LocalMentionStats": {
+    "op": "stats",
+    "value": "mention",
+    "label": "Measure frequency and unique values for mentions"
+  },
+  "LocalPingStats": {
+    "op": "stats",
+    "value": "ping",
+    "label": "Measure frequency and unique values for messages addressing you"
+  },
+  "LocalEmojiStats": {
+    "op": "stats",
+    "value": "emoji",
+    "label": "Measure frequency and unique values for custom emoji links"
+  },
+  "LocalStickerStats": {
+    "op": "stats",
+    "value": "sticker",
+    "label": "Measure frequency and unique values for sticker IDs and names"
+  },
+  "LocalReactionStats": {
+    "op": "stats",
+    "value": "reaction",
+    "label": "Measure frequency and unique values for reaction totals per message"
+  },
+  "LocalGifStats": {
+    "op": "stats",
+    "value": "gif",
+    "label": "Measure frequency and unique values for GIF links"
+  },
+  "LocalImageStats": {
+    "op": "stats",
+    "value": "image",
+    "label": "Measure frequency and unique values for image attachments and dimensions"
+  },
+  "LocalVideoStats": {
+    "op": "stats",
+    "value": "video",
+    "label": "Measure frequency and unique values for video attachments and dimensions"
+  },
+  "LocalAudioStats": {
+    "op": "stats",
+    "value": "audio",
+    "label": "Measure frequency and unique values for audio files and durations"
+  },
+  "LocalAttachmentStats": {
+    "op": "stats",
+    "value": "attachment",
+    "label": "Measure frequency and unique values for attachment links"
+  },
+  "LocalFileStats": {
+    "op": "stats",
+    "value": "file",
+    "label": "Measure frequency and unique values for filenames and sizes"
+  },
+  "LocalUploadStats": {
+    "op": "stats",
+    "value": "upload",
+    "label": "Measure frequency and unique values for upload size and content type"
+  },
+  "LocalLinkStats": {
+    "op": "stats",
+    "value": "link",
+    "label": "Measure frequency and unique values for web addresses"
+  },
+  "LocalEmbedStats": {
+    "op": "stats",
+    "value": "embed",
+    "label": "Measure frequency and unique values for embed titles and destinations"
+  },
+  "LocalInviteStats": {
+    "op": "stats",
+    "value": "invite",
+    "label": "Measure frequency and unique values for server invite links"
+  },
+  "LocalDomainStats": {
+    "op": "stats",
+    "value": "domain",
+    "label": "Measure frequency and unique values for linked domains"
+  },
+  "LocalWordStats": {
+    "op": "stats",
+    "value": "word",
+    "label": "Measure frequency and unique values for words of four or more characters"
+  },
+  "LocalEditedStats": {
+    "op": "stats",
+    "value": "edited",
+    "label": "Measure frequency and unique values for edited messages and edit times"
+  },
+  "LocalBotStats": {
+    "op": "stats",
+    "value": "bot",
+    "label": "Measure frequency and unique values for bot posts"
+  },
+  "LocalWebhookStats": {
+    "op": "stats",
+    "value": "webhook",
+    "label": "Measure frequency and unique values for webhook posts"
+  },
+  "LocalTagStats": {
+    "op": "stats",
+    "value": "tag",
+    "label": "Measure frequency and unique values for hashtags"
+  },
+  "LocalCommandStats": {
+    "op": "stats",
+    "value": "command",
+    "label": "Measure frequency and unique values for command-like lines"
+  },
+  "LocalChatStats": {
+    "op": "stats",
+    "value": "chat",
+    "label": "Measure frequency and unique values for channel transcript with times"
+  },
+  "LocalAuthorStats": {
+    "op": "stats",
+    "value": "author",
+    "label": "Measure frequency and unique values for authors and their profile links"
+  },
+  "LocalNameStats": {
+    "op": "stats",
+    "value": "name",
+    "label": "Measure frequency and unique values for display names and handles"
+  },
+  "LocalGameStats": {
+    "op": "stats",
+    "value": "game",
+    "label": "Measure frequency and unique values for visible game titles"
+  },
+  "LocalStatusStats": {
+    "op": "stats",
+    "value": "status",
+    "label": "Measure frequency and unique values for visible author statuses"
+  },
+  "LocalRoleStats": {
+    "op": "stats",
+    "value": "role",
+    "label": "Measure frequency and unique values for server roles with colors"
+  },
+  "LocalJoinedStats": {
+    "op": "stats",
+    "value": "joined",
+    "label": "Measure frequency and unique values for member join dates"
+  },
+  "LocalTimeStats": {
+    "op": "stats",
+    "value": "time",
+    "label": "Measure frequency and unique values for local posting times"
+  },
+  "LocalDayStats": {
+    "op": "stats",
+    "value": "day",
+    "label": "Measure frequency and unique values for posting dates"
+  },
+  "LocalStreakStats": {
+    "op": "stats",
+    "value": "streak",
+    "label": "Measure frequency and unique values for distinct posting days per author"
+  },
+  "LocalMentionWatch": {
+    "op": "watch",
+    "value": "mention",
+    "label": "Notify on changes to mentions"
+  },
+  "LocalPingWatch": {
+    "op": "watch",
+    "value": "ping",
+    "label": "Notify on changes to messages addressing you"
+  },
+  "LocalPollWatch": {
+    "op": "watch",
+    "value": "poll",
+    "label": "Notify on changes to poll questions and choices"
+  },
+  "LocalAttachmentWatch": {
+    "op": "watch",
+    "value": "attachment",
+    "label": "Notify on changes to attachment links"
+  },
+  "LocalLinkWatch": {
+    "op": "watch",
+    "value": "link",
+    "label": "Notify on changes to web addresses"
+  },
+  "LocalEditedWatch": {
+    "op": "watch",
+    "value": "edited",
+    "label": "Notify on changes to edited messages and edit times"
+  },
+  "LocalPinWatch": {
+    "op": "watch",
+    "value": "pin",
+    "label": "Notify on changes to pinned messages"
+  },
+  "LocalThreadWatch": {
+    "op": "watch",
+    "value": "thread",
+    "label": "Notify on changes to linked threads"
+  },
+  "LocalNameWatch": {
+    "op": "watch",
+    "value": "name",
+    "label": "Notify on changes to display names and handles"
+  },
+  "LocalGameWatch": {
+    "op": "watch",
+    "value": "game",
+    "label": "Notify on changes to visible game titles"
+  },
+  "LocalMuteWatch": {
+    "op": "watch",
+    "value": "mute",
+    "label": "Notify on changes to participant mute states"
+  },
+  "LocalDeafenWatch": {
+    "op": "watch",
+    "value": "deafen",
+    "label": "Notify on changes to participant deafen states"
+  },
+  "LocalRoomWatch": {
+    "op": "watch",
+    "value": "room",
+    "label": "Notify on changes to visible voice rooms with occupancy"
+  },
+  "LocalMemberWatch": {
+    "op": "watch",
+    "value": "member",
+    "label": "Notify on changes to cached server members"
+  },
+  "LocalRoleWatch": {
+    "op": "watch",
+    "value": "role",
+    "label": "Notify on changes to server roles with colors"
+  },
+  "LocalBoostWatch": {
+    "op": "watch",
+    "value": "boost",
+    "label": "Notify on changes to cached server boosters"
+  },
+  "LocalNotificationWatch": {
+    "op": "watch",
+    "value": "notification",
+    "label": "Notify on changes to recent incoming posts"
+  },
+  "LocalReplyDiff": {
+    "op": "diff",
+    "value": "reply",
+    "label": "Compare snapshots of replies and parent IDs"
+  },
+  "LocalMentionDiff": {
+    "op": "diff",
+    "value": "mention",
+    "label": "Compare snapshots of mentions"
+  },
+  "LocalPingDiff": {
+    "op": "diff",
+    "value": "ping",
+    "label": "Compare snapshots of messages addressing you"
+  },
+  "LocalReactionDiff": {
+    "op": "diff",
+    "value": "reaction",
+    "label": "Compare snapshots of reaction totals per message"
+  },
+  "LocalPollDiff": {
+    "op": "diff",
+    "value": "poll",
+    "label": "Compare snapshots of poll questions and choices"
+  },
+  "LocalAttachmentDiff": {
+    "op": "diff",
+    "value": "attachment",
+    "label": "Compare snapshots of attachment links"
+  },
+  "LocalLinkDiff": {
+    "op": "diff",
+    "value": "link",
+    "label": "Compare snapshots of web addresses"
+  },
+  "LocalEditedDiff": {
+    "op": "diff",
+    "value": "edited",
+    "label": "Compare snapshots of edited messages and edit times"
+  },
+  "LocalPinDiff": {
+    "op": "diff",
+    "value": "pin",
+    "label": "Compare snapshots of pinned messages"
+  },
+  "LocalThreadDiff": {
+    "op": "diff",
+    "value": "thread",
+    "label": "Compare snapshots of linked threads"
+  },
+  "LocalMessageDiff": {
+    "op": "diff",
+    "value": "message",
+    "label": "Compare snapshots of message text with jump links"
+  },
+  "LocalAuthorDiff": {
+    "op": "diff",
+    "value": "author",
+    "label": "Compare snapshots of authors and their profile links"
+  },
+  "LocalNameDiff": {
+    "op": "diff",
+    "value": "name",
+    "label": "Compare snapshots of display names and handles"
+  },
+  "LocalAvatarDiff": {
+    "op": "diff",
+    "value": "avatar",
+    "label": "Compare snapshots of author avatars"
+  },
+  "LocalStatusDiff": {
+    "op": "diff",
+    "value": "status",
+    "label": "Compare snapshots of visible author statuses"
+  },
+  "LocalActivityDiff": {
+    "op": "diff",
+    "value": "activity",
+    "label": "Compare snapshots of public activity details"
+  },
+  "LocalGameDiff": {
+    "op": "diff",
+    "value": "game",
+    "label": "Compare snapshots of visible game titles"
+  },
+  "LocalFriendDiff": {
+    "op": "diff",
+    "value": "friend",
+    "label": "Compare snapshots of friend list with status"
+  },
+  "LocalChannelDiff": {
+    "op": "diff",
+    "value": "channel",
+    "label": "Compare snapshots of visible channel links"
+  },
+  "LocalVoiceDiff": {
+    "op": "diff",
+    "value": "voice",
+    "label": "Compare snapshots of current voice participants"
+  },
+  "LocalCameraDiff": {
+    "op": "diff",
+    "value": "camera",
+    "label": "Compare snapshots of video participant names"
+  },
+  "LocalStreamDiff": {
+    "op": "diff",
+    "value": "stream",
+    "label": "Compare snapshots of active screen shares in your call"
+  },
+  "LocalMuteDiff": {
+    "op": "diff",
+    "value": "mute",
+    "label": "Compare snapshots of participant mute states"
+  },
+  "LocalDeafenDiff": {
+    "op": "diff",
+    "value": "deafen",
+    "label": "Compare snapshots of participant deafen states"
+  },
+  "LocalRoomDiff": {
+    "op": "diff",
+    "value": "room",
+    "label": "Compare snapshots of visible voice rooms with occupancy"
+  },
+  "LocalMemberDiff": {
+    "op": "diff",
+    "value": "member",
+    "label": "Compare snapshots of cached server members"
+  },
+  "LocalRoleDiff": {
+    "op": "diff",
+    "value": "role",
+    "label": "Compare snapshots of server roles with colors"
+  },
+  "LocalBoostDiff": {
+    "op": "diff",
+    "value": "boost",
+    "label": "Compare snapshots of cached server boosters"
+  },
+  "LocalNotificationDiff": {
+    "op": "diff",
+    "value": "notification",
+    "label": "Compare snapshots of recent incoming posts"
+  },
+  "LocalQuoteManage": {
+    "op": "manage",
+    "value": "quote",
+    "label": "Pick, reorder and combine quoted passages"
+  },
+  "LocalEmojiManage": {
+    "op": "manage",
+    "value": "emoji",
+    "label": "Pick, reorder and combine custom emoji links"
+  },
+  "LocalImageManage": {
+    "op": "manage",
+    "value": "image",
+    "label": "Pick, reorder and combine image attachments and dimensions"
+  },
+  "LocalVideoManage": {
+    "op": "manage",
+    "value": "video",
+    "label": "Pick, reorder and combine video attachments and dimensions"
+  },
+  "LocalAudioManage": {
+    "op": "manage",
+    "value": "audio",
+    "label": "Pick, reorder and combine audio files and durations"
+  },
+  "LocalAttachmentManage": {
+    "op": "manage",
+    "value": "attachment",
+    "label": "Pick, reorder and combine attachment links"
+  },
+  "LocalLinkManage": {
+    "op": "manage",
+    "value": "link",
+    "label": "Pick, reorder and combine web addresses"
+  },
+  "LocalInviteManage": {
+    "op": "manage",
+    "value": "invite",
+    "label": "Pick, reorder and combine server invite links"
+  },
+  "LocalGithubManage": {
+    "op": "manage",
+    "value": "github",
+    "label": "Pick, reorder and combine github.com references"
+  },
+  "LocalYoutubeManage": {
+    "op": "manage",
+    "value": "youtube",
+    "label": "Pick, reorder and combine YouTube videos"
+  },
+  "LocalSpotifyManage": {
+    "op": "manage",
+    "value": "spotify",
+    "label": "Pick, reorder and combine Spotify tracks and albums"
+  },
+  "LocalCodeManage": {
+    "op": "manage",
+    "value": "code",
+    "label": "Pick, reorder and combine fenced code snippets"
+  },
+  "LocalTimestampManage": {
+    "op": "manage",
+    "value": "timestamp",
+    "label": "Pick, reorder and combine Discord dates in local time"
+  },
+  "LocalCommandManage": {
+    "op": "manage",
+    "value": "command",
+    "label": "Pick, reorder and combine command-like lines"
+  },
+  "LocalAvatarManage": {
+    "op": "manage",
+    "value": "avatar",
+    "label": "Pick, reorder and combine author avatars"
+  },
+  "LocalChannelManage": {
+    "op": "manage",
+    "value": "channel",
+    "label": "Pick, reorder and combine visible channel links"
+  },
+  "LocalIconManage": {
+    "op": "manage",
+    "value": "icon",
+    "label": "Pick, reorder and combine available server icons"
+  },
+  "LocalExpressionManage": {
+    "op": "manage",
+    "value": "expression",
+    "label": "Pick, reorder and combine custom server emoji"
+  },
+  "LocalQuoteDraft": {
+    "op": "draft",
+    "value": "quote",
+    "label": "Prepare a draft with selected quoted passages"
+  },
+  "LocalVideoDraft": {
+    "op": "draft",
+    "value": "video",
+    "label": "Prepare a draft with selected video attachments and dimensions"
+  },
+  "LocalAudioDraft": {
+    "op": "draft",
+    "value": "audio",
+    "label": "Prepare a draft with selected audio files and durations"
+  },
+  "LocalAttachmentDraft": {
+    "op": "draft",
+    "value": "attachment",
+    "label": "Prepare a draft with selected attachment links"
+  },
+  "LocalLinkDraft": {
+    "op": "draft",
+    "value": "link",
+    "label": "Prepare a draft with selected web addresses"
+  },
+  "LocalInviteDraft": {
+    "op": "draft",
+    "value": "invite",
+    "label": "Prepare a draft with selected server invite links"
+  },
+  "LocalGithubDraft": {
+    "op": "draft",
+    "value": "github",
+    "label": "Prepare a draft with selected github.com references"
+  },
+  "LocalYoutubeDraft": {
+    "op": "draft",
+    "value": "youtube",
+    "label": "Prepare a draft with selected YouTube videos"
+  },
+  "LocalCodeDraft": {
+    "op": "draft",
+    "value": "code",
+    "label": "Prepare a draft with selected fenced code snippets"
+  },
+  "LocalCommandDraft": {
+    "op": "draft",
+    "value": "command",
+    "label": "Prepare a draft with selected command-like lines"
+  },
+  "LocalMessageDraft": {
+    "op": "draft",
+    "value": "message",
+    "label": "Prepare a draft with selected message text with jump links"
+  },
+  "LocalAvatarDraft": {
+    "op": "draft",
+    "value": "avatar",
+    "label": "Prepare a draft with selected author avatars"
+  },
+  "LocalServerDraft": {
+    "op": "draft",
+    "value": "server",
+    "label": "Prepare a draft with selected joined server links"
+  },
+  "LocalChannelDraft": {
+    "op": "draft",
+    "value": "channel",
+    "label": "Prepare a draft with selected visible channel links"
+  },
+  "LocalIconDraft": {
+    "op": "draft",
+    "value": "icon",
+    "label": "Prepare a draft with selected available server icons"
+  },
+  "LocalExpressionDraft": {
+    "op": "draft",
+    "value": "expression",
+    "label": "Prepare a draft with selected custom server emoji"
+  },
+  "LocalQuoteCopy": {
+    "op": "copy",
+    "value": "quote",
+    "label": "Copy selected rows of quoted passages"
+  },
+  "LocalEmojiCopy": {
+    "op": "copy",
+    "value": "emoji",
+    "label": "Copy selected rows of custom emoji links"
+  },
+  "LocalVideoCopy": {
+    "op": "copy",
+    "value": "video",
+    "label": "Copy selected rows of video attachments and dimensions"
+  },
+  "LocalAudioCopy": {
+    "op": "copy",
+    "value": "audio",
+    "label": "Copy selected rows of audio files and durations"
+  },
+  "LocalAttachmentCopy": {
+    "op": "copy",
+    "value": "attachment",
+    "label": "Copy selected rows of attachment links"
+  },
+  "LocalLinkCopy": {
+    "op": "copy",
+    "value": "link",
+    "label": "Copy selected rows of web addresses"
+  },
+  "LocalInviteCopy": {
+    "op": "copy",
+    "value": "invite",
+    "label": "Copy selected rows of server invite links"
+  },
+  "LocalGithubCopy": {
+    "op": "copy",
+    "value": "github",
+    "label": "Copy selected rows of github.com references"
+  },
+  "LocalYoutubeCopy": {
+    "op": "copy",
+    "value": "youtube",
+    "label": "Copy selected rows of YouTube videos"
+  },
+  "LocalSpotifyCopy": {
+    "op": "copy",
+    "value": "spotify",
+    "label": "Copy selected rows of Spotify tracks and albums"
+  },
+  "LocalCodeCopy": {
+    "op": "copy",
+    "value": "code",
+    "label": "Copy selected rows of fenced code snippets"
+  },
+  "LocalTimestampCopy": {
+    "op": "copy",
+    "value": "timestamp",
+    "label": "Copy selected rows of Discord dates in local time"
+  },
+  "LocalCommandCopy": {
+    "op": "copy",
+    "value": "command",
+    "label": "Copy selected rows of command-like lines"
+  },
+  "LocalAvatarCopy": {
+    "op": "copy",
+    "value": "avatar",
+    "label": "Copy selected rows of author avatars"
+  },
+  "LocalServerCopy": {
+    "op": "copy",
+    "value": "server",
+    "label": "Copy selected rows of joined server links"
+  },
+  "LocalChannelCopy": {
+    "op": "copy",
+    "value": "channel",
+    "label": "Copy selected rows of visible channel links"
+  },
+  "LocalIconCopy": {
+    "op": "copy",
+    "value": "icon",
+    "label": "Copy selected rows of available server icons"
+  },
+  "LocalExpressionCopy": {
+    "op": "copy",
+    "value": "expression",
+    "label": "Copy selected rows of custom server emoji"
+  },
+  "LocalReplyHistory": {
+    "op": "history",
+    "value": "reply",
+    "label": "Keep session snapshots of replies and parent IDs"
+  },
+  "LocalMentionHistory": {
+    "op": "history",
+    "value": "mention",
+    "label": "Keep session snapshots of mentions"
+  },
+  "LocalPingHistory": {
+    "op": "history",
+    "value": "ping",
+    "label": "Keep session snapshots of messages addressing you"
+  },
+  "LocalPollHistory": {
+    "op": "history",
+    "value": "poll",
+    "label": "Keep session snapshots of poll questions and choices"
+  },
+  "LocalPinHistory": {
+    "op": "history",
+    "value": "pin",
+    "label": "Keep session snapshots of pinned messages"
+  },
+  "LocalThreadHistory": {
+    "op": "history",
+    "value": "thread",
+    "label": "Keep session snapshots of linked threads"
+  },
+  "LocalStatusHistory": {
+    "op": "history",
+    "value": "status",
+    "label": "Keep session snapshots of visible author statuses"
+  },
+  "LocalFriendHistory": {
+    "op": "history",
+    "value": "friend",
+    "label": "Keep session snapshots of friend list with status"
+  },
+  "LocalNotificationHistory": {
+    "op": "history",
+    "value": "notification",
+    "label": "Keep session snapshots of recent incoming posts"
+  },
+  "LocalReplyTimer": {
+    "op": "timer",
+    "value": "reply",
+    "label": "Set session reminders for selected replies and parent IDs"
+  },
+  "LocalMentionTimer": {
+    "op": "timer",
+    "value": "mention",
+    "label": "Set session reminders for selected mentions"
+  },
+  "LocalPingTimer": {
+    "op": "timer",
+    "value": "ping",
+    "label": "Set session reminders for selected messages addressing you"
+  },
+  "LocalPollTimer": {
+    "op": "timer",
+    "value": "poll",
+    "label": "Set session reminders for selected poll questions and choices"
+  },
+  "LocalEditedTimer": {
+    "op": "timer",
+    "value": "edited",
+    "label": "Set session reminders for selected edited messages and edit times"
+  },
+  "LocalPinTimer": {
+    "op": "timer",
+    "value": "pin",
+    "label": "Set session reminders for selected pinned messages"
+  },
+  "LocalThreadTimer": {
+    "op": "timer",
+    "value": "thread",
+    "label": "Set session reminders for selected linked threads"
+  },
+  "LocalFriendTimer": {
+    "op": "timer",
+    "value": "friend",
+    "label": "Set session reminders for selected friend list with status"
+  },
+  "LocalVoiceTimer": {
+    "op": "timer",
+    "value": "voice",
+    "label": "Set session reminders for selected current voice participants"
+  },
+  "LocalRoomTimer": {
+    "op": "timer",
+    "value": "room",
+    "label": "Set session reminders for selected visible voice rooms with occupancy"
+  },
+  "LocalNotificationTimer": {
+    "op": "timer",
+    "value": "notification",
+    "label": "Set session reminders for selected recent incoming posts"
+  },
+  "LocalQuoteSummary": {
+    "op": "summary",
+    "value": "quote",
+    "label": "Generate a keyword digest of quoted passages"
+  },
+  "LocalLongSummary": {
+    "op": "summary",
+    "value": "long",
+    "label": "Generate a keyword digest of large messages over 500 characters"
+  },
+  "LocalMessageSummary": {
+    "op": "summary",
+    "value": "message",
+    "label": "Generate a keyword digest of message text with jump links"
+  },
+  "LocalChatSummary": {
+    "op": "summary",
+    "value": "chat",
+    "label": "Generate a keyword digest of channel transcript with times"
+  },
+  "LocalDraftSummary": {
+    "op": "summary",
+    "value": "draft",
+    "label": "Generate a keyword digest of drafts in visible server channels"
+  },
+  "LocalTextSummary": {
+    "op": "summary",
+    "value": "text",
+    "label": "Generate a keyword digest of message paragraphs"
+  },
+  "LocalNoteTextSummary": {
+    "op": "summary",
+    "value": "noteText",
+    "label": "Generate a keyword digest of checklist and reminder lines"
+  },
+  "LocalQuoteRead": {
+    "op": "read",
+    "value": "quote",
+    "label": "Read aloud with a local voice for quoted passages"
+  },
+  "LocalLongRead": {
+    "op": "read",
+    "value": "long",
+    "label": "Read aloud with a local voice for large messages over 500 characters"
+  },
+  "LocalMessageRead": {
+    "op": "read",
+    "value": "message",
+    "label": "Read aloud with a local voice for message text with jump links"
+  },
+  "LocalChatRead": {
+    "op": "read",
+    "value": "chat",
+    "label": "Read aloud with a local voice for channel transcript with times"
+  },
+  "LocalDraftRead": {
+    "op": "read",
+    "value": "draft",
+    "label": "Read aloud with a local voice for drafts in visible server channels"
+  },
+  "LocalTextRead": {
+    "op": "read",
+    "value": "text",
+    "label": "Read aloud with a local voice for message paragraphs"
+  },
+  "LocalNoteTextRead": {
+    "op": "read",
+    "value": "noteText",
+    "label": "Read aloud with a local voice for checklist and reminder lines"
+  },
+  "LocalQuoteSplit": {
+    "op": "split",
+    "value": "quote",
+    "label": "Split into draft-sized sections for quoted passages"
+  },
+  "LocalMessageSplit": {
+    "op": "split",
+    "value": "message",
+    "label": "Split into draft-sized sections for message text with jump links"
+  },
+  "LocalChatSplit": {
+    "op": "split",
+    "value": "chat",
+    "label": "Split into draft-sized sections for channel transcript with times"
+  },
+  "LocalDraftSplit": {
+    "op": "split",
+    "value": "draft",
+    "label": "Split into draft-sized sections for drafts in visible server channels"
+  },
+  "LocalTextSplit": {
+    "op": "split",
+    "value": "text",
+    "label": "Split into draft-sized sections for message paragraphs"
+  },
+  "LocalNoteTextSplit": {
+    "op": "split",
+    "value": "noteText",
+    "label": "Split into draft-sized sections for checklist and reminder lines"
+  },
+  "LocalReplyFilter": {
+    "op": "filter",
+    "value": "reply",
+    "label": "Exclude matching lines from replies and parent IDs"
+  },
+  "LocalMentionFilter": {
+    "op": "filter",
+    "value": "mention",
+    "label": "Exclude matching lines from mentions"
+  },
+  "LocalQuoteFilter": {
+    "op": "filter",
+    "value": "quote",
+    "label": "Exclude matching lines from quoted passages"
+  },
+  "LocalKeywordFilter": {
+    "op": "filter",
+    "value": "keyword",
+    "label": "Exclude matching lines from messages matching a term"
+  },
+  "LocalBotFilter": {
+    "op": "filter",
+    "value": "bot",
+    "label": "Exclude matching lines from bot posts"
+  },
+  "LocalWebhookFilter": {
+    "op": "filter",
+    "value": "webhook",
+    "label": "Exclude matching lines from webhook posts"
+  },
+  "LocalMessageFilter": {
+    "op": "filter",
+    "value": "message",
+    "label": "Exclude matching lines from message text with jump links"
+  },
+  "LocalAuthorFilter": {
+    "op": "filter",
+    "value": "author",
+    "label": "Exclude matching lines from authors and their profile links"
+  },
+  "LocalNameFilter": {
+    "op": "filter",
+    "value": "name",
+    "label": "Exclude matching lines from display names and handles"
+  },
+  "LocalServerFilter": {
+    "op": "filter",
+    "value": "server",
+    "label": "Exclude matching lines from joined server links"
+  },
+  "LocalChannelFilter": {
+    "op": "filter",
+    "value": "channel",
+    "label": "Exclude matching lines from visible channel links"
+  },
+  "LocalDraftFilter": {
+    "op": "filter",
+    "value": "draft",
+    "label": "Exclude matching lines from drafts in visible server channels"
+  },
+  "LocalTextFilter": {
+    "op": "filter",
+    "value": "text",
+    "label": "Exclude matching lines from message paragraphs"
+  },
+  "LocalReplyHighlight": {
+    "op": "highlight",
+    "value": "reply",
+    "label": "Highlight matching terms in replies and parent IDs"
+  },
+  "LocalMentionHighlight": {
+    "op": "highlight",
+    "value": "mention",
+    "label": "Highlight matching terms in mentions"
+  },
+  "LocalQuoteHighlight": {
+    "op": "highlight",
+    "value": "quote",
+    "label": "Highlight matching terms in quoted passages"
+  },
+  "LocalWordHighlight": {
+    "op": "highlight",
+    "value": "word",
+    "label": "Highlight matching terms in words of four or more characters"
+  },
+  "LocalBotHighlight": {
+    "op": "highlight",
+    "value": "bot",
+    "label": "Highlight matching terms in bot posts"
+  },
+  "LocalWebhookHighlight": {
+    "op": "highlight",
+    "value": "webhook",
+    "label": "Highlight matching terms in webhook posts"
+  },
+  "LocalMessageHighlight": {
+    "op": "highlight",
+    "value": "message",
+    "label": "Highlight matching terms in message text with jump links"
+  },
+  "LocalChatHighlight": {
+    "op": "highlight",
+    "value": "chat",
+    "label": "Highlight matching terms in channel transcript with times"
+  },
+  "LocalAuthorHighlight": {
+    "op": "highlight",
+    "value": "author",
+    "label": "Highlight matching terms in authors and their profile links"
+  },
+  "LocalNameHighlight": {
+    "op": "highlight",
+    "value": "name",
+    "label": "Highlight matching terms in display names and handles"
+  },
+  "LocalServerHighlight": {
+    "op": "highlight",
+    "value": "server",
+    "label": "Highlight matching terms in joined server links"
+  },
+  "LocalChannelHighlight": {
+    "op": "highlight",
+    "value": "channel",
+    "label": "Highlight matching terms in visible channel links"
+  },
+  "LocalMemberHighlight": {
+    "op": "highlight",
+    "value": "member",
+    "label": "Highlight matching terms in cached server members"
+  },
+  "LocalDraftHighlight": {
+    "op": "highlight",
+    "value": "draft",
+    "label": "Highlight matching terms in drafts in visible server channels"
+  },
+  "LocalTextHighlight": {
+    "op": "highlight",
+    "value": "text",
+    "label": "Highlight matching terms in message paragraphs"
+  },
+  "LocalFileSort": {
+    "op": "sort",
+    "value": "file",
+    "label": "Arrange alphabetically or numerically by filenames and sizes"
+  },
+  "LocalUploadSort": {
+    "op": "sort",
+    "value": "upload",
+    "label": "Arrange alphabetically or numerically by upload size and content type"
+  },
+  "LocalTimestampSort": {
+    "op": "sort",
+    "value": "timestamp",
+    "label": "Arrange alphabetically or numerically by Discord dates in local time"
+  },
+  "LocalEditedSort": {
+    "op": "sort",
+    "value": "edited",
+    "label": "Arrange alphabetically or numerically by edited messages and edit times"
+  },
+  "LocalPinSort": {
+    "op": "sort",
+    "value": "pin",
+    "label": "Arrange alphabetically or numerically by pinned messages"
+  },
+  "LocalMessageSort": {
+    "op": "sort",
+    "value": "message",
+    "label": "Arrange alphabetically or numerically by message text with jump links"
+  },
+  "LocalChatSort": {
+    "op": "sort",
+    "value": "chat",
+    "label": "Arrange alphabetically or numerically by channel transcript with times"
+  },
+  "LocalAccountSort": {
+    "op": "sort",
+    "value": "account",
+    "label": "Arrange alphabetically or numerically by account creation dates"
+  },
+  "LocalJoinedSort": {
+    "op": "sort",
+    "value": "joined",
+    "label": "Arrange alphabetically or numerically by member join dates"
+  },
+  "LocalTimeSort": {
+    "op": "sort",
+    "value": "time",
+    "label": "Arrange alphabetically or numerically by local posting times"
+  },
+  "LocalDaySort": {
+    "op": "sort",
+    "value": "day",
+    "label": "Arrange alphabetically or numerically by posting dates"
+  },
+  "LocalReactionFirst": {
+    "op": "first",
+    "value": "reaction",
+    "label": "Find each group\u2019s earliest entry for reaction totals per message"
+  },
+  "LocalFileFirst": {
+    "op": "first",
+    "value": "file",
+    "label": "Find each group\u2019s earliest entry for filenames and sizes"
+  },
+  "LocalUploadFirst": {
+    "op": "first",
+    "value": "upload",
+    "label": "Find each group\u2019s earliest entry for upload size and content type"
+  },
+  "LocalTimestampFirst": {
+    "op": "first",
+    "value": "timestamp",
+    "label": "Find each group\u2019s earliest entry for Discord dates in local time"
+  },
+  "LocalEditedFirst": {
+    "op": "first",
+    "value": "edited",
+    "label": "Find each group\u2019s earliest entry for edited messages and edit times"
+  },
+  "LocalPinFirst": {
+    "op": "first",
+    "value": "pin",
+    "label": "Find each group\u2019s earliest entry for pinned messages"
+  },
+  "LocalChatFirst": {
+    "op": "first",
+    "value": "chat",
+    "label": "Find each group\u2019s earliest entry for channel transcript with times"
+  },
+  "LocalAccountFirst": {
+    "op": "first",
+    "value": "account",
+    "label": "Find each group\u2019s earliest entry for account creation dates"
+  },
+  "LocalJoinedFirst": {
+    "op": "first",
+    "value": "joined",
+    "label": "Find each group\u2019s earliest entry for member join dates"
+  },
+  "LocalTimeFirst": {
+    "op": "first",
+    "value": "time",
+    "label": "Find each group\u2019s earliest entry for local posting times"
+  },
+  "LocalDayFirst": {
+    "op": "first",
+    "value": "day",
+    "label": "Find each group\u2019s earliest entry for posting dates"
+  },
+  "LocalReactionLast": {
+    "op": "last",
+    "value": "reaction",
+    "label": "Find each group\u2019s latest entry for reaction totals per message"
+  },
+  "LocalFileLast": {
+    "op": "last",
+    "value": "file",
+    "label": "Find each group\u2019s latest entry for filenames and sizes"
+  },
+  "LocalUploadLast": {
+    "op": "last",
+    "value": "upload",
+    "label": "Find each group\u2019s latest entry for upload size and content type"
+  },
+  "LocalTimestampLast": {
+    "op": "last",
+    "value": "timestamp",
+    "label": "Find each group\u2019s latest entry for Discord dates in local time"
+  },
+  "LocalEditedLast": {
+    "op": "last",
+    "value": "edited",
+    "label": "Find each group\u2019s latest entry for edited messages and edit times"
+  },
+  "LocalPinLast": {
+    "op": "last",
+    "value": "pin",
+    "label": "Find each group\u2019s latest entry for pinned messages"
+  },
+  "LocalMessageLast": {
+    "op": "last",
+    "value": "message",
+    "label": "Find each group\u2019s latest entry for message text with jump links"
+  },
+  "LocalChatLast": {
+    "op": "last",
+    "value": "chat",
+    "label": "Find each group\u2019s latest entry for channel transcript with times"
+  },
+  "LocalAccountLast": {
+    "op": "last",
+    "value": "account",
+    "label": "Find each group\u2019s latest entry for account creation dates"
+  },
+  "LocalJoinedLast": {
+    "op": "last",
+    "value": "joined",
+    "label": "Find each group\u2019s latest entry for member join dates"
+  },
+  "LocalTimeLast": {
+    "op": "last",
+    "value": "time",
+    "label": "Find each group\u2019s latest entry for local posting times"
+  },
+  "LocalDayLast": {
+    "op": "last",
+    "value": "day",
+    "label": "Find each group\u2019s latest entry for posting dates"
+  },
+  "LocalQuoteRandom": {
+    "op": "random",
+    "value": "quote",
+    "label": "Draw random entries from quoted passages"
+  },
+  "LocalEmojiRandom": {
+    "op": "random",
+    "value": "emoji",
+    "label": "Draw random entries from custom emoji links"
+  },
+  "LocalStickerRandom": {
+    "op": "random",
+    "value": "sticker",
+    "label": "Draw random entries from sticker IDs and names"
+  },
+  "LocalImageRandom": {
+    "op": "random",
+    "value": "image",
+    "label": "Draw random entries from image attachments and dimensions"
+  },
+  "LocalLinkRandom": {
+    "op": "random",
+    "value": "link",
+    "label": "Draw random entries from web addresses"
+  },
+  "LocalYoutubeRandom": {
+    "op": "random",
+    "value": "youtube",
+    "label": "Draw random entries from YouTube videos"
+  },
+  "LocalSpotifyRandom": {
+    "op": "random",
+    "value": "spotify",
+    "label": "Draw random entries from Spotify tracks and albums"
+  },
+  "LocalCodeRandom": {
+    "op": "random",
+    "value": "code",
+    "label": "Draw random entries from fenced code snippets"
+  },
+  "LocalMessageRandom": {
+    "op": "random",
+    "value": "message",
+    "label": "Draw random entries from message text with jump links"
+  },
+  "LocalFriendRandom": {
+    "op": "random",
+    "value": "friend",
+    "label": "Draw random entries from friend list with status"
+  },
+  "LocalServerRandom": {
+    "op": "random",
+    "value": "server",
+    "label": "Draw random entries from joined server links"
+  },
+  "LocalChannelRandom": {
+    "op": "random",
+    "value": "channel",
+    "label": "Draw random entries from visible channel links"
+  },
+  "LocalRoomRandom": {
+    "op": "random",
+    "value": "room",
+    "label": "Draw random entries from visible voice rooms with occupancy"
+  },
+  "LocalExpressionRandom": {
+    "op": "random",
+    "value": "expression",
+    "label": "Draw random entries from custom server emoji"
+  },
+  "LocalQuoteFolder": {
+    "op": "folder",
+    "value": "quote",
+    "label": "Organize into session folders for quoted passages"
+  },
+  "LocalEmojiFolder": {
+    "op": "folder",
+    "value": "emoji",
+    "label": "Organize into session folders for custom emoji links"
+  },
+  "LocalStickerFolder": {
+    "op": "folder",
+    "value": "sticker",
+    "label": "Organize into session folders for sticker IDs and names"
+  },
+  "LocalImageFolder": {
+    "op": "folder",
+    "value": "image",
+    "label": "Organize into session folders for image attachments and dimensions"
+  },
+  "LocalLinkFolder": {
+    "op": "folder",
+    "value": "link",
+    "label": "Organize into session folders for web addresses"
+  },
+  "LocalYoutubeFolder": {
+    "op": "folder",
+    "value": "youtube",
+    "label": "Organize into session folders for YouTube videos"
+  },
+  "LocalSpotifyFolder": {
+    "op": "folder",
+    "value": "spotify",
+    "label": "Organize into session folders for Spotify tracks and albums"
+  },
+  "LocalMessageFolder": {
+    "op": "folder",
+    "value": "message",
+    "label": "Organize into session folders for message text with jump links"
+  },
+  "LocalServerFolder": {
+    "op": "folder",
+    "value": "server",
+    "label": "Organize into session folders for joined server links"
+  },
+  "LocalChannelFolder": {
+    "op": "folder",
+    "value": "channel",
+    "label": "Organize into session folders for visible channel links"
+  },
+  "LocalRoomFolder": {
+    "op": "folder",
+    "value": "room",
+    "label": "Organize into session folders for visible voice rooms with occupancy"
+  },
+  "LocalExpressionFolder": {
+    "op": "folder",
+    "value": "expression",
+    "label": "Organize into session folders for custom server emoji"
+  },
+  "LocalReplyDetail": {
+    "op": "detail",
+    "value": "reply",
+    "label": "Inspect raw records for replies and parent IDs"
+  },
+  "LocalReactionDetail": {
+    "op": "detail",
+    "value": "reaction",
+    "label": "Inspect raw records for reaction totals per message"
+  },
+  "LocalAttachmentDetail": {
+    "op": "detail",
+    "value": "attachment",
+    "label": "Inspect raw records for attachment links"
+  },
+  "LocalFileDetail": {
+    "op": "detail",
+    "value": "file",
+    "label": "Inspect raw records for filenames and sizes"
+  },
+  "LocalUploadDetail": {
+    "op": "detail",
+    "value": "upload",
+    "label": "Inspect raw records for upload size and content type"
+  },
+  "LocalEmbedDetail": {
+    "op": "detail",
+    "value": "embed",
+    "label": "Inspect raw records for embed titles and destinations"
+  },
+  "LocalTimestampDetail": {
+    "op": "detail",
+    "value": "timestamp",
+    "label": "Inspect raw records for Discord dates in local time"
+  },
+  "LocalEditedDetail": {
+    "op": "detail",
+    "value": "edited",
+    "label": "Inspect raw records for edited messages and edit times"
+  },
+  "LocalThreadDetail": {
+    "op": "detail",
+    "value": "thread",
+    "label": "Inspect raw records for linked threads"
+  },
+  "LocalProfileDetail": {
+    "op": "detail",
+    "value": "profile",
+    "label": "Inspect raw records for profile cards with ID and creation date"
+  },
+  "LocalActivityDetail": {
+    "op": "detail",
+    "value": "activity",
+    "label": "Inspect raw records for public activity details"
+  },
+  "LocalChannelDetail": {
+    "op": "detail",
+    "value": "channel",
+    "label": "Inspect raw records for visible channel links"
+  },
+  "LocalMemberDetail": {
+    "op": "detail",
+    "value": "member",
+    "label": "Inspect raw records for cached server members"
+  },
+  "LocalRoleDetail": {
+    "op": "detail",
+    "value": "role",
+    "label": "Inspect raw records for server roles with colors"
+  },
+  "LocalDmDetail": {
+    "op": "detail",
+    "value": "dm",
+    "label": "Inspect raw records for loaded direct message links"
+  },
+  "LocalPluginDetail": {
+    "op": "detail",
+    "value": "plugin",
+    "label": "Inspect raw records for community add-ons and authors"
+  },
+  "LocalReplyBrowse": {
+    "op": "browse",
+    "value": "reply",
+    "label": "Browse and filter replies and parent IDs"
+  },
+  "LocalReactionBrowse": {
+    "op": "browse",
+    "value": "reaction",
+    "label": "Browse and filter reaction totals per message"
+  },
+  "LocalPollBrowse": {
+    "op": "browse",
+    "value": "poll",
+    "label": "Browse and filter poll questions and choices"
+  },
+  "LocalAttachmentBrowse": {
+    "op": "browse",
+    "value": "attachment",
+    "label": "Browse and filter attachment links"
+  },
+  "LocalUploadBrowse": {
+    "op": "browse",
+    "value": "upload",
+    "label": "Browse and filter upload size and content type"
+  },
+  "LocalEmbedBrowse": {
+    "op": "browse",
+    "value": "embed",
+    "label": "Browse and filter embed titles and destinations"
+  },
+  "LocalTimestampBrowse": {
+    "op": "browse",
+    "value": "timestamp",
+    "label": "Browse and filter Discord dates in local time"
+  },
+  "LocalEditedBrowse": {
+    "op": "browse",
+    "value": "edited",
+    "label": "Browse and filter edited messages and edit times"
+  },
+  "LocalThreadBrowse": {
+    "op": "browse",
+    "value": "thread",
+    "label": "Browse and filter linked threads"
+  },
+  "LocalAuthorBrowse": {
+    "op": "browse",
+    "value": "author",
+    "label": "Browse and filter authors and their profile links"
+  },
+  "LocalProfileBrowse": {
+    "op": "browse",
+    "value": "profile",
+    "label": "Browse and filter profile cards with ID and creation date"
+  },
+  "LocalActivityBrowse": {
+    "op": "browse",
+    "value": "activity",
+    "label": "Browse and filter public activity details"
+  },
+  "LocalServerBrowse": {
+    "op": "browse",
+    "value": "server",
+    "label": "Browse and filter joined server links"
+  },
+  "LocalChannelBrowse": {
+    "op": "browse",
+    "value": "channel",
+    "label": "Browse and filter visible channel links"
+  },
+  "LocalRoomBrowse": {
+    "op": "browse",
+    "value": "room",
+    "label": "Browse and filter visible voice rooms with occupancy"
+  },
+  "LocalMemberBrowse": {
+    "op": "browse",
+    "value": "member",
+    "label": "Browse and filter cached server members"
+  }
+}

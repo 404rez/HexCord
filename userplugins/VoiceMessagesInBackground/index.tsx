@@ -6,7 +6,7 @@
  */
 import definePlugin from "@utils/types";
 import { Menu, showToast, UserStore } from "@webpack/common";
-import { attachmentUrl } from "../../prismdock/files11";
+import { attachmentUrl } from "../../hexcord/files11";
 let panel:HTMLElement|undefined;
 let audio:HTMLAudioElement|undefined;
 let active=false;

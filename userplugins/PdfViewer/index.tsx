@@ -5,7 +5,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 import definePlugin from "@utils/types";
-import { preview, type PreviewProps, useBlob } from "../../prismdock/files11";
+import { preview, type PreviewProps, useBlob } from "../../hexcord/files11";
 function View({ data, file }: PreviewProps) {
     const url = useBlob(data, "application/pdf");
     if (new TextDecoder().decode(data.slice(0, 5)) !== "%PDF-") return <p>Invalid PDF header.</p>;

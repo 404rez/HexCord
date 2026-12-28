@@ -1,0 +1,67 @@
+{
+  "AutoVaporwave": [
+    "Chat",
+    "Draft a fullwidth version of a message without changing ordinary outgoing messages.",
+    "Endcord"
+  ],
+  "Exporter": [
+    "Chat",
+    "Collect up to 50 messages in memory for a local JSON export.",
+    "Kernixcord"
+  ],
+  "FakeDeleteMessage": [
+    "Chat",
+    "Temporarily hide message text locally and restore it from another message.",
+    "nightcord"
+  ],
+  "DoNotLeak": [
+    "Chat",
+    "Blur chosen message text locally for screenshots. This does not remove the text.",
+    "Esharq"
+  ],
+  "FavouriteAnything": [
+    "Chat",
+    "Collect profiles, message links and attachments in a session favorites list.",
+    "Esharq"
+  ],
+  "ScheduledMessages": [
+    "Chat",
+    "Queue up to ten session drafts with a reminder. Insert ready drafts manually.",
+    "Equicord"
+  ],
+  "ReactionLogger": [
+    "Chat",
+    "Compare manual reaction count snapshots for up to 50 messages.",
+    "OpenCord"
+  ],
+  "FullUserInChatbox": [
+    "Chat",
+    "Draft the author\u2019s display name and profile link together.",
+    "Endcord"
+  ],
+  "AfkMode": [
+    "Chat",
+    "Prepare an away reply with a relative return time 30 minutes from now.",
+    "OpenCord"
+  ],
+  "NoNitroUpsell": [
+    "Chat",
+    "Hide promotional upsell panels and Try Nitro shortcuts.",
+    "Equicord"
+  ],
+  "AutoReply": [
+    "Chat",
+    "Choose an addressed reply template to insert in your draft.",
+    "TestCord"
+  ],
+  "AntiNickname": [
+    "Chat",
+    "Compare an author\u2019s server nickname, global display name and username.",
+    "Esharq"
+  ],
+  "TranslatePremium": [
+    "Chat",
+    "Open selected message text in Google Translate for Spanish, French, German or Japanese.",
+    "TestCord"
+  ]
+}

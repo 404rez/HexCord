@@ -7,7 +7,7 @@
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
 import { Button } from "@components/Button";
-import { links } from "../../prismdock/links12";
+import { links } from "../../hexcord/links12";
 import { React, useState } from "@webpack/common";
 const settings = definePluginSettings({
     height:{ type:OptionType.NUMBER, default:320, min:150, max:720, description:"Page height in pixels" }

@@ -2,7 +2,7 @@
 // Based on TestCord / GrammarFix by x2b. Copyright 2024–2026 Vendicated and contributors.
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
-import { composer } from "../../prismdock/composer";
+import { composer } from "../../hexcord/composer";
 
 const settings = definePluginSettings({
     capitalize: { type: OptionType.BOOLEAN, description: "Capitalize the beginning of each sentence.", default: true },

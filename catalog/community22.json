@@ -1,0 +1,1274 @@
+[
+  {
+    "name": "VoiceChannelBlacklist",
+    "kind": "Action",
+    "description": "Exclude matching lines from visible voice rooms with occupancy. Local message menu \u00b7 cached data only.",
+    "sha": "d53fd579167fda9278c688c3206495759a75ce262e94c35a79f23b1f04cbe85f",
+    "path": "abduallaf3-create/serocord/93d1b75dddd9d8cd0b0b66ef2432219c4776756b/mod-src/voicechannelblacklist/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChannelSearch",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in visible voice rooms with occupancy. Local message menu \u00b7 cached data only.",
+    "sha": "151616ac0509e26da19a570d495b2139521f32fbd76d850f7b891cbd8e064a85",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/nightcordplugins/voiceChannelSearch/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqsplitlargemessages",
+    "kind": "Action",
+    "description": "Split into draft-sized sections for large messages over 500 characters. Local message menu \u00b7 cached data only.",
+    "sha": "71d7f2ba2041c97182e18658963a802572e84967604b05b73e5d2236e4d31937",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-split-large-messages.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChannelLog",
+    "kind": "Action",
+    "description": "Keep session snapshots of visible voice rooms with occupancy. Local message menu \u00b7 cached data only.",
+    "sha": "d123d8e1d90aed52c50f8e08ba69df80dbfce140a1acb6aa1262c788f0ea970d",
+    "path": "lsstomas/buffcord/8c8b58bcec882df3a9a7557f139422c7a235d456/src/equicordplugins/voiceChannelLog/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StupidHighlighter",
+    "kind": "Action",
+    "description": "Highlight matching terms in messages matching a term. Local message menu \u00b7 cached data only.",
+    "sha": "3c8cdb07f5256b5bc1e463256c464fc3282efd179380fefd7eb38009a90d1269",
+    "path": "DobroSaBokja/StupidHighlighter/0391c41165a87a69cc5bcf21cc81e4c92e40927d/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageStatistics",
+    "kind": "Action",
+    "description": "Measure frequency and unique values for message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "bb14d7c74706a29f1ca0ac0eaa9bd1f4f30b40682fb95d994f847322aec1ead0",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/messageStatistics/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DisplayLargeMessages",
+    "kind": "Action",
+    "description": "Browse and filter large messages over 500 characters. Local message menu \u00b7 cached data only.",
+    "sha": "e552527ccb188cd672b708de54328396807ca16f0ad264d686e04dc293ad19fa",
+    "path": "VedanshGoenka/BetterDiscord_Plugins_Themes/3aa1c5a318948d16a92e304c85a480f80f3f9bd7/Plugins/DisplayLargeMessages/DisplayLargeMessages.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ScheduledMessage",
+    "kind": "Action",
+    "description": "Set session reminders for selected message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "f58b6b6373cd3dcb36e1e2d43fb6e58b165ee3b70e26050a9a9ce6b83fd23bf4",
+    "path": "Alex4923/BetterDiscordPlugins/02673a1a665b8b47287ed60bbf70c33d247f4a0e/Plugins/deprecated/ScheduledMessage/ScheduledMessage.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ActivityStatistics",
+    "kind": "Action",
+    "description": "Measure frequency and unique values for public activity details. Local message menu \u00b7 cached data only.",
+    "sha": "d811c8e77fb2ade8e6a8b5d15e3a4a478452e85846590e565083da2612b4999e",
+    "path": "rapnz/ActivityStatisticsPlugin/3b961183b1275221b09475e52b1fa2866b8b822b/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SendTimestamps",
+    "kind": "Action",
+    "description": "Prepare a draft with selected Discord dates in local time. Local message menu \u00b7 cached data only.",
+    "sha": "348610dff73d19a46ffe894d0821d7d09a9282714699bdb8c39f42868b3cd017",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/sendTimestamps/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UsernameHistoryplugin",
+    "kind": "Action",
+    "description": "Keep session snapshots of display names and handles. Local message menu \u00b7 cached data only.",
+    "sha": "b9dd9617096634c90b8b2cae1d7db84e4f4044be70e030cc74476f850cc2a622",
+    "path": "bns34/UsernameHistory/b652806b68ae1afe23ec8e0bba831fd468c465f5/UsernameHistory.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StatusCountdown",
+    "kind": "Action",
+    "description": "Set session reminders for selected visible author statuses. Local message menu \u00b7 cached data only.",
+    "sha": "4047ad50ca1c8f7d531bff98adeedc6fd23a955c718f8835b004e353de3beb62",
+    "path": "mochienya/vencordStatusCountdown/4c9edc0c40bd6d23b71dcc5e6d476a65bbfad433/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageHistoryplugin",
+    "kind": "Action",
+    "description": "Keep session snapshots of message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "5352fdfabea29790b0b0664b23dfe103ec68c74fd5ca5909aaf99df73b3fcf35",
+    "path": "SolarrXD/Message-History/08106c28cd428ac64777e81133e61925cd1e66b9/MessageHistory.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SendLargeMessages",
+    "kind": "Action",
+    "description": "Prepare a draft with selected large messages over 500 characters. Local message menu \u00b7 cached data only.",
+    "sha": "89315973544e0dccc9c082ead84b5b9052e9595e6ffecb17937de09a513d8367",
+    "path": "DJ-JR30/Rogue-Development/2fd802f04ee26e00885a963fac57ad39b19a639d/Themes/Staff%20Export/Plugin%20Used/SendLargeMessages.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqexportmessages",
+    "kind": "Action",
+    "description": "Export a JSON file of message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "77d08d59c995e4f2b515fc138d843cc941517f1d8937c874296279b9d7fbed23",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-export-messages.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "IgnoreActivities",
+    "kind": "Action",
+    "description": "Exclude matching lines from public activity details. Local message menu \u00b7 cached data only.",
+    "sha": "835b9ff6e48ca451c716c6d47c171d23553ca5f673d547e7946929b658d909d7",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/ignoreActivities/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ActivityTracker",
+    "kind": "Action",
+    "description": "Keep session snapshots of public activity details. Local message menu \u00b7 cached data only.",
+    "sha": "53ba3a9fd32cd5b7b315a879d806228ac41c9a2cb2e69a3578034230545ac049",
+    "path": "caffeinepx/activity-tracker-discord/c4a38f453e8a8afcf665c7d9eb63bcf4775ddc2a/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FirstMessage",
+    "kind": "Action",
+    "description": "Find each group\u2019s earliest entry for message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "4c29dfc131067d9cdff0846d48a4a30e9c1e53dfec7860b49423052648e362f4",
+    "path": "Distra-client/Distra-iOS/3fa2427b581e9e5ae5a06735b8a1c680e3de1fca/builtin-plugins/sources/aeongdesu__vdplugins/plugins/FirstMessage/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ImageToClipboard",
+    "kind": "Action",
+    "description": "Copy selected rows of image attachments and dimensions. Local message menu \u00b7 cached data only.",
+    "sha": "6ab6f56ab99ce47e344803576b038bc76290295d0292fe7b3840f535952f5559",
+    "path": "docentYT/BetterDiscord/2d6981f6388521ceb22e9251b70b3a0725836ee6/plugins/ImageToClipboard.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CountingPlugin",
+    "kind": "Action",
+    "description": "Count and rank numbers in chat. Local message menu \u00b7 cached data only.",
+    "sha": "4eb0fd843780db06dfc307382c6a015e001570d66ba0d7684751c34b7db3bcfe",
+    "path": "interesting746/counting-plugin/08ffd8fbca305edc13197930db97290525244feb/countPlugin/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageBookmarks",
+    "kind": "Collection",
+    "description": "Save session selections of message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "e8b3247bb6966885402de55766c710e4c831b2fc74c9a354858a81912aad05ac",
+    "path": "jericjan/DiscordMessageBookmarks/37c7f0a6564d1b928ff4a4982385171407ff8a44/MessageBookmarks.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SortReactions",
+    "kind": "Action",
+    "description": "Arrange alphabetically or numerically by reaction totals per message. Local message menu \u00b7 cached data only.",
+    "sha": "65a6bc1b83fcaf80b335a3eb397e7e7f0fcac51fe5d35793c2474aa2e7628bdb",
+    "path": "kisamedevv/Devcord/f7e094b15cabb140079f1216295d2c25ede0d5da/src/plugins/SortReactions/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ProfileWatcher",
+    "kind": "Action",
+    "description": "Notify on changes to profile cards with ID and creation date. Local message menu \u00b7 cached data only.",
+    "sha": "497dcb8301e28d3c1e573c8aa5fa91bcfd23adab07b0019a8ff978b2eb83548f",
+    "path": "notjacobwashere/ProfileWatcher/938a4ca579137606677b4af13913792332b1cb76/profileWatcher.desktop/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageManager",
+    "kind": "Action",
+    "description": "Pick, reorder and combine message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "1ba7fb61ca36498c5f62cd495d160778c0427aa3092c52fcb6400a1e877130a6",
+    "path": "Omar-Ayman-Ali/vencord-message-manager/642e867f4dca4c1cb6398b25f1f3c58493defc23/messageManager/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqspotifysharecommands",
+    "kind": "Action",
+    "description": "Prepare a draft with selected Spotify tracks and albums. Local message menu \u00b7 cached data only.",
+    "sha": "70d808c7b87165422e2209140202eb0e557c13e81ce501c73a1a9f91ba14b993",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-spotify-share-commands.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "KRPChannelTracker",
+    "kind": "Action",
+    "description": "Keep session snapshots of visible channel links. Local message menu \u00b7 cached data only.",
+    "sha": "e8619b0325118e70cbb519e02e9bf190e9d2155634583e44e23db0c16ef2b27d",
+    "path": "skrilax91/BetterDiscord-Plugins/aade2ac3d39e082d2ae35588085794283d6a66b8/Plugins/KRPChannelTracker/KRPChannelTracker.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MemberCounter",
+    "kind": "Action",
+    "description": "Count and rank cached server members. Local message menu \u00b7 cached data only.",
+    "sha": "3a5f4b06082a9f1142113028c1d551e3083edf5872c92e7eb5977cc58895da85",
+    "path": "SyndiShanX/Better-Discord-Plugins/cbc23e36710d913c267800a7aae9e29a296ff3f4/MemberCounter/MemberCounter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NcPreviewMessage",
+    "kind": "Action",
+    "description": "Browse and filter message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "19927ff590a34a33d3bb88a5368d085b3fa32da7aec8a13498d21579dffeb161",
+    "path": "Ernest1101/Sudocord/00f14302b13e0bfa57afc03f7ea4a286748d6fc9/src/nightcordplugins/previewMessage/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterChannelSearch",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in visible channel links. Local message menu \u00b7 cached data only.",
+    "sha": "440962609a2a9c7d22f5d863942459744715bbab38d0e8e5a00445b2354b8c6b",
+    "path": "FireySnowman/betterChannelSearch/7ba811b5713eb887f7a23972b15867f05037f7c9/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReactionTracker",
+    "kind": "Action",
+    "description": "Keep session snapshots of reaction totals per message. Local message menu \u00b7 cached data only.",
+    "sha": "e4408d859c2543259d865a30d613ee0064fc28439491c379955148426cdeff21",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/ReactionTracker/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendFolders",
+    "kind": "Collection",
+    "description": "Organize into session folders for friend list with status. Local message menu \u00b7 cached data only.",
+    "sha": "0efa1c30a560629e4c4ca0e968f18ba7ae03a3f9c6924962ab343c2f634659e9",
+    "path": "nekoshinajun/FriendFolders/a816a75b6bbc572beaa948cfbfb41a532e7442f3/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ClickToCopyUsername",
+    "kind": "Action",
+    "description": "Copy selected rows of display names and handles. Local message menu \u00b7 cached data only.",
+    "sha": "09a817ecb011c48d03c8fb945f3943155b504c407090e769288a1719ec066ab7",
+    "path": "QWERTxD/BetterDiscordPlugins/717e9b711723c535157e3227b28ef24d44eaa105/ClickToCopyUsername/ClickToCopyUsername.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqdownloadallattachments",
+    "kind": "Action",
+    "description": "Export a JSON file of attachment links. Local message menu \u00b7 cached data only.",
+    "sha": "1cd6c07fdf7811a6d0aa260ef35a8a69052b3bf6f19e5823f5b3d2fdc282c9f2",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-download-all-attachments.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceHistory",
+    "kind": "Action",
+    "description": "Keep session snapshots of current voice participants. Local message menu \u00b7 cached data only.",
+    "sha": "bed7b1e7b26b399754a241e69486360db72fec844aef88ad5bc206d98d979d19",
+    "path": "1posix/discord-voice-history/5670ad97a9e4e0c521e46017e8fd4dfa3b3c2944/VoiceHistory.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SaveProfile",
+    "kind": "Collection",
+    "description": "Save session selections of profile cards with ID and creation date. Local message menu \u00b7 cached data only.",
+    "sha": "e3824f23c8b228b26596ca91c98211f4b662b821dc5234f20603db6f9ed56080",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/nightcordplugins/SaveProfile/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyStickerLinks",
+    "kind": "Action",
+    "description": "Copy selected rows of sticker IDs and names. Local message menu \u00b7 cached data only.",
+    "sha": "4be71d56478d92ed8b72c8e31e1393ba0878b5824b76f841746e7973fd424263",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/copyStickerLinks/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerListIndicators",
+    "kind": "Action",
+    "description": "Notify on changes to joined server links. Local message menu \u00b7 cached data only.",
+    "sha": "e1a3319171dbcfaa5a6b6899fef2896b68d281ef2df075adf98c30c81df9a0f4",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/serverListIndicators/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerSearch",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in joined server links. Local message menu \u00b7 cached data only.",
+    "sha": "16292db7880f2093e69257d9866ceb31619a97fe714c589e6335232af1c67f44",
+    "path": "docentYT/BetterDiscord/2d6981f6388521ceb22e9251b70b3a0725836ee6/plugins/ServerSearch.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "KeywordNotifications",
+    "kind": "Action",
+    "description": "Notify on changes to messages matching a term. Local message menu \u00b7 cached data only.",
+    "sha": "e1853cc5c072235c37a4ef4f14c83a7266d72e898d26cf1bcdade7079b752e43",
+    "path": "GoldenChrysus/BetterDiscordPlugins/104dd222d691db87669a58c538edea71a842b1b2/plugins/KeywordNotifications/KeywordNotifications.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StreamWatcherIndicator",
+    "kind": "Action",
+    "description": "Notify on changes to active screen shares in your call. Local message menu \u00b7 cached data only.",
+    "sha": "155b82816de96b1ede2734cd7dc22a6d18003cb8dcbb67d0c53e18720e508c2e",
+    "path": "IAmSympathy/EquicordCustomPlugins/b731f55e285a832b01fd58e17f39f9c9513994d2/streamWatcherIndicator/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerBackup",
+    "kind": "Action",
+    "description": "Export a JSON file of joined server links. Local message menu \u00b7 cached data only.",
+    "sha": "5aebe11bea3d673e3fdd07a8962f1164585358368d372dfa16216fd6be1fc876",
+    "path": "kanvekin/Kernixcord/ea050618a453b23fbed23aacc2f24125647e2649/src/kernixcordplugins/serverBackup/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DisplayNotifsplugin",
+    "kind": "Action",
+    "description": "Browse and filter recent incoming posts. Local message menu \u00b7 cached data only.",
+    "sha": "e1534a2a22b5e69eda744c71f6b45f61ebc20d76f3036fe5eed9ea17f5b39af2",
+    "path": "KiriKaz/DisplayNotifs/67a7ae8583b2e50221cee68c202e77c6f8b0e9d7/dist/DisplayNotifs.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelNotes",
+    "kind": "Collection",
+    "description": "Annotate session selections of visible channel links. Local message menu \u00b7 cached data only.",
+    "sha": "474cd53668619afca058200323cba3b0b9d4d98bbdaf8f329ca77c028f0ee79f",
+    "path": "kisamedevv/Devcord/f7e094b15cabb140079f1216295d2c25ede0d5da/src/plugins/channelNotes/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StickerPaste",
+    "kind": "Action",
+    "description": "Prepare a draft with selected sticker IDs and names. Local message menu \u00b7 cached data only.",
+    "sha": "f03ae337ef1c232ea1860a31612a6e600556bba4e1cce9497b08f5f46b26d065",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/stickerPaste/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SaveStatus",
+    "kind": "Collection",
+    "description": "Save session selections of visible author statuses. Local message menu \u00b7 cached data only.",
+    "sha": "1531f12dff234b989e7de0c93e4e563aeb5abe286c54cd30a207656af086cafa",
+    "path": "anytarseir67/SaveStatus/cef96dcf8406370323c3f9946541ba0d8d87f9e9/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "AdvancedFriendList",
+    "kind": "Action",
+    "description": "Browse and filter friend list with status. Local message menu \u00b7 cached data only.",
+    "sha": "e1223f0e5d0343db00599ac25a984778353e752d9df0fb1dc70e40b5b980070e",
+    "path": "Kaerion0/advancedFriendList/c8383421847a687c1e806bbaa84594fec2478727/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageTags",
+    "kind": "Collection",
+    "description": "Annotate session selections of message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "96a68c213c7c094ddb1b21a2ba626a1ddca900f67d6e6b313e4f636f6b3669f1",
+    "path": "kisamedevv/Devcord/f7e094b15cabb140079f1216295d2c25ede0d5da/src/plugins/MessageTags/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GreetStickerPicker",
+    "kind": "Action",
+    "description": "Pick, reorder and combine sticker IDs and names. Local message menu \u00b7 cached data only.",
+    "sha": "6ee8de50d7c962e0f11439169fabd233d8936c4f5258b03bd825d7914ecf7f27",
+    "path": "LostMorality/cordmuffin/61f8220837166d1c3adc789c91dc8d8aa8017836/custom-creations/greetStickerPickerPlus/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MessageNotifier",
+    "kind": "Action",
+    "description": "Notify on changes to message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "0f1f8efc77a14de840964163e50dc150ed1325d8f90f4e7b930147f80c28a867",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/equicordplugins/messageNotifier/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "NewUserIndicator",
+    "kind": "Action",
+    "description": "Notify on changes to authors and their profile links. Local message menu \u00b7 cached data only.",
+    "sha": "1e383702a5d04ab4f27722ec94ba7bced8fc75053a8e26957037b678ffc1b599",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/newUserIndicator/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ProfileInsight",
+    "kind": "Action",
+    "description": "Measure frequency and unique values for profile cards with ID and creation date. Local message menu \u00b7 cached data only.",
+    "sha": "195f331aa016ba0afc77f532982e590c27a2255a65282555cd3d1677b78c8588",
+    "path": "PANHAVORN22/ProfileInsight/62afeb0ea4babc4e546c8c5f00ff359cc98225cd/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceServerIndicators",
+    "kind": "Action",
+    "description": "Notify on changes to current voice participants. Local message menu \u00b7 cached data only.",
+    "sha": "468b909bf4918de09ff089152e28a5b7b139a903acc37163e9ed85a06cf27774",
+    "path": "Richardant/vesktop-plugins/a6bcc87f861dc5a8aedd68ec0b58739f2cfa84f9/plugins/voiceServerIndicators/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqcopyusermention",
+    "kind": "Action",
+    "description": "Copy selected rows of mentions. Local message menu \u00b7 cached data only.",
+    "sha": "c1a7aa8491af9388c98748225c2cfd389c94bb8c9ff186d54e70ae693df9f7ee",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-copy-user-mention.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqguildpickerdumper",
+    "kind": "Action",
+    "description": "Pick, reorder and combine joined server links. Local message menu \u00b7 cached data only.",
+    "sha": "f1615eb493e3fb13528df3e122fed9602aa882e02e04436742d1885aeda82122",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-guild-picker-dumper.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqrandomvoice",
+    "kind": "Action",
+    "description": "Draw random entries from current voice participants. Local message menu \u00b7 cached data only.",
+    "sha": "d92da5031b2c867fca5c4d2ffd83842cd0330d99ac8a221271980f711e7b3094",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-random-voice.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceNarratorNatural",
+    "kind": "Action",
+    "description": "Read aloud with a local voice for current voice participants. Local message menu \u00b7 cached data only.",
+    "sha": "b36a65804f53c83027b05aeda87d1ac65526eefcfcaa3cb015e683310fa61f7f",
+    "path": "srmooon/VoiceNarratorNatural/98692b55e452f2e7d420fad809e7f3cfc1cf589f/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SearchReply",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in replies and parent IDs. Local message menu \u00b7 cached data only.",
+    "sha": "ad2277833ce1171414a8675e89c875fdd0a38e5a79a81f2be7be3684340f1169",
+    "path": "t0linixer/vencord-plugins/f6576e1fc29ecd232a1685c3e230d76ccc1d7a7e/src/plugins/searchReply/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendNotifications",
+    "kind": "Action",
+    "description": "Notify on changes to friend list with status. Local message menu \u00b7 cached data only.",
+    "sha": "85decee27fb8fe142867b5513393d377ff3298b06e34791752d14dfb35e5228e",
+    "path": "3n3scan/DiscordTools/3757b083891c37af90692ae8561e3580be3e486c/BetterDiscord-Addons/plugins/FriendNotifications.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SimplifiedProfileNotes",
+    "kind": "Collection",
+    "description": "Annotate session selections of profile cards with ID and creation date. Local message menu \u00b7 cached data only.",
+    "sha": "608e569c61114938825d8f7f686003d5d7419733540a338a765feb9140f55e0f",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/simplifiedProfileNotes/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqvoicestats",
+    "kind": "Action",
+    "description": "Measure frequency and unique values for current voice participants. Local message menu \u00b7 cached data only.",
+    "sha": "85e681c09bdb1f135357bbe24f62e17672f57042d73476a60ca3b477a72cb55d",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-voice-stats.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ActiveMembersFilterplugin",
+    "kind": "Action",
+    "description": "Exclude matching lines from cached server members. Local message menu \u00b7 cached data only.",
+    "sha": "9ea5aa749b71c8d03e1e872f242a0a5eb5c1a8131926648f2ac035fc7d90af01",
+    "path": "TheRealestNwah/ActiveMembersFilter/1139cada44d441128b50537bd94489fb224a1be2/ActiveMembersFilter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CodeShelf",
+    "kind": "Collection",
+    "description": "Organize into session folders for fenced code snippets. Local message menu \u00b7 cached data only.",
+    "sha": "268529b26caddc7ea2ee7f5549cb6020ddc637aed2c08d8d6f4d8ca5a0df60c5",
+    "path": "wazards123/Sunnycord/57405ccb170377040a4ca0e16b1533fa257790c5/src/plugins/codeShelf/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RoleSearch",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in server roles with colors. Local message menu \u00b7 cached data only.",
+    "sha": "f06c2b6ff8234a7b10fcfa03229de63fecf24c2bde0cf2e8650482cb482e9f18",
+    "path": "honzasa/role_search_betterdiscord_plugin/476c15748332d30b13f7beff8252c7ebddc0d612/RoleSearch.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceMessagesPlus",
+    "kind": "Action",
+    "description": "Keep session snapshots of voice notes and durations. Local message menu \u00b7 cached data only.",
+    "sha": "c2d983bf8d081a241f298160f2bce02197693b8f6804944df1e4e71ed555fc7d",
+    "path": "JirkaachS/VoiceMessagesPlus/11df75cb90e3e6c3882619e58d3f2bef3c45cbd4/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DraftManager",
+    "kind": "Action",
+    "description": "Pick, reorder and combine drafts in visible server channels. Local message menu \u00b7 cached data only.",
+    "sha": "2f4713edbfea83f7cc823f9f207a98dae602420db3c37049d3d975cf6b39ca91",
+    "path": "lvmmkkj/draftManager/8d487b9582894768aca4ab52042f5c9cd58363db/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReorderAttachments",
+    "kind": "Action",
+    "description": "Arrange alphabetically or numerically by attachment links. Local message menu \u00b7 cached data only.",
+    "sha": "0057254aef020218e0ed5c8cc785096f424bd33f78739f1675aef2e9d53d8c0f",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/ReorderAttachments/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "WebcamStartNotifier",
+    "kind": "Action",
+    "description": "Notify on changes to video participant names. Local message menu \u00b7 cached data only.",
+    "sha": "fcd92ad0977fb344a8f82f3a27064ce6c278c92030d88925307efc502f1bcce0",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/webcamStartNotifier/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BlacklistEmojis",
+    "kind": "Action",
+    "description": "Exclude matching lines from custom emoji links. Local message menu \u00b7 cached data only.",
+    "sha": "9dfcae43088124ac4da87077d18cc366a83ead1a3eb0077a393f0818b89b1d0d",
+    "path": "Nekupaska/BlacklistEmojisBD/5701c78f2665904119fec93972ac2e0f217febe3/BlacklistEmojis.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqshowbadgesinchat",
+    "kind": "Action",
+    "description": "Browse and filter public user flag numbers. Local message menu \u00b7 cached data only.",
+    "sha": "1a6e4f899923681568cea4997889d9d580c92e3375db3b25fc91f49410041e3c",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-show-badges-in-chat.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Equservoiceshow",
+    "kind": "Action",
+    "description": "Browse and filter current voice participants. Local message menu \u00b7 cached data only.",
+    "sha": "8e0ee267dd189f22b389abb00c9438e882b3e9f9b724735b9cf956938b7caab1",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-user-voice-show.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "YouTubePanelplugin",
+    "kind": "Action",
+    "description": "Browse and filter YouTube videos. Local message menu \u00b7 cached data only.",
+    "sha": "0018e8331b209711ff2e9624f6e5d4b849b3a1e23c3af0a9b3ce7c7f222761f5",
+    "path": "Taschid/YouTubePanel/b85615b2e01053c5784dcce4ed635bcb9efa8ca7/YouTubePanel.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "KeywordTracker",
+    "kind": "Action",
+    "description": "Keep session snapshots of messages matching a term. Local message menu \u00b7 cached data only.",
+    "sha": "a2adc5f165940a433242467d9db5f1e4c9c41323766c20e356171116225fd0a3",
+    "path": "ZerocuCodes/KeywordTrackerWithNav/38a4463aa63ec0c6520b1bedab50325391643285/KeywordTracker.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifCollections",
+    "kind": "Collection",
+    "description": "Organize into session folders for GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "ce39d25dfc5a2dbe51ea6bc64e0dcca07c45fe0c938ec94e366bef792aed90d7",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/gifCollections/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerInfo",
+    "kind": "Action",
+    "description": "Inspect raw records for joined server links. Local message menu \u00b7 cached data only.",
+    "sha": "e9188485ac7a98dcf2cbe3d7459a8e1c7f29232f8e12d0bd62c04b9cbfad22d7",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/serverInfo/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SortFriends",
+    "kind": "Action",
+    "description": "Arrange alphabetically or numerically by friend list with status. Local message menu \u00b7 cached data only.",
+    "sha": "f6c64e208e011ed223dee3fb3efda87290aa9004fd9c96ba4295f16409e81e29",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/sortFriendRequests/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LocalMuteManager",
+    "kind": "Action",
+    "description": "Pick, reorder and combine participant mute states. Local message menu \u00b7 cached data only.",
+    "sha": "667bdbe2e92a50ee1c4be4b457b5f9d03d9595587ba4ddb837128de6590bfed6",
+    "path": "decoowsc/LocalMuteManager/47d9c8a37c913ba324f0993b88c937cd1197a734/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceServerInfo",
+    "kind": "Action",
+    "description": "Inspect raw records for current voice participants. Local message menu \u00b7 cached data only.",
+    "sha": "650233430e329fd4cc256f049b85aa83fa4c27547ee6b0ef081080362533ea02",
+    "path": "kanvekin/Kernixcord/ea050618a453b23fbed23aacc2f24125647e2649/src/kernixcordplugins/voiceServerInfo/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StatusWatch",
+    "kind": "Action",
+    "description": "Notify on changes to visible author statuses. Local message menu \u00b7 cached data only.",
+    "sha": "fa5bbd4d7ff47f443c29228387796339198742e401740dac764f67c570ef70e8",
+    "path": "KittyCord-Production/Kittycord/348ae0245b25605dae4f9f0faf695a91ee24539e/src/kittycordplugins/statusWatch/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerDiff",
+    "kind": "Action",
+    "description": "Compare snapshots of joined server links. Local message menu \u00b7 cached data only.",
+    "sha": "d5f4dab97a509534fac75f9ae7a59d5c7f44ebdb00d756ffa996ca34ccbaa472",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/serverDiff/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserPopoutImagePaste",
+    "kind": "Action",
+    "description": "Prepare a draft with selected image attachments and dimensions. Local message menu \u00b7 cached data only.",
+    "sha": "945cfa47ecccf6db16657615911175b9cdfb0b7906ac3b372427f5f62276762f",
+    "path": "mistaquame/UserPopoutImagePaste/1777786f00c7357f6103551cb8b30390927678b1/userPopoutImagePaste/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatAliases",
+    "kind": "Collection",
+    "description": "Annotate session selections of server aliases. Local message menu \u00b7 cached data only.",
+    "sha": "dccdedfa144dc73794f5258c18b418fa03f60060d68a3a15d520c243984de907",
+    "path": "mwittrien/BetterDiscordAddons/0cff27885dce47c76e9d1d1f2b61feb266a7ca1b/Plugins/ChatAliases/ChatAliases.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelAlertPro",
+    "kind": "Action",
+    "description": "Notify on changes to visible channel links. Local message menu \u00b7 cached data only.",
+    "sha": "a787f216d867b032d8d28426f291135ce1c49d51dd85432fbb2a19659e398d3e",
+    "path": "snezkovdev/ChannelAlertPro-BetterDiscord-Plugin/204cdf801ee61058c8c87496f127e7857a25d297/ChannelAlertPro.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReactionNotificationsplugin",
+    "kind": "Action",
+    "description": "Notify on changes to reaction totals per message. Local message menu \u00b7 cached data only.",
+    "sha": "1094a978fbed1d8ea545462e05850e8de17349b26a00c88539492adfe9b59008",
+    "path": "TjanL/ReactionNotifications/f8622e07d89e5a9d4d8c91571aab6bf52fc9361a/ReactionNotifications.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChannelCounter",
+    "kind": "Action",
+    "description": "Count and rank visible channel links. Local message menu \u00b7 cached data only.",
+    "sha": "117addd449d3e2cd565b6d415a3a8c4059fce396c2da4c5ac59bee597156b60f",
+    "path": "ToxicMaggot/ChannelCounter-Plugin/84707994400794e8528ecab761c6f6a223d1c082/Main.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GIFBlacklist",
+    "kind": "Action",
+    "description": "Exclude matching lines from GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "dbd22757b2123075c2d542250a840077d28701e2dd47c17a9200b068d11f4b8a",
+    "path": "Unalphabetical/Equicord-Plugin/625006b9f2cb846abd705d6f4a6725e63430ff1c/gifBlacklist/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifRoulette",
+    "kind": "Action",
+    "description": "Draw random entries from GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "27aca56d2e643bc89ad21647d620bddf27ea309ca88b1001fd295ee35f09bd8f",
+    "path": "Distra-client/Distra-iOS/3fa2427b581e9e5ae5a06735b8a1c680e3de1fca/builtin-plugins/sources/OTKUSteyler__GifRoulette/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SearchLink",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in web addresses. Local message menu \u00b7 cached data only.",
+    "sha": "fedc0c683e91c311f61f08890e371f91d646135cd416e0608092d65383a8778d",
+    "path": "Distra-client/Distra-iOS/3fa2427b581e9e5ae5a06735b8a1c680e3de1fca/builtin-plugins/sources/meqativ__dumsane/plugins/SearchLink/index.js",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "RoleManager",
+    "kind": "Action",
+    "description": "Pick, reorder and combine server roles with colors. Local message menu \u00b7 cached data only.",
+    "sha": "911081e88d13b2ff0f4dcdfc6bbe697e21c53fbb2ce218dc2674bb7e47717176",
+    "path": "doldol22312/rolemanager/f3413c9a5581b25a0e25ffedb732a7a8466c798d/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifOrganizer",
+    "kind": "Action",
+    "description": "Arrange alphabetically or numerically by GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "b2f64d01a049d0107cfee2676cd9e77a23915aad5bc296178ff823a510ed482a",
+    "path": "iSnuggs/vencord-gif-organizer/d378eece9251492ec1fb8d41a043c0da7c03a6e0/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ServerPinner",
+    "kind": "Collection",
+    "description": "Save session selections of joined server links. Local message menu \u00b7 cached data only.",
+    "sha": "ab2ef21d1beb99fb6cd5158e9ec2faf8375a95ee35e046b5445f62acecebd7fd",
+    "path": "kanvekin/Kernixcord/ea050618a453b23fbed23aacc2f24125647e2649/src/kernixcordplugins/serverPinner/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LocalChatExport",
+    "kind": "Action",
+    "description": "Export a JSON file of channel transcript with times. Local message menu \u00b7 cached data only.",
+    "sha": "6a15a597803dd7383eafb94964c0d236fb723b7d773a73578d9a4d8dcd452bbf",
+    "path": "rvelabs/vencord-local-chat-export/5be17bb60aff67c54bfe8c257df9bfb8b543fdd1/chatExport.desktop/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqshowrolesinchat",
+    "kind": "Action",
+    "description": "Browse and filter server roles with colors. Local message menu \u00b7 cached data only.",
+    "sha": "8ab4c2d518db08a6e45554bc0816d3020fe33841f75d3a29c0c3815bd722cd53",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-show-roles-in-chat.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqviewicons",
+    "kind": "Action",
+    "description": "Browse and filter available server icons. Local message menu \u00b7 cached data only.",
+    "sha": "1a354da57447ca132aa7c74c0e294be5240b05845120338a7a1e584bd6090d63",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-view-icons.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SendEmbeds",
+    "kind": "Action",
+    "description": "Prepare a draft with selected embed titles and destinations. Local message menu \u00b7 cached data only.",
+    "sha": "6645622d1a0126600d64226f82ec3ed369d1b5e1470c69d45a111a49e070faba",
+    "path": "silentgabi/BetterDiscord-Embeds/761f8b10b3c4948b967b86a053df041e2f893b41/SendEmbeds.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StreakTracker",
+    "kind": "Action",
+    "description": "Keep session snapshots of distinct posting days per author. Local message menu \u00b7 cached data only.",
+    "sha": "2615394631e9ae2c388ac3b05b89c9b67890aadeb39991f095fed11df7f84737",
+    "path": "TermitJs/Streak-Tracker-for-Discord/11362df3edb1b5cb3d86429f6f60edc8a1ca92e5/StreakTracker.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PluginBrowser",
+    "kind": "Action",
+    "description": "Browse and filter community add-ons and authors. Local message menu \u00b7 cached data only.",
+    "sha": "8a6d911ea056c6740252b431416567ec429b1430a7c8da1eca1696bf6a208533",
+    "path": "vd-plugins/proxy/a86d065df483c3e142e6af70e80c55198b00e9dc/vendetta.nexpid.xyz/plugin-browser/index.js",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StickyNotes",
+    "kind": "Collection",
+    "description": "Annotate session selections of checklist and reminder lines. Local message menu \u00b7 cached data only.",
+    "sha": "2013aa8f9e0e7957db0474453e030280c1c4b2c165c1ab68136a815a39243641",
+    "path": "vSake-clean/vencord-StickyNotes/e6e0becf65fd5d6db423e1fb70a97f7c202de53a/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SmartPingFilters",
+    "kind": "Action",
+    "description": "Exclude matching lines from messages addressing you. Local message menu \u00b7 cached data only.",
+    "sha": "228be46e46901a8f638f7573b3a925b4cc3b6af8c7f91ce707a4156e95d377da",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/nightcordplugins/smartPingFilters/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FileViewer",
+    "kind": "Action",
+    "description": "Browse and filter filenames and sizes. Local message menu \u00b7 cached data only.",
+    "sha": "913c7efa4c46298089aea8e3e079d83c1e2f68fd0f2623706224b01eba03776e",
+    "path": "999jtn/Better-Discord-Updated-Plugins/f0908653ffda52b6c476c6972e6dcaf02725e712/FileViewer.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SlashFavorites",
+    "kind": "Collection",
+    "description": "Save session selections of command-like lines. Local message menu \u00b7 cached data only.",
+    "sha": "381ee4b42d0495fe9ec0f5bbc38024daed136a674ee25511bce02c967b9c6c6c",
+    "path": "A9RASH/favouritecommands/472f0e49618c3c16827883bb7a4c38b604692524/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MentionCount",
+    "kind": "Action",
+    "description": "Count and rank mentions. Local message menu \u00b7 cached data only.",
+    "sha": "9a0920024bdc198b3a045d6375bd9eef635024cbd6f91f36ceabd1f2821a0160",
+    "path": "Juby210/mention-count/c33133e2891ca7c7e83e8ad52a8d792730d896a8/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FastGifPicker",
+    "kind": "Action",
+    "description": "Pick, reorder and combine GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "b1fa0f9f7e9c0b98d7016a3fe701afbad4dd636b6f8a55cb876dd8cf6ee7e9e0",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/FastGifPicker/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyMediaLink",
+    "kind": "Action",
+    "description": "Copy selected rows of embedded media links. Local message menu \u00b7 cached data only.",
+    "sha": "9d621537e806efec6ad3b367c68ca8adc79b4baa8ff5326f16116030e4765bfa",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/copyMediaLink/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MutualFinder",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in shared servers with this author. Local message menu \u00b7 cached data only.",
+    "sha": "91ceb08d11d5622353222bc09226d5fc5b50650f1a50033ab3e498ff104f9abf",
+    "path": "randomguy6407/MutualFinder/4623a735406117e05163987426ed2b536eb4c99e/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Eqmoreusertags",
+    "kind": "Collection",
+    "description": "Annotate session selections of authors and their profile links. Local message menu \u00b7 cached data only.",
+    "sha": "80d72719439e2b009c7f1b9ab43f93cb9e1698b963a81ddbcc73dd9b19690ce1",
+    "path": "ShinyUmbreonn/sunbird-equicord-plugins/d246b9073072141e42664763fc9c336e44c943f7/dist/eq-more-user-tags.js",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StaffTag",
+    "kind": "Collection",
+    "description": "Annotate session selections of cached members with staff-like role names. Local message menu \u00b7 cached data only.",
+    "sha": "7598b2d9de560bf7d47592f7afb1c3a1d593af34485000129a7def7c805d1cdb",
+    "path": "3n3scan/DiscordTools/3757b083891c37af90692ae8561e3580be3e486c/BetterDiscord-Addons/plugins/StaffTag.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DragFavoriteEmotes",
+    "kind": "Collection",
+    "description": "Save session selections of custom emoji links. Local message menu \u00b7 cached data only.",
+    "sha": "163a28ed871d63eed36a37ed16ddcbe8c8694a1d8c120964b8bbbbdd24ceb4af",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/dragFavoriteEmotes/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavoriteMedia",
+    "kind": "Collection",
+    "description": "Save session selections of embedded media links. Local message menu \u00b7 cached data only.",
+    "sha": "1fed12b27edf39e95a6566643a843ed44ab69203a19301b40db8e7e6b106e5c0",
+    "path": "AstroLopitecus123/FavoriteMedia-Vencord/03f81df6246ea080c6dc2d04d56bbca8e3374017/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShareMedia",
+    "kind": "Action",
+    "description": "Prepare a draft with selected embedded media links. Local message menu \u00b7 cached data only.",
+    "sha": "be5aa159ec143519876c79c11a85c649fddc3d733114e7e72b6fee6a75332c5c",
+    "path": "CalvBot/vencord-share-media/8dae4253ad8108c232a4ebba2b132efb1a408f65/src/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ToDoList",
+    "kind": "Action",
+    "description": "Browse and filter checklist and reminder lines. Local message menu \u00b7 cached data only.",
+    "sha": "7fac1e8c2ba2f5b4276829625a75d31830df38e3919c0bf0a13f5067510de972",
+    "path": "DevEvil99/ToDoList-BetterDiscord-Plugin/6536b50d6bea9913b0ad4e79bc9ba0758de42439/ToDoList.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FavoriteGifBackup",
+    "kind": "Action",
+    "description": "Export a JSON file of GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "9252a48951ebfa4b7b5bbe8482b6da941f7dd06e798be894587aab7db3ae7b19",
+    "path": "iSnuggs/vencord-favorite-gif-backup/067abf69d2010fc45f5af9785be0de7e84973195/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "UserTracker",
+    "kind": "Action",
+    "description": "Keep session snapshots of authors and their profile links. Local message menu \u00b7 cached data only.",
+    "sha": "090f465d14c2f36525796a88c50a72ad5838b9ae2b0f77f2d37f81fbf46864e1",
+    "path": "Kingof3O/user-tracker/0430209f36c9f8d3e0f9df0db6cf2b0ae95a0c9d/src/userplugins/userTracker/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DraftList",
+    "kind": "Action",
+    "description": "Browse and filter drafts in visible server channels. Local message menu \u00b7 cached data only.",
+    "sha": "c12a6f8753a99bea4423cf496e110029413c7200c9c9cb58ce9e27548f3fd988",
+    "path": "kisamedevv/Devcord/f7e094b15cabb140079f1216295d2c25ede0d5da/src/plugins/draftList/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "WordCount",
+    "kind": "Action",
+    "description": "Count and rank words of four or more characters. Local message menu \u00b7 cached data only.",
+    "sha": "02ef78060be36dd34313cdb639e554b24ebeacc359d708bf2c56925fca753518",
+    "path": "kisamedevv/Devcord/f7e094b15cabb140079f1216295d2c25ede0d5da/src/plugins/wordCount/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Userinfo",
+    "kind": "Action",
+    "description": "Inspect raw records for authors and their profile links. Local message menu \u00b7 cached data only.",
+    "sha": "7346377bb16ae724f46b776b98c3a24f23ca4d30149f320186c626099f3e33ca",
+    "path": "nab138/EnmityPlugins/b3bf06885d39781ef1faca955a7232fd1cc38dd8/Plugins/userinfo/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "MultiMessageCopy",
+    "kind": "Action",
+    "description": "Copy selected rows of message text with jump links. Local message menu \u00b7 cached data only.",
+    "sha": "44a95afbeadb728b3f1f4eb0a10d71eb82b9fd150fa6e15d5abb456faa8177d5",
+    "path": "tsx-awtns/MultiMessageCopy/84878a6c26ee4e185b399e6e8b1628b04103fe2e/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterGifSearch",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "8e810b29b37fdd0014f826df3d85f2437afb75733be6c9de36062a1633e9380c",
+    "path": "veronoicc/vencord-plugins/df79b92e3b9f538af65b5b6a5cb6021e2cbcd520/BetterGifSearch/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CopyUserURLs",
+    "kind": "Action",
+    "description": "Copy selected rows of authors and their profile links. Local message menu \u00b7 cached data only.",
+    "sha": "22cbadb1a4962952a14cb15f597dd717a8dd59412f0a8cd6666ffa2626f1cdbd",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/copyUserURLs/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FriendTags",
+    "kind": "Collection",
+    "description": "Annotate session selections of friend list with status. Local message menu \u00b7 cached data only.",
+    "sha": "71b69dba248baa88cf986f21099564a9b9706cdab78fa894bac40e6ed2460d95",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/friendTags/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CustomRPCShare",
+    "kind": "Action",
+    "description": "Prepare a draft with selected public activity details. Local message menu \u00b7 cached data only.",
+    "sha": "0eaf4e865d41117cde564ecd9e802e7f9b623f2fc3d0d087f3f124ba1c45ca79",
+    "path": "LostMorality/cordmuffin/61f8220837166d1c3adc789c91dc8d8aa8017836/custom-creations/customRPCShare/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BoostCounts",
+    "kind": "Action",
+    "description": "Count and rank cached server boosters. Local message menu \u00b7 cached data only.",
+    "sha": "98414d1be585a3ceb6714dda3ae1dfbc7d46115804dd1728eba08f29ed6c2a76",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/BoosterCount-main/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ChatFilter",
+    "kind": "Action",
+    "description": "Exclude matching lines from channel transcript with times. Local message menu \u00b7 cached data only.",
+    "sha": "6237f5ba5b95c146b5a72a87e4fda5bd858bea3e2407af3574eb3c32bb7cd760",
+    "path": "mwittrien/BetterDiscordAddons/0cff27885dce47c76e9d1d1f2b61feb266a7ca1b/Plugins/ChatFilter/ChatFilter.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PfpWatcher",
+    "kind": "Action",
+    "description": "Notify on changes to author avatars. Local message menu \u00b7 cached data only.",
+    "sha": "22019eec51cb3c22634b67e35250be44c3134e85a27393ef98a3b89cce85c117",
+    "path": "notjacobwashere/PfpWatcher/a8c020e0c81bb1ae97e69a2a83b1311b215b598e/pfpWatcher.desktop/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DMArchive",
+    "kind": "Action",
+    "description": "Export a JSON file of loaded direct message links. Local message menu \u00b7 cached data only.",
+    "sha": "ce25ac82fea2168d091c183935ed863c72cd40ac9eab9c91e523dd62dbfa884a",
+    "path": "Omar-Ayman-Ali/vesktop-dm-archive/70922d24ce3d37ed3e0876c998ceb772bd75e5a9/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifCache",
+    "kind": "Collection",
+    "description": "Save session selections of GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "68f4c36cf92bffb45b74a6983442d8c4f0896b516c1ee4ef01335e81d32b1d1f",
+    "path": "Qssaf/vencord-gif-cache/ca98d7972e57c015220929a90e58a509ee0ee9f8/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "LinkDigest",
+    "kind": "Action",
+    "description": "Generate a keyword digest of web addresses. Local message menu \u00b7 cached data only.",
+    "sha": "9c019cf66ca90ead1a63a5e114f79482f452c01e24e52b2af65ed42f2aeec15d",
+    "path": "wazards123/Sunnycord/57405ccb170377040a4ca0e16b1533fa257790c5/src/plugins/linkDigest/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "HashTagging",
+    "kind": "Collection",
+    "description": "Annotate session selections of hashtags. Local message menu \u00b7 cached data only.",
+    "sha": "97acf51fc8b6faf7732491f4af5b4688b3ba036e87b5db68b4da74178a28e49c",
+    "path": "Xizayu/BetterDiscord-Plugins-Themes/9213546cae2131eb8d57f73fb5044cd0c71cc370/plugins/hashTagging.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SaveVideos",
+    "kind": "Collection",
+    "description": "Save session selections of video attachments and dimensions. Local message menu \u00b7 cached data only.",
+    "sha": "d33422a0f87bde7f58cde79b8ea565473b7ef64cd1345253a18c2d9fa2cf93dd",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/nightcordplugins/SaveVideos/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GifPaste",
+    "kind": "Action",
+    "description": "Prepare a draft with selected GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "64da0852628317781e37a3846f9dd615edbe5d43deb1ea123e108e6ab1afb99d",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/gifPaste/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterPollDetails",
+    "kind": "Action",
+    "description": "Inspect raw records for poll questions and choices. Local message menu \u00b7 cached data only.",
+    "sha": "b99425204f97151c3b6d4d7ded5e40143db57576256afab9c33ba8db99cd5558",
+    "path": "kanvekin/Kernixcord/ea050618a453b23fbed23aacc2f24125647e2649/src/equicordplugins/betterPollDetails/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "IconExport",
+    "kind": "Action",
+    "description": "Export a JSON file of available server icons. Local message menu \u00b7 cached data only.",
+    "sha": "4c7da1975f51c407001f2f9b20b6a0e2c33a12579ef5aabff7197165c287300a",
+    "path": "KittyCord-Production/Kittycord/348ae0245b25605dae4f9f0faf695a91ee24539e/src/kittycordplugins/iconExport/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PinDMs",
+    "kind": "Collection",
+    "description": "Save session selections of loaded direct message links. Local message menu \u00b7 cached data only.",
+    "sha": "7a6eeb1e3f471155679818a7e1acca550f2d65084bab96f7c17552414fdc6d9c",
+    "path": "mwittrien/BetterDiscordAddons/0cff27885dce47c76e9d1d1f2b61feb266a7ca1b/Plugins/PinDMs/PinDMs.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SaveAllImagesplugin",
+    "kind": "Collection",
+    "description": "Save session selections of image attachments and dimensions. Local message menu \u00b7 cached data only.",
+    "sha": "ec05455b484cf7d28b43f32da02409058bb39d52aa967da37f9db68e10828e5a",
+    "path": "S00FU/SaveAllImages/13f03d10e03052a896f332130759be3ae576f646/SaveAllImages.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReplyAlert",
+    "kind": "Action",
+    "description": "Notify on changes to replies and parent IDs. Local message menu \u00b7 cached data only.",
+    "sha": "9d041dd8c39e3d2c8f24981cea49ada7635a88006dc29562fb6a1f19c242040f",
+    "path": "Aaron1988/vendetta-plugins/f5c6aa081a5e9cc0dad4ab6b8aa23a0a9bd858b5/plugins/ReplyAlert/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ExactChatHistory",
+    "kind": "Action",
+    "description": "Keep session snapshots of channel transcript with times. Local message menu \u00b7 cached data only.",
+    "sha": "4f4ed712ccf8e80ba1fce9e11908acbc27b44122ddef2ad78dee6f37e39eea88",
+    "path": "BloodYi/revenge-exact-chat-history/eeb2401e22cf5bb439e9e6c873b2ffabff8991ed/plugins/ExactChatHistory/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ClipboardGIFSend",
+    "kind": "Action",
+    "description": "Copy selected rows of GIF links. Local message menu \u00b7 cached data only.",
+    "sha": "97dd70b0feb9e4c9c1d00e01bbb247752c03f0a6382bf48ae42a95225d7ea4f5",
+    "path": "Cristiandis/clipboardgifsend/8228a629a30b72f15b65922bb549a1fd5406987a/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DirectMessageOpener",
+    "kind": "Action",
+    "description": "Browse and filter loaded direct message links. Local message menu \u00b7 cached data only.",
+    "sha": "559aab64f1d9e187aa39d178b5bdeedde1cf240d4956d8650840dabfe3eed4f8",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/DirectMessageOpener/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "WordFilter",
+    "kind": "Action",
+    "description": "Exclude matching lines from words of four or more characters. Local message menu \u00b7 cached data only.",
+    "sha": "87ca3fe8d316bd19b66eaf428f04558e2ea84dcf18b1e89bf937a966d543e493",
+    "path": "Arkromin/Discord/ad2b96142003845c11966dd24fe1c81396f28aa3/src/plugins/wordFilter/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PinPlugins",
+    "kind": "Collection",
+    "description": "Save session selections of community add-ons and authors. Local message menu \u00b7 cached data only.",
+    "sha": "cf3f5708ea910fd6cacfa95b40f37fe2bb9b1d8a1136a04c71c45787ebced99e",
+    "path": "diggingforce/Valenced-Plugins/ba2c46cd1b2d4dcdea3a1974fc8b66a039b7e36f/plugins/pin-plugins/src/index.ts",
+    "license": "Other \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "FileSizeOnPickerLegacy",
+    "kind": "Action",
+    "description": "Pick, reorder and combine filenames and sizes. Local message menu \u00b7 cached data only.",
+    "sha": "c4064d2265cbbeaf1c46b0166bcb8c1dc62b5c0ebbf80d4ed741e2e63c27f010",
+    "path": "Distra-client/Distra-iOS/3fa2427b581e9e5ae5a06735b8a1c680e3de1fca/builtin-plugins/sources/Martinz64__vendetta-plugins/plugins/FileSizeOnPicker-legacy/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ConversationNavigator",
+    "kind": "Action",
+    "description": "Browse and filter channel transcript with times. Local message menu \u00b7 cached data only.",
+    "sha": "82ba73afef4cf4ad6d756e5093b1163e10b7310beffa33d4834e37c3ebbcf888",
+    "path": "eric99543/vencord-conversation-navigator/c1f61110e1eeb08f4e7163bb3aba0bdf4a50f666/plugin/conversationNavigator/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowSpoilers",
+    "kind": "Action",
+    "description": "Browse and filter spoiler blocks. Local message menu \u00b7 cached data only.",
+    "sha": "133825028dd2d9839dabd4d6d2b699568eba7382efe796ebb84c6aa738dc5773",
+    "path": "LonelyGuy12/msexc/c345ea0e89243c8594e64758fab84e688775251b/src/plugins/showSpoilers/src/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ShowImageLinks",
+    "kind": "Action",
+    "description": "Browse and filter image attachments and dimensions. Local message menu \u00b7 cached data only.",
+    "sha": "6c0d5ae6586c291873c789229f4029e8777b4b35b42a46a27297a5c6d9f87336",
+    "path": "Martinz64/Cynosphere-VendettaPlugins/eee727046c234bec6e5aafc1cf34e4bb535c186a/plugins/ShowImageLinks/src/index.ts",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "TrackEdit",
+    "kind": "Action",
+    "description": "Keep session snapshots of edited messages and edit times. Local message menu \u00b7 cached data only.",
+    "sha": "c2ab690e82fd378a48ce897ebdcbd99057e46c65dec68512e40e9da9fc67aaa3",
+    "path": "m4fn3/TrackEdit/2f145d02e6f6ffe062fa9788df1ebd51874443ee/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "VoiceChatUtilities",
+    "kind": "Action",
+    "description": "Inspect raw records for visible voice rooms with occupancy. Local message menu \u00b7 cached data only.",
+    "sha": "367cf703c7d2e851713e04e6648432e807a5260d27bdbbb8ad5ef0ef6f08e0ad",
+    "path": "TetzkatLipHoka/BD-Plugins/9984d1b4e5fbb64c1c01e22552f249ee83fb152b/Plugins/VoiceChatUtilities/VoiceChatUtilities.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Snippets",
+    "kind": "Action",
+    "description": "Browse and filter fenced code snippets. Local message menu \u00b7 cached data only.",
+    "sha": "a3c92becf6f1d4e6853c4cb5100f7780cf2331c9de9bc1f27563ac6524662cbc",
+    "path": "1mm0ral/enmity-plugins/29cbaa0ba0704c508752f942e05fe9316a0d54b0/Snippets/src/index.tsx",
+    "license": "Mobile \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SmartServerNavigator",
+    "kind": "Action",
+    "description": "Arrange alphabetically or numerically by joined server links. Local message menu \u00b7 cached data only.",
+    "sha": "c44c2ee2c87af90310e77c471668109abff5ee895f50d1bfe9135532710d4fb6",
+    "path": "Albjav12345/vencord-smart-server-navigator/d20e9b290d8e091299623dcf77ea36541c51ab7b/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "PersistentThreads",
+    "kind": "Collection",
+    "description": "Save session selections of linked threads. Local message menu \u00b7 cached data only.",
+    "sha": "e9e3f165dbef39d9c490b59b21088f74d93431503e4750fa05b85f78005bf8f5",
+    "path": "miller806/PersistentThreads/6c6c6f67a2369bf4a73cbf8f4be56ff39b853c18/plugin/PersistentThreads/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DiscordActivities",
+    "kind": "Action",
+    "description": "Notify on changes to public activity details. Local message menu \u00b7 cached data only.",
+    "sha": "8b94f9057ff80489c2b32b73ba7ae283c56cb322f2238f75363646b42318079f",
+    "path": "QWERTxD/BetterDiscordPlugins/717e9b711723c535157e3227b28ef24d44eaa105/DiscordActivities/DiscordActivities.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DMEmoji",
+    "kind": "Action",
+    "description": "Search all terms and exact phrases in custom emoji links. Local message menu \u00b7 cached data only.",
+    "sha": "e69635ab6b24f9d8e27d2f1b0a2410eb376a2c6e17bc932e18f25bcc38563788",
+    "path": "MaxxTopia/discordmaxxer/bce1f378c880112205e4c119d816eb99324e943f/plugins/DMEmoji/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "CustomEmojis",
+    "kind": "Action",
+    "description": "Prepare a draft with selected custom emoji links. Local message menu \u00b7 cached data only.",
+    "sha": "2bf53fde94441c4cbbc26032d35c026baeeb0501a4dca02aeebb7e0ddfdea07c",
+    "path": "TheGameratorT/BetterDiscordAddons/adbb4601a2300a76e36d4444c9e7532d56d72da5/Plugins/CustomEmojis/CustomEmojis.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "BetterInvites",
+    "kind": "Action",
+    "description": "Browse and filter server invite links. Local message menu \u00b7 cached data only.",
+    "sha": "a2bc5f6d4dcc295d5a4ca6bc4e5c25259879523bae831a30e21fa773c53474b5",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/betterInvites/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "GitHubRepos",
+    "kind": "Action",
+    "description": "Browse and filter github.com references. Local message menu \u00b7 cached data only.",
+    "sha": "52bcbdc1fc1daa57d8709f58438305cfa336bd323e07a3867c43aa68490bf2dc",
+    "path": "8wmc/LumenCord/2df5dac11777cb8a135c1cd06d0ba8f6646c30ad/src/plugins/githubRepos/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "Quotes",
+    "kind": "Collection",
+    "description": "Save session selections of quoted passages. Local message menu \u00b7 cached data only.",
+    "sha": "41cba6d79d9fba2f23e4b5210356324a8522719f2f89e61eb00bfec4644fdc76",
+    "path": "thenolle/vencord-plugins/7d3e775d05e9d980a21f4792df62b91b0d4b644d/quotes/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "EmoteLedger",
+    "kind": "Action",
+    "description": "Count and rank custom emoji links. Local message menu \u00b7 cached data only.",
+    "sha": "259bb7dffaa8caa088ff895737a59c578286c70603a289d369e3105888618494",
+    "path": "wazards123/Sunnycord/57405ccb170377040a4ca0e16b1533fa257790c5/src/plugins/emoteLedger/index.ts",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "ReplyChain",
+    "kind": "Action",
+    "description": "Find each group\u2019s earliest entry for replies and parent IDs. Local message menu \u00b7 cached data only.",
+    "sha": "6b231dc6ad7088dcf826492c52c975bf22fe404986e5aa309d27834843874557",
+    "path": "kisamedevv/Devcord/f7e094b15cabb140079f1216295d2c25ede0d5da/src/plugins/replyChain/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "StaffScanner",
+    "kind": "Action",
+    "description": "Notify on changes to cached members with staff-like role names. Local message menu \u00b7 cached data only.",
+    "sha": "5c27ea73b4b2212369785dc9a357fc24278b292585f62199cde866fa77acd4f8",
+    "path": "maltsoup/MaltCord/baadb19dc290eb1c31bb1e2bcb0961d42ad296f5/src/testcordplugins/staffScanner/index.tsx",
+    "license": "Vencord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "DiscordCakeDay",
+    "kind": "Action",
+    "description": "Browse and filter account creation dates. Local message menu \u00b7 cached data only.",
+    "sha": "d92e91ebe26818c1ca5969edda2b3097182777616674744fdb889f7ba8d869e6",
+    "path": "81CuongVn/BetterDiscordPlugins/0439a6d06e2565e9d0f9b8011fbe956b01c1e7a1/Plugins/DiscordCakeDay/DiscordCakeDay.plugin.js",
+    "license": "BetterDiscord \u00b7 Local adaptation, upstream source terms apply"
+  },
+  {
+    "name": "SiteCheck",
+    "kind": "Action",
+    "description": "Count and rank linked domains. Local message menu \u00b7 cached data only.",
+    "sha": "d54a8d58e27f6c2ade97fd367ebbcd41f913cc25868a101bd0f74ecf8acf8322",
+    "path": "Juby210/check-site/bc655e854f7e3ec80b79fd0e9d5b4da84fc95ff7/index.js",
+    "license": "Powercord \u00b7 Local adaptation, upstream source terms apply"
+  }
+]

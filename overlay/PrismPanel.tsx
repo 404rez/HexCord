@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import "./PrismPanel.css";
-import { Community } from "../../../../prismdock/community";
+import { Picker } from "../../../../hexcord/Picker";
+import { Community } from "../../../../hexcord/community";
 
 import { React } from "@webpack/common";
 import type { ReactNode } from "react";
@@ -39,81 +40,29 @@ export function entry(name:string, card:ReactNode, enabled:boolean) {
     </div>;
 }
 
-function Picker({label,items,selected,choose,multi=false,searchable=multi}:{
-    label:string; items:readonly string[]; selected:string[]; choose:(item:string)=>void; multi?:boolean; searchable?:boolean;
-}) {
-    const [open,setOpen]=React.useState(false);
-    const [query,setQuery]=React.useState("");
-    const root=React.useRef<HTMLDivElement>(null);
-    const trigger=React.useRef<HTMLButtonElement>(null);
-    const id=React.useId();
-    const filtered=items.filter(s=>s.toLowerCase().includes(query.toLowerCase()));
-    const close=()=>{setOpen(false);setQuery("");};
-    React.useEffect(()=>{
-        if(!open)return;
-        const outside=(e:PointerEvent)=>{if(!root.current?.contains(e.target as Node))close();};
-        document.addEventListener("pointerdown",outside,true);
-        const menu=root.current?.querySelector<HTMLElement>(".pd-popup");
-        menu?.querySelector<HTMLElement>("input, [aria-checked=true]")?.focus({preventScroll:true});
-        const selected=menu?.querySelector<HTMLElement>(":focus");
-        const choices=menu?.querySelector<HTMLElement>(".pd-choices");
-        if(choices && selected && choices.contains(selected))
-            choices.scrollTop=Math.max(0,selected.offsetTop+selected.offsetHeight-choices.clientHeight+6);
-        return ()=>document.removeEventListener("pointerdown",outside,true);
-    },[open]);
-    return <div ref={root} className={"pd-picker"+((multi?" pd-tags":"")+(searchable?" pd-searchable":""))}
-        onBlur={e=>{if(!e.currentTarget.contains(e.relatedTarget))close();}}
-        onKeyDown={e=>{
-            if(e.key==="Escape" && open){e.stopPropagation();e.preventDefault();close();trigger.current?.focus();return;}
-            if(e.key==="Enter" && e.target instanceof HTMLInputElement){
-                e.preventDefault();
-                e.currentTarget.querySelector<HTMLButtonElement>(".pd-choice")?.click();
-                return;
-            }
-            if(e.key!=="ArrowUp" && e.key!=="ArrowDown")return;
-            e.preventDefault();e.stopPropagation();
-            if(!open){setOpen(true);return;}
-            const opts=Array.from(e.currentTarget.querySelectorAll<HTMLButtonElement>(".pd-choice"));
-            const i=opts.indexOf(e.target as HTMLButtonElement);
-            opts[e.key==="ArrowDown"?(i+1)%opts.length:i<=0?opts.length-1:i-1]?.focus();
-        }}>
-        <button type="button" className="pd-trigger" ref={trigger} aria-label={label}
-            aria-expanded={open} aria-controls={open?id:undefined} onClick={()=>open?close():setOpen(true)}>
-            <span>{selected.length?selected.join(", "):label}</span>
-            <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 6l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="1.6"/></svg>
-        </button>
-        {open && <div id={id} role="group" aria-label={label} className="pd-popup" onMouseDown={e=>{if(e.target===e.currentTarget)e.preventDefault();}}>
-            {searchable && <div className="pd-picker-search"><input aria-label={multi?"Search tags":"Search types"} placeholder={multi?"Search tags":"Search types"} value={query} onChange={e=>{setQuery(e.currentTarget.value);root.current?.querySelector(".pd-choices")?.scrollTo(0,0);}}/></div>}
-            <div className="pd-choices" role={multi?"group":"radiogroup"} aria-label={label}>
-            {filtered.map(item=><button type="button" className="pd-choice" key={item}
-                role={multi?"checkbox":"radio"} aria-checked={selected.includes(item)}
-                onClick={()=>{choose(item);if(!multi){close();trigger.current?.focus();}}}>
-                {item}<i aria-hidden="true">{selected.includes(item)?"\u2713":""}</i>
-            </button>)}
-            </div>
-            {!filtered.length && <span role="status" className="pd-hint">No matches</span>}
-        </div>}
-    </div>;
-}
-
 const related: Record<string,string> = /* PD_RELATED */ {};
 export function matchesRelated(name:string,search:string) {
     return related[search.toLowerCase().replace(/[^a-z0-9]/g,"")]===name;
 }
-const catalog:[string,string[],string,string][] = /* PD_CATALOG */ [];
+const catalog:[string,string[],string,string,string,string][] = /* PD_CATALOG */ [];
 function Catalog({find}:{find:(target:string)=>void}) {
     const [query,setQuery]=React.useState("");
     const [page,setPage]=React.useState(0);
-    const matches=catalog.filter(row=>row.join(" ").toLowerCase().includes(query.trim().toLowerCase()));
+    const [reason,setReason]=React.useState("");
+    const matches=catalog.filter(row=>(!reason||row[4]===reason)&&row.join(" ").toLowerCase().includes(query.trim().toLowerCase()));
     return <section className="pd-catalog">
         <p>Source index only. Catalog-only entries cannot run. Some built-ins depend on the platform.</p>
-        <div className="pd-tools"><label><input type="search" aria-label="Search catalog" placeholder="Search names or projects" value={query}
-            onChange={e=>{setQuery(e.currentTarget.value);setPage(0);}}/></label></div>
+        <div className="pd-tools"><label><input type="search" aria-label="Search catalog" placeholder="Search names, projects or reasons" value={query}
+            onChange={e=>{setQuery(e.currentTarget.value);setPage(0);}}/></label>
+            <select aria-label="Catalog review" value={reason} onChange={e=>{setReason(e.currentTarget.value);setPage(0);}}>
+                <option value="">All reviews</option>
+                {[...new Set(catalog.map(row=>row[4]).filter(Boolean))].sort().map(r=><option key={r} value={r}>{r}</option>)}
+            </select></div>
         <div className="pd-sub"><span role="status">{matches.length} matches</span>
             <button type="button" disabled={!page} onClick={()=>setPage(page-1)}>Previous</button>
             <button type="button" disabled={(page+1)*30>=matches.length} onClick={()=>setPage(page+1)}>Next</button></div>
-        {matches.slice(page*30,page*30+30).map(([name,repos,state,target])=><div key={name}>
-            <strong>{name}</strong><span>{state}{target && <> &middot; <button className="pd-related" type="button" onClick={()=>find(target)}>Find {target}</button></>}</span><small>{repos.join(", ")}</small>
+        {matches.slice(page*30,page*30+30).map(([name,repos,state,target,category,note])=><div key={name}>
+            <strong>{name}</strong><span>{state}{target && <> &middot; <button className="pd-related" type="button" onClick={()=>find(target)}>Find {target}</button></>}</span><small>{repos.join(", ")}</small>{category&&<small><b>{category}</b> · {note}</small>}
         </div>)}
     </section>;
 }
@@ -174,12 +123,16 @@ export function PrismPanel(p: Props) {
     const count=p.cards.length+p.locked.length;
     const searchBox = React.useRef<HTMLInputElement>(null);
     return <div ref={shell} data-tone={p.accent} className={"pd-shell"+(p.compact?" pd-dense":"")}>
-        <header className="pd-top">
+        {community?<header className="pd-market-title">
+            <button className="pd-return" aria-label="Back to library" onClick={()=>openCommunity(false)}>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>Library</button>
+            <h2>Community plugins</h2>
+        </header>:<header className="pd-top">
             <img alt="" width="44" height="44" src="data:image/png;base64,PD_ICON" />
             <div><h2>HexCord</h2><span>{p.enabled} enabled out of {p.total} plugins</span>
                 <button type="button" className="pd-catalog-link" onClick={()=>{openCommunity(false);setBrowse(!browse);}}>{browse?"Back to plugins":"Source catalog ("+catalog.length+")"}</button></div>
             <button type="button" className="pd-store" onClick={()=>{setBrowse(false);openCommunity(!community);}}>{community?"Back to library":"Community plugins"}</button>
-        </header>
+        </header>}
         {p.changes}
         {community?<Community/>:browse?<Catalog find={target=>{p.onClear();p.onSearch(target);setBrowse(false);requestAnimationFrame(()=>searchBox.current?.focus());}}/>:<>
         <div className="pd-tools">

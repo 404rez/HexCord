@@ -6,7 +6,7 @@
  */
 import definePlugin from "@utils/types";
 import { Button } from "@components/Button";
-import { preview, type PreviewProps } from "../../prismdock/files11";
+import { preview, type PreviewProps } from "../../hexcord/files11";
 import { copyWithToast } from "@utils/discord";
 import { useState,useEffect } from "@webpack/common";
 export async function digest(data:PreviewProps["data"]){

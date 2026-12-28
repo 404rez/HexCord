@@ -1,0 +1,26 @@
+count|counter|count|total|Count and rank
+stats|stats|statistics|analytics|insight|wrapped|Measure frequency and unique values for
+watch|notif|alert|watch|monitor|notify|notifer|indicator|Notify on changes to
+history|history|timeline|log|track|record|Keep session snapshots of
+diff|diff|compare|change|detector|Compare snapshots of
+search|search|find|lookup|query|Run regular expression searches on
+filter|filter|exclude|blacklist|ignore|Exclude matching lines from
+sort|sort|order|organize|Arrange alphabetically or numerically by
+group|group|categories|categorize|Group by author or category for
+folder|folder|collection|shelf|Organize into session folders for
+save|fav|bookmark|pin|stash|cache|save|Save session selections of
+note|note|tag|label|alias|Annotate session selections of
+copy|copy|clipboard|Copy selected rows of
+download|download|export|archive|backup|dump|Export a JSON file of
+draft|send|share|paste|insert|forward|Prepare a draft with selected
+random|random|roulette|shuffle|Draw random entries from
+first|first|oldest|Find each group’s earliest entry for
+last|last|recent|latest|Find each group’s latest entry for
+read|tts|speak|narrat|Read aloud with a local voice for
+detail|detail|info|inspector|raw|Inspect raw records for
+summary|summary|summar|recap|digest|tldr|Generate a keyword digest of
+split|split|chunk|Split into draft-sized sections for
+timer|timer|remind|schedule|countdown|Set session reminders for selected
+highlight|highlight|locate|Mark text matches in
+manage|manager|manage|picker|selector|Pick, reorder and combine
+browse|view|list|panel|browser|show|display|Browse and filter

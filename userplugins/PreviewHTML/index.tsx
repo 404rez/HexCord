@@ -4,7 +4,7 @@ import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
 import { Button } from "@components/Button";
 import { useMemo, useState } from "@webpack/common";
-import { preview, type PreviewProps } from "../../prismdock/files11";
+import { preview, type PreviewProps } from "../../hexcord/files11";
 
 const settings = definePluginSettings({
     height: { type: OptionType.NUMBER, description: "Preview height in pixels (180–640).", default: 360 },

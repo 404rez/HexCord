@@ -6,7 +6,7 @@
  */
 import definePlugin from "@utils/types";
 import { Button } from "@components/Button";
-import { preview, type PreviewProps, useBlob } from "../../prismdock/files11";
+import { preview, type PreviewProps, useBlob } from "../../hexcord/files11";
 import { useState } from "@webpack/common";
 import { saveFile } from "@utils/web";
 function View({ file, data }: PreviewProps) {

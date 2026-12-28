@@ -7,7 +7,7 @@
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
 
-import { composer } from "../../prismdock/composer";
+import { composer } from "../../hexcord/composer";
 
 function validProvider(value: unknown) {
     return typeof value === "string" && value.length <= 253 && /^(?:[a-z\d](?:[a-z\d-]{0,61}[a-z\d])?\.)+[a-z]{2,63}$/i.test(value)

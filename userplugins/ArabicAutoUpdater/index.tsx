@@ -15,7 +15,7 @@ const settings=definePluginSettings({
     seen:{type:OptionType.CUSTOM,default:""}
 });
 const version="1.9";
-const endpoint="https://api.github.com/repos/404rez/PrismDock/commits/main";
+const endpoint="https://api.github.com/repos/404rez/HexCord/commits/main";
 let job:AbortController|undefined;
 export function newer(value:string,base:string){
     const parse=(v:string)=>v.split(".").map(Number);
@@ -44,7 +44,7 @@ function Panel(){
     const [status,set]=useState("");
     return <><Button onClick={async()=>set(await check(true) ?? "")}>Check GitHub</Button>
         <p role="status" dir="auto">{status}</p>
-        <a href="https://github.com/404rez/PrismDock" target="_blank" rel="noreferrer">HexCord repository</a></>;
+        <a href="https://github.com/404rez/HexCord" target="_blank" rel="noreferrer">HexCord repository</a></>;
 }
 
 export default definePlugin({

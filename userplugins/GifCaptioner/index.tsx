@@ -6,7 +6,7 @@ import definePlugin from "@utils/types";
 import { saveFile } from "@utils/web";
 import type { RenderModalProps } from "@vencord/discord-types";
 import { closeModal, Modal, openModal, React, TextInput } from "@webpack/common";
-import { encoder } from "../../prismdock/gif12";
+import { encoder } from "../../hexcord/gif12";
 
 const modalKey = "hc-gif-captioner";
 let enabled = false;

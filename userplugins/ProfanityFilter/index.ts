@@ -2,7 +2,7 @@
 // Adapted from EvenCord by SirPhantom89 and Nepotaku. Copyright 2025 Vendicated and contributors.
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
-import { composer } from "../../prismdock/composer";
+import { composer } from "../../hexcord/composer";
 
 const settings = definePluginSettings({
     words: {

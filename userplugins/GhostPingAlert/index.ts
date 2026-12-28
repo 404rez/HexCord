@@ -7,7 +7,7 @@
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
 import { PresenceStore, showToast, UserStore } from "@webpack/common";
-import { inspect } from "../../prismdock/alerts09";
+import { inspect } from "../../hexcord/alerts09";
 
 const settings = definePluginSettings({
     everyone: { type: OptionType.BOOLEAN, default: false, description: "Include @everyone and @here" }

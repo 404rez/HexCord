@@ -1,0 +1,2317 @@
+{
+  "AccountAgeBadge": {
+    "op": "preview",
+    "value": "days",
+    "label": "Show account age in days"
+  },
+  "CreationDate": {
+    "op": "preview",
+    "value": "account",
+    "label": "Show account creation date"
+  },
+  "AccountDetailsPlus": {
+    "op": "preview",
+    "value": "profile",
+    "label": "Show account name, ID and creation date"
+  },
+  "AvatarIconViewer": {
+    "op": "open",
+    "value": "avatar",
+    "label": "Open full-size avatar"
+  },
+  "AvatarUtil": {
+    "op": "copy",
+    "value": "avatar",
+    "label": "Copy 2048px avatar URL"
+  },
+  "ViewProfilePicture": {
+    "op": "open",
+    "value": "smallAvatar",
+    "label": "Open compact profile picture"
+  },
+  "CopyProfileLink": {
+    "op": "copy",
+    "value": "userUrl",
+    "label": "Copy Discord profile URL"
+  },
+  "CopyRoleColors": {
+    "op": "copy",
+    "value": "color",
+    "label": "Copy member color"
+  },
+  "CopyTag": {
+    "op": "copy",
+    "value": "guildTag",
+    "label": "Copy a public server tag"
+  },
+  "CopyUserID": {
+    "op": "copy",
+    "value": "uid",
+    "label": "Copy user ID"
+  },
+  "CopyAsMarkdown": {
+    "op": "copy",
+    "value": "md+jump",
+    "label": "Copy as Markdown with author and source link"
+  },
+  "CopyAll": {
+    "op": "copy",
+    "value": "txt",
+    "label": "Copy text with channel, time, author and files"
+  },
+  "QuickCopy": {
+    "op": "copy",
+    "value": "draft",
+    "label": "Copy message text"
+  },
+  "FormattableMessageCopier": {
+    "op": "copy",
+    "value": "log",
+    "label": "Copy as a dated transcript line"
+  },
+  "ChatUserIDsRedux": {
+    "op": "preview",
+    "value": "uid",
+    "label": "Show author ID"
+  },
+  "UserIDInfo": {
+    "op": "preview",
+    "value": "uid+account",
+    "label": "Show user ID with its creation time"
+  },
+  "UserDetails": {
+    "op": "preview",
+    "value": "profile+joined",
+    "label": "Show account details and server join date"
+  },
+  "UserInsights": {
+    "op": "preview",
+    "value": "days+joined",
+    "label": "Show account age and server join date"
+  },
+  "UserIntel": {
+    "op": "preview",
+    "value": "profile+bot",
+    "label": "Show public account details and bot status"
+  },
+  "UserLookup": {
+    "op": "open",
+    "value": "userUrl",
+    "label": "Open Discord profile"
+  },
+  "UsernameDisplay": {
+    "op": "preview",
+    "value": "username",
+    "label": "Show original username"
+  },
+  "UserSummary": {
+    "op": "preview",
+    "value": "profile+roles",
+    "label": "Show user and role summary"
+  },
+  "UserExporter": {
+    "op": "file",
+    "value": "authorMsg",
+    "label": "Export author and selected message as JSON"
+  },
+  "ShowUserName": {
+    "op": "copy",
+    "value": "nickname",
+    "label": "Copy nickname and account names"
+  },
+  "ShowNames": {
+    "op": "preview",
+    "value": "nickname",
+    "label": "Show local and global names"
+  },
+  "DisplayUsernames": {
+    "op": "copy",
+    "value": "username+uid",
+    "label": "Copy username and ID"
+  },
+  "RemoveNicknames": {
+    "op": "preview",
+    "value": "userUrl+username",
+    "label": "Show account link and original username"
+  },
+  "BotInfo": {
+    "op": "preview",
+    "value": "bot",
+    "label": "Show user, bot or webhook status"
+  },
+  "ExpandedUserTags": {
+    "op": "preview",
+    "value": "bot+uid",
+    "label": "Identify author type and account ID"
+  },
+  "ShowAllIDsAdvanced": {
+    "op": "copy",
+    "value": "uid+msgId+channelId+serverId",
+    "label": "Copy author, message, channel and server IDs"
+  },
+  "LinkProfilePicture": {
+    "op": "copy",
+    "value": "avatarMd",
+    "label": "Copy Markdown profile image"
+  },
+  "OpenProfileImages": {
+    "op": "open",
+    "value": "banner",
+    "label": "Open profile banner when available"
+  },
+  "ViewProfileImages": {
+    "op": "preview",
+    "value": "avatar+banner",
+    "label": "Show avatar and banner URLs"
+  },
+  "LinkProfileBanner": {
+    "op": "copy",
+    "value": "banner",
+    "label": "Copy cached banner link"
+  },
+  "AvatarIconViewerV2": {
+    "op": "copy",
+    "value": "smallAvatar",
+    "label": "Copy compact avatar URL"
+  },
+  "CustomizableAvatarDPI": {
+    "op": "preview",
+    "value": "smallAvatar+avatar",
+    "label": "Show compact and full resolution avatar links"
+  },
+  "ColorIndicator": {
+    "op": "preview",
+    "value": "rgb",
+    "label": "Show RGB from a hexadecimal color"
+  },
+  "ColorTooltips": {
+    "op": "copy",
+    "value": "rgb",
+    "label": "Copy hexadecimal color as RGB"
+  },
+  "BetterRoleColors": {
+    "op": "preview",
+    "value": "roles+color",
+    "label": "Show assigned role mentions and role color"
+  },
+  "OwnerTag": {
+    "op": "preview",
+    "value": "owner",
+    "label": "Check whether author owns this server"
+  },
+  "RightClickRoleForID": {
+    "op": "copy",
+    "value": "roleIds",
+    "label": "Copy assigned role IDs"
+  },
+  "RoleInfo": {
+    "op": "preview",
+    "value": "roleIds+color",
+    "label": "Show author role IDs and color"
+  },
+  "RoleMembersClick": {
+    "op": "preview",
+    "value": "nickname+roles",
+    "label": "Show this member's assigned roles"
+  },
+  "RoleMentionFix": {
+    "op": "copy",
+    "value": "roles",
+    "label": "Copy author role mentions"
+  },
+  "ServerDetails": {
+    "op": "preview",
+    "value": "server",
+    "label": "Show server ID, creation date and description"
+  },
+  "BetterServerDetails": {
+    "op": "preview",
+    "value": "server+serverIcon",
+    "label": "Show server details with icon link"
+  },
+  "ServerInsights": {
+    "op": "preview",
+    "value": "serverDate+owner",
+    "label": "Show server creation time and owner check"
+  },
+  "ServerTools": {
+    "op": "copy",
+    "value": "server",
+    "label": "Copy server information"
+  },
+  "GuildData": {
+    "op": "file",
+    "value": "server",
+    "label": "Export server metadata"
+  },
+  "GuildProfile": {
+    "op": "preview",
+    "value": "server+channelPath",
+    "label": "Show server profile and current channel"
+  },
+  "DetailedServerTooltips": {
+    "op": "preview",
+    "value": "server+serverIcon+channel",
+    "label": "Show a detailed server and channel card"
+  },
+  "BetterGuildTooltip": {
+    "op": "preview",
+    "value": "serverDate",
+    "label": "Show server creation time"
+  },
+  "GuildCounter": {
+    "op": "preview",
+    "value": "servers",
+    "label": "Count joined servers"
+  },
+  "GuildTextList": {
+    "op": "preview",
+    "value": "serverList",
+    "label": "List joined servers alphabetically"
+  },
+  "ServerSorter": {
+    "op": "copy",
+    "value": "serverList",
+    "label": "Copy alphabetized server list"
+  },
+  "ChannelStats": {
+    "op": "preview",
+    "value": "channel",
+    "label": "Show channel name, topic, ID and creation time"
+  },
+  "ChannelInsights": {
+    "op": "preview",
+    "value": "channelDate",
+    "label": "Show channel creation date"
+  },
+  "ServerChannelMap": {
+    "op": "copy",
+    "value": "channelPath",
+    "label": "Copy the server, channel and topic"
+  },
+  "LinkChannels": {
+    "op": "copy",
+    "value": "channelMention",
+    "label": "Copy a channel mention"
+  },
+  "ChannelsPreview": {
+    "op": "preview",
+    "value": "topic",
+    "label": "Preview channel topic"
+  },
+  "ChannelHistory": {
+    "op": "collection",
+    "value": "channelPath",
+    "label": "Collect a session history of chosen channels"
+  },
+  "FavoriteChannels": {
+    "op": "collection",
+    "value": "channel",
+    "label": "Save favorite channel details this session"
+  },
+  "RecentChannels": {
+    "op": "collection",
+    "value": "channelId",
+    "label": "Save channel IDs in visit order"
+  },
+  "PinChannels": {
+    "op": "collection",
+    "value": "jump",
+    "label": "Pin channel return links for this session"
+  },
+  "ChannelMediaGallery": {
+    "op": "collection",
+    "value": "images",
+    "label": "Collect image links from selected channel messages"
+  },
+  "ChannelExporter": {
+    "op": "file",
+    "value": "channel+txt",
+    "label": "Save channel metadata and this message"
+  },
+  "ChatExporter": {
+    "op": "file",
+    "value": "jsonMsg",
+    "label": "Export one message as JSON"
+  },
+  "ChatExporterTXT": {
+    "op": "file",
+    "value": "txt",
+    "label": "Save one message as plain text with file links"
+  },
+  "ChatArchive": {
+    "op": "collection",
+    "value": "log",
+    "label": "Archive selected transcript lines for this session"
+  },
+  "ExportChat": {
+    "op": "file",
+    "value": "md",
+    "label": "Save one chat message as Markdown"
+  },
+  "VisibleMessageExporter": {
+    "op": "file",
+    "value": "quoted",
+    "label": "Save a visible message as an attributed quote"
+  },
+  "DExport": {
+    "op": "file",
+    "value": "serverList",
+    "label": "Export joined server names as text"
+  },
+  "MessageDump": {
+    "op": "file",
+    "value": "jsonMsg+links",
+    "label": "Save message record and extracted links"
+  },
+  "MessageExtractor": {
+    "op": "copy",
+    "value": "links",
+    "label": "Extract all distinct links"
+  },
+  "MessageIndex": {
+    "op": "collection",
+    "value": "urlMd",
+    "label": "Index selected message links by user and channel"
+  },
+  "InspectMessages": {
+    "op": "preview",
+    "value": "jsonMsg",
+    "label": "Inspect message JSON"
+  },
+  "ViewRaw2": {
+    "op": "preview",
+    "value": "draft+files",
+    "label": "Inspect raw text and attachment URLs"
+  },
+  "QuickInspector": {
+    "op": "preview",
+    "value": "msgId+uid+channelId",
+    "label": "Show message, author and channel IDs"
+  },
+  "MessagePreview": {
+    "op": "preview",
+    "value": "draft",
+    "label": "Preview text without Discord formatting"
+  },
+  "MessageUtilities": {
+    "op": "copy",
+    "value": "msgId+jump",
+    "label": "Copy message ID and permalink"
+  },
+  "BetterMessageUtilities": {
+    "op": "copy",
+    "value": "log+jump",
+    "label": "Copy timestamped message and permalink"
+  },
+  "MessageLinkEmbed": {
+    "op": "copy",
+    "value": "urlMd",
+    "label": "Copy labeled message link"
+  },
+  "PreviewMessageLinks": {
+    "op": "preview",
+    "value": "jump",
+    "label": "Show canonical message link"
+  },
+  "ReplyChainViewer": {
+    "op": "preview",
+    "value": "reply",
+    "label": "Show the parent message link"
+  },
+  "BetterReplies": {
+    "op": "copy",
+    "value": "reply",
+    "label": "Copy parent message URL"
+  },
+  "QuickReplies": {
+    "op": "draft",
+    "value": "quote",
+    "label": "Insert quoted text in the active draft"
+  },
+  "BetterQuoter": {
+    "op": "draft",
+    "value": "quoted",
+    "label": "Draft a timestamped quote"
+  },
+  "CustomQuoter": {
+    "op": "copy",
+    "value": "quoted",
+    "label": "Copy a quote with author and timestamp"
+  },
+  "Quoting": {
+    "op": "draft",
+    "value": "quoteLink",
+    "label": "Draft a quote with a source link"
+  },
+  "QuickText": {
+    "op": "draft",
+    "value": "draft",
+    "label": "Insert selected text into the current draft"
+  },
+  "QuickMessagesReborn": {
+    "op": "collection",
+    "value": "quote",
+    "label": "Save reusable quotes this session"
+  },
+  "SavedTexts": {
+    "op": "collection",
+    "value": "draft",
+    "label": "Save reusable text snippets this session"
+  },
+  "SnippetLibrary": {
+    "op": "collection",
+    "value": "code",
+    "label": "Collect code snippets this session"
+  },
+  "QuickNotes": {
+    "op": "collection",
+    "value": "txt",
+    "label": "Keep selected messages as session notes"
+  },
+  "MessageNotes": {
+    "op": "collection",
+    "value": "draft+jump",
+    "label": "Save message text with a return link"
+  },
+  "MessageTodos": {
+    "op": "collection",
+    "value": "urlMd+draft",
+    "label": "Make a session task list from messages"
+  },
+  "ChannelScratchpad": {
+    "op": "collection",
+    "value": "channelPath+draft",
+    "label": "Keep selected notes with channel context"
+  },
+  "NotedUsers": {
+    "op": "collection",
+    "value": "profile",
+    "label": "Save public profile notes for this session"
+  },
+  "FriendNotes": {
+    "op": "collection",
+    "value": "username+draft",
+    "label": "Collect notes from friends' messages"
+  },
+  "ServerNotes": {
+    "op": "collection",
+    "value": "server+draft",
+    "label": "Keep server-tagged notes this session"
+  },
+  "BookmarkTags": {
+    "op": "collection",
+    "value": "channelPath+jump",
+    "label": "Bookmark messages by channel"
+  },
+  "PersonalPins": {
+    "op": "collection",
+    "value": "quoted+jump",
+    "label": "Keep personal pins this session"
+  },
+  "HolyNotes": {
+    "op": "collection",
+    "value": "md",
+    "label": "Collect selected Markdown notes"
+  },
+  "UserMark": {
+    "op": "collection",
+    "value": "userUrl",
+    "label": "Mark profile links this session"
+  },
+  "MessagePlanner": {
+    "op": "timer",
+    "value": "30",
+    "label": "Remind me about this message in 30 minutes"
+  },
+  "RemindMeLater": {
+    "op": "timer",
+    "value": "15",
+    "label": "Remind me in 15 minutes"
+  },
+  "Reminders": {
+    "op": "timer",
+    "value": "60",
+    "label": "Remind me in one hour"
+  },
+  "Reminder": {
+    "op": "timer",
+    "value": "10",
+    "label": "Remind me in ten minutes"
+  },
+  "Timer": {
+    "op": "timer",
+    "value": "5",
+    "label": "Start five-minute message timer"
+  },
+  "Watertime": {
+    "op": "timer",
+    "value": "45",
+    "label": "Set a 45-minute water reminder"
+  },
+  "FocusSessions": {
+    "op": "timer",
+    "value": "25",
+    "label": "Start a 25-minute focus session"
+  },
+  "Alarm": {
+    "op": "timer",
+    "value": "20",
+    "label": "Set a 20-minute reminder"
+  },
+  "DateViewer": {
+    "op": "preview",
+    "value": "stamp",
+    "label": "Show local message date and time"
+  },
+  "BetterDateViewer": {
+    "op": "preview",
+    "value": "stamp+unix",
+    "label": "Show local and Unix timestamps"
+  },
+  "MessageTimestampsRedux": {
+    "op": "preview",
+    "value": "elapsed",
+    "label": "Show message age in seconds"
+  },
+  "LastMessageDate": {
+    "op": "preview",
+    "value": "stamp+username",
+    "label": "Show the selected message's time and author"
+  },
+  "TimestampBuilder": {
+    "op": "draft",
+    "value": "local",
+    "label": "Insert full Discord timestamp"
+  },
+  "TimestampHelperbywoodbloom": {
+    "op": "copy",
+    "value": "local",
+    "label": "Copy Discord timestamp"
+  },
+  "Timecord": {
+    "op": "preview",
+    "value": "timestamp",
+    "label": "Preview local HH:MM as Discord time markup"
+  },
+  "Clock": {
+    "op": "preview",
+    "value": "clock",
+    "label": "Show local clock"
+  },
+  "WorldClock": {
+    "op": "preview",
+    "value": "world",
+    "label": "Show time in four cities"
+  },
+  "DiscordClock": {
+    "op": "copy",
+    "value": "clock",
+    "label": "Copy current local time"
+  },
+  "ChatClock": {
+    "op": "draft",
+    "value": "clock",
+    "label": "Insert current local time"
+  },
+  "ServerClock": {
+    "op": "copy",
+    "value": "utc",
+    "label": "Copy current UTC clock"
+  },
+  "TimestampFileNames": {
+    "op": "copy",
+    "value": "unix+fileNames",
+    "label": "Copy timestamp and filenames"
+  },
+  "EmojiStatistics": {
+    "op": "preview",
+    "value": "emojiStats",
+    "label": "Count custom emoji and distinct IDs"
+  },
+  "EmojiUsageStats": {
+    "op": "preview",
+    "value": "emojiStats+emojiNames",
+    "label": "Show custom emoji usage and names"
+  },
+  "EmojiUtilities": {
+    "op": "copy",
+    "value": "emoji",
+    "label": "Copy custom emoji markup"
+  },
+  "EmojiShelf": {
+    "op": "collection",
+    "value": "emoji",
+    "label": "Collect custom emoji this session"
+  },
+  "EmojiDumper": {
+    "op": "file",
+    "value": "emoji",
+    "label": "Export custom emoji markup"
+  },
+  "TaggedEmojis": {
+    "op": "copy",
+    "value": "emojiNames",
+    "label": "Copy emoji name tags"
+  },
+  "SendStickersAsLinks": {
+    "op": "draft",
+    "value": "sticker",
+    "label": "Insert sticker links into a draft"
+  },
+  "ChannelStickersRevenge": {
+    "op": "collection",
+    "value": "sticker",
+    "label": "Collect sticker URLs this session"
+  },
+  "ReactionLibrary": {
+    "op": "collection",
+    "value": "react",
+    "label": "Keep reaction tallies this session"
+  },
+  "ShowImageDetails": {
+    "op": "preview",
+    "value": "imageSize",
+    "label": "Show dimensions of image attachments"
+  },
+  "BetterFileViewer": {
+    "op": "preview",
+    "value": "fileSize",
+    "label": "Show attachment filenames and sizes"
+  },
+  "FilePreviewer": {
+    "op": "preview",
+    "value": "fileNames+fileSize",
+    "label": "Show file list with sizes"
+  },
+  "SmartAttachments": {
+    "op": "copy",
+    "value": "attachmentMd",
+    "label": "Copy formatted attachment links"
+  },
+  "AttachmentScanner": {
+    "op": "preview",
+    "value": "fileSize+files",
+    "label": "Inspect filenames, sizes and source URLs locally"
+  },
+  "DownloadAllImages": {
+    "op": "file",
+    "value": "images",
+    "label": "Save image URLs to a text file"
+  },
+  "SaveAllAttachments": {
+    "op": "file",
+    "value": "files",
+    "label": "Save attachment URLs to a text file"
+  },
+  "SaveAllFiles": {
+    "op": "file",
+    "value": "fileNames+files",
+    "label": "Save file names and URLs"
+  },
+  "ImageGallery": {
+    "op": "collection",
+    "value": "imageSize+images",
+    "label": "Collect image links with dimensions"
+  },
+  "ImageBrowser": {
+    "op": "open",
+    "value": "images",
+    "label": "Open first image attachment"
+  },
+  "ImagePreview": {
+    "op": "preview",
+    "value": "images",
+    "label": "Preview image URLs"
+  },
+  "ImageUtilities": {
+    "op": "copy",
+    "value": "images",
+    "label": "Copy all image URLs"
+  },
+  "ImageCompare": {
+    "op": "preview",
+    "value": "images+imageSize",
+    "label": "Compare image URLs and dimensions"
+  },
+  "ImageFolder": {
+    "op": "collection",
+    "value": "attachmentMd",
+    "label": "Collect attachment links as Markdown"
+  },
+  "BetterImageViewer": {
+    "op": "open",
+    "value": "images+files",
+    "label": "Open first image or attachment"
+  },
+  "BetterImagePopups": {
+    "op": "open",
+    "value": "images+avatar",
+    "label": "Open first image or author avatar"
+  },
+  "MediaAlbum": {
+    "op": "collection",
+    "value": "media",
+    "label": "Collect attachments and embedded media URLs"
+  },
+  "MediaFavorites": {
+    "op": "collection",
+    "value": "files",
+    "label": "Save favorite attachments this session"
+  },
+  "MediaGallery": {
+    "op": "preview",
+    "value": "media",
+    "label": "List media and embed URLs"
+  },
+  "MediaGrab": {
+    "op": "copy",
+    "value": "media",
+    "label": "Copy media and embed URLs"
+  },
+  "MediaSaver": {
+    "op": "file",
+    "value": "media",
+    "label": "Save media URL list"
+  },
+  "MediaShortcut": {
+    "op": "open",
+    "value": "media",
+    "label": "Open first media link"
+  },
+  "MediaVault": {
+    "op": "collection",
+    "value": "media+stamp",
+    "label": "Keep dated media URLs this session"
+  },
+  "MediaViewer": {
+    "op": "open",
+    "value": "files",
+    "label": "Open first attachment"
+  },
+  "DirectDownload": {
+    "op": "open",
+    "value": "files+fileNames",
+    "label": "Open attachment for browser download"
+  },
+  "QuickDownload": {
+    "op": "open",
+    "value": "images+video",
+    "label": "Open first image or video"
+  },
+  "Quicksave": {
+    "op": "collection",
+    "value": "fileNames+files",
+    "label": "Save filenames and links this session"
+  },
+  "CodeDownloader": {
+    "op": "file",
+    "value": "code",
+    "label": "Save first code snippet as text"
+  },
+  "GifNames": {
+    "op": "preview",
+    "value": "gif",
+    "label": "Show GIF URLs and filenames"
+  },
+  "GifBrowser": {
+    "op": "open",
+    "value": "gif",
+    "label": "Open first GIF"
+  },
+  "GIFtoChatInput": {
+    "op": "draft",
+    "value": "gif",
+    "label": "Insert GIF URL into draft"
+  },
+  "GifAttachLink": {
+    "op": "copy",
+    "value": "gif",
+    "label": "Copy GIF links"
+  },
+  "GifSaver": {
+    "op": "file",
+    "value": "gif",
+    "label": "Save GIF URL list"
+  },
+  "GifVault": {
+    "op": "collection",
+    "value": "gif",
+    "label": "Save GIF links this session"
+  },
+  "GifTags": {
+    "op": "collection",
+    "value": "username+gif",
+    "label": "Save GIF links by author"
+  },
+  "SaveChannelGIFs": {
+    "op": "collection",
+    "value": "channelPath+gif",
+    "label": "Save channel-tagged GIF links"
+  },
+  "EmbedCopier": {
+    "op": "copy",
+    "value": "embedText",
+    "label": "Copy embedded text and URLs"
+  },
+  "EmbedMoreImages": {
+    "op": "preview",
+    "value": "embedUrls",
+    "label": "Show embed destinations"
+  },
+  "LinkCards": {
+    "op": "preview",
+    "value": "embedText",
+    "label": "Show a text preview of rich links"
+  },
+  "LinkEnricher": {
+    "op": "copy",
+    "value": "x",
+    "label": "Rewrite X or Twitter links to vxtwitter"
+  },
+  "LinkSafety": {
+    "op": "preview",
+    "value": "domains",
+    "label": "Inspect distinct hostnames locally"
+  },
+  "LinkShield": {
+    "op": "copy",
+    "value": "domains",
+    "label": "Copy distinct hostnames"
+  },
+  "URLBar": {
+    "op": "preview",
+    "value": "links",
+    "label": "Show message links"
+  },
+  "EmbedAudioLink": {
+    "op": "copy",
+    "value": "audio",
+    "label": "Copy audio attachment URLs"
+  },
+  "VoiceMessage": {
+    "op": "open",
+    "value": "audio",
+    "label": "Open an audio attachment"
+  },
+  "VideoSpeed": {
+    "op": "video",
+    "value": "speed",
+    "label": "Cycle playback speed from 1\u00d7 to 2\u00d7"
+  },
+  "VideoPopout": {
+    "op": "video",
+    "value": "pip",
+    "label": "Open video in picture-in-picture"
+  },
+  "MediaControls": {
+    "op": "video",
+    "value": "pause",
+    "label": "Toggle playback"
+  },
+  "BetterMediaPlayer": {
+    "op": "video",
+    "value": "mute",
+    "label": "Toggle video mute"
+  },
+  "HideMessage": {
+    "op": "mark",
+    "value": "hide",
+    "label": "Hide this message locally until disabled"
+  },
+  "SpoilerShield": {
+    "op": "mark",
+    "value": "blur",
+    "label": "Blur this message locally"
+  },
+  "HighlightSelf": {
+    "op": "mark",
+    "value": "highlight",
+    "label": "Toggle local outline on a message"
+  },
+  "StickyMessage": {
+    "op": "mark",
+    "value": "pin",
+    "label": "Mark this message with a gold bar"
+  },
+  "SpamCollapse": {
+    "op": "mark",
+    "value": "fade",
+    "label": "Fade this message locally"
+  },
+  "Uwuifier": {
+    "op": "preview",
+    "value": "uwu",
+    "label": "Preview soft consonants and an uwu suffix"
+  },
+  "UwUSpeak": {
+    "op": "draft",
+    "value": "uwu",
+    "label": "Draft uwu speech"
+  },
+  "OwOcord": {
+    "op": "copy",
+    "value": "owo",
+    "label": "Copy OwO text"
+  },
+  "Mock": {
+    "op": "preview",
+    "value": "mock",
+    "label": "Alternate uppercase and lowercase"
+  },
+  "Mockify": {
+    "op": "copy",
+    "value": "mock",
+    "label": "Copy alternating case"
+  },
+  "SarcasmConverter": {
+    "op": "draft",
+    "value": "sarcasm",
+    "label": "Add a sarcasm marker in the draft"
+  },
+  "ZalgoFilter": {
+    "op": "preview",
+    "value": "zalgo",
+    "label": "Strip stacked combining marks"
+  },
+  "FancyText": {
+    "op": "preview",
+    "value": "small",
+    "label": "Preview small capitals"
+  },
+  "CustomVerticalWriter": {
+    "op": "copy",
+    "value": "vertical",
+    "label": "Copy vertical text"
+  },
+  "TextFX": {
+    "op": "preview",
+    "value": "bubble",
+    "label": "Preview circled letters"
+  },
+  "EnhancedTexts": {
+    "op": "draft",
+    "value": "italic",
+    "label": "Draft mathematical italic letters"
+  },
+  "CleanURLs": {
+    "op": "copy",
+    "value": "clean",
+    "label": "Strip common advertising parameters"
+  },
+  "RemoveTrackingURL": {
+    "op": "preview",
+    "value": "clean",
+    "label": "Preview links without tracking fields"
+  },
+  "LinkCleaner": {
+    "op": "copy",
+    "value": "strip",
+    "label": "Remove query strings and fragments"
+  },
+  "CanaryLinks": {
+    "op": "copy",
+    "value": "canary",
+    "label": "Convert Discord links to Canary"
+  },
+  "OpenLinksInDiscord": {
+    "op": "copy",
+    "value": "stable",
+    "label": "Convert Canary and PTB channel links to stable"
+  },
+  "Instagram": {
+    "op": "site",
+    "value": "instagram",
+    "label": "Open Instagram in a browser tab"
+  },
+  "TikTok": {
+    "op": "site",
+    "value": "tiktok",
+    "label": "Open TikTok in a browser tab"
+  },
+  "AutoSilentMessage": {
+    "op": "draft",
+    "value": "silent",
+    "label": "Draft a silent message"
+  },
+  "AlwaysSilent": {
+    "op": "copy",
+    "value": "silent",
+    "label": "Copy text prefixed with @silent"
+  },
+  "LineNumbers": {
+    "op": "preview",
+    "value": "numbered",
+    "label": "Number lines of text"
+  },
+  "BetterMarkdown": {
+    "op": "copy",
+    "value": "raw",
+    "label": "Escape Markdown punctuation"
+  },
+  "MarkdownPreview": {
+    "op": "preview",
+    "value": "markdown",
+    "label": "Preview without common formatting markers"
+  },
+  "PasteHelper": {
+    "op": "collection",
+    "value": "draft+username",
+    "label": "Collect reusable phrases with attribution"
+  },
+  "CleanPastedCodeIndents": {
+    "op": "copy",
+    "value": "indent",
+    "label": "Remove common leading indentation"
+  },
+  "CsvTablePreview": {
+    "op": "preview",
+    "value": "table",
+    "label": "Preview CSV or TSV as Markdown"
+  },
+  "MarkdownTableRenderer": {
+    "op": "preview",
+    "value": "align",
+    "label": "Align pipe-separated table columns"
+  },
+  "SnowflakeInfo": {
+    "op": "preview",
+    "value": "age",
+    "label": "Show a selected Discord ID's creation time"
+  },
+  "CharCounter": {
+    "op": "preview",
+    "value": "count",
+    "label": "Count Unicode characters"
+  },
+  "BetterCharCounter": {
+    "op": "preview",
+    "value": "count+stat",
+    "label": "Show character, line, word and byte counts"
+  },
+  "ReadingTime": {
+    "op": "preview",
+    "value": "reading",
+    "label": "Estimate reading time"
+  },
+  "Statisticcounter": {
+    "op": "preview",
+    "value": "stat",
+    "label": "Show basic text statistics"
+  },
+  "ChatAnalytics": {
+    "op": "preview",
+    "value": "reading+stat",
+    "label": "Show reading and message statistics"
+  },
+  "EncoderTools": {
+    "op": "copy",
+    "value": "encode",
+    "label": "Encode text for a URL"
+  },
+  "Base64": {
+    "op": "preview",
+    "value": "un64",
+    "label": "Decode Base64 to UTF-8"
+  },
+  "JsonPrettify": {
+    "op": "preview",
+    "value": "json",
+    "label": "Pretty-print valid JSON"
+  },
+  "BetterCalculator": {
+    "op": "preview",
+    "value": "maths",
+    "label": "Calculate one arithmetic expression"
+  },
+  "MathHelper": {
+    "op": "search",
+    "value": "wolfram",
+    "label": "Search selected formula on WolframAlpha"
+  },
+  "TurkishTextFixer": {
+    "op": "copy",
+    "value": "turkish",
+    "label": "Repair common Turkish encoding errors"
+  },
+  "Shakespearean": {
+    "op": "preview",
+    "value": "shake",
+    "label": "Preview archaic English substitutions"
+  },
+  "AutoCatify": {
+    "op": "draft",
+    "value": "cat",
+    "label": "Draft a cat-themed message"
+  },
+  "Trollify": {
+    "op": "preview",
+    "value": "troll",
+    "label": "Preview leetspeak"
+  },
+  "QuestionMarkReplacement": {
+    "op": "copy",
+    "value": "question",
+    "label": "Replace question marks with emoji"
+  },
+  "ReadAloud": {
+    "op": "speak",
+    "value": "1",
+    "label": "Read text using a local voice"
+  },
+  "TextToSpeech": {
+    "op": "speak",
+    "value": "0.9",
+    "label": "Speak slowly with a local voice"
+  },
+  "BetterTTS": {
+    "op": "speak",
+    "value": "1.25",
+    "label": "Read at 1.25\u00d7 with a local voice"
+  },
+  "GoogleIt": {
+    "op": "search",
+    "value": "google",
+    "label": "Search selected text on Google"
+  },
+  "GithubinDiscord": {
+    "op": "search",
+    "value": "github",
+    "label": "Search GitHub for selected text"
+  },
+  "GoogleTranslateOption": {
+    "op": "search",
+    "value": "translate",
+    "label": "Translate selection to English on Google"
+  },
+  "BingBilingualTranslator": {
+    "op": "search",
+    "value": "bingTranslate",
+    "label": "Translate selection on Bing"
+  },
+  "QuickTranslate": {
+    "op": "search",
+    "value": "deepl",
+    "label": "Translate selection in DeepL"
+  },
+  "GiphyGifSearch": {
+    "op": "search",
+    "value": "giphy",
+    "label": "Search selection on Giphy"
+  },
+  "BringBackTenor": {
+    "op": "search",
+    "value": "tenor",
+    "label": "Search selected text on Tenor"
+  },
+  "SpotifyDiscovery": {
+    "op": "search",
+    "value": "spotify",
+    "label": "Search selection on Spotify"
+  },
+  "SpotifyToYTMusic": {
+    "op": "track",
+    "value": "ytmusic",
+    "label": "Find embedded track title on YouTube Music"
+  },
+  "SpotifyLyrics": {
+    "op": "track",
+    "value": "lyrics",
+    "label": "Search Genius for an embedded song"
+  },
+  "DiscordLyrics": {
+    "op": "search",
+    "value": "lyrics",
+    "label": "Search selected lyrics on Genius"
+  },
+  "YTSearch": {
+    "op": "search",
+    "value": "youtube",
+    "label": "Search selection on YouTube"
+  },
+  "YouTubeMusicPlayer": {
+    "op": "search",
+    "value": "ytmusic",
+    "label": "Find selected music on YouTube Music"
+  },
+  "Weather": {
+    "op": "search",
+    "value": "weather",
+    "label": "Look up weather for selected city on Google"
+  },
+  "RedditMentions": {
+    "op": "search",
+    "value": "reddit",
+    "label": "Search Reddit for selected text"
+  },
+  "RomajiTranslator": {
+    "op": "search",
+    "value": "jisho",
+    "label": "Look up selected Japanese on Jisho"
+  },
+  "TiktokViewer": {
+    "op": "search",
+    "value": "tiktok",
+    "label": "Search selection on TikTok"
+  },
+  "QuickSearch": {
+    "op": "search",
+    "value": "duck",
+    "label": "Search selected text on DuckDuckGo"
+  },
+  "BetterClock": {
+    "op": "preview",
+    "value": "clock+utc",
+    "label": "Show local and UTC time together"
+  },
+  "BetterUserDates": {
+    "op": "preview",
+    "value": "account+joined",
+    "label": "Show account creation and member join dates"
+  },
+  "BetterStats": {
+    "op": "preview",
+    "value": "stat+emojiStats",
+    "label": "Count words, lines, bytes and emoji"
+  },
+  "Clapify": {
+    "op": "copy",
+    "value": "clap",
+    "label": "Copy words separated by claps"
+  },
+  "ClapMessage": {
+    "op": "draft",
+    "value": "clapcaps",
+    "label": "Draft uppercase words with claps"
+  },
+  "Emojifier": {
+    "op": "draft",
+    "value": "regional",
+    "label": "Convert letters to regional indicator emoji"
+  },
+  "CodeBlockButton": {
+    "op": "draft",
+    "value": "fenced",
+    "label": "Insert a fenced code block"
+  },
+  "ColoredTextBuilder": {
+    "op": "copy",
+    "value": "ansi",
+    "label": "Copy cyan ANSI code block"
+  },
+  "SplitMessages": {
+    "op": "preview",
+    "value": "split",
+    "label": "Preview 1900-character segments"
+  },
+  "BetterSplitLargeMessages": {
+    "op": "file",
+    "value": "split",
+    "label": "Save segmented text locally"
+  },
+  "EmojiDL": {
+    "op": "open",
+    "value": "dl",
+    "label": "Open first custom emoji on Discord CDN"
+  },
+  "EmojiStatsbywoodbloom": {
+    "op": "preview",
+    "value": "emojiCount",
+    "label": "Count custom emoji instances"
+  },
+  "TextReact": {
+    "op": "copy",
+    "value": "regional",
+    "label": "Copy letters as regional emoji"
+  },
+  "YouTubeLinkCollector": {
+    "op": "collection",
+    "value": "youtube",
+    "label": "Collect YouTube links for this session"
+  },
+  "OpenInYouTube": {
+    "op": "open",
+    "value": "youtube",
+    "label": "Open first YouTube URL"
+  },
+  "VoiceUserCount": {
+    "op": "preview",
+    "value": "voiceCount",
+    "label": "Count current call participants"
+  },
+  "VoiceUsersCounter": {
+    "op": "preview",
+    "value": "voiceRoom+voiceCount",
+    "label": "Show current call name and count"
+  },
+  "VoiceChatFinder": {
+    "op": "preview",
+    "value": "voiceRoom",
+    "label": "Show current voice room"
+  },
+  "VoiceUserSearch": {
+    "op": "preview",
+    "value": "voiceNames",
+    "label": "List names in your current call"
+  },
+  "VoiceChatMention": {
+    "op": "draft",
+    "value": "voiceMention",
+    "label": "Draft a current voice channel mention"
+  },
+  "VoiceChannelLinker": {
+    "op": "copy",
+    "value": "voiceLink",
+    "label": "Copy your current voice channel link"
+  },
+  "VoiceChannelPanel": {
+    "op": "preview",
+    "value": "voiceRoom+voiceNames",
+    "label": "List current voice room and participants"
+  },
+  "VoiceChatPanel": {
+    "op": "preview",
+    "value": "voiceRoom+voiceNames+voiceCount",
+    "label": "Show voice roster and total"
+  },
+  "VoiceQualityHUD": {
+    "op": "preview",
+    "value": "ping",
+    "label": "Show current call ping"
+  },
+  "VoiceNetLab": {
+    "op": "preview",
+    "value": "voiceCount+ping",
+    "label": "Show call size and connection latency"
+  },
+  "VoiceUtilities": {
+    "op": "copy",
+    "value": "voiceRoom+voiceLink",
+    "label": "Copy current voice channel name and link"
+  },
+  "VoiceChatUtils": {
+    "op": "copy",
+    "value": "voiceMention",
+    "label": "Copy current voice channel mention"
+  },
+  "VoiceCockpit": {
+    "op": "preview",
+    "value": "voiceRoom+ping",
+    "label": "Show call name and latency"
+  },
+  "GetScreenShareLink": {
+    "op": "copy",
+    "value": "voiceLink+voiceRoom",
+    "label": "Copy current call URL and room name"
+  },
+  "BetterFriendCount": {
+    "op": "preview",
+    "value": "friends",
+    "label": "Count current friends"
+  },
+  "FriendsSorter": {
+    "op": "preview",
+    "value": "friendList",
+    "label": "Show cached friends alphabetically"
+  },
+  "FriendsSortAssistant": {
+    "op": "copy",
+    "value": "friendList",
+    "label": "Copy alphabetized friend names"
+  },
+  "FriendCloud": {
+    "op": "preview",
+    "value": "friend+username",
+    "label": "Check friendship for selected author"
+  },
+  "FriendNamesEverywhere": {
+    "op": "preview",
+    "value": "friend+nickname",
+    "label": "Show friendship status and account names"
+  },
+  "ShowAllActivities": {
+    "op": "preview",
+    "value": "activities",
+    "label": "List visible activities for this author"
+  },
+  "ActivityCondenser": {
+    "op": "preview",
+    "value": "username+activities",
+    "label": "Show a one-line activity summary with username"
+  },
+  "UserStatusDisplay": {
+    "op": "preview",
+    "value": "status",
+    "label": "Show current presence status"
+  },
+  "StatusEverywhere": {
+    "op": "preview",
+    "value": "username+status",
+    "label": "Show username and presence"
+  },
+  "Displayonlinestatus": {
+    "op": "preview",
+    "value": "status+friend",
+    "label": "Show presence and friendship"
+  },
+  "StatusAvatar": {
+    "op": "preview",
+    "value": "status+avatar",
+    "label": "Show status and avatar URL"
+  },
+  "BetterStatusIndicator": {
+    "op": "preview",
+    "value": "status+activities",
+    "label": "Show status and public activities"
+  },
+  "ActivityIcons": {
+    "op": "preview",
+    "value": "activities+status",
+    "label": "Show active games and presence"
+  },
+  "ChannelMemberDisplayFix": {
+    "op": "preview",
+    "value": "nickname+joined",
+    "label": "Show cached member name and join date"
+  },
+  "ShowServerCount": {
+    "op": "copy",
+    "value": "servers",
+    "label": "Copy the number of joined servers"
+  },
+  "ShowIDs": {
+    "op": "preview",
+    "value": "uid+msgId+channelId+serverId",
+    "label": "Show user, message, channel and server IDs"
+  },
+  "ShowAllRoles": {
+    "op": "preview",
+    "value": "roleIds",
+    "label": "Show assigned role IDs"
+  },
+  "RoleFilter": {
+    "op": "copy",
+    "value": "roles+roleIds",
+    "label": "Copy assigned roles with numeric IDs"
+  },
+  "RoleChanges": {
+    "op": "collection",
+    "value": "username+roleIds",
+    "label": "Keep manual role snapshots this session"
+  },
+  "ViewRawEnhanced": {
+    "op": "preview",
+    "value": "jsonMsg+embedText",
+    "label": "Inspect selected message and embed fields"
+  },
+  "SearchUserMessages": {
+    "op": "copy",
+    "value": "replySearch",
+    "label": "Copy the search filter for this author"
+  },
+  "SearchExporter": {
+    "op": "file",
+    "value": "log",
+    "label": "Save selected search result as a dated line"
+  },
+  "ThreadNavigator": {
+    "op": "copy",
+    "value": "channelPath+jump",
+    "label": "Copy thread path and message link"
+  },
+  "ThreadFileReply": {
+    "op": "draft",
+    "value": "attachmentMd",
+    "label": "Draft attachment links in Markdown"
+  },
+  "QuickLastMessage": {
+    "op": "draft",
+    "value": "log",
+    "label": "Insert chosen message as a dated draft"
+  },
+  "QuickClips": {
+    "op": "collection",
+    "value": "video",
+    "label": "Save video URLs this session"
+  },
+  "FavouriteVideos": {
+    "op": "collection",
+    "value": "video+username",
+    "label": "Save video links by author for this session"
+  },
+  "FavouriteImages": {
+    "op": "collection",
+    "value": "images+username",
+    "label": "Collect image links by author this session"
+  },
+  "FavouriteMedia": {
+    "op": "collection",
+    "value": "media+username",
+    "label": "Save media links by author this session"
+  },
+  "FavouriteFiles": {
+    "op": "collection",
+    "value": "files+username",
+    "label": "Save attachment links by author this session"
+  },
+  "FavouriteSnippets": {
+    "op": "collection",
+    "value": "code+urlMd",
+    "label": "Collect code with source links for this session"
+  },
+  "FavoriteServers": {
+    "op": "collection",
+    "value": "server",
+    "label": "Save chosen server details this session"
+  },
+  "PinnedServers": {
+    "op": "collection",
+    "value": "serverIcon+server",
+    "label": "Collect server information and icons this session"
+  },
+  "FavoriteGifCollection": {
+    "op": "collection",
+    "value": "gif+urlMd",
+    "label": "Save GIFs with source links for this session"
+  },
+  "GifSourcePlus": {
+    "op": "copy",
+    "value": "gif+jump",
+    "label": "Copy GIF URLs with original message links"
+  },
+  "GifTools": {
+    "op": "preview",
+    "value": "gif+imageSize",
+    "label": "Inspect GIF source and dimensions"
+  },
+  "GifManager": {
+    "op": "collection",
+    "value": "gif+channelPath",
+    "label": "Group GIF links with channel context this session"
+  },
+  "StickerSnatcher": {
+    "op": "open",
+    "value": "sticker",
+    "label": "Open sticker image on Discord CDN"
+  },
+  "StickerHub": {
+    "op": "preview",
+    "value": "sticker",
+    "label": "Show sticker URLs"
+  },
+  "StickerBox": {
+    "op": "collection",
+    "value": "sticker+username",
+    "label": "Save sticker links by author this session"
+  },
+  "LinkEmbedFixer": {
+    "op": "copy",
+    "value": "ig",
+    "label": "Convert Instagram links for previews"
+  },
+  "FixupSocialEmbeds": {
+    "op": "copy",
+    "value": "tt",
+    "label": "Rewrite TikTok links for embedding"
+  },
+  "GifVideoPlayer": {
+    "op": "open",
+    "value": "video",
+    "label": "Open attached video in browser"
+  },
+  "VideoPlayer": {
+    "op": "preview",
+    "value": "video",
+    "label": "Show message video links"
+  },
+  "VideoLooper": {
+    "op": "video",
+    "value": "loop",
+    "label": "Toggle video looping"
+  },
+  "CountryInfo": {
+    "op": "search",
+    "value": "wiki",
+    "label": "Look up a selected country on Wikipedia"
+  },
+  "GoogleSearchReplace": {
+    "op": "search",
+    "value": "bing",
+    "label": "Search selected text with Bing"
+  },
+  "Countdown": {
+    "op": "timer",
+    "value": "3",
+    "label": "Start a three-minute countdown"
+  },
+  "FriendTimes": {
+    "op": "preview",
+    "value": "world+clock",
+    "label": "Compare local time with four cities"
+  },
+  "TimezoneDB": {
+    "op": "preview",
+    "value": "world+utc",
+    "label": "Compare four time zones with UTC"
+  },
+  "BetterProfile": {
+    "op": "preview",
+    "value": "nickname+avatar+banner",
+    "label": "Show profile names and image URLs"
+  },
+  "ChatKeeper": {
+    "op": "collection",
+    "value": "draft+stamp",
+    "label": "Save selected text and date this session"
+  },
+  "QuickSwitcherPins": {
+    "op": "collection",
+    "value": "jump+channelPath",
+    "label": "Save channel jump links this session"
+  },
+  "ChatMacro": {
+    "op": "collection",
+    "value": "draft+channelPath",
+    "label": "Store reusable channel phrases this session"
+  },
+  "Notes": {
+    "op": "collection",
+    "value": "username+draft+jump",
+    "label": "Save notes with author and source link"
+  },
+  "Notepad": {
+    "op": "collection",
+    "value": "stamp+quoted",
+    "label": "Store attributed quotes in session notepad"
+  },
+  "FriendLink": {
+    "op": "copy",
+    "value": "userUrl+username",
+    "label": "Copy profile link and username"
+  },
+  "FriendLinks": {
+    "op": "collection",
+    "value": "userUrl+username",
+    "label": "Save profile links for this session"
+  },
+  "FavoriteGifs": {
+    "op": "collection",
+    "value": "gif+stamp",
+    "label": "Collect GIF links with date"
+  },
+  "MediaFavourites": {
+    "op": "collection",
+    "value": "media+urlMd",
+    "label": "Collect media with source links"
+  },
+  "QuickTools": {
+    "op": "preview",
+    "value": "channel+profile+stamp",
+    "label": "Show channel, author and time"
+  },
+  "MessageBoard": {
+    "op": "collection",
+    "value": "urlMd+quoted",
+    "label": "Build a session board of quoted messages"
+  },
+  "HideAttachments": {
+    "op": "css",
+    "value": "[id^=\"chat-messages-\"] [class*=\"attachment_\"],[id^=\"chat-messages-\"] [class*=\"messageAttachment_\"]{display:none!important}",
+    "label": "Hide file attachments"
+  },
+  "HideCall": {
+    "op": "css",
+    "value": "[class*=\"callContainer_\"]{display:none!important}",
+    "label": "Hide the active call panel"
+  },
+  "HideCallButtons": {
+    "op": "css",
+    "value": "[role=\"toolbar\"] :is([aria-label*=\"Voice Call\"],[aria-label*=\"Video Call\"]){display:none!important}",
+    "label": "Hide DM call shortcuts"
+  },
+  "HideChatIcons": {
+    "op": "css",
+    "value": "form [class*=\"buttons_\"] button:not([type=\"submit\"]){display:none!important}",
+    "label": "Remove composer shortcut icons"
+  },
+  "HideClientBadges": {
+    "op": "css",
+    "value": "[class*=\"badge_\"][aria-label*=\"cord\" i],a[href*=\"vencord.dev\"] img[class*=\"badge\"]{display:none!important}",
+    "label": "Suppress client modification badges"
+  },
+  "HideDmList": {
+    "op": "css",
+    "value": "[class*=\"privateChannels_\"]:not(:hover):not(:focus-within) li:has(a[href^=\"/channels/@me/\"]){opacity:0!important}",
+    "label": "Collapse private conversation list until hovered"
+  },
+  "HideEmbedLink": {
+    "op": "css",
+    "value": "[id^=\"chat-messages-\"]:has([class*=\"embedWrapper_\"]) [id^=\"message-content-\"] a[href^=\"http\"]{display:none!important}",
+    "label": "Hide link text when a preview is present"
+  },
+  "HideFriendRequestBadge": {
+    "op": "css",
+    "value": "a[href=\"/channels/@me\"] [class*=\"numberBadge_\"],[class*=\"peopleColumn_\"] [class*=\"badge_\"]{display:none!important}",
+    "label": "Hide the Friends notification count"
+  },
+  "HideFriends": {
+    "op": "css",
+    "value": "[class*=\"privateChannels_\"] li:has(a[href=\"/channels/@me\"]){display:none!important}",
+    "label": "Hide the Friends shortcut"
+  },
+  "HideGifLabel": {
+    "op": "css",
+    "value": "[class*=\"gifTag_\"],[class*=\"gifBadge_\"]{display:none!important}",
+    "label": "Hide GIF corner tags"
+  },
+  "HideGiftIcon": {
+    "op": "css",
+    "value": "form button[aria-label*=\"gift\" i] svg{visibility:hidden!important}",
+    "label": "Hide chat gift icons"
+  },
+  "HideGuildMenu": {
+    "op": "css",
+    "value": "[class*=\"sidebar_\"] header [class*=\"button_\"][aria-label*=\"Server\" i]{display:none!important}",
+    "label": "Hide the server header menu button"
+  },
+  "HideHelpButton": {
+    "op": "css",
+    "value": "[role=\"toolbar\"] [aria-label=\"Help\"],a[href^=\"https://support.discord.com\"]:has(svg){display:none!important}",
+    "label": "Hide the Help toolbar shortcut"
+  },
+  "HideIconBadge": {
+    "op": "css",
+    "value": "[class*=\"guilds_\"] [class*=\"numberBadge_\"]{display:none!important}",
+    "label": "Hide server count badges"
+  },
+  "HideLockedEmojis": {
+    "op": "css",
+    "value": "[class*=\"emojiItemDisabled_\"],[class*=\"emojiItem_\"]:has([class*=\"lockIcon_\"]){display:none!important}",
+    "label": "Hide locked emoji items"
+  },
+  "HideMediaEverywhere": {
+    "op": "css",
+    "value": ":is([id^=\"chat-messages-\"],[class*=\"userProfile\"]) :is(video,[class*=\"imageWrapper_\"],[class*=\"embedMedia_\"]){visibility:hidden!important}",
+    "label": "Conceal media previews in chat and profiles"
+  },
+  "HideMerchlinkinSettings": {
+    "op": "css",
+    "value": "a[href*=\"discordmerch.com\"]{display:none!important}",
+    "label": "Hide links to the Discord merchandise store"
+  },
+  "HideMutedServers": {
+    "op": "css",
+    "value": "[class*=\"guilds_\"] [class*=\"listItem_\"]:has([aria-label*=\"Muted\" i]){display:none!important}",
+    "label": "Hide muted servers with marked icons"
+  },
+  "HideMutedVoiceIndicator": {
+    "op": "css",
+    "value": "[class*=\"voiceUser_\"] [aria-label*=\"Muted\" i]{visibility:hidden!important}",
+    "label": "Hide muted microphone indicators in voice lists"
+  },
+  "HideNitroUpsell": {
+    "op": "css",
+    "value": "[class*=\"nitroUpsell\"],[class*=\"premiumUpsell\"]{display:none!important}",
+    "label": "Hide Nitro promotion panels"
+  },
+  "HideNitroUpsellfromchatboxes": {
+    "op": "css",
+    "value": "form :is([class*=\"upsell\" i],[aria-label*=\"nitro\" i]){display:none!important}",
+    "label": "Hide premium offers by the composer"
+  },
+  "HideNSFWChannels": {
+    "op": "css",
+    "value": "#channels li:has([aria-label*=\"Age-Restricted\" i]){display:none!important}",
+    "label": "Hide age-restricted channels with marked icons"
+  },
+  "HideQuests": {
+    "op": "css",
+    "value": "[class*=\"questBar_\"],[class*=\"questBanner_\"],a[href=\"/quest-home\"]{display:none!important}",
+    "label": "Hide quest banners and navigation"
+  },
+  "HideRecordButton": {
+    "op": "css",
+    "value": "form :is([aria-label*=\"voice message\" i],[aria-label*=\"record\" i]){display:none!important}",
+    "label": "Hide voice message recording shortcut"
+  },
+  "HideServersChannelsRedux": {
+    "op": "css",
+    "value": ":is([class*=\"guilds_\"],[class*=\"sidebarList_\"]):not(:hover):not(:focus-within){opacity:.12!important}",
+    "label": "Fade server and channel navigation until focused"
+  },
+  "HideUI": {
+    "op": "css",
+    "value": ":is([class*=\"chatContent_\"] form,[class*=\"title_\"] [role=\"toolbar\"]):not(:hover):not(:focus-within){opacity:.08!important}",
+    "label": "Fade chat toolbar and composer until focused"
+  },
+  "Removeallembeds": {
+    "op": "css",
+    "value": "[id^=\"chat-messages-\"] [class*=\"embedWrapper_\"]{display:none!important}",
+    "label": "Hide all message embeds locally"
+  },
+  "RemoveBlockedMessages": {
+    "op": "css",
+    "value": "[class*=\"blockedSystemMessage_\"],[class*=\"blockedMessageText_\"]{display:none!important}",
+    "label": "Hide blocked message group labels"
+  },
+  "RemoveBlockedUsers": {
+    "op": "css",
+    "value": "[class*=\"member_\"]:has([aria-label*=\"Blocked\"]),[class*=\"peopleListItem_\"]:has([aria-label*=\"Blocked\"]){display:none!important}",
+    "label": "Hide rows marked as blocked"
+  },
+  "RemoveChatButtons": {
+    "op": "css",
+    "value": "form button:is([aria-label*=\"gift\" i],[aria-label*=\"GIF\"],[aria-label*=\"Apps\"]){display:none!important}",
+    "label": "Remove gift, GIF and app shortcuts"
+  },
+  "RemovePIPVideo": {
+    "op": "css",
+    "value": "[class*=\"pictureInPictureVideo_\"]{display:none!important}",
+    "label": "Hide floating video panels"
+  },
+  "RemoveNoRole": {
+    "op": "css",
+    "value": "[class*=\"emptyRoles_\"],[class*=\"noRoles_\"]{display:none!important}",
+    "label": "Hide the empty role placeholder"
+  },
+  "RemoveTemplateStageBadges": {
+    "op": "css",
+    "value": "[class*=\"stageBadge_\"],[class*=\"stageIcon_\"]{display:none!important}",
+    "label": "Hide stage event badges"
+  },
+  "DisableStickerSuggestions": {
+    "op": "css",
+    "value": "[class*=\"stickerSuggestion\"],[class*=\"suggestedStickers\"]{display:none!important}",
+    "label": "Hide sticker suggestion popouts"
+  },
+  "NoBulletPoints": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"] ul{list-style:none!important;padding-inline-start:0!important}",
+    "label": "Remove chat list bullets"
+  },
+  "NoLinkInvites": {
+    "op": "css",
+    "value": "[id^=\"chat-messages-\"] :is([class*=\"guildInvite\"],[class*=\"inviteContainer_\"]){display:none!important}",
+    "label": "Hide embedded server invite cards"
+  },
+  "NoMirroredCamera": {
+    "op": "css",
+    "value": "[class*=\"mirror_\"] video,video[class*=\"mirror_\"]{transform:none!important}",
+    "label": "Remove mirroring on local preview videos"
+  },
+  "NoMoreClutter": {
+    "op": "css",
+    "value": "[class*=\"shopIcon_\"],[class*=\"premiumBanner_\"],[class*=\"giftCodeContainer_\"]{display:none!important}",
+    "label": "Hide decorative shop shortcuts and premium banners"
+  },
+  "NoRipple": {
+    "op": "css",
+    "value": "[class*=\"ripple_\"]{animation:none!important;transition:none!important;opacity:0!important}",
+    "label": "Disable button ripple animations"
+  },
+  "NoScreensharePreview": {
+    "op": "css",
+    "value": "[class*=\"streamPreview_\"],[class*=\"streamPreviewWrapper_\"]{display:none!important}",
+    "label": "Hide stream preview popovers"
+  },
+  "NoStoreUpsells": {
+    "op": "css",
+    "value": "[class*=\"shopCard_\"],[class*=\"storePromotion_\"],[class*=\"upsellContainer_\"]{display:none!important}",
+    "label": "Hide store promotion tiles"
+  },
+  "NoTypingGradient": {
+    "op": "css",
+    "value": "[class*=\"typing_\"],[class*=\"typing_\"]::before{background-image:none!important}",
+    "label": "Remove gradients around typing status"
+  },
+  "NoTypingIndicators": {
+    "op": "css",
+    "value": "[class*=\"typing_\"]{visibility:hidden!important}",
+    "label": "Hide chat typing indicators"
+  },
+  "ChatButtonsBegone": {
+    "op": "css",
+    "value": "form [class*=\"channelTextArea_\"] [class*=\"buttons_\"]{display:none!important}",
+    "label": "Hide composer accessory button group"
+  },
+  "BetterChatbox": {
+    "op": "css",
+    "value": "[class*=\"channelTextArea_\"] [role=\"textbox\"]{min-height:56px;border:1px solid var(--text-link);border-radius:10px}",
+    "label": "Increase composer height and contrast"
+  },
+  "BetterChannelList": {
+    "op": "css",
+    "value": "#channels [class*=\"link_\"]{min-height:36px}#channels [aria-current=\"page\"]{box-shadow:inset 3px 0 var(--text-link)}",
+    "label": "Increase channel row spacing and active contrast"
+  },
+  "BetterChatNames": {
+    "op": "css",
+    "value": "[id^=\"message-username-\"]{font-weight:800!important;letter-spacing:.025em}",
+    "label": "Make chat author names heavier"
+  },
+  "BetterBioText": {
+    "op": "css",
+    "value": "[class*=\"bio_\"],[class*=\"userBio_\"]{max-height:unset!important;white-space:pre-wrap!important;-webkit-line-clamp:unset!important}",
+    "label": "Expand profile biographies"
+  },
+  "BetterCodeblocks": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"] pre code{white-space:pre-wrap!important;overflow-wrap:anywhere;border-left:3px solid var(--text-link)}",
+    "label": "Wrap long code blocks and add a border"
+  },
+  "BetterCodeBlock": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"] pre{max-width:100%!important;font-size:15px!important}",
+    "label": "Widen code blocks and increase text size"
+  },
+  "BetterDMs": {
+    "op": "css",
+    "value": "[class*=\"privateChannels_\"] [class*=\"unread_\"]{border-inline-start:3px solid var(--text-link);font-weight:700!important}",
+    "label": "Emphasize unread private channels"
+  },
+  "BetterEmbeds": {
+    "op": "css",
+    "value": "[class*=\"embedFull_\"]{max-width:min(760px,85vw)!important}",
+    "label": "Give media embeds more room"
+  },
+  "BetterEmojis": {
+    "op": "css",
+    "value": "img.emoji:hover{transform:scale(1.65);position:relative;z-index:1}",
+    "label": "Enlarge custom emoji on hover"
+  },
+  "BetterEmoteSizes": {
+    "op": "css",
+    "value": "img.emoji.jumboable{width:68px!important;height:68px!important}",
+    "label": "Enlarge standalone emoji"
+  },
+  "BetterGif": {
+    "op": "css",
+    "value": "[id=\"gif-picker\"] [role=\"button\"]:hover{outline:2px solid var(--text-link)}",
+    "label": "Increase GIF tile contrast on hover"
+  },
+  "BetterInbox": {
+    "op": "css",
+    "value": "[class*=\"recentMentionsPopout_\"],[class*=\"messagesPopoutWrap_\"]{width:min(680px,80vw)!important}",
+    "label": "Widen the inbox panel"
+  },
+  "BetterNotesBox": {
+    "op": "css",
+    "value": "[class*=\"note_\"] textarea{min-height:110px!important;resize:vertical!important}",
+    "label": "Increase the profile notes area"
+  },
+  "BetterNsfwTag": {
+    "op": "css",
+    "value": "#channels [aria-label*=\"Age-Restricted\" i]{color:var(--text-danger,#e75a64)!important}",
+    "label": "Highlight age-restricted channel markers"
+  },
+  "BetterPiP": {
+    "op": "css",
+    "value": "[class*=\"pictureInPicture_\"]{resize:both!important;overflow:hidden!important}",
+    "label": "Allow resizing floating video windows"
+  },
+  "BetterSearchPage": {
+    "op": "css",
+    "value": "[class*=\"searchResultsWrap_\"]{width:min(600px,45vw)!important}",
+    "label": "Widen message search results"
+  },
+  "Betterservertags": {
+    "op": "css",
+    "value": "[class*=\"clanTag_\"]{font-size:13px!important;opacity:1!important}",
+    "label": "Make server tags easier to read"
+  },
+  "BetterSidebar": {
+    "op": "css",
+    "value": "[class*=\"sidebarList_\"]{resize:horizontal;overflow:hidden;min-width:180px;max-width:460px}",
+    "label": "Allow horizontal resizing of the sidebar"
+  },
+  "BetterSpotifyEmbed": {
+    "op": "css",
+    "value": "iframe[src*=\"open.spotify.com/embed\"]{height:352px!important}",
+    "label": "Increase Spotify player height"
+  },
+  "BetterStatusIndicators": {
+    "op": "css",
+    "value": "[class*=\"avatar_\"] [class*=\"status_\"]{filter:saturate(1.5) brightness(1.2)}",
+    "label": "Make avatar status indicators brighter"
+  },
+  "BetterStreamZoom": {
+    "op": "css",
+    "value": "[class*=\"tile_\"] video:hover{transform:scale(1.3)}",
+    "label": "Zoom stream tiles on hover"
+  },
+  "BetterSyntax": {
+    "op": "css",
+    "value": "pre code.hljs{line-height:1.6!important;tab-size:4!important}",
+    "label": "Improve monospace code line spacing"
+  },
+  "BetterTypingIndicator": {
+    "op": "css",
+    "value": "[class*=\"typing_\"]{font-weight:700;color:var(--text-normal)!important}",
+    "label": "Increase typing status contrast"
+  },
+  "BetterTypingUsers": {
+    "op": "css",
+    "value": "[class*=\"typing_\"] strong{color:var(--text-link)!important}",
+    "label": "Highlight names of users who are typing"
+  },
+  "BetterYouBar": {
+    "op": "css",
+    "value": "[class*=\"panels_\"] [class*=\"avatarWrapper_\"]{padding:8px!important;gap:8px}",
+    "label": "Increase local account panel spacing"
+  },
+  "BetterPrivacy": {
+    "op": "css",
+    "value": "[id^=\"message-username-\"]:not(:hover){filter:blur(5px)}",
+    "label": "Conceal usernames until hovered"
+  },
+  "BlurStreamer": {
+    "op": "css",
+    "value": "[class*=\"privateChannels_\"] [class*=\"channel_\"]:not(:hover){filter:blur(6px)}",
+    "label": "Blur DM previews until hover"
+  },
+  "CollapseLong": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"]:not(:hover):not(:focus-within){max-height:12em;overflow:hidden}",
+    "label": "Fold tall messages until hover"
+  },
+  "LongMessageCollapser": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"]{max-height:30vh;overflow:auto}",
+    "label": "Constrain long messages with inline scrolling"
+  },
+  "CollapsibleSidebar": {
+    "op": "css",
+    "value": "[class*=\"sidebarList_\"]:not(:hover):not(:focus-within){max-width:54px!important;overflow:hidden}",
+    "label": "Reduce idle sidebar width"
+  },
+  "ColorBlindModes": {
+    "op": "css",
+    "value": "[role=\"img\"][aria-label*=\"Online\"]{outline:2px dashed currentColor}",
+    "label": "Increase status symbol contrast"
+  },
+  "CustomTextGradients": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"] :is(h1,h2,h3){background:linear-gradient(110deg,#72dbff,#eba9ff);background-clip:text;color:transparent}",
+    "label": "Use a gradient for message headings"
+  },
+  "DmMediaSpoiler": {
+    "op": "css",
+    "value": "body:has([class*=\"privateChannels_\"]) [class*=\"imageWrapper_\"]:not(:hover){filter:blur(16px)}",
+    "label": "Blur direct message attachments until hover"
+  },
+  "Enhancecodeblocks": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"] pre{max-height:40vh;overflow:auto}",
+    "label": "Limit code height and enable scrolling"
+  },
+  "ExpressionPickerFocus": {
+    "op": "css",
+    "value": "body:has([class*=\"expressionPicker_\"]) [class*=\"chatContent_\"]{opacity:.6}",
+    "label": "Dim the background while the expression picker is open"
+  },
+  "FontSwapper": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"]{font-family:system-ui!important}",
+    "label": "Use the system font for message text"
+  },
+  "FullScreenSearch": {
+    "op": "css",
+    "value": "[class*=\"searchResultsWrap_\"]{width:75vw!important}",
+    "label": "Expand search results to most of the chat width"
+  },
+  "GifKiller": {
+    "op": "css",
+    "value": "img[src*=\".gif\"]:not(:hover){opacity:.05}",
+    "label": "Conceal GIF images until hovered"
+  },
+  "HighContrastFocus": {
+    "op": "css",
+    "value": "#app-mount :focus-visible{outline:3px solid var(--text-link)!important;outline-offset:2px}",
+    "label": "Outline keyboard focus"
+  },
+  "HighlightCode": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"] code.inline{border:1px solid var(--text-link);font-weight:600}",
+    "label": "Add contrast to inline code"
+  },
+  "ImprovedCodeBlocks": {
+    "op": "css",
+    "value": "pre code{tab-size:2;user-select:text!important}",
+    "label": "Set code tab width and improve selection"
+  },
+  "MinimalCallBar": {
+    "op": "css",
+    "value": "[class*=\"connection_\"]{padding-block:2px!important;min-height:28px!important}",
+    "label": "Compress the active call status panel"
+  },
+  "MoreObviousDMs": {
+    "op": "css",
+    "value": "[class*=\"privateChannels_\"] li:has([class*=\"unread_\"]){outline:2px solid var(--text-link)}",
+    "label": "Outline unread direct messages"
+  },
+  "MuteMentionBadge": {
+    "op": "css",
+    "value": "#channels [class*=\"modeMuted_\"] [class*=\"numberBadge_\"]{display:none!important}",
+    "label": "Hide numeric mention badges on muted channels"
+  },
+  "OldReply": {
+    "op": "css",
+    "value": "[class*=\"repliedMessage_\"]{font-size:12px!important;opacity:.8}",
+    "label": "Use a compact reply header"
+  },
+  "PinnedMessageIcons": {
+    "op": "css",
+    "value": "[aria-label*=\"Pinned Message\"] svg{color:#f2bb50!important}",
+    "label": "Highlight pinned message indicators"
+  },
+  "QuietBottomBar": {
+    "op": "css",
+    "value": "[class*=\"panels_\"]:not(:hover):not(:focus-within){opacity:.55}",
+    "label": "Fade voice controls until hovered"
+  },
+  "Readability": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"]{line-height:1.65!important;letter-spacing:.015em}",
+    "label": "Increase message line height"
+  },
+  "ScrollableAutocomplete": {
+    "op": "css",
+    "value": "[class*=\"autocomplete_\"]{max-height:35vh;overflow-y:auto}",
+    "label": "Limit autocomplete height and allow scrolling"
+  },
+  "ServerShapes": {
+    "op": "css",
+    "value": "[class*=\"guilds_\"] [class*=\"wrapper_\"] foreignObject{mask:none!important;border-radius:6px}",
+    "label": "Use squared server icons"
+  },
+  "SmoothChat": {
+    "op": "css",
+    "value": "[data-list-id=\"chat-messages\"],[class*=\"messagesWrapper_\"] [class*=\"scroller_\"]{scroll-behavior:smooth}",
+    "label": "Enable smooth chat scrolling"
+  },
+  "SmoothServerList": {
+    "op": "css",
+    "value": "[class*=\"guilds_\"] [class*=\"scroller_\"]{scroll-behavior:smooth}",
+    "label": "Smooth server-list scrolling"
+  },
+  "SquareNotificationAvatars": {
+    "op": "css",
+    "value": "[class*=\"notification_\"] img{border-radius:0!important}",
+    "label": "Square off notification avatars"
+  },
+  "WiderUserArea": {
+    "op": "css",
+    "value": "[class*=\"panels_\"] [class*=\"avatarWrapper_\"]{min-width:155px!important}",
+    "label": "Increase minimum account controls width"
+  },
+  "ServerLabels": {
+    "op": "css",
+    "value": "[class*=\"folderGroup_\"] [class*=\"listItem_\"]::before{content:\"\u2514\";position:absolute;left:0;opacity:.6}",
+    "label": "Connect icons inside server folders with branch marks"
+  },
+  "DiscordColumnResizer": {
+    "op": "css",
+    "value": "[class*=\"membersWrap_\"]{resize:horizontal;overflow:hidden;min-width:180px;max-width:480px}",
+    "label": "Resize member list horizontally"
+  },
+  "StreamPrivacy": {
+    "op": "css",
+    "value": "[class*=\"tile_\"]:not(:hover) [class*=\"overlayTitle\"]{filter:blur(6px)}",
+    "label": "Conceal stream tile labels until hovered"
+  },
+  "StreamZoomFill": {
+    "op": "css",
+    "value": "[class*=\"tile_\"] video{object-fit:cover!important}",
+    "label": "Fill stream tiles by cropping video edges"
+  },
+  "StreamCropper": {
+    "op": "css",
+    "value": "[class*=\"videoWrapper_\"] video{aspect-ratio:16/9;object-fit:cover}",
+    "label": "Crop call video to a centered widescreen frame"
+  },
+  "StreamGuard": {
+    "op": "css",
+    "value": "[class*=\"tile_\"]:not(:hover) video{filter:blur(15px)}",
+    "label": "Blur inactive stream tiles until hover"
+  },
+  "StreamerModeHideGuilds": {
+    "op": "css",
+    "value": "[class*=\"guilds_\"]:not(:hover):not(:focus-within){filter:blur(12px)}",
+    "label": "Manually hide server icons until hover"
+  },
+  "CleanCord": {
+    "op": "css",
+    "value": "[class*=\"premiumIcon_\"],[class*=\"profileEffects_\"],[class*=\"guildBoostIcon_\"]{display:none!important}",
+    "label": "Hide premium decorations and visual effects"
+  },
+  "Focus": {
+    "op": "css",
+    "value": "[class*=\"sidebar_\"]:not(:hover):not(:focus-within),[class*=\"membersWrap_\"]:not(:hover){opacity:.38}",
+    "label": "Dim side panels until hovered"
+  },
+  "CustomWordmark": {
+    "op": "css",
+    "value": "[class*=\"wordmark_\"]::after{content:\"HexCord\";font-weight:bold;margin-inline-start:6px}",
+    "label": "Render the HexCord name beside the app title"
+  },
+  "ChatInputUI": {
+    "op": "css",
+    "value": "[class*=\"channelTextArea_\"]:focus-within{border-radius:18px;outline:1px solid var(--text-link)}",
+    "label": "Round composer corners and add accent outline on focus"
+  },
+  "ImageZoom": {
+    "op": "css",
+    "value": "[id^=\"chat-messages-\"] [class*=\"imageWrapper_\"] img:hover{transform:scale(1.35)}",
+    "label": "Zoom chat images on hover"
+  },
+  "ServerDeclutter": {
+    "op": "css",
+    "value": "#channels li:has(a[href$=\"/events\"]),#channels [class*=\"boostContainer_\"]{display:none!important}",
+    "label": "Conceal server event and boost shortcuts"
+  },
+  "BadgeStyler": {
+    "op": "css",
+    "value": "[class*=\"profileBadges_\"] img{border-radius:50%;outline:1px solid var(--text-muted)}",
+    "label": "Add rounded outlines to profile badges"
+  },
+  "ColorfulUsernames": {
+    "op": "css",
+    "value": "[id^=\"message-username-\"]{text-decoration:underline var(--text-link)}",
+    "label": "Emphasize chat usernames with accent underline"
+  },
+  "DiscordFont": {
+    "op": "css",
+    "value": "[id^=\"message-content-\"]{font-family:\"Segoe UI\",sans-serif!important}",
+    "label": "Set the chat typeface to Segoe UI"
+  },
+  "BetterIcons": {
+    "op": "css",
+    "value": "[role=\"toolbar\"] svg{width:24px;height:24px}",
+    "label": "Increase toolbar icon size"
+  },
+  "BetterBottom": {
+    "op": "css",
+    "value": "[class*=\"panels_\"] [class*=\"buttons_\"]{gap:6px}",
+    "label": "Space out lower account controls"
+  },
+  "BetterSpotifyCard": {
+    "op": "css",
+    "value": "[class*=\"spotify\" i] img{border-radius:12px}",
+    "label": "Round Spotify activity panel artwork"
+  },
+  "UnreadBadgesRedux": {
+    "op": "css",
+    "value": "[class*=\"numberBadge_\"]{font-weight:800!important;outline:1px solid var(--text-normal)}",
+    "label": "Increase contrast on unread badges"
+  },
+  "VoiceChatFocus": {
+    "op": "css",
+    "value": "[class*=\"voiceUser_\"]:has([class*=\"speaking_\"]){background:var(--background-mod-strong)}",
+    "label": "Emphasize the active speaker in a voice list"
+  },
+  "Roledividers": {
+    "op": "css",
+    "value": "[class*=\"membersGroup_\"]{border-top:1px solid var(--text-muted);margin-top:6px}",
+    "label": "Separate member role groups with horizontal rules"
+  }
+}

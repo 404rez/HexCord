@@ -1,0 +1,1066 @@
+{
+  "1fa": [
+    "excluded",
+    "Suppresses Discord's two-factor moderation warning."
+  ],
+  "ageverificationbypass": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "allconnectionsenabled": [
+    "excluded",
+    "Forces disabled connection providers to appear enabled."
+  ],
+  "animatedstatus": [
+    "overlap",
+    "Merged optional leading Unicode status icons into StatusCycler while retaining the existing minimum interval."
+  ],
+  "antiantilog": [
+    "excluded",
+    "Restores deleted content and removed media that the author intended to withdraw."
+  ],
+  "antideletemessage": [
+    "excluded",
+    "Reposts deleted messages automatically from a persistent cache."
+  ],
+  "antidisconnect": [
+    "excluded",
+    "Automatically reverses forced disconnects. VoiceRejoin already provides a user-controlled return."
+  ],
+  "antifilter": [
+    "excluded",
+    "Rewrites text to circumvent server moderation filters."
+  ],
+  "antilog": [
+    "excluded",
+    "Uses a deletion glitch to disguise changes from other clients."
+  ],
+  "antilogpremium": [
+    "excluded",
+    "Combines logger evasion with multi-message deletion."
+  ],
+  "antimod": [
+    "overlap",
+    "StaffDetector already notifies you when moderators join your call."
+  ],
+  "antimove": [
+    "excluded",
+    "Repeatedly moves the client back after a moderator transfers it."
+  ],
+  "antimovedeco": [
+    "excluded",
+    "Combines forced-disconnect recovery and automatic reversal of voice moves."
+  ],
+  "antisoaphidesoap": [
+    "excluded",
+    "Targets a protected group with a discriminatory filter. Neutral keyword filters already exist."
+  ],
+  "apisniper": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "argonbadges": [
+    "overlap",
+    "GlobalBadges already loads optional Argon labels without arbitrary third-party image loads."
+  ],
+  "autoban": [
+    "excluded",
+    "Bans voice participants automatically without individual review."
+  ],
+  "autocallrecorder": [
+    "excluded",
+    "Captures other participants as soon as a call starts without an explicit recording action."
+  ],
+  "autochannelreact": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "autoclaim": [
+    "excluded",
+    "Automates ticket claim button clicks on other bots."
+  ],
+  "autodeco": [
+    "excluded",
+    "Automatically removes other members from voice."
+  ],
+  "autodeletedms": [
+    "excluded",
+    "Performs unattended deletion across private conversations."
+  ],
+  "autodeleter": [
+    "excluded",
+    "Queues unattended message deletions across restarts."
+  ],
+  "autodisconnectandautomute": [
+    "excluded",
+    "The Endcord controls repeatedly disconnect, mute or deafen a selected account. AutoDisconnect and AutoMute already cover local actions."
+  ],
+  "autojoin": [
+    "excluded",
+    "Answers calls automatically without consent at pickup time."
+  ],
+  "automessagerepeater": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "automessagesender": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "automodbypass": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "autoquests": [
+    "excluded",
+    "Automates rewards or circumvents regional restrictions."
+  ],
+  "autoreact": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "autoredeem": [
+    "excluded",
+    "Automates rewards or circumvents regional restrictions."
+  ],
+  "autoservers": [
+    "excluded",
+    "Joins hard-coded servers automatically."
+  ],
+  "autounmute": [
+    "excluded",
+    "Automatically reverses moderator mute and deafen decisions."
+  ],
+  "badgespoofer": [
+    "excluded",
+    "Simulates game and streaming activity for badge progress."
+  ],
+  "betterdiscordplugins": [
+    "code loading",
+    "Requires executing external code outside the pinned community adapter system."
+  ],
+  "bettergodmoderisky": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "betterscreenshare": [
+    "overlap",
+    "CustomStreamQuality provides bounded capture height and frame rate controls. EnhancedScreenshare handles application audio. Entitlement overrides are excluded."
+  ],
+  "betterusertools": [
+    "overlap",
+    "MicLoopbackTester and GameActivityToggle cover microphone testing and activity privacy without forced status changes."
+  ],
+  "bigfileupload": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "bigfileuploadenhanced": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "bulkfriendremove": [
+    "overlap",
+    "RelationshipPruner already offers reviewed friend removal. Bulk deletion is omitted."
+  ],
+  "bypassaccounts": [
+    "excluded",
+    "Changes account limits or handles account session secrets."
+  ],
+  "bypassblockedorignored": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "bypasspinprompt": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "chatsscrapper": [
+    "overlap",
+    "Use CloseAllDMs for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "cleardms": [
+    "overlap",
+    "CloseAllDMs already reviews and closes private conversations."
+  ],
+  "cleargroups": [
+    "overlap",
+    "LeaveAllGroups already supports individually reviewed group departures."
+  ],
+  "clearmymessages": [
+    "excluded",
+    "User-menu shortcut triggers bulk deletion of message history."
+  ],
+  "clientsidebadges": [
+    "overlap",
+    "Merged extra local badge slots into CustomBadges. Official account credential and staff insignia simulations are omitted."
+  ],
+  "closegroup": [
+    "excluded",
+    "Expels every other participant in an owned group."
+  ],
+  "contextlarp": [
+    "excluded",
+    "Fabricates violent roleplay actions and misleading system reports."
+  ],
+  "customjs": [
+    "code loading",
+    "Requires executing external code outside the pinned community adapter system."
+  ],
+  "customprofile": [
+    "excluded",
+    "All variants intertwine identity or entitlement overrides with profile display. MyBadges covers personal artwork separately."
+  ],
+  "customscreensharepreview": [
+    "overlap",
+    "CustomStream provides reviewed local preview uploads. Added optional centered fill for new slides."
+  ],
+  "customstreampreview": [
+    "overlap",
+    "CustomStream includes manual, rotation and shuffle modes. Reorder slides without replacing images."
+  ],
+  "customstreamtopq": [
+    "overlap",
+    "CustomStream now has slide ordering within each profile, preserving the selected image during moves."
+  ],
+  "deraculfollouser": [
+    "overlap",
+    "FollowVoiceUser covers following a friend. Persistent tracking and leave loops are omitted."
+  ],
+  "deraculpanellayout": [
+    "overlap",
+    "Use VCPanelSettings for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "detectblock": [
+    "excluded",
+    "Attempts to infer private block relationships outside supported indicators."
+  ],
+  "directmessagebypass": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "disconnectuser": [
+    "excluded",
+    "Automatically disconnects a selected person each time they join voice."
+  ],
+  "disguise": [
+    "excluded",
+    "Substitutes another account's identity in local profile displays."
+  ],
+  "dmbomb": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "dmpurger": [
+    "excluded",
+    "Accesses account export and email workflows to automate private message purges."
+  ],
+  "dontcontrolme": [
+    "excluded",
+    "Pins the caller by reversing transfers and can undo server mutes."
+  ],
+  "dontlimitme": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "doublecall": [
+    "unsupported",
+    "The archived second gateway session reads account credentials. Neither the pinned voice engine nor isolated web windows support concurrent voice channels."
+  ],
+  "doubleclickedit": [
+    "overlap",
+    "OpenCord installs a second double-click handler for editing your own message. Enable the double-click edit option in MessageClickActions instead."
+  ],
+  "dxtokenimporter": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "e2eeprivatechat": [
+    "deferred",
+    "SimpleX and Cwtch require separate backend processes and audited session management. QxChat only supports the QxChat web app."
+  ],
+  "endcordtoolbox": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "equicordtoolbox": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "eval": [
+    "code loading",
+    "Requires executing external code outside the pinned community adapter system."
+  ],
+  "everytwo": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "fakeaccount": [
+    "excluded",
+    "Simulates logging into another user's identity."
+  ],
+  "fakeaccounts": [
+    "excluded",
+    "Creates impersonated identities in account switching."
+  ],
+  "fakeadmin": [
+    "excluded",
+    "Displays administrator privileges not held by the account."
+  ],
+  "fakeconnections": [
+    "excluded",
+    "Invents linked services and profile connections."
+  ],
+  "fakedeafen": [
+    "excluded",
+    "Advertises deafen while continuing to receive audio."
+  ],
+  "fakedm": [
+    "excluded",
+    "Injects fabricated conversation history attributed to other users."
+  ],
+  "fakefriends": [
+    "excluded",
+    "Fabricates friendships and pending requests."
+  ],
+  "fakeindicators": [
+    "no implementation",
+    "No working implementation was found in the pinned source."
+  ],
+  "fakemessage": [
+    "excluded",
+    "Simulates other users\u2019 messages and fake gift offers."
+  ],
+  "fakemute": [
+    "excluded",
+    "Reports mute while leaving microphone transmission active."
+  ],
+  "fakemuteanddeafen": [
+    "excluded",
+    "Reports false mute and deafen state while retaining audio."
+  ],
+  "fakemutedeafen": [
+    "excluded",
+    "Sends voice state inconsistent with the local microphone and output."
+  ],
+  "fakemutedeafencamera": [
+    "excluded",
+    "Simulates camera as well as microphone and deafen states."
+  ],
+  "fakenitroage": [
+    "excluded",
+    "Falsifies the displayed subscription tenure."
+  ],
+  "fakeperm": [
+    "excluded",
+    "Presents unavailable moderation permissions as active."
+  ],
+  "fakeprofile": [
+    "excluded",
+    "Simulates paid profile attributes without entitlement."
+  ],
+  "fakerequestcount": [
+    "excluded",
+    "Displays fabricated friend and message request counts."
+  ],
+  "fakeserver": [
+    "excluded",
+    "Misrepresents server verification and member counts."
+  ],
+  "fakeswitcher": [
+    "excluded",
+    "Applies other users' identities through a simulated account switcher."
+  ],
+  "faketag": [
+    "excluded",
+    "Falsifies clan membership and badge affiliation."
+  ],
+  "fakeurl": [
+    "excluded",
+    "Misrepresents a link\u2019s destination."
+  ],
+  "fakeuserprofile": [
+    "excluded",
+    "Spoofs another user's profile and activity."
+  ],
+  "fakeuserswitcher": [
+    "excluded",
+    "Replaces the active user's profile with simulated identities."
+  ],
+  "fakevoice": [
+    "excluded",
+    "Changes the voice indicators seen by other callers independently of real controls."
+  ],
+  "fakevoicepremium": [
+    "excluded",
+    "Presets falsify voice, camera and streaming activity."
+  ],
+  "fastdeletechannels": [
+    "overlap",
+    "QuickChannDelete already supports fast channel deletion with a review prompt."
+  ],
+  "femboycommand": [
+    "excluded",
+    "Random images from unverified feeds can be posted without reliable age or content checks."
+  ],
+  "fixyoutubeembeds": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "floodpanel": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "followme": [
+    "excluded",
+    "Forces other callers into the local user's next room."
+  ],
+  "followuser": [
+    "overlap",
+    "Use FollowVoiceUser for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "followvoiceuserextand": [
+    "overlap",
+    "Use FollowVoiceUser for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "forwardanywhere": [
+    "excluded",
+    "Both archived copies disable forwarding restrictions and silently repost blocked forwards. BetterForwards and SelfForward already cover unrestricted navigation and same-channel forwarding."
+  ],
+  "friendcodes": [
+    "overlap",
+    "FriendInvites already creates, lists and revokes friend invite links using the host's commands."
+  ],
+  "friendsremover": [
+    "overlap",
+    "RelationshipPruner covers safe individual removals without mass unfriending."
+  ],
+  "friendsscrapper": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "gctrap": [
+    "excluded",
+    "Creates groups in waves and automatically enforces membership."
+  ],
+  "getmytoken": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "ghostclient": [
+    "excluded",
+    "Installs or conceals another modification."
+  ],
+  "ghostinstaller": [
+    "excluded",
+    "Installs or conceals another modification."
+  ],
+  "ghostselfbot": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "ghosttyping": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "gifspammer": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "gimmeallpermissions": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "golivebypass": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "greedcmds": [
+    "excluded",
+    "Automates retaliatory bot commands and repeated enforcement actions."
+  ],
+  "groupkicker": [
+    "excluded",
+    "Performs one-click removal of all other group members."
+  ],
+  "hideendcord": [
+    "excluded",
+    "Requires a fork-wide Endcord visibility API to conceal an active modification. PrivacyCurtain handles local privacy separately."
+  ],
+  "hook": [
+    "excluded",
+    "Prevents a selected caller from changing voice rooms freely."
+  ],
+  "huskbot": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "hypesquadchanger": [
+    "overlap",
+    "Same legacy membership request as HypeSquadSwitcher, so both remain unavailable."
+  ],
+  "hypesquadswitcher": [
+    "deferred",
+    "No supported house-switch control was found in the pinned host. The archived endpoint lacks a verified membership change path."
+  ],
+  "hyprtilespremium": [
+    "overlap",
+    "Merged automatic column layout and its toolbox toggle into HyprTiles."
+  ],
+  "identity": [
+    "excluded",
+    "Replaces public profile fields with a generated fake identity."
+  ],
+  "ignoreterms": [
+    "excluded",
+    "Overrides platform limits or required consent."
+  ],
+  "illegalcorddynamicisland": [
+    "overlap",
+    "DynamicIslande covers the floating call and stream panel. External music bridges are deferred."
+  ],
+  "illegalmessagelogger": [
+    "excluded",
+    "Persists deleted messages and searchable edit history outside normal retention."
+  ],
+  "impersonate": [
+    "excluded",
+    "Attributes fabricated messages to another person."
+  ],
+  "importmultitokens": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "infinitering": [
+    "excluded",
+    "Repeats outgoing call rings until stopped."
+  ],
+  "kernixcordai": [
+    "overlap",
+    "TestCordAI already supplies the shared chat window and message prompt action with a local provider."
+  ],
+  "kernixcordremoteloader": [
+    "code loading",
+    "Requires executing external code outside the pinned community adapter system."
+  ],
+  "kittycordcosmetics": [
+    "overlap",
+    "Merged local two-color gradients into CustomUserColors. NameStyleChanger still handles self styling. No remote sync."
+  ],
+  "kittylogo": [
+    "overlap",
+    "CustomAppIcons accepts a local Home button image. No replacement of HexCord's product identity."
+  ],
+  "kittytweaks": [
+    "overlap",
+    "Merged the account standing shortcut with DsaWarnings. EquiTweaks and MallCordHelper already handle camera, file and modal changes."
+  ],
+  "larpcord": [
+    "excluded",
+    "Simulates arbitrary account identities and unearned profile effects."
+  ],
+  "lastonlinetracker": [
+    "overlap",
+    "Merged relative offline times into LastOnline's user menu, limited to observed friend transitions this session."
+  ],
+  "leash": [
+    "excluded",
+    "Automatically drags another participant when the operator changes rooms."
+  ],
+  "leaveallservers": [
+    "overlap",
+    "ServerPruner provides per-server review and confirmed departures."
+  ],
+  "limitlessscreenshare": [
+    "overlap",
+    "CustomStreamQuality already provides capture sliders. Leave server-negotiated limits intact."
+  ],
+  "loginwithqr": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "loginwithtoken": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "lyricsstatus": [
+    "excluded",
+    "Retrieves and republishes song lyrics in activity or status."
+  ],
+  "lyricstats": [
+    "excluded",
+    "Retrieves and republishes song lyrics in activity or status."
+  ],
+  "mallcordserveruserpuller": [
+    "excluded",
+    "Automatically redirects membership to a replacement server."
+  ],
+  "mallcordtoolbox": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "massdm": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "massmention": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "massmover": [
+    "excluded",
+    "Bulk role-based pulls and channel swaps can disrupt live calls."
+  ],
+  "mediadownloader": [
+    "excluded",
+    "The archives run external media extractors with arbitrary flags. DownloadAllAttachments and HEVCFallback cover reviewed Discord attachments."
+  ],
+  "messagecleaner": [
+    "excluded",
+    "Scans channel history and automatically deletes messages in batches."
+  ],
+  "messageclearer": [
+    "excluded",
+    "Composer action performs bulk removal of sent messages."
+  ],
+  "messageloggertestcord": [
+    "excluded",
+    "Retrieves, persists and reinserts deleted-message records."
+  ],
+  "messagepurger": [
+    "excluded",
+    "Runs unattended multi-message deletion even when rate limited."
+  ],
+  "messagesscrapper": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "mimictroll": [
+    "excluded",
+    "Copies and posts another user\u2019s messages without individual review."
+  ],
+  "morealts": [
+    "excluded",
+    "Changes account limits or handles account session secrets."
+  ],
+  "morereact": [
+    "overlap",
+    "Both archived implementations patch the number of suggested hover reactions. MoreQuickReactions already sets this limit, avoiding two competing patches."
+  ],
+  "mullvaddns": [
+    "deferred",
+    "Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions."
+  ],
+  "mullvaddnslighterver": [
+    "deferred",
+    "Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions."
+  ],
+  "multiserverautoban": [
+    "excluded",
+    "Executes unattended bans across several servers."
+  ],
+  "muteallservers": [
+    "overlap",
+    "Use MuteUnmuteServers for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "mytoken": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "nightcordai": [
+    "overlap",
+    "The Shop replacement uses the same modal chat workflow as TestCordAI. Hosted credentials are unnecessary."
+  ],
+  "nightcordupdater": [
+    "overlap",
+    "ArabicAutoUpdater checks HexCord releases. Nightcord binaries are incompatible."
+  ],
+  "nitrosniper": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "nitrosnipernightyver": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "noonboarding": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "nopushtotalk": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "nsfwgatebypass": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "openoptimizer": [
+    "overlap",
+    "Use Hisako for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "optimizerpremium": [
+    "overlap",
+    "ResourceManager can expire generated caches. Perf and Hisako own rendering controls. Avoid competing global patches."
+  ],
+  "osinttoolkit": [
+    "excluded",
+    "External user profiling and private lookup integrations."
+  ],
+  "osspoofer": [
+    "excluded",
+    "Misrepresents client identity to Discord."
+  ],
+  "overlayfix": [
+    "excluded",
+    "Both variants spoof the process name and force installation of a native module. No equivalent overlay repair path in the pinned host."
+  ],
+  "owoself": [
+    "excluded",
+    "Both primary actions automate repeated game commands with a selfbot."
+  ],
+  "passcodelock": [
+    "overlap",
+    "Use DiscordLock for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "passwordmanager": [
+    "excluded",
+    "Moves unrelated credentials, second factors or mail into the client."
+  ],
+  "passwordprotect": [
+    "overlap",
+    "Use DiscordLock for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "permanentunmute": [
+    "excluded",
+    "Continuously reverses server mute and deafen actions."
+  ],
+  "permanentvoicecontrols": [
+    "excluded",
+    "The persistent actions continually impose server mutes, deafening or disconnections on other users."
+  ],
+  "philspluginlibrary": [
+    "unsupported",
+    "BetterMicrophone contains the applicable bitrate profiles. No bundled plugin consumes the remaining native patcher API."
+  ],
+  "platformemulator": [
+    "excluded",
+    "Misrepresents client identity to Discord."
+  ],
+  "platformspoofer": [
+    "excluded",
+    "Misrepresents client identity to Discord."
+  ],
+  "pluginstars": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "profilecopybutton": [
+    "excluded",
+    "Copies another person's identity and media into the active account. ProfileMedia already provides manual local previews."
+  ],
+  "pulluser": [
+    "excluded",
+    "Automatically moves selected participants when changing rooms."
+  ],
+  "pulluserintovoice": [
+    "excluded",
+    "Continuously forces a participant into the operator's call."
+  ],
+  "purgedms": [
+    "excluded",
+    "Automatically deletes all outgoing messages to a selected account."
+  ],
+  "purgemessages": [
+    "excluded",
+    "Slash command deletes a configurable batch of messages."
+  ],
+  "questregions": [
+    "excluded",
+    "Automates rewards or circumvents regional restrictions."
+  ],
+  "quickmsg": [
+    "excluded",
+    "Both versions immediately send then delete the draft to evade visibility. QuickDelete already offers deliberate removal of your latest message."
+  ],
+  "remotecontrol": [
+    "excluded",
+    "Exposes client actions to network or message-driven commands."
+  ],
+  "retardexterminator": [
+    "excluded",
+    "Automatically bans users based on voice rejoin counts."
+  ],
+  "ripcordstereofixed": [
+    "overlap",
+    "EnableStereo requests stereo Opus. BetterMicrophone owns bitrate caps. A second codec hook conflicts."
+  ],
+  "rotatorsuite": [
+    "excluded",
+    "Automates recurring account and profile changes."
+  ],
+  "runinconsole": [
+    "code loading",
+    "Requires executing external code outside the pinned community adapter system."
+  ],
+  "rzstudioaudio": [
+    "overlap",
+    "MicPro now optionally disables automatic gain on supported transports. BetterMicrophone preserves negotiated limits."
+  ],
+  "savegroups": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "screensharespammer": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "securecordopossum": [
+    "unsupported",
+    "The original BlazingOpossum cipher is incompatible with the installed OpenPGP and Web Crypto implementations."
+  ],
+  "securedns": [
+    "deferred",
+    "Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions."
+  ],
+  "sendtoalldms": [
+    "bulk automation",
+    "Performs automated account actions beyond an individual, user-reviewed interaction."
+  ],
+  "serverbadges": [
+    "excluded",
+    "Falsifies partner and verified server labels."
+  ],
+  "setage": [
+    "excluded",
+    "Circumvents age restrictions on gated content."
+  ],
+  "sharebanperm": [
+    "excluded",
+    "Allows remote messages to trigger moderation commands through your account."
+  ],
+  "shareperms": [
+    "excluded",
+    "Delegates moderation operations through the user's session."
+  ],
+  "silentdelete": [
+    "excluded",
+    "Substitutes placeholder content to obscure message deletions."
+  ],
+  "silentedit": [
+    "excluded",
+    "Reposts edited content to conceal edit history."
+  ],
+  "silentgroupcall": [
+    "overlap",
+    "SilentCall already provides separate direct and group outgoing ring controls."
+  ],
+  "smartcleanupsuite": [
+    "excluded",
+    "Unattended bulk deletion, including other users' content, is outside the supported controls."
+  ],
+  "snipeattachments": [
+    "excluded",
+    "Downloads other people\u2019s attachments in the background for later recovery."
+  ],
+  "socket": [
+    "excluded",
+    "Exposes client actions to network or message-driven commands."
+  ],
+  "spicetifyjam": [
+    "unsupported",
+    "The player extension and authenticated group queue service remain unavailable. Local controls cannot reproduce multi-user synchronization."
+  ],
+  "spoofsystemv2": [
+    "excluded",
+    "Constructs fake official system messages and embeds."
+  ],
+  "spoofusername": [
+    "excluded",
+    "Replaces the active account's visible username with a fabricated one."
+  ],
+  "spotifyactivitytoggle": [
+    "overlap",
+    "Added a quick activity visibility toggle to SpotifyStatus. It controls only the local HexCord activity."
+  ],
+  "spotifylyricsstatus": [
+    "excluded",
+    "Retrieves and republishes song lyrics in activity or status."
+  ],
+  "stalker": [
+    "excluded",
+    "Persists targeted activity and message tracking to external files."
+  ],
+  "stalkerplus": [
+    "excluded",
+    "Monitors selected users across messages, voice and profile changes."
+  ],
+  "statuswatch": [
+    "overlap",
+    "Merged detailed versus online/offline-only presence alerts into NotifyUserChanges."
+  ],
+  "stereoinstaller": [
+    "code loading",
+    "Requires executing external code outside the pinned community adapter system."
+  ],
+  "stereoloader": [
+    "code loading",
+    "Requires executing external code outside the pinned community adapter system."
+  ],
+  "stereosound": [
+    "overlap",
+    "EnableStereo covers stereo requests. MicPro controls capture processing."
+  ],
+  "streampreviewcapture": [
+    "excluded",
+    "Archives other people's previews across servers and private chats in the background."
+  ],
+  "surveillance": [
+    "excluded",
+    "Aggregates targeted user and server activity into persistent monitoring logs."
+  ],
+  "systemmessagespoofer": [
+    "excluded",
+    "Forges Discord system, gift and verified account messages."
+  ],
+  "tempmail": [
+    "excluded",
+    "Moves unrelated credentials, second factors or mail into the client."
+  ],
+  "tenorgifsearch": [
+    "unsupported",
+    "The two matching versions rely on another client\u2019s Tenor credential. Tenor stopped accepting new API clients in January 2026. GifSources searches Discord\u2019s own provider."
+  ],
+  "testcordcosmetics": [
+    "overlap",
+    "Merged the second color setting into CustomUserColors for local gradients. No TestCord profile service required."
+  ],
+  "testcordoptimizer": [
+    "overlap",
+    "ResourceManager can expire generated caches. Perf and Hisako own rendering controls. Avoid competing global patches."
+  ],
+  "testcordosint": [
+    "excluded",
+    "External user profiling and private lookup integrations."
+  ],
+  "testcordosinttoolkit": [
+    "excluded",
+    "External user profiling and private lookup integrations."
+  ],
+  "testcordtoolbox": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "testcordwatch": [
+    "unsupported",
+    "TestCord checks use its separately authenticated badge service. Local labels cannot verify badge issue dates."
+  ],
+  "timealog": [
+    "excluded",
+    "Combines timed deletion with attempts to evade message loggers."
+  ],
+  "timedelete": [
+    "excluded",
+    "OpenCord deletes every newly sent message while armed. SelfDestruct already handles a single chosen message with review at expiry."
+  ],
+  "timelessclips": [
+    "overlap",
+    "Merged arbitrary whole-minute clip lengths up to 30 minutes into ClipsEnhancements."
+  ],
+  "tokendisplay": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "tokenimporter": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "tokenloginmanager": [
+    "credentials",
+    "Requires handling account credentials or changing the sign-in flow. Use Discord account settings."
+  ],
+  "totpmanager": [
+    "excluded",
+    "Moves unrelated credentials, second factors or mail into the client."
+  ],
+  "trustmebro": [
+    "access or entitlement",
+    "Depends on access checks or server-managed entitlements outside the local plugin interface."
+  ],
+  "uioptimisations": [
+    "overlap",
+    "ResourceManager can expire generated caches. Perf and Hisako own rendering controls. Avoid competing global patches."
+  ],
+  "undiscord": [
+    "excluded",
+    "Loads remote executable code and attempts to inject account authentication into requests."
+  ],
+  "unifiedstereo": [
+    "overlap",
+    "EnableStereo, StereoScreenshareAudio and BetterMicrophone already control their respective audio paths. Avoid competing patches."
+  ],
+  "unlimitedaccounts": [
+    "excluded",
+    "Changes account limits or handles account session secrets."
+  ],
+  "unlimitedfavoritegifs": [
+    "excluded",
+    "Three variants replace the native favorite size check. HeartGifs and GifTransfer already provide independent local favorites, import and export without modifying Discord limits."
+  ],
+  "userpfp": [
+    "access or entitlement",
+    "EditUsers already supports static local avatar files, default avatars and server override priority. A second hook would conflict. No animated entitlement modifications or external identity database."
+  ],
+  "userplugininstaller": [
+    "code loading",
+    "Requires executing external code outside the pinned community adapter system."
+  ],
+  "usertools": [
+    "excluded",
+    "Continuous forced disconnect, mute and deafen loops are deliberately omitted."
+  ],
+  "vcgrape": [
+    "excluded",
+    "Automates harassment of selected call participants."
+  ],
+  "voicechannelblacklist": [
+    "excluded",
+    "Both implementations continually kick or server-mute selected callers. A local mute would duplicate GlobalVoiceMute."
+  ],
+  "voiceguard": [
+    "excluded",
+    "Enforces re-entry and reverses server moderation. VoiceRejoin already supports user-initiated reconnection."
+  ],
+  "voiceisolator": [
+    "overlap",
+    "Merged optional selected-speaker boost into SoloAudio with volume restoration. Multiple targets remain supported."
+  ],
+  "voicesettings": [
+    "overlap",
+    "Merged opt-in automatic gain control override into MicPro when transport settings can be restored."
+  ],
+  "watchusers": [
+    "overlap",
+    "Merged individual voice join, leave and move switches into NotifyUserChanges. Only selected friends in visible channels are monitored."
+  ],
+  "webcamstartnotifier": [
+    "overlap",
+    "VideoStartNotifier covers both private and server calls. Added start and stop switches, volume and stable handling of partial updates."
+  ],
+  "yaoi": [
+    "excluded",
+    "Posts random explicit imagery from unverified sources."
+  ],
+  "youtubeadblock": [
+    "excluded",
+    "Changes third-party ad delivery through request interception."
+  ],
+  "ytdownloader": [
+    "excluded",
+    "External media extraction or third-party client ID retrieval."
+  ],
+  "yuri": [
+    "excluded",
+    "Retrieves and posts uncontrolled random images from third-party feeds."
+  ]
+}

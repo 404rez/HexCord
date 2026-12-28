@@ -2,7 +2,7 @@
 // Adapted from TestCord by RoScripter999. Copyright 2026 Vendicated and contributors.
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
-import { composer } from "../../prismdock/composer";
+import { composer } from "../../hexcord/composer";
 
 const settings = definePluginSettings({
     rules: {

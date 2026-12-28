@@ -7,7 +7,7 @@
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
 import { RelationshipStore } from "@webpack/common";
-import { inspect, notify, resetAlerts } from "../../prismdock/alerts09";
+import { inspect, notify, resetAlerts } from "../../hexcord/alerts09";
 
 const settings = definePluginSettings({
     friends: { type: OptionType.BOOLEAN, default: false, description: "Friends in servers" },

@@ -1,0 +1,89 @@
+# domain|identity signals|description
+reply|repl(y|ies)|replies and parent IDs
+mention|mention|mentions
+ping|ping(?!er)|messages addressing you
+quote|quote|quoted passages
+emoji|emo(ji|te)|custom emoji links
+sticker|sticker|sticker IDs and names
+reaction|react(ion)?s?|reaction totals per message
+poll|poll|poll questions and choices
+gif|gif|GIF links
+image|image|image attachments and dimensions
+video|video|video attachments and dimensions
+audio|audio|audio files and durations
+note|voicenote|voicemessage|voice notes and durations
+media|media|embedded media links
+attachment|attach|attachment links
+file|file|filenames and sizes
+upload|upload|upload size and content type
+link|link|url|web addresses
+embed|embed|embed titles and destinations
+invite|invite|server invite links
+github|github|github.com references
+twitter|twitter|xembed|X and Twitter posts
+tiktok|tiktok|TikTok links
+youtube|youtube|YouTube videos
+spotify|spotify|Spotify tracks and albums
+tenor|tenor|Tenor results
+steam|steam|Steam links
+twitch|twitch|Twitch links
+music|music|song|music links
+domain|site|domain|linked domains
+code|snippet|codeblock|codeshelf|fenced code snippets
+markdown|markdown|formatted passages
+spoiler|spoil|spoiler blocks
+timestamp|timestamp|timemention|Discord dates in local time
+word|word|words of four or more characters
+keyword|keyword|highlight|messages matching a term
+long|largemessage|longmessage|large messages over 500 characters
+edited|edit|edited messages and edit times
+pin|pin(ned|s|ner|message)?$|pinned messages
+bot|bot|bot posts
+webhook|webhook|webhook posts
+tag|hashtag|hashtags
+command|command|slash|command-like lines
+thread|thread|linked threads
+message|message|msgs|message text with jump links
+chat|chat|transcript|conversation|channel transcript with times
+author|user|authors and their profile links
+name|username|displayname|nickname|display names and handles
+alias|alias|nick|server aliases
+account|account|cakeday|account creation dates
+avatar|avatar|pfp|author avatars
+profile|profile|profile cards with ID and creation date
+status|status|presence|visible author statuses
+activity|activit|richpresence|rpc|public activity details
+game|game|playing|visible game titles
+friend|friend|friend list with status
+mutual|mutual|sharedguild|shared servers with this author
+server|server|guild|joined server links
+channel|channel|visible channel links
+category|categor(y|ies)|visible channel categories
+voice|voice|^vc|vc$|call|current voice participants
+camera|camera|webcam|video participant names
+stream|stream|screenshare|active screen shares in your call
+mute|mute|mic|participant mute states
+deafen|deaf|participant deafen states
+room|voicechannel|voicechat|visible voice rooms with occupancy
+member|member|cached server members
+joined|joined|member join dates
+role|role|server roles with colors
+staff|staff|admin|cached members with staff-like role names
+boost|boost|cached server boosters
+badge|badge|public user flag numbers
+color|color|colour|hex colors in messages
+icon|icon|available server icons
+banner|banner|available server banners
+dm|^dm|dms|directmessage|loaded direct message links
+draft|draft|drafts in visible server channels
+notification|notif|alert|recent incoming posts
+time|time|clock|local posting times
+day|date|calendar|posting dates
+streak|streak|distinct posting days per author
+language|translate|translator|locale|non-ASCII passages
+number|counting|autocount|math|numbers in chat
+text|text|message paragraphs
+noteText|notes|todo|task|checklist and reminder lines
+expression|expression|custom server emoji
+folder|folder|channels grouped by category
+plugin|plugin|community add-ons and authors

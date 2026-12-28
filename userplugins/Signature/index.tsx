@@ -3,7 +3,7 @@
 import { ChatBarButton } from "@api/ChatButtons";
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
-import { composer } from "../../prismdock/composer";
+import { composer } from "../../hexcord/composer";
 
 const settings = definePluginSettings({
     text: {

@@ -6,7 +6,7 @@
  */
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
-import { inspect } from "../../prismdock/alerts09";
+import { inspect } from "../../hexcord/alerts09";
 import { ChannelStore, GuildMemberStore, StreamerModeStore } from "@webpack/common";
 function sound(description: string, value: number) {
     return { type: OptionType.SELECT as const, description,

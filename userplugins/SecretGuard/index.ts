@@ -4,7 +4,7 @@
  * SPDX-License-Identifier: GPL-3.0-or-later
  */
 
-import { composer } from "../../prismdock/composer";
+import { composer } from "../../hexcord/composer";
 import { definePluginSettings } from "@api/Settings";
 
 import definePlugin, { OptionType } from "@utils/types";

@@ -8,7 +8,7 @@ import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
 import { Button } from "@components/Button";
 import { closeModal, Modal, NavigationRouter, openModal, UserStore, useState } from "@webpack/common";
-import { inspect, notify, resetAlerts } from "../../prismdock/alerts09";
+import { inspect, notify, resetAlerts } from "../../hexcord/alerts09";
 
 const settings = definePluginSettings({
     terms: { type: OptionType.STRING, default: "", description: "Words or phrases separated by | (up to 50)" },

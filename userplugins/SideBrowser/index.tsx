@@ -6,7 +6,7 @@
  */
 import definePlugin from "@utils/types";
 import { Menu } from "@webpack/common";
-import { links } from "../../prismdock/links12";
+import { links } from "../../hexcord/links12";
 let enabled=false;
 let panel: HTMLElement | undefined;
 function close() { panel?.remove(); panel = undefined; }

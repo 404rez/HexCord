@@ -7,7 +7,7 @@
 import { isPluginEnabled } from "@api/PluginManager";
 import definePlugin from "@utils/types";
 import { Button } from "@components/Button";
-import { encoder } from "../../prismdock/gif12";
+import { encoder } from "../../hexcord/gif12";
 import { saveFile } from "@utils/web";
 import { useState, useRef, useEffect } from "@webpack/common";
 function Panel() {

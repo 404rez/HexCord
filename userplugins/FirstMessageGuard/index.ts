@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 // Adapted from TestCord by d12w. Copyright 2026 Vendicated and contributors.
 import definePlugin from "@utils/types";
-import { composer } from "../../prismdock/composer";
+import { composer } from "../../hexcord/composer";
 
 export default definePlugin({
     name: "FirstMessageGuard",

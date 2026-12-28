@@ -6,7 +6,7 @@
  */
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
-import { presence, resetPresence } from "../../prismdock/presence10";
+import { presence, resetPresence } from "../../hexcord/presence10";
 import { SelectedChannelStore } from "@webpack/common";
 
 const settings = definePluginSettings({

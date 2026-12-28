@@ -7,7 +7,7 @@
 
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
-import { localFilter } from "../../prismdock/filter09";
+import { localFilter } from "../../hexcord/filter09";
 import { ChannelStore, UserStore } from "@webpack/common";
 
 export const settings = definePluginSettings({

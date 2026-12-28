@@ -6,8 +6,8 @@
  */
 import definePlugin from "@utils/types";
 import { Button } from "@components/Button";
-import { preview, type PreviewProps } from "../../prismdock/files11";
-import { encoder } from "../../prismdock/gif12";
+import { preview, type PreviewProps } from "../../hexcord/files11";
+import { encoder } from "../../hexcord/gif12";
 import { saveFile } from "@utils/web";
 import { TextInput, useEffect, useRef, useState } from "@webpack/common";
 interface Decoder {

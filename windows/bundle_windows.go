@@ -20,7 +20,7 @@ func init() {
 		FilesDirErr = err
 		return
 	}
-	baseDir = filepath.Join(dir, "PrismDock")
+	baseDir = filepath.Join(dir, "HexCord")
 	filesDir = filepath.Join(baseDir, "dist")
 	patcher = filepath.Join(filesDir, "patcher.js")
 }
@@ -47,7 +47,7 @@ func (di *DiscordInstall) Conflict() bool {
 		return true
 	}
 	data, err := io.ReadAll(io.LimitReader(f, 65536))
-	return err != nil || !bytes.Contains(data, []byte(loaderScript(patcher)))
+	return err != nil || (!bytes.Contains(data, []byte(loaderScript(patcher))) && !legacyLoader(data))
 }
 
 func plainDir(dir string) error {
@@ -81,6 +81,9 @@ func StageBundle() error {
 	if FilesDirErr != nil {
 		return FilesDirErr
 	}
+	if err := migrateSettings(); err != nil {
+		return err
+	}
 	if err := os.MkdirAll(baseDir, 0755); err != nil {
 		return err
 	}
@@ -97,6 +100,9 @@ func StageBundle() error {
 		return err
 	}
 	for _, e := range entries {
+		if e.Name() == "voice" && e.IsDir() {
+			continue // The version-specific voice payload never belongs in dist.
+		}
 		data, err := bundle.ReadFile("prismdist/" + e.Name())
 		if err != nil || len(data) == 0 {
 			return fmt.Errorf("invalid embedded file %s", e.Name())
@@ -111,7 +117,7 @@ func StageBundle() error {
 		return err
 	}
 	marker, err := os.ReadFile(filepath.Join(filesDir, "owner.txt"))
-	if err != nil || string(marker) != "PrismDock" {
+	if err != nil || string(marker) != "HexCord" {
 		return errors.New("unrecognized dist folder, move it aside before proceeding")
 	}
 	backup := filepath.Join(baseDir, "dist.previous")
@@ -126,6 +132,9 @@ func StageBundle() error {
 	}
 	// Only remove files we shipped. Preserve unexpected files for manual review.
 	for _, e := range entries {
+		if e.Name() == "voice" && e.IsDir() {
+			continue
+		}
 		if err := os.Remove(filepath.Join(backup, e.Name())); err != nil && !os.IsNotExist(err) {
 			return err
 		}

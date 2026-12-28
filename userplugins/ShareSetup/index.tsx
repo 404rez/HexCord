@@ -10,7 +10,7 @@ import { Button } from "@components/Button";
 import Plugins from "~plugins";
 import { Settings } from "@api/Settings";
 import { saveFile } from "@utils/web";
-import { preview,type PreviewProps } from "../../prismdock/files11";
+import { preview,type PreviewProps } from "../../hexcord/files11";
 import { useState } from "@webpack/common";
 function eligible(name:string) {
     return Object.hasOwn(Plugins,name) && !Plugins[name].required && !Plugins[name].hidden;

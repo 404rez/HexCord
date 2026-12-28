@@ -10,7 +10,7 @@ import { Button } from "@components/Button";
 import { isPluginEnabled } from "@api/PluginManager";
 import { useState } from "@webpack/common";
 import { scope } from "../ArgonCoreAPI";
-import { runtime } from "../../prismdock/orchestration";
+import { runtime } from "../../hexcord/orchestration";
 const settings=definePluginSettings({
     menus:{type:OptionType.BOOLEAN,default:true,description:"Pause a failing menu callback after three consecutive errors in that menu"},
     batch:{type:OptionType.BOOLEAN,default:true,description:"Combine repeated StaffDetector and OrbolayBridge voice roster refreshes for 80 ms"}
