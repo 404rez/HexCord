@@ -1,0 +1,214 @@
+{
+  "afkmode": [
+    "overlap",
+    "DMAway covers the manual away session and prepared DM response without unsolicited sends."
+  ],
+  "antimod": [
+    "overlap",
+    "StaffDetector already notifies you when moderators join your call."
+  ],
+  "bulkfriendremove": [
+    "overlap",
+    "RelationshipPruner already offers reviewed friend removal. Bulk deletion is omitted."
+  ],
+  "chatsscrapper": [
+    "overlap",
+    "Use CloseAllDMs for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "chrometabs": [
+    "overlap",
+    "Use ChannelTabs for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "cleardms": [
+    "overlap",
+    "CloseAllDMs already reviews and closes private conversations."
+  ],
+  "cleargroups": [
+    "overlap",
+    "LeaveAllGroups already supports individually reviewed group departures."
+  ],
+  "createtheme": [
+    "overlap",
+    "Use ThemeCreator for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "deraculfollouser": [
+    "overlap",
+    "FollowVoiceUser covers following a friend. Persistent tracking and leave loops are omitted."
+  ],
+  "deraculpanellayout": [
+    "overlap",
+    "Use VCPanelSettings for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "donotleak": [
+    "overlap",
+    "Merged automatic local concealment during your own streams into StreamProof."
+  ],
+  "endcordtoolbox": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "equicordtoolbox": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "exporter": [
+    "overlap",
+    "Merged escaped local HTML and JSON export for selected messages into ExporterEnhanced."
+  ],
+  "expressioncloner": [
+    "overlap",
+    "Use ExpressionManager for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "fakedeletemessage": [
+    "overlap",
+    "HideMessages already hides individual rows locally for the session."
+  ],
+  "fastdeletechannels": [
+    "overlap",
+    "QuickChannDelete already supports fast channel deletion with a review prompt."
+  ],
+  "favouriteanything": [
+    "overlap",
+    "Use FavoriteAnything for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "followuser": [
+    "overlap",
+    "Use FollowVoiceUser for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "followvoiceuserextand": [
+    "overlap",
+    "Use FollowVoiceUser for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "friendsremover": [
+    "overlap",
+    "RelationshipPruner covers safe individual removals without mass unfriending."
+  ],
+  "gifcaptioner": [
+    "overlap",
+    "Use GifMaker for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "idlepage": [
+    "overlap",
+    "Merged solid color and custom caption controls into PrivacyCurtain."
+  ],
+  "illegalcorddynamicisland": [
+    "overlap",
+    "DynamicIslande covers the floating call and stream panel. External music bridges are deferred."
+  ],
+  "imagesearch": [
+    "overlap",
+    "Use ReverseImageSearch for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "kernixcordai": [
+    "overlap",
+    "TestCordAI already supplies the shared chat window and message prompt action with a local provider."
+  ],
+  "leaveallservers": [
+    "overlap",
+    "ServerPruner provides per-server review and confirmed departures."
+  ],
+  "mallcordtoolbox": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "morereact": [
+    "overlap",
+    "Use MoreQuickReactions for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "mullvaddns": [
+    "deferred",
+    "Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions."
+  ],
+  "mullvaddnslighterver": [
+    "deferred",
+    "Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions."
+  ],
+  "muteallservers": [
+    "overlap",
+    "Use MuteUnmuteServers for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "nightcordai": [
+    "overlap",
+    "The Shop replacement uses the same modal chat workflow as TestCordAI. Hosted credentials are unnecessary."
+  ],
+  "nightcordupdater": [
+    "overlap",
+    "ArabicAutoUpdater checks HexCord releases. Nightcord binaries are incompatible."
+  ],
+  "nonitroupsell": [
+    "overlap",
+    "Use HideNitroUpsells for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "openoptimizer": [
+    "overlap",
+    "Use Hisako for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "optimizerpremium": [
+    "overlap",
+    "ResourceManager can expire generated caches. Perf and Hisako own rendering controls. Avoid competing global patches."
+  ],
+  "passcodelock": [
+    "overlap",
+    "Use DiscordLock for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "passwordprotect": [
+    "overlap",
+    "Use DiscordLock for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "pluginstars": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "privatebrowser": [
+    "overlap",
+    "Merged the server rail shortcut and additional engines into PrivateSearchBrowser."
+  ],
+  "reactionlogger": [
+    "overlap",
+    "Use ReactionTracker for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "securedns": [
+    "deferred",
+    "Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions."
+  ],
+  "selfreactcommand": [
+    "overlap",
+    "UserReact already provides own-message emoji suggestions. Automatic reactions to every message are omitted."
+  ],
+  "servercloner": [
+    "overlap",
+    "GuildCopier covers creating a new copy. Existing-server deletion and token handling are omitted."
+  ],
+  "serverfoldericons": [
+    "overlap",
+    "Use CustomFolderIcons for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "silentgroupcall": [
+    "overlap",
+    "SilentCall already provides separate direct and group outgoing ring controls."
+  ],
+  "summarizeai": [
+    "overlap",
+    "Use AISummarizer for this workflow. A second implementation would duplicate the existing control."
+  ],
+  "testcordoptimizer": [
+    "overlap",
+    "ResourceManager can expire generated caches. Perf and Hisako own rendering controls. Avoid competing global patches."
+  ],
+  "testcordtoolbox": [
+    "overlap",
+    "Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry."
+  ],
+  "translatepremium": [
+    "overlap",
+    "Merged multiple author IDs into the explicit per-conversation translation session."
+  ],
+  "uioptimisations": [
+    "overlap",
+    "ResourceManager can expire generated caches. Perf and Hisako own rendering controls. Avoid competing global patches."
+  ],
+  "viewrawvariant": [
+    "overlap",
+    "Use ViewRaw for this workflow. A second implementation would duplicate the existing control."
+  ]
+}

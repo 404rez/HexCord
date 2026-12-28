@@ -21,8 +21,17 @@ function clear() {
     drafts.forEach(entry => clearTimeout(entry.timer));
     drafts.clear();
 }
-function delay(input: string) {
+// ScheduledMessages (Equicord, mmeta and prism) also accepts an explicit date.
+export function delay(input: string) {
     const value = input.trim().toLowerCase();
+    const absolute = /^(\d{4})-(\d\d)-(\d\d)[ t](\d\d):(\d\d)$/.exec(value);
+    if (absolute) {
+        const [year, month, day, hour, minute] = absolute.slice(1).map(Number);
+        const date = new Date(year, month - 1, day, hour, minute);
+        if (date.getFullYear() !== year || date.getMonth() + 1 !== month || date.getDate() !== day ||
+            date.getHours() !== hour || date.getMinutes() !== minute) return 0;
+        return Math.max(0, date.getTime() - Date.now());
+    }
     const clock = /^([01]?\d|2[0-3]):([0-5]\d)$/.exec(value);
     if (clock) {
         const now = new Date();
@@ -60,7 +69,7 @@ export default definePlugin({
         description: "Keep a timed draft for this session. Insert it from the channel composer menu when ready.",
         inputType: ApplicationCommandInputType.BUILT_IN,
         options: [RequiredMessageOption, {
-            name: "when", description: "Delay such as 1h30m or local time such as 15:45",
+            name: "when", description: "Delay like 1h30m, local HH:MM or YYYY-MM-DD HH:MM",
             type: ApplicationCommandOptionType.STRING, required: true
         }],
         execute(args, { channel }) {
@@ -69,7 +78,7 @@ export default definePlugin({
             const ms = delay(findOption(args, "when", ""));
             const reply = (content: string) => { sendBotMessage(channel.id, { content }); };
             if (!owner || !text || text.length > 2000 || ms < 1000 || ms > 604800000)
-                return reply("Use 1–2000 characters and a delay between one second and seven days, or HH:MM.");
+                return reply("Use 1–2000 characters and a delay between one second and seven days, or local HH:MM / YYYY-MM-DD HH:MM.");
             if (drafts.size >= 20) return reply("Remove a pending draft first. Up to 20 can be kept per session.");
             const due = Date.now() + ms;
             const item: Entry = {

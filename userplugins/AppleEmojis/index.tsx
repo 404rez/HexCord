@@ -13,7 +13,7 @@ const settings = definePluginSettings({
 const selector = 'img.emoji[alt]:not([data-id])';
 let observer: MutationObserver | undefined;
 let canvas: HTMLCanvasElement | undefined;
-const cache = new Map<string, string>();
+const cache = new Map<string, { image:string; created:number }>();
 const changed = new Map<HTMLImageElement, { before: string; ours: string; }>();
 function replace(image: HTMLImageElement) {
     const glyph = image.alt;
@@ -27,10 +27,10 @@ function replace(image: HTMLImageElement) {
         ctx.textBaseline = "middle";
         ctx.fillText(glyph, 36, 37, 70);
         if (cache.size >= 300) cache.delete(cache.keys().next().value!);
-        cache.set(glyph, 'url("' + canvas!.toDataURL() + '")');
+        cache.set(glyph, { created:Date.now(), image:'url("' + canvas!.toDataURL() + '")' });
     }
     const before = changed.get(image)?.before ?? image.style.content;
-    image.style.content = cache.get(glyph)!;
+    image.style.content = cache.get(glyph)!.image;
     changed.set(image, { before, ours: image.style.content });
 }
 function revert(img: HTMLImageElement) {
@@ -64,6 +64,12 @@ function refresh() {
 
 export default definePlugin({
     name: "AppleEmojis",
+    cacheSize:()=>cache.size,
+    pruneCache(cutoff:number){
+        let count=0;
+        for(const [key,value] of cache) if(value.created<cutoff){cache.delete(key);count++;}
+        return count;
+    },
     description: "Render Unicode emoji in chat using an installed Apple Color Emoji font. Optionally use the local system emoji font as a fallback.",
     authors: [{ name: "EvenCord", id: 0n }, { name: "HexCord", id: 0n }],
     tags: ["Appearance"],

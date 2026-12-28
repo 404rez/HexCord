@@ -1,0 +1,82 @@
+{
+  "doublecall": [
+    "unsupported",
+    "The archived second gateway session reads account credentials. Neither the pinned voice engine nor isolated web windows support concurrent voice channels."
+  ],
+  "philspluginlibrary": [
+    "unsupported",
+    "BetterMicrophone contains the applicable bitrate profiles. No bundled plugin consumes the remaining native patcher API."
+  ],
+  "soundcloudrichpresence": [
+    "unsupported",
+    "SoundcloudRPC already mirrors named Windows sessions. The separate remote adapter requires a browser session secret and remains unavailable."
+  ],
+  "spicetifyjam": [
+    "unsupported",
+    "The player extension and authenticated group queue service remain unavailable. Local controls cannot reproduce multi-user synchronization."
+  ],
+  "betterdownload": [
+    "overlap",
+    "Added message menu downloads and a hover button preference to DownloadAllAttachments. Reuses the bounded ZIP queue. ProfileMedia already handles avatars and banners."
+  ],
+  "betterscreenshare": [
+    "overlap",
+    "CustomStreamQuality provides bounded capture height and frame rate controls. EnhancedScreenshare handles application audio. Entitlement overrides are excluded."
+  ],
+  "customscreensharepreview": [
+    "overlap",
+    "CustomStream provides reviewed local preview uploads. Added optional centered fill for new slides."
+  ],
+  "customstreampreview": [
+    "overlap",
+    "CustomStream includes manual, rotation and shuffle modes. Reorder slides without replacing images."
+  ],
+  "customstreamtopq": [
+    "overlap",
+    "CustomStream now has slide ordering within each profile, preserving the selected image during moves."
+  ],
+  "hyprtilespremium": [
+    "overlap",
+    "Merged automatic column layout and its toolbox toggle into HyprTiles."
+  ],
+  "limitlessscreenshare": [
+    "overlap",
+    "CustomStreamQuality already provides capture sliders. Leave server-negotiated limits intact."
+  ],
+  "ripcordstereofixed": [
+    "overlap",
+    "EnableStereo requests stereo Opus. BetterMicrophone owns bitrate caps. A second codec hook conflicts."
+  ],
+  "rzstudioaudio": [
+    "overlap",
+    "MicPro now optionally disables automatic gain on supported transports. BetterMicrophone preserves negotiated limits."
+  ],
+  "stereosound": [
+    "overlap",
+    "EnableStereo covers stereo requests. MicPro controls capture processing."
+  ],
+  "unifiedstereo": [
+    "overlap",
+    "EnableStereo, StereoScreenshareAudio and BetterMicrophone already control their respective audio paths. Avoid competing patches."
+  ],
+  "voiceisolator": [
+    "overlap",
+    "Merged optional selected-speaker boost into SoloAudio with volume restoration. Multiple targets remain supported."
+  ],
+  "voicesettings": [
+    "overlap",
+    "Merged opt-in automatic gain control override into MicPro when transport settings can be restored."
+  ],
+  "webcamstartnotifier": [
+    "overlap",
+    "VideoStartNotifier covers both private and server calls. Added start and stop switches, volume and stable handling of partial updates."
+  ],
+  "timelessclips": [
+    "overlap",
+    "Merged arbitrary whole-minute clip lengths up to 30 minutes into ClipsEnhancements."
+  ],
+  "spotifyactivitytoggle": [
+    "overlap",
+    "Added a quick activity visibility toggle to SpotifyStatus. It controls only the local HexCord activity."
+  ]
+}

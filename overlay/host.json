@@ -8,5 +8,7 @@
   "src/main/patcher.ts": "c0d5fb0f6be14091a9a57e9e3df901f35d44c9be7dc687d97384baba5bb94b4d",
   "src/components/settings/tabs/vencord/index.tsx": "08652190f7bae8a573a8f61564c0959f4b4758fc847e8564184dcd3a2f63cb02",
   "src/components/settings/tabs/vencord/NotificationSettings.tsx": "bc01ec0dea548b998a7223f3ba7c230556792dfde360f4b43a6b42f83e4f836f",
-  "src/preload.ts": "ffe5dc524c442dcbf8beccfa5057b06a1155c4f94ce2363f5448bcdaa7540a45"
+  "src/preload.ts": "ffe5dc524c442dcbf8beccfa5057b06a1155c4f94ce2363f5448bcdaa7540a45",
+  "src/api/ContextMenu.ts": "070ae7e0ebd57e82cd8c8af507c72afbe79c4c55a4cd130679a7a8d9355863b5",
+  "src/api/PluginManager.ts": "3aac0a3358576f84ffaca07ba4b3c9cadad9ff30a1384b7cd70a87cc1c5ac1a7"
 }

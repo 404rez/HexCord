@@ -12,6 +12,7 @@ import type { RenderModalProps } from "@vencord/discord-types";
 const key = "hc-hypr-tiles";
 const settings = definePluginSettings({
     active: { type: OptionType.CUSTOM, default: 0 },
+    autoLayout: { type: OptionType.BOOLEAN, default: false, description: "Fit workspace columns to available width" },
     columns: { type: OptionType.SLIDER, markers: [1, 2, 3, 4], stickToMarkers: true, default: 2, description: "Columns per workspace" },
     boards: { type: OptionType.CUSTOM, default: {} as Record<string, string[]> }
 });
@@ -48,7 +49,7 @@ function Tile({ id }: { id: string; }) {
     </section>;
 }
 function Workspace({ props, owner }: { props: RenderModalProps; owner: string; }) {
-    const { active, columns, boards } = settings.use(["active", "columns", "boards"]);
+    const { active, columns, boards, autoLayout } = settings.use(["active", "columns", "boards", "autoLayout"]);
     const hidden = useStateFromStores([UserStore, StreamerModeStore], () => owner !== UserStore.getCurrentUser()?.id || StreamerModeStore.enabled);
     const ids = boards[board(active)] ?? [];
     return <Modal {...props} title="Tiled workspaces" size="lg">
@@ -57,7 +58,7 @@ function Workspace({ props, owner }: { props: RenderModalProps; owner: string; }
                 onClick={() => { settings.store.active = i; }}>Workspace {i + 1}</Button>)}
         </div>
         {hidden ? <p>Workspace hidden</p> : !ids.length ? <p>Right-click a channel or group DM to pin a tile.</p> :
-            <div style={{ display: "grid", gap: 12, height: "55vh", gridTemplateColumns: "repeat(" + Math.min(columns, ids.length) + ",minmax(0,1fr))",
+            <div style={{ display: "grid", gap: 12, height: "55vh", gridTemplateColumns: autoLayout ? "repeat(auto-fit,minmax(min(100%,260px),1fr))" : "repeat(" + Math.min(columns, ids.length) + ",minmax(0,1fr))",
                 gridAutoRows: "minmax(0,1fr)" }}>
                 {ids.map(id => <Tile key={id} id={id}/>)}
             </div>}
@@ -81,6 +82,6 @@ export default definePlugin({
     tags: ["Appearance"],
     settings,
     contextMenus: { "channel-context": menu, "gdm-context": menu, "user-context": menu },
-    toolboxActions: { "Open tiled workspaces": open },
+    toolboxActions: { "Open tiled workspaces": open, "Toggle tiled auto layout": () => { settings.store.autoLayout = !settings.store.autoLayout; } },
     stop() { closeModal(key); }
 });

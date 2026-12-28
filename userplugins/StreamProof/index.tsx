@@ -6,9 +6,10 @@
 // HexCord adaptation of Kittycord StreamProof by Kittycord and TheArmagan.
 import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
-import { SelectedChannelStore, StreamerModeStore } from "@webpack/common";
+import { ApplicationStreamingStore, SelectedChannelStore, StreamerModeStore } from "@webpack/common";
 
 const settings = definePluginSettings({
+    sharing: { type: OptionType.BOOLEAN, default: true, description: "Also blur during your own live screen shares", onChange: refresh },
     auto: { type: OptionType.BOOLEAN, default: true, description: "Follow Discord Streamer Mode", onChange: refresh },
     always: { type: OptionType.STRING, default: "", description: "Always blur these channel IDs, separated by commas", onChange: refresh },
     except: { type: OptionType.STRING, default: "", description: "Exclude these channel IDs from automatic blur", onChange: refresh },
@@ -27,7 +28,7 @@ function refresh() {
     const { auto, always, except, media } = settings.store;
     const id = SelectedChannelStore.getChannelId();
     const listed = (ids: string) => !!id && ids.split(/[\s,]+/).includes(id);
-    const on = manual || listed(always) || (auto && StreamerModeStore.enabled && !listed(except));
+    const on = manual || listed(always) || ((auto && StreamerModeStore.enabled || settings.store.sharing && !!ApplicationStreamingStore?.getCurrentUserActiveStream?.()) && !listed(except));
     selector = on ? '[id^="message-content-"]' + (media ? ',[id^="message-accessories-"]' : "") : "";
     style.textContent = on ? `:is(${selector}):not([data-hc-revealed]){filter:blur(8px)!important}` : "";
 }
@@ -58,6 +59,7 @@ export default definePlugin({
         style ??= document.head.appendChild(document.createElement("style"));
         SelectedChannelStore.addChangeListener(refresh);
         StreamerModeStore.addChangeListener(refresh);
+        ApplicationStreamingStore?.addChangeListener?.(refresh);
         document.addEventListener("click", reveal, true);
         window.addEventListener("keydown", toggle);
         refresh();
@@ -65,6 +67,7 @@ export default definePlugin({
     stop() {
         SelectedChannelStore.removeChangeListener(refresh);
         StreamerModeStore.removeChangeListener(refresh);
+        ApplicationStreamingStore?.removeChangeListener?.(refresh);
         document.removeEventListener("click", reveal, true);
         window.removeEventListener("keydown", toggle);
         manual = false;

@@ -1,10 +1,10 @@
-# HexCord 1.4 build record
+# HexCord 1.5 build record
 
-The local staging directory is cord-review/hex14d. Pinned upstream 39263b01c71bc93d0c31dab5df4d28dfc99f29aa used the cached dependencies from hex07c. [Host fingerprints](overlay/host.json) and [plugin provenance](overlay/ports.json) track the source inputs. No process offsets or native structure layouts are used.
+The local staging directory is cord-review/hex15b. Pinned upstream 39263b01c71bc93d0c31dab5df4d28dfc99f29aa used the cached dependencies from hex07c. [Host fingerprints](overlay/host.json) and [plugin provenance](overlay/ports.json) track the source inputs. No process offsets or native structure layouts are used.
 
-HexCordInstaller-1.4.exe is an unsigned AMD64 Windows GUI executable, 20,033,536 bytes, PE TimeDateStamp 0. SHA-256 is 0bed7db2ca0b2541d9e11632b10341ef89b4644bb686ea051b64faf7ae89311a. The bundled patcher, preload, renderer JS and CSS and both legal notice files were compared byte-for-byte against dist. The desktop renderer SHA-256 is 172b76c5868d2b2955606f9913de3144604e7e6518dc071a95d53ccae9f36422.
+HexCordInstaller-1.5.exe is an unsigned AMD64 Windows GUI executable, 20,104,192 bytes, PE TimeDateStamp 0. SHA-256 is 492cc8b01de8822775bb1a022a85db58b925163a0e91f9651bd577ceec91bd60. The bundled patcher, preload, renderer JS and CSS and both legal notice files were compared byte-for-byte against dist. The desktop renderer SHA-256 is 99f03b25020c6920f468e976f6e20028e0c46030b765f7315bda02a880ae7b9d.
 
-From PrismDock, `../cord-review/restage08.ps1 hex14d` extracted the cached source into a fresh sibling directory, linked dependencies and ran `python stage.py ../cord-review/hex14d`. The [public build instructions](README.md) cover staging without this local helper. The local build used these PowerShell commands inside the staged directory.
+From PrismDock, `../cord-review/restage08.ps1 hex15b` extracted the cached source into a fresh sibling directory, linked dependencies and ran `python stage.py ../cord-review/hex15b`. The [public build instructions](README.md) cover staging without this local helper. The local build used these PowerShell commands inside the staged directory.
 
 ~~~powershell
 $env:VENCORD_HASH="39263b0"
@@ -14,7 +14,7 @@ node --require=./scripts/suppressExperimentalWarnings.js scripts/build/build.mjs
 node --require=./scripts/suppressExperimentalWarnings.js scripts/build/buildWeb.mjs --disable-updater
 Set-Location ../../PrismDock
 $env:PATH="$(Resolve-Path ../cord-review/installer-review/go/bin);$env:PATH"
-python windows/package.py ../cord-review/installer-review/source.zip ../cord-review/hex14d/dist ../HexCordInstaller-1.4.exe
+python windows/package.py ../cord-review/installer-review/source.zip ../cord-review/hex15b/dist ../HexCordInstaller-1.5.exe
 ~~~
 
-TypeScript, both builds, the eight inventory tests, registration and command tests, 37 family suites, Playwright panel and smoke checks, and Go installer fixtures passed. [README](README.md) lists test commands. Live Discord Canary and manual repair remain pending. The 1.3 installer and previous staging directory were retained.
+TypeScript, both builds, the eight inventory tests, registration and command tests, 41 family suites, Playwright panel and smoke checks, and Go installer fixtures passed. [README](README.md) lists test commands. Live Discord Canary and manual repair remain pending. The 1.4 installer and previous staging directory were retained.

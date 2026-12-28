@@ -17,6 +17,7 @@ const settings = definePluginSettings({
     profile: { type: OptionType.SELECT, description: "Collection", options: [
         { label: "Work", value: "work", default: true }, { label: "Games", value: "games" }, { label: "Other", value: "other" }
     ], onChange() { index = 0; } },
+    crop: { type: OptionType.BOOLEAN, default: false, description: "Fill the preview by cropping new images from the center" },
     slides: { type: OptionType.CUSTOM, default: {} as Record<string, string[]> },
     gallery: { type: OptionType.COMPONENT, component: Gallery }
 });
@@ -31,7 +32,7 @@ async function add(file: File) {
         canvas.width = 640;
         canvas.height = 360;
         const ctx = canvas.getContext("2d")!;
-        const factor = Math.min(640 / image.width, 360 / image.height);
+        const factor = (settings.store.crop ? Math.max : Math.min)(640 / image.width, 360 / image.height);
         const w = image.width * factor, h = image.height * factor;
         ctx.drawImage(image, (640 - w) / 2, (360 - h) / 2, w, h);
         image.close();
@@ -41,6 +42,16 @@ async function add(file: File) {
         if (rows.length >= 4 || value.length > 180000) return showToast({ text: "Collection full or image too complex" });
         settings.store.slides = { ...slides, [profile]: [...rows, value] };
     } catch { showToast({ text: "Could not decode image" }); }
+}
+export function moveSlide(profile: string, from: number, to: number) {
+    const { slides } = settings.store;
+    const rows = [...slides[profile] ?? []];
+    if (from < 0 || from >= rows.length || to < 0 || to >= rows.length) return index;
+    [rows[from], rows[to]] = [rows[to], rows[from]];
+    settings.store.slides = { ...slides, [profile]: rows };
+    if (index === from) index = to;
+    else if (index === to) index = from;
+    return index;
 }
 function Gallery() {
     const { slides, profile } = settings.use(["slides", "profile"]);
@@ -54,9 +65,10 @@ function Gallery() {
                 e.currentTarget.value = "";
             }}/>
         </label>
-        {rows.map((src, i) => <div key={i} style={{ display: "flex", gap: 8 }}>
+        {rows.map((src, i) => <div key={i} style={{ display: "flex", flexWrap: "wrap", gap: 8 }}>
             <img src={src} width={110} alt={"Slide " + (i + 1)}/>
             <Button onClick={() => select(index = i)}>{i === selected ? "Selected" : "Choose"}</Button>
+            <Button variant="secondary" disabled={!i} onClick={() => select(moveSlide(profile, i, i - 1))}>Earlier</Button>
             <Button variant="secondary" onClick={() => {
                 select(index = 0);
                 settings.store.slides = { ...slides, [profile]: rows.filter((_, n) => n !== i) };

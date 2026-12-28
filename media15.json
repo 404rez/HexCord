@@ -1,0 +1,22 @@
+{
+  "ExternalPlayer": [
+    "Local",
+    "Open Discord audio and video attachments in VLC or mpv. Requires an installed player.",
+    "Kittycord"
+  ],
+  "SongSpotlight": [
+    "Local",
+    "Spotlight track links in Discord profile bios. Prepare a shareable bio and inspect featured tracks from profile menus.",
+    "Equicord"
+  ],
+  "RpcMirror": [
+    "Local",
+    "Share one playing or listening activity across two HexCord desktop clients on this computer using a temporary session code.",
+    "TestCord"
+  ],
+  "HEVCFallback": [
+    "Local",
+    "Convert a fast-start HEVC MP4 or MOV attachment for local inline viewing using an installed FFmpeg. Up to 24 MiB and two minutes.",
+    "TestCord"
+  ]
+}

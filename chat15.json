@@ -1,0 +1,22 @@
+{
+  "SecureZipper": [
+    "Local",
+    "Create a password-protected 7z archive for manual attachment using installed Windows 7-Zip.",
+    "Illegalcord"
+  ],
+  "IGP": [
+    "Local",
+    "Encrypt and open armored OpenPGP text with an existing Windows GnuPG keyring. Confirm each operation locally.",
+    "TestCord"
+  ],
+  "QxChat": [
+    "Local",
+    "Open the external QxChat web app in an isolated temporary desktop window without sharing Discord cookies.",
+    "nightcord"
+  ],
+  "InvisibleChat": [
+    "Chat",
+    "Hide and reveal a short encrypted note in cover text using HexCord's zero-width SC format.",
+    "Argon"
+  ]
+}

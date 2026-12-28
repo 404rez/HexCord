@@ -12,6 +12,9 @@ function owner(event:IpcMainInvokeEvent,cleanup=false){
 import { app, WebContents } from "electron";
 let source:WebContents|undefined;
 const resolvers = new Map([
+    // Profile list from Nightcord SecureDNS and OpenCord MullvadDNS.
+    ["base","https://base.dns.mullvad.net/dns-query"],["extended","https://extended.dns.mullvad.net/dns-query"],
+    ["family","https://family.dns.mullvad.net/dns-query"],["all","https://all.dns.mullvad.net/dns-query"],
     ["quad9","https://dns.quad9.net/dns-query"],["sb","https://doh.dns.sb/dns-query"],
     ["mullvad","https://dns.mullvad.net/dns-query"],["adblock","https://adblock.dns.mullvad.net/dns-query"]
 ]);

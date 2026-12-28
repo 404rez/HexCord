@@ -11,6 +11,7 @@ import { findByPropsLazy } from "@webpack";
 import { isPluginEnabled } from "@api/PluginManager";
 const actions = findByPropsLazy("setLocalVolume", "toggleLocalMute");
 const settings = definePluginSettings({
+    boost: { type: OptionType.SLIDER, markers: [100, 110, 125, 150], default: 100, description: "Selected speakers as a percentage of previous levels, capped at 200", onChange: sync },
     level: { type: OptionType.SLIDER, markers: [0, 10, 25, 50, 75], default: 10, description: "Background volume as a percentage of previous levels", onChange: sync },
     friends: { type: OptionType.BOOLEAN, default: false, description: "Keep friends audible", onChange: sync }
 });
@@ -30,14 +31,15 @@ function sync() {
     if (!chosen.size) return clear();
     for (const id of levels.keys()) if (!ids.has(id)) restore(id);
     for (const id of ids) {
-        if (id === UserStore.getCurrentUser()?.id || chosen.has(id) || (settings.store.friends && RelationshipStore.isFriend(id))) {
+        const focus = chosen.has(id);
+        if (id === UserStore.getCurrentUser()?.id || (focus ? settings.store.boost === 100 : settings.store.friends && RelationshipStore.isFriend(id))) {
             restore(id); continue;
         }
         const current = MediaEngineStore.getLocalVolume(id);
         const old = levels.get(id);
         if (!Number.isFinite(current) || (old && old.now !== current)) continue;
         const before = old?.before ?? current;
-        const now = Math.round(before * settings.store.level / 100);
+        const now = focus ? Math.max(before, Math.min(200, Math.round(before * settings.store.boost / 100))) : Math.round(before * settings.store.level / 100);
         if (current !== now) actions.setLocalVolume(id, now);
         levels.set(id, { before, now });
     }

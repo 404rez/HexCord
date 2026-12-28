@@ -14,7 +14,7 @@ const settings=definePluginSettings({
     startup:{type:OptionType.BOOLEAN,default:true,description:"Check the public GitHub repository when the plugin starts"},
     seen:{type:OptionType.CUSTOM,default:""}
 });
-const version="1.4";
+const version="1.5";
 const endpoint="https://api.github.com/repos/404rez/PrismDock/commits/main";
 let job:AbortController|undefined;
 export function newer(value:string,base:string){

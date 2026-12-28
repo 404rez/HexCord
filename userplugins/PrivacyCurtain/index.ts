@@ -8,6 +8,9 @@ import { definePluginSettings } from "@api/Settings";
 import definePlugin, { OptionType } from "@utils/types";
 
 const settings = definePluginSettings({
+    // IdlePage by x2b. Only opaque colors are accepted for the privacy cover.
+    caption: {type:OptionType.STRING, default:"HexCord · Move your mouse or press a key to resume", description:"Idle message. Leave empty for a blank screen."},
+    color: {type:OptionType.STRING, default:"#121316", description:"Opaque background color (#RRGGBB)", isValid:(value:string)=>/^#[0-9a-f]{6}$/i.test(value)||"Use #RRGGBB."},
     minutes: {
         type: OptionType.NUMBER, default: 5, description: "Minutes of inactivity before covering Discord",
         isValid: (n: number) => Number.isInteger(n) && n >= 1 && n <= 120 || "Choose 1 to 120 minutes.",
@@ -27,6 +30,11 @@ let lastActive = 0;
 function show() {
     if (!cover) return;
     window.clearTimeout(timer);
+    const hex=/^#[0-9a-f]{6}$/i.test(settings.store.color)?settings.store.color:"#121316";
+    const rgb=[1,3,5].map(i=>parseInt(hex.slice(i,i+2),16)/255).map(v=>v<=0.04045?v/12.92:((v+0.055)/1.055)**2.4);
+    cover.style.backgroundColor=hex;
+    cover.style.color=rgb[0]*0.2126+rgb[1]*0.7152+rgb[2]*0.0722>0.179?"black":"white";
+    cover.textContent=settings.store.caption?.slice(0,160)??"";
     cover.style.display = "grid";
 }
 

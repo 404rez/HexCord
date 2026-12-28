@@ -10,6 +10,11 @@ import { ChannelStore, Menu, PermissionStore, PermissionsBits, PresenceStore, Re
 
 const settings = definePluginSettings({
     status: { type: OptionType.BOOLEAN, default: true, description: "Alert on presence changes" },
+    // Kittycord StatusWatch and OpenCord WatchUsers (KillaMeep, x2b).
+    idle: { type: OptionType.BOOLEAN, default: true, description: "Include idle and Do Not Disturb transitions" },
+    joins: { type: OptionType.BOOLEAN, default: true, description: "Include voice joins" },
+    leaves: { type: OptionType.BOOLEAN, default: true, description: "Include voice departures" },
+    moves: { type: OptionType.BOOLEAN, default: true, description: "Include moves between visible channels" },
     voice: { type: OptionType.BOOLEAN, default: true, description: "Alert on voice changes" }
 });
 const watched = new Map<string, { status: string; voice: string; }>();
@@ -24,12 +29,15 @@ export function update(id: string, status?: string) {
     const name = UserStore.getUser(id)?.username;
     if (!name) return;
     if (status) {
-        if (!StreamerModeStore.enabled && status !== entry.status && settings.store.status) showToast({ text: name + " is now " + status });
+        const change = settings.store.idle || status === "offline" || entry.status === "offline";
+        if (change && !StreamerModeStore.enabled && status !== entry.status && settings.store.status) showToast({ text: name + " is now " + status });
         entry.status = status;
     } else {
         const next = room(id);
-        if (!StreamerModeStore.enabled && next !== entry.voice && settings.store.voice)
-            showToast({ text: name + (next ? " joined " + ChannelStore.getChannel(next)?.name : " left voice") });
+        const moving = !!(entry.voice && next);
+        const wanted = moving ? settings.store.moves : next ? settings.store.joins : settings.store.leaves;
+        if (wanted && !StreamerModeStore.enabled && next !== entry.voice && settings.store.voice)
+            showToast({ text: name + (next ? (moving ? " moved to " : " joined ") + ChannelStore.getChannel(next)?.name : " left voice") });
         entry.voice = next;
     }
 }

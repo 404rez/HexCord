@@ -1,0 +1,32 @@
+{
+  "ArgonCoreAPI": [
+    "Local",
+    "Manage scoped plugin listeners and inspect live resource ownership. Provides reusable plugin lookup and event helpers.",
+    "Argon"
+  ],
+  "GuildPluginsFramework": [
+    "Local",
+    "Activate selected CSS-only plugins while viewing a particular server. Global switches take priority.",
+    "Argon"
+  ],
+  "OrchestratorAPI": [
+    "Local",
+    "Pause repeatedly failing context menu patches and batch redundant roster redraws. Inspect and reset local failure counters.",
+    "TestCord"
+  ],
+  "ResourceManager": [
+    "Local",
+    "Measure and prune generated emoji and translation caches. Choose retention time and review what can be released.",
+    "OpenCord"
+  ],
+  "NightcordHelper": [
+    "Patch",
+    "Escape unwanted Markdown bullets, hide member activity suggestions or display your own activity buttons.",
+    "nightcord"
+  ],
+  "FloeP2PService": [
+    "Local",
+    "Share a file or folder through an installed Floe CLI. Review your selection locally and cancel active transfers.",
+    "TestCord"
+  ]
+}

@@ -17,6 +17,11 @@ const extraTimeslots = [3, 4, 5, 6, 7, 10, 15, 20, 25, 30];
 const extraFramerates = [45, 90, 120, 144, 165, 240];
 
 const settings = definePluginSettings({
+    clipLength: {
+        type: OptionType.NUMBER,
+        description: "Extra duration in whole minutes from 1 to 30. Set zero to omit.",
+        min: 0, max: 30, default: 0
+    },
     richPresenceTagging: {
         type: OptionType.SELECT,
         description: "When should clips be tagged with the current Rich Presence?",
@@ -77,7 +82,9 @@ export default definePlugin({
     patchTimeslots(timeslots: { id: string; value: number; label: string; }[]) {
         const newTimeslots = [...timeslots];
 
-        extraTimeslots.forEach(timeslot => newTimeslots.push({
+        const duration = settings.store.clipLength;
+        const values = Number.isInteger(duration) && duration > 0 && duration <= 30 ? [...extraTimeslots, duration] : extraTimeslots;
+        values.forEach(timeslot => newTimeslots.push({
             id: `${timeslot}min`,
             value: timeslot * 60000,
             label: getIntlMessage("CLIPS_LENGTH_MINUTES", {

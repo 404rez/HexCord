@@ -13,7 +13,7 @@ let serverButton;
 const events=[];
 const channel={id:"example",type:11,guild_id:"g",name:"general"};
 const interactions=Object.fromEntries(["ClickSparkles","ElementHighlighter","MediaPlaybackSpeed"].map(n=>[n,{start(){},stop(){}}]));
-const separateSuites = ["appearance","media","paths09","work09","chat09","text09","audio09","visuals09","people09","alerts09","extras09","local09","tools09","messages09", "chat10", "visuals10", "paths10", "core10", "chat11", "visuals11", "paths11", "core11", "core12", "chat12", "visuals12", "paths12", "chat13", "paths13", "visuals13", "core13", "chat14", "media14", "visuals14", "core14"].flatMap(family=>Object.keys(JSON.parse(readFileSync(family+".json","utf8"))));
+const separateSuites = ["appearance","media","paths09","work09","chat09","text09","audio09","visuals09","people09","alerts09","extras09","local09","tools09","messages09", "chat10", "visuals10", "paths10", "core10", "chat11", "visuals11", "paths11", "core11", "core12", "chat12", "visuals12", "paths12", "chat13", "paths13", "visuals13", "core13", "chat14", "media14", "visuals14", "core14", "chat15", "media15", "profile15", "core15"].flatMap(family=>Object.keys(JSON.parse(readFileSync(family+".json","utf8"))));
 const diagnosticHost={plugins:{},isPluginEnabled:name=>name!=="Inactive"};
 let focused = true, muted = false, typists = { self: 1 };
 const stubs = {
@@ -135,7 +135,7 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
         commands.set(cmd.name,cmd);
     }
 }
-assert.equal(registry.size+separateSuites.length,672);
+assert.equal(registry.size+separateSuites.length,690);
 assert.equal(commands.size,50);
 for (const [plugin, id] of [["Annoiler","annoil"],["Nyaaa","nyaaa"],["BetterCommands","refreshcommands"],["RemindMe","remindme"]]) {
     const dir=join(base,"src/userplugins",plugin);
@@ -377,4 +377,4 @@ for (const name of separateSuites) {
     }
 }
 assert.equal(commandNames.size, 77);
-console.log("672 plugin entries in three bundles, 77 command names and HexCord sidebar checked");
+console.log("690 plugin entries in three bundles, 77 command names and HexCord sidebar checked");

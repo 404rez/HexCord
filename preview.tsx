@@ -1,7 +1,7 @@
 // Offline host fixture for the actual staged panel. No Discord settings are changed.
 import React,{useState} from "react";
 import {createRoot} from "react-dom/client";
-import {PrismPanel,matchesSource,entry} from "@panel";
+import {PrismPanel,matchesRelated,matchesSource,entry} from "@panel";
 import data from "@data";
 import "./preview.css";
 
@@ -19,7 +19,7 @@ function Example(){
         const required=name==="CommandsAPI";
         const enabled=required||selected.includes(name);
         if(tag.some(t=>!tags.includes(t)))continue;
-        if (!matchesSource(name,source)||!(name+" "+desc).toLowerCase().includes(search.toLowerCase()))continue;
+        if (!matchesSource(name,source)||!matchesRelated(name,search)&&!(name+" "+desc).toLowerCase().includes(search.toLowerCase()))continue;
         if ((status===1&&name!=="Calendar")||(status===2&&!enabled)||(status===3&&enabled))continue;
         (required?locked:cards).push(entry(name,<label className="vc-addon-card">
             <span className="vc-addon-header"><span className="vc-addon-name-author"><span className="vc-addon-title-container"><span className="vc-addon-title">{name}</span></span></span><input aria-label={name} type="checkbox" checked={enabled} disabled={required}

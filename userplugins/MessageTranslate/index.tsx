@@ -9,11 +9,12 @@ import { SelectedChannelStore, showToast, UserStore, useEffect, useState } from 
 const settings = definePluginSettings({
     model: modelOption,
     target: { type: OptionType.STRING, description: "Translation language.", default: "English" },
+    trustedAuthors: { type: OptionType.STRING, default:"", description:"Also translate these author IDs during an author-only session, separated by commas" },
     bots: { type: OptionType.BOOLEAN, description: "Include bots.", default: false }
 });
 
 const model = localModel("hc-channel-translation");
-const cache = new Map<string, { original: string; translation: string; }>();
+const cache = new Map<string, { original: string; translation: string; created:number; }>();
 const pending = new Map<string, string>();
 const listeners = new Set<() => void>();
 let scope: { channel: string; author?: string; } | undefined;
@@ -44,7 +45,7 @@ async function processQueue() {
                 const translated = await model.run(settings.store.model,
                     "Translate the following text to " + settings.store.target + ". Output only the translation.", [{ role: "user", content: text }]);
                 if (!translated || scope !== before || pending.get(id) !== text) continue;
-                cache.set(id, { original: text, translation: translated });
+                cache.set(id, { original: text, translation: translated, created: Date.now() });
                 if (cache.size > 100) cache.delete(cache.keys().next().value!);
                 publish();
             } catch {
@@ -59,6 +60,13 @@ async function processQueue() {
 
 export default definePlugin({
     name: "MessageTranslate",
+    cacheSize:()=>cache.size,
+    pruneCache(cutoff:number){
+        let count=0;
+        for(const [key,value] of cache) if(value.created<cutoff){cache.delete(key);count++;}
+        if(count)publish();
+        return count;
+    },
     description: "Show local Ollama translations of new messages from a chosen channel or author while you read.",
     authors: [{ name: "creations and x2b", id: 0n }],
     tags: ["Chat", "Utility"],
@@ -70,7 +78,7 @@ export default definePlugin({
         CHANNEL_SELECT({ channelId }) { if (channelId !== scope?.channel) reset(); },
         MESSAGE_CREATE({ message, optimistic }) {
             if (!scope || optimistic || message?.channel_id !== scope.channel || SelectedChannelStore.getChannelId() !== scope.channel) return;
-            if (message.author?.id === UserStore.getCurrentUser()?.id || (scope.author && message.author?.id !== scope.author)) return;
+            if (message.author?.id === UserStore.getCurrentUser()?.id || (scope.author && message.author?.id !== scope.author && !settings.store.trustedAuthors?.split(/[\s,]+/).includes(message.author?.id))) return;
             if (message.blocked || message.author?.bot && !settings.store.bots || !message.content?.trim() || message.content.includes("||")) return;
             if (cache.has(message.id) || pending.has(message.id) || pending.size >= 8) return;
             pending.set(message.id, message.content);

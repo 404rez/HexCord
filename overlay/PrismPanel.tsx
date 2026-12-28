@@ -95,8 +95,12 @@ function Picker({label,items,selected,choose,multi=false,searchable=multi}:{
     </div>;
 }
 
-const catalog:[string,string[],string][] = /* PD_CATALOG */ [];
-function Catalog() {
+const related: Record<string,string> = /* PD_RELATED */ {};
+export function matchesRelated(name:string,search:string) {
+    return related[search.toLowerCase().replace(/[^a-z0-9]/g,"")]===name;
+}
+const catalog:[string,string[],string,string][] = /* PD_CATALOG */ [];
+function Catalog({find}:{find:(target:string)=>void}) {
     const [query,setQuery]=React.useState("");
     const [page,setPage]=React.useState(0);
     const matches=catalog.filter(row=>row.join(" ").toLowerCase().includes(query.trim().toLowerCase()));
@@ -107,8 +111,8 @@ function Catalog() {
         <div className="pd-sub"><span role="status">{matches.length} matches</span>
             <button type="button" disabled={!page} onClick={()=>setPage(page-1)}>Previous</button>
             <button type="button" disabled={(page+1)*30>=matches.length} onClick={()=>setPage(page+1)}>Next</button></div>
-        {matches.slice(page*30,page*30+30).map(([name,repos,state])=><div key={name}>
-            <strong>{name}</strong><span>{state}</span><small>{repos.join(", ")}</small>
+        {matches.slice(page*30,page*30+30).map(([name,repos,state,target])=><div key={name}>
+            <strong>{name}</strong><span>{state}{target && <> &middot; <button className="pd-related" type="button" onClick={()=>find(target)}>Find {target}</button></>}</span><small>{repos.join(", ")}</small>
         </div>)}
     </section>;
 }
@@ -174,7 +178,7 @@ export function PrismPanel(p: Props) {
                 <button type="button" className="pd-catalog-link" onClick={()=>setBrowse(!browse)}>{browse?"Back to plugins":"Source catalog ("+catalog.length+")"}</button></div>
         </header>
         {p.changes}
-        {browse?<Catalog/>:<>
+        {browse?<Catalog find={target=>{p.onClear();p.onSearch(target);setBrowse(false);requestAnimationFrame(()=>searchBox.current?.focus());}}/>:<>
         <div className="pd-tools">
             <label>
                 <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>

@@ -12,10 +12,11 @@ import { ChannelStore, SelectedChannelStore, VoiceStateStore } from "@webpack/co
 const videoStates = new Map<string, boolean>();
 let audio: AudioContext | undefined;
 function playNotification(enabled: boolean) {
+    if (!settings.store.volume || !(enabled ? settings.store.starts : settings.store.stops)) return;
     audio ??= new AudioContext();
     const tone = audio.createOscillator(), gain = audio.createGain();
     tone.frequency.value = enabled ? 650 : 430;
-    gain.gain.value = 0.045;
+    gain.gain.value = settings.store.volume / 1000;
     gain.gain.exponentialRampToValueAtTime(0.001, audio.currentTime + 0.16);
     tone.connect(gain).connect(audio.destination);
     tone.start();
@@ -28,6 +29,9 @@ function seed() {
         videoStates.set(state.userId, state.selfVideo);
 }
 const settings = definePluginSettings({
+    starts: {type: OptionType.BOOLEAN, default: true, description: "Notify when a camera starts"},
+    stops: {type: OptionType.BOOLEAN, default: true, description: "Notify when a camera stops"},
+    volume: {type: OptionType.SLIDER, default: 45, markers: [0, 25, 45, 70, 100], description: "Camera alert volume"},
     playInPrivate: {
         type: OptionType.BOOLEAN,
         description: "Play notification sound in private voice calls (DMs)",
@@ -77,7 +81,7 @@ export default definePlugin({
                     if (state.selfVideo !== undefined && prevVideoState !== undefined && prevVideoState !== state.selfVideo) {
                         playNotification(state.selfVideo);
                     }
-                    videoStates.set(state.userId, state.selfVideo ?? false);
+                    if (state.selfVideo !== undefined) videoStates.set(state.userId, state.selfVideo);
                 });
             }
         };

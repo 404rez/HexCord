@@ -20,7 +20,9 @@ export async function search(event:IpcMainInvokeEvent,engine:string,query:string
     const source=owner(event);
     const id=source.id;
     if(typeof query!=="string" || query.length>1024) throw Error("Invalid search text");
-    const page=new URL(engine==="qwant" ? "https://www.qwant.com/" : "https://duckduckgo.com/");
+    const providers=new Map([["qwant","https://www.qwant.com/"],["google","https://www.google.com/search"],
+        ["brave","https://search.brave.com/search"],["bing","https://www.bing.com/search"]]);
+    const page=new URL(providers.get(engine)??"https://duckduckgo.com/");
     if(query.trim()) page.searchParams.set("q",query.trim());
     close(event);
     const temp=session.fromPartition("hc-search-"+randomUUID(),{cache:false});

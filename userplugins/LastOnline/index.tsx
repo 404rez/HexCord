@@ -6,9 +6,17 @@
  */
 
 import definePlugin from "@utils/types";
-import { PresenceStore, RelationshipStore } from "@webpack/common";
+import { Menu, PresenceStore, RelationshipStore, StreamerModeStore } from "@webpack/common";
 
 const observed = new Map<string, number>();
+// LastOnlineTracker (evencord, k1ng_op and LOSTSTR) relative time in friend menus.
+export function ago(ms:number){
+    const mins=Math.floor(Math.max(0,ms)/60000);
+    if(!mins)return "just now";
+    if(mins<60)return mins+"m ago";
+    if(mins<1440)return Math.floor(mins/60)+"h ago";
+    return Math.floor(mins/1440)+"d ago";
+}
 function seed() {
     observed.clear();
     for (const id of RelationshipStore.getFriendIDs()) {
@@ -34,7 +42,13 @@ export default definePlugin({
             }
         }
     },
+    contextMenus: { "user-context"(items,{user}) {
+        const when=user && observed.get(user.id);
+        if (!when || !RelationshipStore.isFriend(user.id) || StreamerModeStore.enabled) return;
+        items.push(<Menu.MenuItem id="hc-offline-ago" label={"Went offline "+ago(Date.now()-when)} disabled/>);
+    } },
     renderMemberListDecorator({ user }) {
+        if(StreamerModeStore.enabled)return null;
         const when = user && observed.get(user.id);
         if (!when) return null;
         return <small style={{ color: "var(--text-muted)" }} title={new Date(when).toLocaleString()}>

@@ -29,11 +29,24 @@ class InventoryTests(unittest.TestCase):
                 targets.remove(key)
                 decisions[key] = value
         self.assertFalse(targets)
+        targets = {k for k, v in decisions.items() if v and v[0].startswith(("unsupported", "deferred", "overlap"))}
+        targets.update(REASONS["overlap"].split())
+        self.assertEqual(len(targets), 121)
+        for family in ("chat15", "media15", "core15", "profile15"):
+            ports = json.loads((ROOT / f"{family}.json").read_text(encoding="utf8"))
+            reviews = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
+            for key, value in [*((n.lower(), None) for n in ports), *reviews.items()]:
+                targets.remove(key)
+                decisions[key] = value
+        self.assertFalse(targets)
         with (ROOT / "backlog.csv").open(encoding="utf8") as stream:
             rows = list(csv.DictReader(stream))
         remaining = {row["catalog_key"]: [row["review"], row["reason"]] for row in rows}
         self.assertEqual(len(rows), len(remaining))
-        self.assertEqual(len(remaining), 327)
+        self.assertEqual(len(remaining), 309)
+        related = json.loads((ROOT / "combined15.json").read_text())
+        self.assertTrue(related.keys() <= remaining.keys())
+        self.assertTrue(all(remaining[k][0] in ("overlap", "deferred") for k in related))
         for key, decision in decisions.items():
             self.assertEqual(remaining.get(key), decision, key)
         for category, reason in remaining.values():
@@ -62,8 +75,8 @@ class InventoryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             groups=generate(Path(work))
             plugins=check_plugins([Path(work)/"userplugins"])
-        self.assertEqual(len(groups),672)
-        self.assertEqual(len(plugins),672)
+        self.assertEqual(len(groups),690)
+        self.assertEqual(len(plugins),690)
         inventory = json.loads((ROOT / "inventory.json").read_text())["plugins"]
         upstream = {k for k,v in inventory.items() if any(i["repo"]=="Vencord" for i in v)}
         self.assertEqual(set(plugins) & upstream, set())

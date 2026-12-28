@@ -1,0 +1,50 @@
+{
+  "e2eeprivatechat": [
+    "deferred",
+    "SimpleX and Cwtch require separate backend processes and audited session management. QxChat only supports the QxChat web app."
+  ],
+  "securecordopossum": [
+    "unsupported",
+    "The original BlazingOpossum cipher is incompatible with the installed OpenPGP and Web Crypto implementations."
+  ],
+  "tenorgifsearch": [
+    "unsupported",
+    "Tenor API snapshots use another app’s credential. GifSources supports Discord-provided GIF results only."
+  ],
+  "messagebookmarks": [
+    "overlap",
+    "Merged per-preview privacy controls into Bookmarks with an explicit reveal action."
+  ],
+  "grammar": [
+    "overlap",
+    "Merged additional English contractions and exception handling into GrammarFix."
+  ],
+  "scheduledmessages": [
+    "overlap",
+    "Merged explicit local date and time entry into MessageScheduler. Posting remains manual."
+  ],
+  "repeatmessages": [
+    "overlap",
+    "Merged a reply draft action into RepeatMessage so the Shift shortcut is optional."
+  ],
+  "autoreply": [
+    "overlap",
+    "Merged reply presets and contact allow lists into AutoResponder. Replies stay in drafts."
+  ],
+  "autovaporwave": [
+    "overlap",
+    "Merged optional automatic fullwidth conversion and channel controls into VaporwaveText."
+  ],
+  "tsunderetalk": [
+    "overlap",
+    "Merged style intensity and tilde controls into Personify using local Ollama."
+  ],
+  "doubleclickedit": [
+    "overlap",
+    "Pinned MessageClickActions already supports double-click editing. A second listener would trigger duplicate edits."
+  ],
+  "talkinreverse": [
+    "overlap",
+    "ReverseText already reverses graphemes on request. Automatic reversal conflicts with existing composer transforms."
+  ]
+}

@@ -72,6 +72,9 @@ await assert.rejects(dns.apply(event,"custom","http://example.org/dns-query"));
 await assert.rejects(dns.apply(event,"custom","https://user@example.org/dns-query"));
 assert.equal(await dns.apply(event,"mullvad",""),"dns.mullvad.net");
 assert.equal(logs.at(-1).secureDnsMode,"secure");
+for(const profile of ["base","extended","family","all"])
+    assert.equal(await dns.apply(event,profile,""),profile+".dns.mullvad.net");
+const afterResolverChanges=logs.length;
 const multi=load("MultiInstance",true);
 await multi.windowAction(event,"A",false);
 assert(win.shown&&win.options.webPreferences.sandbox&&!win.options.webPreferences.nodeIntegration);
@@ -80,7 +83,7 @@ assert.equal(temp.check(),false);assert.equal(win.popup().action,"deny");
 temp.webRequest.filter({resourceType:"mainFrame",url:"https://example.org/"},r=>assert(r.cancel));
 sender.emit("did-start-navigation",{isMainFrame:false,isSameDocument:false});
 sender.emit("did-start-navigation",{isMainFrame:true,isSameDocument:true});
-assert(!win.dead);assert.equal(logs.length,1);
+assert(!win.dead);assert.equal(logs.length,afterResolverChanges);
 sender.emit("did-start-navigation",{isMainFrame:true,isSameDocument:false});
 assert(win.dead&&temp.cleared);assert.equal(Object.keys(logs.at(-1)).length,0);
 assert.equal(sender.listenerCount("destroyed"),0);

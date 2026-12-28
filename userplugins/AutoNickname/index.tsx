@@ -38,18 +38,21 @@ function menu(items: any[], { guild }: any) {
     function Editor() {
         const [name, rename] = useState(settings.store.targets[target] ?? "");
         const [busy, lock] = useState(false);
-        async function save() {
-            if (token !== generation || !name.trim()) return;
+        // AntiNickname (Esharq) also protects the absence of a server nickname.
+        async function save(clear = false) {
+            if (token !== generation || (!clear && !name.trim())) return;
+            const requested = clear ? "" : name.trim();
             lock(true);
-            const ok = await restore(guild.id, owner, name.trim());
+            const ok = await restore(guild.id, owner, requested);
             lock(false);
             if (!ok || token !== generation) return;
-            settings.store.targets = { ...settings.store.targets, [target]: name.trim() };
+            settings.store.targets = { ...settings.store.targets, [target]: requested };
             closeModal(key);
         }
         return <div style={{ display: "grid", gap: 8 }}>
             <TextInput label="Your nickname on this server" value={name} onChange={rename} maxLength={32} />
-            <Button disabled={busy || !name.trim()} onClick={save}>Apply and restore on changes</Button>
+            <Button disabled={busy || !name.trim()} onClick={()=>save()}>Apply and restore on changes</Button>
+            <Button variant="secondary" disabled={busy} onClick={() => save(true)}>Use my profile name and reset future nicknames</Button>
             <Button variant="secondary" disabled={busy} onClick={() => {
                 const targets = { ...settings.store.targets };
                 delete targets[target];
@@ -76,7 +79,7 @@ export default definePlugin({
             const nick = event.nick !== undefined ? event.nick : event.member?.nick;
             const target = owner + ":" + id;
             const desired = settings.store.targets[target];
-            if (!desired || nick === undefined || desired === nick || owner !== UserStore.getCurrentUser()?.id) return;
+            if (desired === undefined || nick === undefined || desired === (nick ?? "") || owner !== UserStore.getCurrentUser()?.id) return;
             if (Date.now() - (last.get(target) ?? 0) >= 3600000) void restore(id, owner, desired);
         }
     },

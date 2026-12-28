@@ -55,15 +55,21 @@ export function searchBookmarks(items: Bookmark[], query: string) {
 function Panel({ props, items, owner }: { props: RenderModalProps; items: Bookmark[]; owner: string; }) {
     const [list, setList] = useState(items);
     const [query, search] = useState("");
+    // MessageBookmarks (Esharq, LOSTSTR and NRaymond). Keep hidden previews out of the DOM.
+    const [privacy, hide] = useState(false);
+    const [revealed, reveal] = useState("");
     const current = useStateFromStores([UserStore], account);
     if (owner !== current) return null;
     const visible = searchBookmarks(list, query);
     return <Modal {...props} title="Bookmarks" size="md">
         <TextInput autoFocus aria-label="Search bookmarks" placeholder="Search text, author, channel or server" value={query} onChange={search} />
         <p role="status" style={{ color: "var(--text-muted)", margin: "8px 0" }}>{visible.length} of {list.length} saved on this device</p>
+        <label><input type="checkbox" checked={privacy} onChange={e => { hide(e.currentTarget.checked); reveal(""); }}/> Hide saved previews</label>
         {visible.map(b => <article key={b.id} style={{ color: "var(--text-normal)", marginBottom: 16 }}>
-            <strong>{b.author}</strong> · {ChannelStore.getChannel(b.channel)?.name || "Conversation"} · {new Date(b.saved).toLocaleDateString()}
-            <p style={{ overflowWrap: "anywhere", whiteSpace: "pre-wrap", margin: "6px 0" }}>{b.text || "Media or attachment"}</p>
+            {privacy && <Button size="small" variant="secondary" onClick={() => reveal(revealed === b.id ? "" : b.id)}>
+                {revealed === b.id ? "Hide preview" : "Reveal preview"}</Button>}
+            {(!privacy || revealed === b.id) && <div><strong>{b.author}</strong> · {ChannelStore.getChannel(b.channel)?.name || "Conversation"} · {new Date(b.saved).toLocaleDateString()}
+            <p style={{ overflowWrap: "anywhere", whiteSpace: "pre-wrap", margin: "6px 0" }}>{b.text || "Media or attachment"}</p></div>}
             <div style={{ display: "flex", gap: 8 }}>
                 <Button size="small" onClick={() => {
                     NavigationRouter.transitionTo("/channels/" + b.guild + "/" + b.channel + "/" + b.id);

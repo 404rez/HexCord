@@ -12,13 +12,14 @@ import { pluralise } from "@utils/misc";
 import definePlugin, { OptionType } from "@utils/types";
 import { saveFile } from "@utils/web";
 import type { Message, MessageAttachment } from "@vencord/discord-types";
-import { ChannelStore, showToast } from "@webpack/common";
+import { ChannelStore, Menu, showToast } from "@webpack/common";
 import { zipSync } from "fflate";
 import pLimit from "p-limit";
 
 const logger = new Logger("DownloadAllAttachments");
 
 const settings = definePluginSettings({
+    popover: { type: OptionType.BOOLEAN, default: true, description: "Show download button when hovering messages" },
     downloadAllFileTypes: {
         type: OptionType.BOOLEAN,
         description: "Also download non-media attachments. Only enable this if you trust what people send you.",
@@ -121,6 +122,19 @@ async function downloadAll(message: Message, signal: AbortSignal) {
         showToast({ text: `Saved ${saved.length} of ${attachments.length} attachments. ${failed} failed.`, variant: "critical" });
 }
 
+async function queueDownload(message: Message) {
+    if (jobs.size) return showToast({ text: "Another attachment download is in progress." });
+    const job = new AbortController();
+    jobs.set(message.id, job);
+    try {
+        await downloadAll(message, job.signal);
+    } catch {
+        if (!job.signal.aborted) showToast({ text: "Could not save attachments.", variant: "critical" });
+    } finally {
+        if (jobs.get(message.id) === job) jobs.delete(message.id);
+    }
+}
+
 export default definePlugin({
     name: "DownloadAllAttachments",
     description: "Adds a popover button to download all attachments in a message at once.",
@@ -132,27 +146,20 @@ export default definePlugin({
         jobs.forEach(job => job.abort());
         jobs.clear();
     },
+    contextMenus: { "message"(children, {message}) {
+        if (!message?.attachments?.some((a: MessageAttachment) => settings.store.downloadAllFileTypes || media(a))) return;
+        children.push(<Menu.MenuItem id="hc-download-attachments" label={settings.store.downloadAllFileTypes ? "Download all attachments" : "Download media attachments"} action={() => queueDownload(message)}/>);
+    } },
     messagePopoverButton: {
         icon: CloudDownloadIcon,
         render(message: Message) {
-            if (!message.attachments.some(a => settings.store.downloadAllFileTypes || media(a))) return null;
+            if (settings.store.popover === false || !message.attachments.some(a => settings.store.downloadAllFileTypes || media(a))) return null;
             return {
                 label: settings.store.downloadAllFileTypes ? "Download All Attachments" : "Download Media Attachments",
                 icon: CloudDownloadIcon,
                 message,
                 channel: ChannelStore.getChannel(message.channel_id),
-                onClick: async () => {
-                    if (jobs.size) return showToast({ text: "Another attachment download is in progress." });
-                    const job = new AbortController();
-                    jobs.set(message.id, job);
-                    try {
-                        await downloadAll(message, job.signal);
-                    } catch {
-                        if (!job.signal.aborted) showToast({ text: "Could not save attachments.", variant: "critical" });
-                    } finally {
-                        if (jobs.get(message.id) === job) jobs.delete(message.id);
-                    }
-                }
+                onClick: () => queueDownload(message)
             };
         }
     }

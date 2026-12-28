@@ -7,7 +7,7 @@
 import definePlugin, { OptionType } from "@utils/types";
 import { definePluginSettings } from "@api/Settings";
 import { SpotifyStore } from "@plugins/spotifyControls/SpotifyStore";
-import { FluxDispatcher } from "@webpack/common";
+import { FluxDispatcher, showToast } from "@webpack/common";
 const settings = definePluginSettings({
     title: { type: OptionType.STRING, default: "Spotify", description: "Listening activity title" },
     album: { type: OptionType.BOOLEAN, default: false, description: "Include album after artist" }
@@ -15,9 +15,10 @@ const settings = definePluginSettings({
 const socketId = "hc-listening";
 let running = false;
 let displayed = "";
+let visible = true;
 function sync() {
     const track = SpotifyStore.track;
-    const current = track && SpotifyStore.isPlaying && !track.isLocal ? track : null;
+    const current = visible && track && SpotifyStore.isPlaying && !track.isLocal ? track : null;
     const key = current?.id ?? "";
     if (key === displayed) return;
     displayed = key;
@@ -38,7 +39,14 @@ export default definePlugin({
     tags: ["Utility"],
     settings,
     dependencies: ["SpotifyControls"],
-    start() { running = true; SpotifyStore.addChangeListener(sync); sync(); },
+    toolboxActions: {
+        "Toggle HexCord Spotify activity"() {
+            visible = !visible;
+            sync();
+            showToast({ text: visible ? "HexCord Spotify activity visible" : "HexCord Spotify activity hidden" });
+        }
+    },
+    start() { visible = true; running = true; SpotifyStore.addChangeListener(sync); sync(); },
     stop() {
         running = false;
         SpotifyStore.removeChangeListener(sync);

@@ -137,3 +137,6 @@
 [data-hc-shortcuts] .pd-shortcuts{display:flex}
 .pd-shortcuts button{background:var(--pd-panel);color:var(--pd-soft);padding:8px 12px;border:1px solid var(--pd-border);border-radius:8px;cursor:pointer}
 .pd-shortcuts button:hover,.pd-shortcuts button:focus-visible{background:var(--pd-hover);color:var(--pd-accent)}
+
+.pd-catalog .pd-related{background:none;color:inherit;border:0;font:inherit;text-decoration:underline;cursor:pointer;padding:3px}
+.pd-related:focus-visible{outline:2px solid currentColor;outline-offset:2px}

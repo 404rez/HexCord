@@ -10,6 +10,8 @@ const settings = definePluginSettings({
     model: modelOption,
     style: { type: OptionType.STRING, description: "Describe the voice and tone to use.", default: "Polite and concise" },
     playful: { type: OptionType.BOOLEAN, description: "Use a shy, teasing tsundere style instead.", default: false },
+    // From TestCord TsundereTalk by x2b.
+    tilde: { type: OptionType.BOOLEAN, description: "Allow trailing tildes in playful rewrites.", default: true },
     intensity: { type: OptionType.NUMBER, description: "Creativity from 0 to 10.", default: 5 }
 });
 const model = localModel("hc-personify");
@@ -30,7 +32,8 @@ export default definePlugin({
             children.push(<Menu.MenuItem id="hc-personify" label="Rewrite draft with local AI" action={() => {
                 if (id !== SelectedChannelStore.getChannelId()) return;
                 const { style, playful, intensity } = settings.store;
-                const tone = playful ? "Shy and teasing, tsundere, with a playful tilde when appropriate." : style;
+                const strength = intensity < 4 ? "Lightly shy and warm" : intensity < 8 ? "Teasing but caring" : "Dramatically flustered and friendly";
+                const tone = playful ? strength + " tsundere. " + (settings.store.tilde ? "Add a tilde when appropriate." : "No trailing tildes.") : style;
                 model.preview("Rewrite draft", settings.store.model,
                     "Rewrite the following text in the same language. Preserve meaning, URLs and names. Output only the rewrite. Tone: " + tone,
                     text, Math.max(0, Math.min(10, intensity)) / 10);

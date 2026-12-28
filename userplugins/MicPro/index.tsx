@@ -9,6 +9,7 @@ import { SelectedChannelStore, MediaEngineStore, showToast } from "@webpack/comm
 import { definePluginSettings } from "@api/Settings";
 import { Button } from "@components/Button";
 const settings = definePluginSettings({
+    disableGain: { type: OptionType.BOOLEAN, description: "Disable automatic gain on supported connections when applying", default: false },
     echo: { type: OptionType.BOOLEAN, description: "Echo cancellation", default: true },
     noise: { type: OptionType.SELECT, description: "Noise processing", options: [
         { label: "Standard", value: "standard", default: true }, { label: "Off", value: "none" },
@@ -23,16 +24,32 @@ const settings = definePluginSettings({
 });
 type Connection = {
     context: string;
+    getConnectionTransportOptions?(): { automaticGainControl?: { enabled:boolean } };
+    setAutomaticGainControl?(value: {enabled:boolean}): void;
     setEchoCancellation(value: boolean): void;
     setNoiseSuppression(value: boolean): void;
     setNoiseCancellation(value: boolean): void;
     setInputMode(mode: string, opts: object): void;
 };
 const active = new Set<Connection>();
+const gain = new WeakMap<Connection, { enabled:boolean }>();
 const store = MediaEngineStore as any;
 function configure(c: Connection, restore: boolean) {
     const { noise, echo, threshold, manual } = settings.store;
     const krisp = noise === "krisp" && store.isNoiseCancellationSupported?.();
+    if (c.setAutomaticGainControl && (restore || settings.store.disableGain)) {
+        const previous = gain.get(c);
+        if (restore && previous) {
+            c.setAutomaticGainControl(previous);
+            gain.delete(c);
+        } else if (!restore) {
+            const config = c.getConnectionTransportOptions?.()?.automaticGainControl;
+            if (config?.enabled === true) {
+                gain.set(c, { ...config });
+                c.setAutomaticGainControl({ ...config, enabled: false });
+            }
+        }
+    }
     c.setEchoCancellation(restore ? store.getEchoCancellation() : echo);
     c.setNoiseCancellation(restore ? store.getNoiseCancellation() : !!krisp);
     c.setNoiseSuppression(restore ? store.getNoiseSuppression() : !krisp && noise !== "none");

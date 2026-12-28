@@ -39,7 +39,7 @@ def check_plugins(folders):
 
 
 def panel(body):
-    body = body.replace('import { Divider } from "@components/Divider";','import { entry, matchesSource, PrismPanel } from "./PrismPanel";')
+    body = body.replace('import { Divider } from "@components/Divider";','import { entry, matchesRelated, matchesSource, PrismPanel } from "./PrismPanel";')
     body = body.replace('React, SearchableSelect, Select, TextInput, Tooltip','React, Tooltip')
     body = body.replace('import ErrorBoundary from "@components/ErrorBoundary";','')
     body = body.replace('import { isTruthy } from "@utils/guards";','')
@@ -49,6 +49,7 @@ def panel(body):
     body = body.replace("requiredPlugins.push(","requiredPlugins.push(entry(p.name,").replace("plugins.push(","plugins.push(entry(p.name,")
     body = body.replace('                </Tooltip>\n            );','                </Tooltip>, isPluginEnabled(p.name)));')
     body = body.replace('                    key={p.name}\n                />\n            );','                    key={p.name}\n                />, isPluginEnabled(p.name)));')
+    body = body.replace("plugin.name.toLowerCase().includes(search) ||", "matchesRelated(plugin.name, search) || plugin.name.toLowerCase().includes(search) ||")
     left = body.index("    return (\n        <SettingsTab>")
     right = body.index("function makeDependencyList")
     return body[:left] + """    const available = sortedPlugins.filter(p => !p.hidden && (p.settings || !p.name.endsWith("API") || showApi));
@@ -106,19 +107,23 @@ def stage(base):
         files[tab+"index.tsx"] = panel(files[tab+"index.tsx"])
         rows=json.loads((HERE/"catalog.js").read_text(encoding="utf8").split(" = ",1)[1].strip().rstrip(";"))
         extra={normalized(n) for n in groups}
-        catalog=[[name,repos,"Built-in" if "Vencord" in repos else "HexCord" if key in extra else "Catalog only"] for key,name,repos,*_ in rows]
+        related=json.loads((HERE/"combined15.json").read_text())
+        names={name for path in set(combined.values()) for name in NAMES.findall(path.read_text(encoding="utf8"))}
+        if set(related.values()) - names:
+            raise ValueError(f"Unknown destinations: {set(related.values()) - names}")
+        catalog=[[name,repos,"Built-in" if "Vencord" in repos else "HexCord" if key in extra else "Catalog only",related.get(key,"")] for key,name,repos,*_ in rows]
         if len(set(r[0] for r in catalog))!=len(rows) or sum(r[2]=="HexCord" for r in catalog)!=len(groups):
             raise ValueError("Check catalog mapping")
         for ext in ["tsx","css"]:
             file = "PrismPanel."+ext
             if (base/tab/file).exists():
                 raise FileExistsError(file)
-            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_ORIGINS */ {}",json.dumps(origins)).replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("/* PD_CATALOG */ []",json.dumps(catalog)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
+            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_ORIGINS */ {}",json.dumps(origins)).replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("/* PD_CATALOG */ []",json.dumps(catalog)).replace("/* PD_RELATED */ {}",json.dumps(related)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
         path = "src/plugins/_core/settings.tsx"
         files[path] = files[path].replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "HexCord"')
                        .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
-                       .replace('Vencord $', 'HexCord 1.4 $')
+                       .replace('Vencord $', 'HexCord 1.5 $')
                        .replace('the Vencord settings', 'the HexCord settings')
                        .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
         tabdir = "src/components/settings/tabs/vencord/"
@@ -150,6 +155,34 @@ def stage(base):
             manifest = json.loads(files[filename])
             manifest.update(homepage_url="https://github.com/404rez/PrismDock",name="HexCord for Discord",description=f"HexCord with {len(groups)} optional plugins.",author="404rez and upstream contributors")
             files[filename] = json.dumps(manifest,indent=4)+"\n"
+        # Keep the host dispatcher and its event ordering intact outside the two snapshot readers.
+        hook = 'import { runtime as hcRuntime } from "../prismdock/orchestration";\n'
+        path = "src/api/PluginManager.ts"
+        files[path] = hook + files[path].replace(
+            "const res = handler!.apply(p, arguments as any);",
+            """if (event === "VOICE_STATE_UPDATES" && hcRuntime.options &&
+                        hcRuntime.defer(p.name, () => {
+                            if (!p.started) return;
+                            try { handler!.call(p, {} as any); }
+                            catch (error) { logger.error(p.name, error); }
+                        })) return;
+                    const res = handler!.apply(p, arguments as any);"""
+        ).replace("subscribedFluxEventsPlugins.delete(p.name);", "hcRuntime.cancel(p.name);\n        subscribedFluxEventsPlugins.delete(p.name);")
+        files[path] = files[path].replace(
+            "export function subscribePluginFluxEvents(",
+            "const hcOriginalFlux = new WeakMap<Function, Function>();\nexport function subscribePluginFluxEvents("
+        ).replace("fluxDispatcher.subscribe(event as FluxEvents, wrappedHandler);",
+                  "hcOriginalFlux.set(wrappedHandler, handler!);\n            fluxDispatcher.subscribe(event as FluxEvents, wrappedHandler);"
+        ).replace("fluxDispatcher.unsubscribe(event as FluxEvents, handler!);",
+                  "fluxDispatcher.unsubscribe(event as FluxEvents, handler!);\n            const original = hcOriginalFlux.get(handler!);\n            if (original) p.flux[event] = original as typeof handler;")
+        path = "src/api/ContextMenu.ts"
+        files[path] = hook + re.sub(
+            r"(?m)^( +)try \{\n( +)(patch\(props\..*;)\n\1\} catch \(err\) \{",
+            r"\1if (hcRuntime.blocked(patch, props.navId)) continue;\n\1try {\n\2\3\n\2hcRuntime.success(patch, props.navId);\n\1} catch (err) {\n\2hcRuntime.failed(patch, props.navId, err);",
+            files[path]).replace("const results = navIds.map(id => navPatches", "for (const id of navIds) hcRuntime.success(patch, id);\n    const results = navIds.map(id => navPatches").replace(
+                "return globalPatches.delete(patch);", "hcRuntime.forget(patch);\n    return globalPatches.delete(patch);")
+        if files[path].count("hcRuntime.blocked") != 2:
+            raise ValueError("Unexpected menu hooks")
         # A one-way request from the main process. No additional renderer IPC exports.
         files["src/preload.ts"] = files["src/preload.ts"].replace(
             "import { contextBridge, webFrame }", "import { contextBridge, ipcRenderer, webFrame }"

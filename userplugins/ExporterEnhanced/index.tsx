@@ -22,6 +22,16 @@ function exportSelection(id: string, format: string) {
     if (rows.length !== selected.size || !rows.length)
         return showToast({ text: "Some selected messages are unavailable. Clear the selection and try again." });
     if (settings.store.newest) rows.reverse();
+    // Exporter by Nightcord and SirPhantom89. Export only the reviewed selection.
+    if(format==="json"||format==="html"){
+        const entries=rows.map(m=>({timestamp:m.timestamp.toISOString(),author:settings.store.names?m.author.username:undefined,content:m.content}));
+        const escape=(s:string)=>s.replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll(">","&gt;");
+        const output=format==="json"?JSON.stringify(entries,null,2):
+            '<!doctype html><meta charset="utf-8"><title>Selected messages</title><style>body{font:16px system-ui;max-width:48rem;margin:auto;padding:2rem}article{padding:1rem 0;border-bottom:1px solid #888}p{white-space:pre-wrap;overflow-wrap:anywhere}</style>'+
+            entries.map(e=>"<article><time>"+escape(e.timestamp)+"</time> <b>"+escape(e.author??"")+"</b><p>"+escape(e.content)+"</p></article>").join("");
+        saveFile(new File([output],"selection-"+id+"."+format,{type:format==="json"?"application/json":"text/html"}));
+        return;
+    }
     const lines = rows.map(m => {
         const stamp = m.timestamp.toISOString();
         const author = settings.store.names ? m.author.username : "";
@@ -55,7 +65,7 @@ export default definePlugin({
                         if (chosen) selected.delete(message.id);
                         else if (selected.size < 200) selected.add(message.id);
                     }} />
-                {count > 0 && ["txt", "csv", "md"].map(format =>
+                {count > 0 && ["txt", "csv", "md", "json", "html"].map(format =>
                     <Menu.MenuItem key={format} id={"hc-save-selection-" + format} label={"Save as " + format.toUpperCase()}
                         action={() => exportSelection(message.channel_id, format)} />)}
                 {count > 0 && <Menu.MenuItem id="hc-clear-selection" label="Clear selection" action={clear} />}

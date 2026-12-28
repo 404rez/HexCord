@@ -11,7 +11,8 @@ const settings = definePluginSettings({
     contractions: { type: OptionType.BOOLEAN, description: "Restore apostrophes in common English contractions.", default: true }
 });
 
-const contractions = new Map("wasn't can't don't isn't aren't haven't hasn't hadn't doesn't didn't shouldn't wouldn't couldn't i'm you're they're that's who's what's there's here's how's where's when's why's let's you'll they'll I've you've we've they've y'all"
+// Additional unambiguous forms from TestCord Grammar (x2b).
+const contractions = new Map("won't he's she's it'll you'd they'd wasn't can't don't isn't aren't haven't hasn't hadn't doesn't didn't shouldn't wouldn't couldn't i'm you're they're that's who's what's there's here's how's where's when's why's let's you'll they'll I've you've we've they've y'all"
     .split(" ").map(s => [s.replace("'", "").toLowerCase(), s]));
 
 function correct(text: string) {
@@ -19,6 +20,7 @@ function correct(text: string) {
     const { capitalize, exceptions, punctuation, contractions: restore } = settings.store;
     const ignored = new Set(exceptions.toLowerCase().split(",").map(s => s.trim()));
     if (restore) text = text.replace(/\b[a-z]+\b/gi, s => {
+        if (ignored.has(s.toLowerCase())) return s;
         const word = contractions.get(s.toLowerCase());
         if (!word) return s;
         if (s === s.toUpperCase()) return word.toUpperCase();

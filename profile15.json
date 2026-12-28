@@ -1,0 +1,22 @@
+{
+  "DsaWarnings": [
+    "Local",
+    "Inspect your own cached account standing, DSA review eligibility and warning IDs. Alert when new classifications arrive.",
+    "TestCord"
+  ],
+  "UsageStats": [
+    "Local",
+    "View local HexCord usage by day and version, including starts and minutes in focus. No telemetry leaves this device.",
+    "Kittycord"
+  ],
+  "SupportKittycord": [
+    "Local",
+    "Review Kittycord supporter perks and check your own supporter status with a one-time request.",
+    "Kittycord"
+  ],
+  "KittyDeko": [
+    "Local",
+    "Decorate your own avatar with original local frames in chat, profiles and the member list. Choose a motif and tint.",
+    "Kittycord"
+  ]
+}

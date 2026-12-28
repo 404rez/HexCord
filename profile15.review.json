@@ -1,0 +1,74 @@
+{
+  "testcordwatch": [
+    "unsupported",
+    "TestCord checks use its separately authenticated badge service. Local labels cannot verify badge issue dates."
+  ],
+  "hypesquadswitcher": [
+    "deferred",
+    "No supported house-switch control was found in the pinned host. The archived endpoint lacks a verified membership change path."
+  ],
+  "argonbadges": [
+    "overlap",
+    "GlobalBadges already loads optional Argon labels without arbitrary third-party image loads."
+  ],
+  "clientsidebadges": [
+    "overlap",
+    "Merged extra local badge slots into CustomBadges. Official account credential and staff insignia simulations are omitted."
+  ],
+  "copyprofileid": [
+    "overlap",
+    "CopyUserURLs and Discord's copy ID action cover lookup. An extra popout button needs a separate patch."
+  ],
+  "hypesquadchanger": [
+    "overlap",
+    "Same legacy membership request as HypeSquadSwitcher, so both remain unavailable."
+  ],
+  "kittycordcosmetics": [
+    "overlap",
+    "Merged local two-color gradients into CustomUserColors. NameStyleChanger still handles self styling. No remote sync."
+  ],
+  "kittylogo": [
+    "overlap",
+    "CustomAppIcons accepts a local Home button image. No replacement of HexCord's product identity."
+  ],
+  "kittytweaks": [
+    "overlap",
+    "Merged the account standing shortcut with DsaWarnings. EquiTweaks and MallCordHelper already handle camera, file and modal changes."
+  ],
+  "testcordcosmetics": [
+    "overlap",
+    "Merged the second color setting into CustomUserColors for local gradients. No TestCord profile service required."
+  ],
+  "betterusertools": [
+    "overlap",
+    "MicLoopbackTester and GameActivityToggle cover microphone testing and activity privacy without forced status changes."
+  ],
+  "antinickname": [
+    "overlap",
+    "Merged profile-name reset into AutoNickname with server-specific consent, permission checks and a one-hour cooldown."
+  ],
+  "animatedstatus": [
+    "overlap",
+    "Merged optional leading Unicode status icons into StatusCycler while retaining the existing minimum interval."
+  ],
+  "friendcodes": [
+    "overlap",
+    "FriendInvites already creates, lists and revokes friend invite links using the host's commands."
+  ],
+  "fulluserinchatbox": [
+    "overlap",
+    "ClickableMentions already opens composer user popouts. A separate context menu would rewrite the same Slate leaf."
+  ],
+  "lastonlinetracker": [
+    "overlap",
+    "Merged relative offline times into LastOnline's user menu, limited to observed friend transitions this session."
+  ],
+  "statuswatch": [
+    "overlap",
+    "Merged detailed versus online/offline-only presence alerts into NotifyUserChanges."
+  ],
+  "watchusers": [
+    "overlap",
+    "Merged individual voice join, leave and move switches into NotifyUserChanges. Only selected friends in visible channels are monitored."
+  ]
+}

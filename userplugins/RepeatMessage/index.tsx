@@ -38,7 +38,9 @@ export default definePlugin({
     contextMenus: {
         message(children, { message }) {
             if (!message?.content) return;
-            children.push(<Menu.MenuItem id="hc-repeat-draft" label="Reuse as draft" action={() => insert(message, false)} />);
+            // RepeatMessages by Tolgchu and thororen. Expose reply mode without a modifier key.
+            children.push(<Menu.MenuItem id="hc-repeat-draft" label="Reuse as draft" action={() => insert(message, false)} />,
+                <Menu.MenuItem id="hc-repeat-reply" label="Reuse as reply draft" action={() => insert(message, true)} />);
         }
     },
     messagePopoverButton: {

@@ -16,6 +16,8 @@ const settings=definePluginSettings({
     provider:{type:OptionType.SELECT,description:"Resolver for the next session",options:[
         {label:"Quad9",value:"quad9",default:true},{label:"DNS.SB",value:"sb"},
         {label:"Mullvad",value:"mullvad"},{label:"Mullvad Adblock",value:"adblock"},
+        {label:"Mullvad Base",value:"base"},{label:"Mullvad Extended",value:"extended"},
+        {label:"Mullvad Family",value:"family"},{label:"Mullvad All",value:"all"},
         {label:"Custom HTTPS",value:"custom"}]},
     url:{type:OptionType.STRING,description:"Custom DoH address without credentials or query",default:""}
 });
