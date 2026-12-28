@@ -1,6 +1,6 @@
 # Plugin selection
 
-696 HexCord additions and 168 upstream groups are present in source. 303 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+698 HexCord additions and 168 upstream groups are present in source. 301 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
 The original nine additions are described in the README. Patch entries adapt upstream code with attribution in the sources, family review notes and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
@@ -124,6 +124,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | FavoriteGifSearch | Press Alt+Shift+G to search favorite GIF links and copy a result. | OpenCord |
 | FavoriteMedia | Favorite individual media attachments from the message menu. Open your local collection from the same menu. | TestCord |
 | FileConverter | `/filesize` · Display a byte count in KiB and MiB. | TestCord |
+| FileSplitter | Split a local file into numbered parts and rejoin a complete set without uploading or running scripts. | Endcord |
 | FileUpload | Upload a chosen file to your own HTTPS WebDAV folder without overwriting existing files. Requires browser PUT and CORS support. | Endcord |
 | FileViewer | Preview text in Word, PowerPoint or OpenDocument attachments locally without sending files to a viewer. | OpenCord |
 | FindReply | `/findreply` · Link to the first cached reply to a message ID in this channel. | Equicord |
@@ -245,6 +246,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | PrivateSearchBrowser | Search in a temporary desktop window without sharing Discord cookies. Close it to discard its session. | TestCord |
 | ProfileCommand | `/profile` · Open your profile or another user's profile. | Kernixcord |
 | ProfileDrawing | Sketch on a local card of your profile using adjustable brushes. Undo, clear or save a PNG. | nightcord |
+| ProfileKeeper | Archive your own profile artwork, theme palette and cosmetic references locally. Preview saved looks and export images. | Esharq |
 | ProfileMedia | View or save full-resolution avatars and cached banners from user menus. | Kittycord |
 | ProfileSets | Create named bio and pronoun presets, edit them locally and confirm a combined profile update. | Equicord |
 | ProfileVisibility | Review and change profile visibility between friends only and friends plus servers. | TestCord |

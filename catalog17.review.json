@@ -1,0 +1,10 @@
+{
+  "userpfp": [
+    "access or entitlement",
+    "EditUsers already supports static local avatar files, default avatars and server override priority. A second hook would conflict. No animated entitlement modifications or external identity database."
+  ],
+  "tenorgifsearch": [
+    "unsupported",
+    "The two matching versions rely on another client’s Tenor credential. Tenor stopped accepting new API clients in January 2026. GifSources searches Discord’s own provider."
+  ]
+}

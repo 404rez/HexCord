@@ -1,0 +1,12 @@
+{
+  "FileSplitter": [
+    "Local",
+    "Split a local file into numbered parts and rejoin a complete set without uploading or running scripts.",
+    "Endcord"
+  ],
+  "ProfileKeeper": [
+    "Local",
+    "Archive your own profile artwork, theme palette and cosmetic references locally. Preview saved looks and export images.",
+    "Esharq"
+  ]
+}

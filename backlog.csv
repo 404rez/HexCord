@@ -114,7 +114,6 @@ fakevoicepremium,excluded,1,1,commands contextMenus dependencies flux patches,"P
 fastdeletechannels,overlap,12,8,patches,QuickChannDelete already supports fast channel deletion with a review prompt.
 favouriteanything,overlap,4,4,native network patches,Use FavoriteAnything for this workflow. A second implementation would duplicate the existing control.
 femboycommand,excluded,2,2,commands network,Random images from unverified feeds can be posted without reliable age or content checks.
-filesplitter,access or entitlement,3,3,,access or entitlement
 fixyoutubeembeds,access or entitlement,7,5,patches,access or entitlement
 floodpanel,bulk automation,3,3,dependencies,bulk automation
 followme,excluded,5,5,contextMenus dependencies flux storage,Forces other callers into the local user's next room.
@@ -212,7 +211,6 @@ platformspoofer,excluded,5,5,patches,Misrepresents client identity to Discord.
 pluginstars,overlap,3,3,storage,Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry.
 privatebrowser,overlap,1,1,dependencies native network storage,Merged the server rail shortcut and additional engines into PrivateSearchBrowser.
 profilecopybutton,excluded,2,2,network patches,Copies another person's identity and media into the active account. ProfileMedia already provides manual local previews.
-profilekeeper,access or entitlement,1,1,storage,access or entitlement
 pulluser,excluded,1,1,contextMenus flux,Automatically moves selected participants when changing rooms.
 pulluserintovoice,excluded,1,1,flux,Continuously forces a participant into the operator's call.
 purgedms,excluded,2,2,contextMenus,Automatically deletes all outgoing messages to a selected account.
@@ -264,7 +262,7 @@ surveillance,excluded,6,6,contextMenus dependencies flux sensitive storage,Aggre
 systemmessagespoofer,excluded,2,2,commands dependencies,"Forges Discord system, gift and verified account messages."
 talkinreverse,overlap,11,4,dependencies,ReverseText already reverses graphemes on request. Automatic reversal conflicts with existing composer transforms.
 tempmail,excluded,4,4,dependencies native network sensitive storage,"Moves unrelated credentials, second factors or mail into the client."
-tenorgifsearch,unsupported,2,1,network patches,Tenor API snapshots use another app’s credential. GifSources supports Discord-provided GIF results only.
+tenorgifsearch,unsupported,2,1,network patches,The two matching versions rely on another client’s Tenor credential. Tenor stopped accepting new API clients in January 2026. GifSources searches Discord’s own provider.
 testcordcosmetics,overlap,1,1,patches,Merged the second color setting into CustomUserColors for local gradients. No TestCord profile service required.
 testcordoptimizer,overlap,1,1,native network patches,ResourceManager can expire generated caches. Perf and Hisako own rendering controls. Avoid competing global patches.
 testcordosint,excluded,1,1,commands contextMenus dependencies native network sensitive storage,External user profiling and private lookup integrations.
@@ -286,7 +284,7 @@ undiscord,excluded,1,1,dynamic network sensitive storage,Loads remote executable
 unifiedstereo,overlap,1,1,patches,"EnableStereo, StereoScreenshareAudio and BetterMicrophone already control their respective audio paths. Avoid competing patches."
 unlimitedaccounts,excluded,12,6,patches,Changes account limits or handles account session secrets.
 unlimitedfavoritegifs,excluded,3,3,dynamic patches sensitive storage,Dynamic code replacement to override the native limit is excluded. HeartGifs and GifTransfer cover independent local storage and backups.
-userpfp,access or entitlement,12,7,contextMenus native network patches storage,access or entitlement
+userpfp,access or entitlement,12,7,contextMenus native network patches storage,"EditUsers already supports static local avatar files, default avatars and server override priority. A second hook would conflict. No animated entitlement modifications or external identity database."
 userplugininstaller,code loading,14,10,native network sensitive storage,code loading
 usertools,excluded,3,3,contextMenus flux patches sensitive,"Continuous forced disconnect, mute and deafen loops are deliberately omitted."
 uwulock,excluded,1,1,commands contextMenus flux native network sensitive storage,Replaces another user’s messages through an impersonating webhook.

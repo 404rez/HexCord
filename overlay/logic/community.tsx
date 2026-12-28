@@ -2,11 +2,18 @@
 // HexCord adapters for CopyFolderId (sadan4) and GamingBlue (ih8js-git).
 // Copyright (c) 2024 Vendicated and contributors. Original sources linked in packages.json.
 import { addContextMenuPatch, removeContextMenuPatch } from "@api/ContextMenu";
-import { get, set, del } from "@api/DataStore";
+import { getMany, set, del } from "@api/DataStore";
 import { copyWithToast } from "@utils/discord";
 import { Menu, React, showToast } from "@webpack/common";
+import { activateText } from "./text17";
+import { activateAction } from "./action17";
+import { activateInterface } from "./interface17";
 import packages from "./packages.json";
 import directory from "./directory.json";
+import extracted from "./members17.json";
+
+const members: Record<string,string[]> = extracted;
+const leads = directory.map(([repo,label])=>({repo,label,terms:[repo,label,...members[repo]??[]].join(" ").toLowerCase()}));
 
 type Pack = typeof packages[number];
 type Local = { source:string; enabled:boolean };
@@ -18,7 +25,7 @@ const subscribers=new Set<()=>void>();
 let busy="Loading local add-ons", generation=0;
 function notify(){for(const fn of subscribers)fn();}
 async function verify(p:Pack,source:string){
-    if(typeof source!=="string"||!source||source.length>65536)throw Error("Invalid package size");
+    if(typeof source!=="string"||!source||source.length>300000)throw Error("Invalid package size");
     const bytes=await crypto.subtle.digest("SHA-256",new TextEncoder().encode(source));
     const hash=Array.from(new Uint8Array(bytes),b=>b.toString(16).padStart(2,"0")).join("");
     if(hash!==p.sha)throw Error("Source differs from the reviewed version");
@@ -109,6 +116,9 @@ function filterElements(p:Pack,source:string){
     return ()=>{watcher.disconnect();style.remove();document.querySelectorAll("["+attr+"]").forEach(el=>el.removeAttribute(attr));};
 }
 function activate(p:Pack,source:string){
+    if(p.kind==="Text")return activateText(p.name,source);
+    if(p.kind==="Action")return activateAction(p.name,source);
+    if(p.kind==="Interface"||p.kind==="Palette")return activateInterface(p.name,source,p.kind);
     if(p.kind==="Notice"||p.kind==="Picker")return filterElements(p,source);
     if(p.kind==="Menu"){
         const label=source.match(/label="([^"]+)"/)?.[1];
@@ -138,9 +148,15 @@ export async function startCommunity(){
     stopCommunity();
     const token=++generation;
     busy="Checking local add-ons";notify();
-    for(const p of packages){
+    let rows:(Local|undefined)[];
+    try{rows=await getMany<Local|undefined>(packages.map(key));}
+    catch{
+        if(token===generation){busy="Local storage unavailable. Restart to retry.";notify();}
+        return;
+    }
+    for(const [index,p] of packages.entries()){
         try{
-            const data=await get<Local>(key(p));
+            const data=rows[index];
             if(token!==generation)return;
             if(!data)continue;
             installed.set(p.name,{source:data.source,enabled:false});
@@ -164,24 +180,50 @@ async function change(batch:Pack[],op:Operation){
     if(busy)return;
     const token=generation;
     for(const p of batch)failures.delete(p.name);
+    if(op==="Install"){
+        let next=0,completed=0;
+        async function worker(){
+            while(token===generation&&next<batch.length){
+                const p=batch[next++];
+                busy="Downloading · "+completed+" of "+batch.length+" complete";notify();
+                try{
+                    if(installed.has(p.name))continue;
+                    const response=await fetch("https://raw.githubusercontent.com/"+p.path,{
+                        credentials:"omit",redirect:"error",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(15000)
+                    });
+                    if(!response.ok||!response.body)throw Error("Download failed ("+response.status+")");
+                    const reader=response.body.getReader();
+                    const decoder=new TextDecoder("utf-8",{fatal:true,ignoreBOM:true});
+                    let source="",size=0;
+                    try{
+                        while(true){
+                            const chunk=await reader.read();
+                            if(chunk.done)break;
+                            size+=chunk.value.byteLength;
+                            if(size>300000||token!==generation)throw Error("Download stopped or too large");
+                            source+=decoder.decode(chunk.value,{stream:true});
+                        }
+                        source+=decoder.decode();
+                    }finally{await reader.cancel().catch(()=>{});}
+                    await verify(p,source);
+                    if(token!==generation)return;
+                    const data={source,enabled:false};
+                    await set(key(p),data);
+                    if(token===generation)installed.set(p.name,data);
+                }catch(e){if(token===generation)report(p,e);}
+                finally{completed++;}
+            }
+        }
+        await Promise.all(Array.from({length:Math.min(batch.length,4)},worker));
+        if(token===generation){busy="";notify();}
+        return;
+    }
     for(const [i,p] of batch.entries()){
         if(token!==generation)return;
         busy=op+" · "+(i+1)+" of "+batch.length+" · "+p.name;notify();
         try{
             const local=installed.get(p.name);
-            if(op==="Install"){
-                if(local)continue;
-                const response=await fetch("https://raw.githubusercontent.com/"+p.path,{
-                    credentials:"omit",redirect:"error",referrerPolicy:"no-referrer",signal:AbortSignal.timeout(15000)
-                });
-                if(!response.ok)throw Error("Download failed ("+response.status+")");
-                const source=await response.text();
-                await verify(p,source);
-                if(token!==generation)return;
-                const data={source,enabled:false};
-                await set(key(p),data);
-                if(token===generation)installed.set(p.name,data);
-            }else if(local){
+            if(local){
                 if(op==="Remove"){
                     await del(key(p));
                     if(token===generation){release(p.name);installed.delete(p.name);}
@@ -215,6 +257,7 @@ export function Community(){
     const [review,show]=React.useState<Pack[]|null>(null);
     const [ack,agree]=React.useState(false);
     const [tab,switchTab]=React.useState("Browse");
+    const [kind,filterKind]=React.useState("All");
     const [page,move]=React.useState(0);
     const heading=React.useRef<HTMLHeadingElement>(null);
     const [summary,status]=React.useState("");
@@ -222,10 +265,11 @@ export function Community(){
     React.useEffect(()=>{heading.current?.focus();},[review]);
     const words=query.trim().toLowerCase().split(/\s+/);
     const matches=(s:string)=>words.every(w=>s.toLowerCase().includes(w));
-    const cards=packages.filter(p=>matches([p.name,p.description,p.kind,p.path.split("/")[0]].join(" "))&&
+    const cards=packages.filter(p=>(kind==="All"||kind===p.kind)&&matches([p.name,p.description,p.kind,p.path.split("/")[0]].join(" "))&&
         (tab==="Installed"?installed.has(p.name):!installed.has(p.name)));
     const batch=packages.filter(p=>selected.includes(p.name)&&!installed.has(p.name));
-    const sources=tab==="Directory"?directory.filter(pair=>matches(pair.join(" "))):[];
+    const offscreen=batch.filter(p=>!cards.includes(p)).length;
+    const sources=tab==="Directory"?leads.filter(item=>words.every(w=>item.terms.includes(w))):[];
     function reset(){agree(false);show(null);}
     async function install(){
         if(!ack||busy||!review?.length)return;
@@ -242,22 +286,30 @@ export function Community(){
         {[...failures].map(([name,why])=><p key={name} role="alert">{name} · {why}</p>)}
         {review?<><p>Downloads come from GitHub. HexCord verifies each pinned version, stores it locally and leaves it disabled. A matching checksum does not guarantee safety.</p>
             {review.map(p=><article key={p.name}><div><strong>{p.name}</strong> · {p.kind}<p>{p.description}</p>
-                <Source p={p}/> · {p.kind==="Style"?"Changes Discord styling · Apache-2.0":p.kind==="Picker"?"Local adapter · MIT":"Local adapter · GPL-3.0-or-later"}</div></article>)}
+                <Source p={p}/> · {p.license??(p.kind==="Style"?"Changes Discord styling · Apache-2.0":p.kind==="Picker"?"Local adapter · MIT":"Local adapter · GPL-3.0-or-later")}</div></article>)}
             <label><input type="checkbox" disabled={!!busy} checked={ack} onChange={e=>agree(e.currentTarget.checked)}/> I reviewed the selected add-ons and trust their authors.</label>
             <div className="pd-choices"><button disabled={!!busy} onClick={reset}>Cancel</button>
                 <button disabled={!ack||!!busy||!review.length} onClick={install}>Install selected ({review.length})</button></div></>:<>
-        <div className="pd-choices">{["Browse","Installed","Directory"].map(t=><button key={t} aria-pressed={t===tab} onClick={()=>{switchTab(t);move(0);search("");status("");}}>
+        <div className="pd-choices">{["Browse","Installed","Directory"].map(t=><button key={t} aria-pressed={t===tab} onClick={()=>{switchTab(t);filterKind("All");move(0);search("");status("");}}>
             {t} ({t==="Installed"?installed.size:t==="Directory"?directory.length:packages.length-installed.size})</button>)}</div>
-        <div className="pd-tools"><label><input type="search" value={query} aria-label="Search community" placeholder="Search name or author" onChange={e=>{search(e.currentTarget.value);move(0);}}/></label></div>
+        <div className="pd-tools"><label><input type="search" value={query} aria-label="Search community" placeholder={tab==="Directory"?"Search projects or indexed plugin names":"Search name or author"} onChange={e=>{search(e.currentTarget.value);move(0);}}/></label></div>
+        {tab!=="Directory"&&<div className="pd-choices" role="group" aria-label="Filter by add-on type">
+            {["All",...new Set(packages.map(p=>p.kind))].map(k=><button key={k} aria-pressed={kind===k} onClick={()=>filterKind(k)}>{k}</button>)}
+            <span>{cards.length} matching</span>
+        </div>}
         {tab==="Directory"?<>
             <p>Public repository leads only. These may contain multiple plugins, duplicates or incompatible code. Unreviewed projects cannot be installed here.</p>
             <div className="pd-choices"><span>{sources.length} matches</span>
                 <button disabled={!page} onClick={()=>move(page-1)}>Previous</button>
                 <button disabled={(page+1)*25>=sources.length} onClick={()=>move(page+1)}>Next</button></div>
-            {sources.slice(page*25,page*25+25).map(([repo,platform])=><article key={repo}><a href={"https://github.com/"+repo} target="_blank" rel="noreferrer">{repo} ↗</a><span>{platform} · Source only</span></article>)}
+            {sources.slice(page*25,page*25+25).map(({repo,label})=><article key={repo}>
+                <div><a href={"https://github.com/"+repo} target="_blank" rel="noreferrer">{repo} ↗</a>
+                    {members[repo]&&<p>{members[repo].filter(name=>!query.trim()||matches(name)||matches(repo+" "+label)).slice(0,12).join(" · ")}</p>}</div>
+                <span>{label} · Source only</span></article>)}
         </>:<>
         {tab==="Browse"&&<div className="pd-choices">
             <button disabled={!cards.length||!!busy} onClick={()=>select([...new Set([...selected,...cards.map(p=>p.name)])])}>Select all matching</button>
+            {offscreen>0&&<span>{offscreen} selected outside this filter</span>}
             <button disabled={!selected.length||!!busy} onClick={()=>select([])}>Clear selection</button>
             <button disabled={!batch.length||!!busy} onClick={()=>show(batch)}>Review &amp; install ({batch.length})</button></div>}
         {!cards.length&&<p>{query?"No matches. Try another search.":tab==="Installed"?"No community add-ons installed.":"All available add-ons installed."}</p>}

@@ -84,13 +84,17 @@ def main(cache):
     if candidates:
         raise ValueError(f"Missing 1.5 reviews: {candidates}")
     reassessed = set()
-    for family in ("safe16", "media16"):
+    for family in ("safe16", "media16", "catalog17"):
         ports = json.loads((ROOT / f"{family}.json").read_text(encoding="utf8"))
         reviews = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
         for key, value in [*((n.lower(), None) for n in ports), *reviews.items()]:
-            category = "unsupported" if key == "soundcloudrichpresence" else "excluded"
+            category = "excluded"
+            if key in ("soundcloudrichpresence","tenorgifsearch"):
+                category = "unsupported"
+            if key in ("filesplitter","profilekeeper","userpfp"):
+                category = "access or entitlement"
             if key in reassessed or decisions.get(key) != category:
-                raise ValueError(f"Invalid 1.6 target: {key}")
+                raise ValueError(f"Invalid reassessment target: {key}")
             reassessed.add(key)
             if value is None:
                 if coverage.get(key) != "HexCord":

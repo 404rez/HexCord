@@ -1,0 +1,58 @@
+[
+  {
+    "name": "SteamDBSearch",
+    "description": "Search SteamDB for selected message text. Only clicking the menu action sends the selection to SteamDB.",
+    "path": "dimon222/betterdiscord_steamdb_search/362fdca3ae044ec974766ddad366e55c2c1447e8/steamdb_search_menu.plugin.js",
+    "kind": "Action",
+    "sha": "dab95dbe99ee5c1578b21b1b08be95ae05f2c2867e835e1baf0462204d897309",
+    "license": "MIT"
+  },
+  {
+    "name": "CopyServerIcon",
+    "description": "Copy a server's Discord CDN icon URL from its context menu.",
+    "path": "qwerty-mods/copy-server-icon/7c8bfbd978abcdd4cff6f963e0cc1fe8103d42a8/index.js",
+    "kind": "Action",
+    "sha": "649cf989ba4e609694b72b459a4ed3612cc98a21a60939b42619bc4cddd833e2",
+    "license": "MIT"
+  },
+  {
+    "name": "CopyImagePNG",
+    "description": "Copy a Discord attachment as PNG. Downloads up to 8 MiB from Discord on click. Animated images use one frame.",
+    "path": "Mooshieblob1/copy-webp/6eec4fc75322761326fe9c5af56861d2877d4bc4/index.tsx",
+    "kind": "Action",
+    "sha": "47bfa71763510c0a8aceb009119fc3e717626b96bccfdba52f8db1ba8e720915",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "CopyMentions",
+    "description": "Copy channel, thread and role mentions from their menus. Role menus require Developer Mode.",
+    "path": "naystie/vc-copyMentions/207a800e4bb366a93cdc377f3783433064a68ac9/index.tsx",
+    "kind": "Action",
+    "sha": "5a49a0b94994a680178f7ffb9775f8db91ba09baa8c10b80a6aab5db786cd6f0",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "SelectionWordCount",
+    "description": "Show word and Unicode character counts for selected text, messages and forwarded snapshots in the message menu.",
+    "path": "BharathBala21/Vencord_Plugins/af56b372dd60f8b55a8fc67dcaf851b89667bd2a/wordCount/index.tsx",
+    "kind": "Action",
+    "sha": "8e4bd717cf4b1c0255c2609fdab94632f22b00fe1d9d76e37893606a4ee0b0bd",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "HideRoleBadges",
+    "description": "Toggle role icon visibility in chat and the member list per server via the server menu. Session only.",
+    "path": "iPixelGalaxy/userplugins/f8f0c45dbb228a7dbd79fa3aedad56bacb986713/hideRoleBadges/index.tsx",
+    "kind": "Action",
+    "sha": "b52f4c4e8f125fec53c156fa1aeba3aecc379dc26e0013e5c2db51fc9dc4b24c",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "RevealURL",
+    "description": "Show the HTTPS destination next to masked links in rendered chat. Omits query parameters and fragments.",
+    "path": "noatblok/BDRevealURL/c2520d4de0dc3768da1ccea5b77956e48ac9373a/src/RevealURL/index.js",
+    "kind": "Action",
+    "sha": "82e08670041cc8e4f8f00db8ca2e121b8285485e7216037854aba9cc69e5cbe7",
+    "license": "ISC"
+  }
+]

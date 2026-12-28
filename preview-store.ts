@@ -1,5 +1,6 @@
 // Browser fixture only. Store test data under the preview origin.
 export async function get(key:string){return JSON.parse(localStorage.getItem(key)??"null");}
+export async function getMany(keys:string[]){return Promise.all(keys.map(get));}
 export async function set(key:string,data:unknown){localStorage.setItem(key,JSON.stringify(data));}
 export async function del(key:string){localStorage.removeItem(key);}
 const menus=new Map<string,unknown>();

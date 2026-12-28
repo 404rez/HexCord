@@ -72,7 +72,7 @@ def customize(root):
         body = body.replace('urlLink("vencord.dev", "https://vencord.dev")', 'urlLink("Guide", "https://github.com/404rez/PrismDock#readme")')
         body = body.replace("https://github.com/Vendicated/Vencord","https://github.com/404rez/PrismDock")
         body = body.replace("https://github.com/Vencord/Installer","https://github.com/404rez/PrismDock")
-        body = body.replace("PrismDock 0.3 (Vencord-based)", "Windows   /   1.6.0")
+        body = body.replace("PrismDock 0.3 (Vencord-based)", "Windows   /   1.7.0")
         body = body.replace("PrismDock","HexCord").replace("404rez/HexCord","404rez/PrismDock")
         body = body.replace("Support & FAQ","Issues").replace("Select a Discord Install","Choose a client")
         body = body.replace("textSize(40)", "textSize(29)").replace("#f5edca, #282828","#f7f7f8, #17181a")

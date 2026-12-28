@@ -121,4 +121,12 @@ The guides describe narrower adaptations and local dependencies. Registration, h
 
 The [streaming](safe16.md) and [organization](media16.md) families revisit 19 entries. Five previously excluded implementations now have bounded alternatives. These use local storage, per-action consent, a sandboxed official player and capture settings within existing limits. SoundcloudRichPresence now reads the public URL of the audible SoundCord widget with session consent. Remote browser session access remains excluded. The remaining thirteen decisions are recorded in [media review](media16.review.json) and [streaming review](safe16.review.json).
 
-Of the [303 outstanding groups](backlog.csv), 200 remain excluded, 91 overlap, five remain deferred, six require unsupported services or features and one has no implementation. Three of the five deferred DNS variants share CustomDNS. Community downloads and repository references are tracked separately. They do not change the count of 864 groups in the build.
+Of the [303 outstanding groups](https://github.com/404rez/PrismDock/blob/a4bb7e3ba8bcd76f62784d75ef9593bc46e4d3f0/backlog.csv), 200 remain excluded, 91 overlap, five remain deferred, six require unsupported services or features and one has no implementation. Three of the five deferred DNS variants share CustomDNS. Community downloads and repository references are tracked separately. They do not change the count of 864 groups in the build.
+
+## 1.7 compatibility review
+
+FileSplitter and ProfileKeeper implement local file operations and visual profile snapshots without modifying account entitlements. [Review notes](catalog17.md) describe the narrower behavior, UserPFP overlap and the unresolved Tenor dependency.
+
+The [301 outstanding groups](backlog.csv) include 198 exclusions, 91 overlapping entries, five deferred, six unsupported and one empty entry. Three of the five deferred entries have a shared resolver in CustomDNS. These counts exclude downloaded community packages.
+
+Of the previous 2,898 source repositories, 34 now supply 48 additional installable downloads including palettes. The separate directory gained 287 repository paths after deduplication, filtering and moving package sources into Browse. Directory results remain unverified leads. The [community guide](COMMUNITY.md) explains coverage and installation.

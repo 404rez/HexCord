@@ -1,0 +1,1535 @@
+{
+  "1Lighty/BetterDiscordPlugins": [
+    "MultiUploads",
+    "UnreadBadgesRedux"
+  ],
+  "1suliest-commits/betterdiscord-plugins": [
+    "OfficialStyleBadges"
+  ],
+  "2u841r/GoogleFontLoader-BetterDiscord": [
+    "GoogleFontLoader"
+  ],
+  "3x1b/vencord-plugins": [
+    "CustomAppIcon",
+    "NoMoreClutter"
+  ],
+  "3xnn/Better-Discord-Plugins": [
+    "BetterDiscordNotifier"
+  ],
+  "81CuongVn/BetterDiscordPlugins": [
+    "DiscordCakeDay",
+    "FixUnreadChatScroller",
+    "GatewayPatcher",
+    "MobileForAll",
+    "RightClickRoleForID",
+    "WMClassFixX11"
+  ],
+  "999jtn/Better-Discord-Updated-Plugins": [
+    "AppNotifications",
+    "CallTimeCounter",
+    "Double"
+  ],
+  "AZIMHAN/HideAndShowChat": [
+    "HideAndShowChat"
+  ],
+  "AZthemute/Vencord-plugins": [
+    "NoMoreGroupchats"
+  ],
+  "AaronL2L/BetterDiscordPlugins": [
+    "BetterDMs"
+  ],
+  "Abodahem5/HideMessage": [
+    "HideMessage"
+  ],
+  "AbsoluteNoobey/BetterDiscord-Plugins": [
+    "KeepStreamPreviewAlive",
+    "NoIdleKick"
+  ],
+  "AbstractMelon/VencordPlugins": [
+    "LetMeGoogleThat"
+  ],
+  "Accentaro/backgroundManager": [
+    "BackgroundManager"
+  ],
+  "Akkuya/BetterDiscordPlugins": [
+    "SpotifyProfileLink"
+  ],
+  "Alex4923/BetterDiscordPlugins": [
+    "ScheduledMessage"
+  ],
+  "AlexInABox/BetterDiscordPlugins": [
+    "SpotifyToYTMusic"
+  ],
+  "Ambralin/Hide-Message-BD-plugin": [
+    "HideMessage"
+  ],
+  "AmirAbbas8585/AntiMagic-BetterDiscord": [
+    "BC_AstaCompanion"
+  ],
+  "Anik-Sur/Better-Discord-Theme-and-Plugins": [
+    "BetterVolume",
+    "PluginRepo",
+    "SpotifyListenAlong",
+    "UserVolumeBooster"
+  ],
+  "AntoVu/VencordPlugins": [
+    "FilterToggle"
+  ],
+  "Aristokratichno/HideMuteSoundboardIcon": [
+    "HideMuteSoundboardIcon"
+  ],
+  "Atamol/BetterDiscordPlugins": [
+    "BetterDoubleClickToEdit",
+    "DoubleClickToReply"
+  ],
+  "AutumnVN/userplugins": [
+    "NoModalAnimation",
+    "TosuRPC",
+    "TwitchRPC",
+    "VencordRPC",
+    "YoutubeRPC",
+    "counter",
+    "stellaSoraPresetIdPreview"
+  ],
+  "Banaanae/Better-Discord-Plugins": [
+    "RemoveGiftButton"
+  ],
+  "BannerBomb/BetterDiscordThemes": [
+    "Enable",
+    "HideBlockedMessages",
+    "WindowsTopbar"
+  ],
+  "BaskingBall1/betterdiscord": [
+    "AntiTyping",
+    "ChatMacro",
+    "DExport",
+    "StatusAnimation"
+  ],
+  "BenPHays/betterdiscord-plugins": [
+    "MyPlugin"
+  ],
+  "BitterSweetcandyshop/BitterSweet-Plugins": [
+    "Polly"
+  ],
+  "Bluscream/vencord-plugins": [
+    "DevToggle",
+    "URL",
+    "devcompanionExtended"
+  ],
+  "Bunky/BetterDiscord-Plugins": [
+    "PasteSend"
+  ],
+  "ByPikod/my-betterdiscord-plugins": [
+    "Avatar",
+    "BetterGuildTooltip",
+    "BetterSearchPage",
+    "BetterSyntax",
+    "CallTimeCounter",
+    "CollapseEmbeds",
+    "Double",
+    "Embed",
+    "FriendNotifications",
+    "HideStreamPreview",
+    "InMyVoice",
+    "LastMessageDate",
+    "Link-Profile-Picture",
+    "RemoveBlockedUsers",
+    "ServerCounter",
+    "ServerHider",
+    "ServersMenuExtender",
+    "ShowAllActivities"
+  ],
+  "CHooverShrimp/vencord-userplugins": [
+    "Green"
+  ],
+  "CRAWNiiK/BetterDiscordPlugins": [
+    "RelaunchAndReconnect",
+    "SearchBar"
+  ],
+  "CanslerW/BetterDiscordPlugins": [
+    "FamqPoster"
+  ],
+  "Chryma/HideVoiceVibes": [
+    "HideVoiceVibes"
+  ],
+  "CodeRadu/better-discord-plugins": [
+    "CustomMessagePlaceholder"
+  ],
+  "CodexManvik/discord-plugins": [
+    "FavouritesBackup",
+    "FolderPictures",
+    "HideLockedEmojis",
+    "HomeBase",
+    "LocalTimestamps",
+    "MediaViewer",
+    "PlayerControls",
+    "ReadItAll",
+    "ReplyReminder",
+    "ScreenshotMode",
+    "SmoothDiscord"
+  ],
+  "ConnorDoesDev/BetterDiscordPlugins": [
+    "ProfileLink"
+  ],
+  "CreeperKing288-YT/vencord-plugins": [
+    "CustomCallSound"
+  ],
+  "CrusherD2/vencord-plugins": [
+    "DownloadAllImages",
+    "FriendTimezones",
+    "SmartAttachments"
+  ],
+  "CxllZ/BDPlugins": [
+    "Double",
+    "Highlight",
+    "OpenLinksInDiscordV2",
+    "Quick",
+    "Save"
+  ],
+  "Davr1/VencordPlugins": [
+    "MoreSearchOperators",
+    "NoChannelObfuscation",
+    "dismissables"
+  ],
+  "DeadPumpkin/BetterDiscordPlugins": [
+    "AppNotifications",
+    "AssignBadges",
+    "BetterMediaPlayer",
+    "BugReportHelper",
+    "CallTimeCounter",
+    "CanaryLinks",
+    "CommandsAPI",
+    "CreationDate",
+    "CustomStatusPresets",
+    "Customizable",
+    "DiscordActivities",
+    "DiscordCakeDay",
+    "Enable",
+    "Formattable",
+    "GuildAndFriendRemovalAlerts",
+    "Highlight",
+    "Link-Profile-Picture",
+    "MobileForAll",
+    "Mock",
+    "More",
+    "PluginRepo",
+    "RelationshipsNotifier",
+    "RemoveChatButtons",
+    "SecretRingTone",
+    "SpotifyListenAlong",
+    "Status",
+    "TheClapBestClapPluginClapEver",
+    "Toggle-Your-Stuff",
+    "UserLookup",
+    "betterdiscord-google-fonts",
+    "shake4ever"
+  ],
+  "Deltara3/vencord-plugins": [
+    "Base64",
+    "Lightshot",
+    "StreamPictureInPicture"
+  ],
+  "DevBlocky/betterdiscord-plugins": [
+    "Character",
+    "Citador",
+    "Creation",
+    "Date",
+    "Direct-Download",
+    "PatchData",
+    "Restart-No-More"
+  ],
+  "DevDomingoJohn/styleTranslation": [
+    "Style"
+  ],
+  "Doomwhite/bd-plugins": [
+    "Avatar",
+    "BetterSearchPage",
+    "BetterVolume",
+    "CallTimeCounter",
+    "CharCounter",
+    "CreationDate",
+    "Extended",
+    "GoogleSearchReplace",
+    "ImageToClipboard",
+    "Quick",
+    "RepoControls",
+    "Save",
+    "ServerDetails",
+    "UnreadCountBadges",
+    "UserVolumeBooster"
+  ],
+  "Drxvee/hidetime": [
+    "HideTime"
+  ],
+  "Editnew93/VencordPlugins": [
+    "SendDMSAtOnce"
+  ],
+  "Enyzelle/BetterDiscord-Plugins": [
+    "ColoredNameEverywhere",
+    "ListenAlong",
+    "StreamUnblocker"
+  ],
+  "ErdbeerbaerLP/BetterDiscordPlugins": [
+    "Friend"
+  ],
+  "ErdbeerbaerLP/vencord-userplugins": [
+    "RemoteAPI"
+  ],
+  "Everest3111/Vencord-hideAvatars": [
+    "HideAvatars"
+  ],
+  "Farcrada/DiscordPlugins": [
+    "ChannelPermissions",
+    "Double",
+    "Fix",
+    "Hide",
+    "MoveAllVoiceUsers",
+    "PinChannels",
+    "Right",
+    "Spotify",
+    "SteamToSteam"
+  ],
+  "Fired-Cloud/BetterDiscord-Plugins": [
+    "Discord"
+  ],
+  "FlooferLand/BetterDiscordPlugins": [
+    "MemeSoundsPlus"
+  ],
+  "Frost-ey/BetterDiscordPlugins": [
+    "DiscordCakeDay",
+    "FixUnreadChatScroller",
+    "GatewayPatcher",
+    "MobileForAll",
+    "RightClickRoleForID"
+  ],
+  "Fuguu/videoBackground": [
+    "VideoBackground"
+  ],
+  "GRG-GoldBand/Better-Discord-Plugins": [
+    "AvatarIconViewer",
+    "BadgesEverywhere",
+    "CreationDate",
+    "DoubleClickVoiceChannels",
+    "HideIconBadge",
+    "QuickMuteChannels",
+    "RemoveNicknames",
+    "RoleMembers",
+    "ServerDetails"
+  ],
+  "Gh0st255/Background-Image-Plugin": [
+    "BackgroundImagePlugin"
+  ],
+  "GlitchQri/BetterDiscordPlugins": [
+    "Address",
+    "AlwaysTyping",
+    "BDGitHubDownloader",
+    "BackgroundMusic",
+    "BetterGameActivityToggle",
+    "BetterKeybinds",
+    "BetterSpotifyEmbed",
+    "BunnyGirls",
+    "DevTools",
+    "DiscordStatus",
+    "EZShare",
+    "FluentStatusIcons",
+    "GetCursed",
+    "HypeSquad",
+    "Insulter",
+    "Lister",
+    "MarkAllAsRead",
+    "MentionCacheFix",
+    "MessageHider",
+    "MoreMessageConfirmations",
+    "Nekos",
+    "PersistSettings",
+    "PingPong",
+    "Rabbit",
+    "ReconnectVC",
+    "RejoinVC",
+    "ShowNames",
+    "StarWars",
+    "StatisticsCounter",
+    "ToggleVoice",
+    "uwuifier"
+  ],
+  "GoldenChrysus/BetterDiscordPlugins": [
+    "KeywordNotifications"
+  ],
+  "GroupXyz2/betterdiscord": [
+    "OpenConsole"
+  ],
+  "HajiLight/hide-selected-friends": [
+    "HideSelectedFriends"
+  ],
+  "HudsonGTV/BetterDiscordPlugins": [
+    "DisplayUsernames"
+  ],
+  "HugoSanctorum/BetterDiscordPlugins": [
+    "DiscordClock"
+  ],
+  "HyruleTrash/BetterServerThemes": [
+    "BetterServerThemes"
+  ],
+  "IRINEU-DOS-GAMES/vencord-plugins": [
+    "VoiceMicrophoneSwitcher"
+  ],
+  "ITESaurabh/BetterDiscordPlugins": [
+    "RemoveChatButtonsRedux"
+  ],
+  "ItzFlibat/BetterDiscordPlugins": [
+    "BetterDiscordBadges",
+    "YACBDP"
+  ],
+  "JamesN-dev/HideSidebarPro": [
+    "HideSidebarPro"
+  ],
+  "JessyCat92/BetterDiscordPlugins": [
+    "FriendVoiceNotify",
+    "Game",
+    "Server"
+  ],
+  "JonathanBerkeley/BetterDiscordPlugins": [
+    "Siphon"
+  ],
+  "Just253/BetterDiscordPlugins": [
+    "TiktokViewer"
+  ],
+  "JustAuramo/betterdiscord-plugins": [
+    "Animated",
+    "BDContextMenu",
+    "BetterChatNames",
+    "BetterVolume",
+    "CallTimeCounter",
+    "ChannelsBadges",
+    "ChatAliases",
+    "CustomStatusPresets",
+    "DiscordExperiments",
+    "FriendNotifications",
+    "HideIconBadge",
+    "InsertTimestamps",
+    "LastMessageDate",
+    "PluginRepo"
+  ],
+  "KLIKEARUSSIAN/vencord-plugins": [
+    "Cute",
+    "FavouriteMedia",
+    "Hug",
+    "platform"
+  ],
+  "KainEhrenmann/BetterDiscord": [
+    "AvatarChanger",
+    "Background",
+    "BlackList",
+    "CleanUp",
+    "Clock",
+    "Darling",
+    "Encryption",
+    "ImageDownloader",
+    "Markdown",
+    "PatchData",
+    "RadioButton",
+    "Shortcut",
+    "Timer",
+    "TweetIt",
+    "game"
+  ],
+  "Kakkela/BetterDiscordPlugins": [
+    "YouTubeBG"
+  ],
+  "KeplerXG/Hide-Member-Status": [
+    "HideMemberStatus"
+  ],
+  "KeremZayim/BetterDiscord": [
+    "FriendsDate"
+  ],
+  "KfirIL/BetterDiscordPlugins": [
+    "Quick"
+  ],
+  "Kiyoshi-23/BD-Plugins": [
+    "HideMenuIcons"
+  ],
+  "Klubuntu/BetterDiscordPlugins": [
+    "HideServer"
+  ],
+  "Kritiqual/BetterDiscord": [
+    "ActivityIcons",
+    "AvatarSettingsButton",
+    "BetterCodeblocks",
+    "BetterMediaPlayer",
+    "BetterRoleColors",
+    "BetterSearchPage",
+    "BetterSyntax",
+    "CharCounter",
+    "ChatAliases",
+    "ClickToCopyUsername",
+    "Double",
+    "MessageUtilities",
+    "OpenSteamLinksInApp",
+    "PluginRepo",
+    "RedditMentions",
+    "RemoveChatButtons",
+    "TypingUsersAvatars"
+  ],
+  "KuchiSofts/BetterDiscord-Plugins": [
+    "VoiceChatFollower"
+  ],
+  "Kyosukyuu/SelectiveUnblur-BetterDiscord-Plugin": [
+    "SelectiveUnblur"
+  ],
+  "Kyuuhachi/VencordPlugins": [
+    "Anammox",
+    "MoreThemes",
+    "Onward",
+    "Untitled",
+    "ViewRaw2"
+  ],
+  "LagDemone/Betterdiscord-plugins": [
+    "AntiMoveWhenMuted",
+    "MatrixTheme",
+    "NetworkInterceptorPoC",
+    "NexusUtilities",
+    "ShowAllIDsAdvanced",
+    "VoiceLock"
+  ],
+  "Lamanitos01/vc-hideFriendActivity": [
+    "HideFriendActivity"
+  ],
+  "Lonk12/BetterDiscordPlugins": [
+    "MemeSounds"
+  ],
+  "LuckyMika/BetterDiscordPlugins": [
+    "BiggerEmojis"
+  ],
+  "Lumi-VRC/VencordPlugins": [
+    "GifFolders",
+    "HideDefaultGifCategories"
+  ],
+  "MBlen01/BDPlugins": [
+    "PinnedDMs"
+  ],
+  "MacGyverPY/BetterDiscord-Plugins": [
+    "ModLens",
+    "MutualServerCounter"
+  ],
+  "Madachii/VencordPlugins": [
+    "GifFolders"
+  ],
+  "MahdeenSky/BDPlugins": [
+    "TextReact",
+    "TextReplacer"
+  ],
+  "MaiKokain/VencordPlugins": [
+    "ListenTo"
+  ],
+  "MaixGit/BetterDiscordPlugins": [
+    "DashReplacer"
+  ],
+  "MasterScott/BD-Plugins": [
+    "Voice"
+  ],
+  "Masteroduo/BetterDiscord-Plugins": [
+    "CumcordLoader"
+  ],
+  "MatthewSBlender/BetterDiscordPlugins": [
+    "EnhancedDM"
+  ],
+  "Mega-Mewthree/BetterDiscordPlugins": [
+    "DiscordCakeDay",
+    "FixUnreadChatScroller",
+    "GatewayPatcher",
+    "MobileForAll",
+    "RightClickRoleForID",
+    "WMClassFixX11"
+  ],
+  "Mikestriken/BetterDiscordPlugins": [
+    "BetterOutputVolume"
+  ],
+  "Mitchiikatsu/vencord-plugins": [
+    "AIRewrite",
+    "QuickClips",
+    "SmoothCord"
+  ],
+  "MsDysphoria/DiscordFont": [
+    "DiscordFont"
+  ],
+  "My-Name-Is-Jeff/VencordPlugins": [
+    "TikTxk"
+  ],
+  "Myarcer/vencord-styletranslate": [
+    "StyleTranslate"
+  ],
+  "MysteryBlokHed/BetterDiscordPlugins": [
+    "Activities"
+  ],
+  "NawaNae/RandomBackground": [
+    "RandomBackgroundImages"
+  ],
+  "Netiox/BetterPlugins": [
+    "AppNotifications",
+    "AssignBadges",
+    "Avatar",
+    "BetterCodeblocks",
+    "BetterPictureInPicture",
+    "BetterReplyer",
+    "BetterRoleColors",
+    "BetterSearchPage",
+    "BetterVolume",
+    "CallTimeCounter",
+    "ChannelPermissions",
+    "CharCounter",
+    "ChatAliases",
+    "ChatFilter",
+    "ChatUserIDsRedux",
+    "ClickToCopyUsername",
+    "ColorTooltips",
+    "CompleteTimestamps",
+    "CopyRoleColors",
+    "CreationDate",
+    "CustomStatusPresets",
+    "DashToSpaceInChannelName",
+    "DisableStickerSuggestions",
+    "DiscordActivities",
+    "DoubleClickToEdit",
+    "EmojiStatistics",
+    "EmojiUtilities",
+    "Emulator",
+    "FriendNotifications",
+    "GifSaver",
+    "GlobalReplies",
+    "GoogleSearchReplace",
+    "GuildAndFriendRemovalAlerts",
+    "Hastebin",
+    "HideChannels",
+    "HideChatIcons",
+    "HideDisabledEmojis",
+    "HideMutedServers",
+    "HideUtils",
+    "JoinedAtDate",
+    "KeyboardClick",
+    "LastMessageDate",
+    "Link-Profile-Picture",
+    "MentionChannels",
+    "MessageUtilities",
+    "NoSpotifyPause",
+    "OnlineFriendCount",
+    "OpenInYouTube",
+    "OpenSteamLinksInApp",
+    "PatchData",
+    "PluginRepo",
+    "QuickLastMessage",
+    "QuickToggler",
+    "RedditMentions",
+    "RemoveBlockedUsers",
+    "RemoveNicknames",
+    "RemoveNoRole",
+    "RightClickJoin",
+    "RoleMembers",
+    "SecretRingTone",
+    "SendButton",
+    "ServerCounter",
+    "ServerDetails",
+    "ServerHider",
+    "ShowAllActivities",
+    "ShowSessions",
+    "ThemeSettings",
+    "TimedLightDarkMode",
+    "TopRoleEverywhere",
+    "TypingUsersAvatars",
+    "UserVolumeBooster",
+    "VoiceEvents",
+    "VoiceUsersCounter",
+    "betterdiscord-google-fonts"
+  ],
+  "NexionisJake/BetterDiscordPlugins": [
+    "VoiceMessage",
+    "YTSearch"
+  ],
+  "NiklasRichter2222/DiscordColumnResizer": [
+    "DiscordColumnResizer"
+  ],
+  "NivexOwO/motionBlurScroll": [
+    "MotionBlurScroll"
+  ],
+  "Nixxea/better-discord-plugins": [
+    "BetterModeration",
+    "CommandsLibrary",
+    "SendVoiceMessages"
+  ],
+  "Obaker815/BetterDiscordPlugins": [
+    "JaronaPing"
+  ],
+  "Ondra-D/vencord-activity-tracker": [
+    "Activity"
+  ],
+  "OwTz/plbetterDiscord": [
+    "AppNotifications",
+    "CreationDate",
+    "DoubleClickToEdit"
+  ],
+  "Papa17217/vencord-plugins": [
+    "CustomDMSounds",
+    "DMStreaks",
+    "GhostPingDetector",
+    "QuickNotes",
+    "QuickReactions"
+  ],
+  "ParivaDev/BetterDiscordPlugins": [
+    "CallTimeCounter",
+    "NoSpotifyPause",
+    "RoleMembers",
+    "ServerDetails"
+  ],
+  "PatheticMustan/BetterDiscordPlugins": [
+    "EnableExperiments"
+  ],
+  "Pneuma00/BetterDiscordPlugins": [
+    "YoutubeBackground"
+  ],
+  "PreciousWarrior/BetterDiscordPlugins": [
+    "Emoji-DL"
+  ],
+  "PrinceBunBun981/BetterDiscordPlugins": [
+    "Crazy",
+    "DisableHangStatuses",
+    "OwOcord",
+    "StayConnected"
+  ],
+  "PrinceBunBun981/VencordPlugins": [
+    "Bunny",
+    "VoiceChatMention"
+  ],
+  "ProjectsDevOfficial/betterdiscord-plugins-and-themes": [
+    "LocalRPC"
+  ],
+  "Pseudonym-Tim/BetterDiscordPlugins": [
+    "AnimaleseTyping"
+  ],
+  "PurelyAndy/bdplugins": [
+    "BlockAccidentalApostropheSends",
+    "BringBackTenor",
+    "CleanPastedCodeIndents",
+    "DontMaskPastedURLs",
+    "GoFileUpload",
+    "QuickSwitcherPins"
+  ],
+  "Pxrson/BetterDiscord": [
+    "ADifferentSearch",
+    "APlatformIndicators",
+    "AudioOptions",
+    "BetterVolume",
+    "CallTimeCounter",
+    "ColorIndicator",
+    "CustomStatusPresets",
+    "DateViewer",
+    "DisplayUsernames",
+    "Double",
+    "FriendNotifications",
+    "HideDisabledEmojis",
+    "InsertTimestamps",
+    "LastMessageDate",
+    "LiveTyping",
+    "MemberCounter",
+    "MentionFilter",
+    "MentionFix",
+    "MessageScanAI",
+    "NoReplyPing",
+    "PasteAndSend",
+    "RoleMentionIcons",
+    "SendAndForget",
+    "ServerCounter",
+    "StickerSnatcher",
+    "ViewProfilePicture"
+  ],
+  "QWERTxD/BetterDiscordPlugins": [
+    "AppNotifications",
+    "AssignBadges",
+    "CallTimeCounter",
+    "ClickToCopyUsername",
+    "CopyRoleColors",
+    "DiscordActivities",
+    "DndWhilePlaying",
+    "GlobalReplies",
+    "GrammarCorrect",
+    "HidePerServerAvatars",
+    "OldUpload",
+    "TypingUsersAvatars",
+    "UserVolumeBooster"
+  ],
+  "RadiantNate/BDDiscordPlugins": [
+    "BetterFriendCount",
+    "CompleteTimestamps",
+    "CreationDate",
+    "GoogleTranslateOption",
+    "HideDisabledEmojis",
+    "LastMessageDate",
+    "safelyGetNestedProps"
+  ],
+  "Randymations/Discord-Random-Font": [
+    "RandomFont"
+  ],
+  "RazerMoon/BetterDiscordPlugins": [
+    "MuteNewGuild"
+  ],
+  "RenanSui/BDPlugins": [
+    "VoiceModeIndicator"
+  ],
+  "Rhull2510/BetterDiscordPlugins": [
+    "DisplayUserId"
+  ],
+  "Richardant/vesktop-plugins": [
+    "AppAudioShare",
+    "CategoryPriorityNotifications",
+    "CustomAppIcon",
+    "GameDetectionFix",
+    "MenuCleanup",
+    "MutedGuildVoicePreview",
+    "PopoutAlwaysOnTop",
+    "QuickActions",
+    "RpcRealProfile",
+    "StreamBoost",
+    "TikTokLive",
+    "VoiceServerIndicators",
+    "VoiceThumbarButtons"
+  ],
+  "Rowoux/BetterDiscordPlugins": [
+    "MemeSounds"
+  ],
+  "RunaHehe/Vencord-Plugins": [
+    "SendYourFiles"
+  ],
+  "Sh-maybe/vencord-resizable-plugin": [
+    "ResizableStreamPreview"
+  ],
+  "ShockYourPet/Vencord-Plugins": [
+    "OpenShockPing"
+  ],
+  "ShuShuzinhuu/my-plugins": [
+    "StayInCall"
+  ],
+  "Snusene/BetterDiscordPlugins": [
+    "Incognito",
+    "KeywordPing",
+    "MiniChat",
+    "PriorityDM",
+    "ScrollToLatest",
+    "TwitchEmbeds"
+  ],
+  "SpaceFR4/SimpleBadge": [
+    "SimpleBadge"
+  ],
+  "SpoonMcForky/BetterDiscordPlugins": [
+    "KeyboardClick"
+  ],
+  "Styro457/BetterDiscordPlugins": [
+    "UserTimezones"
+  ],
+  "SudosCode/BD-Plugins": [
+    "DiscordSnow"
+  ],
+  "SunnyFloppyDiskStudios/userplugins": [
+    "BoredIsAI",
+    "DevVencordUpdater",
+    "EvilColourBlocker",
+    "MessageTrimmer"
+  ],
+  "Super-JK/BDPlugins": [
+    "VideoBG"
+  ],
+  "SyndiShanX/Better-Discord-Plugins": [
+    "MemberCounter"
+  ],
+  "Szysiu/BetterDiscordPlugins": [
+    "RestoreOldUserMenu"
+  ],
+  "The0Show/BetterDiscordPlugins": [
+    "Interrupted",
+    "ShowServerCount"
+  ],
+  "TheAnnoying/VencordPlugins": [
+    "KittenSpeak"
+  ],
+  "TheFallenNightAdmin/Plugins": [
+    "DiscordMenu",
+    "LocalThemeSwitcher",
+    "MusicMenu"
+  ],
+  "TheGreenPig/BetterDiscordPlugins": [
+    "BetterMessageLinks",
+    "ClassModule",
+    "CopyWithFormatting",
+    "EmbedAddons",
+    "HideEverything",
+    "MoreConfirm",
+    "SyncData",
+    "USRStatus",
+    "UrlShortener"
+  ],
+  "TheLazySquid/BetterDiscordPlugins": [
+    "MoreQuickReacts",
+    "PasteAndSend",
+    "UnicodeEmojis"
+  ],
+  "TherioJunior/BetterDiscord": [
+    "BetterVolume",
+    "CreationDate",
+    "SendEmbeds"
+  ],
+  "Thunderz2016/BDPlugins": [
+    "CustomZoom"
+  ],
+  "Tomideas101/BetterDiscordPlugins": [
+    "GifCaptions",
+    "GifFolders",
+    "ImageViewer",
+    "OpTomiZation",
+    "SplitMessages"
+  ],
+  "TrapStoner/BetterDiscordPlugins": [
+    "CustomCSS",
+    "LinkAvatar"
+  ],
+  "Trexxxxxx/BetterDiscordPlugins": [
+    "AvatarIconViewer",
+    "BetterRoleColors",
+    "CallTimeCounter",
+    "CreationDate",
+    "HideDisabledEmojis",
+    "JoinedAtDate",
+    "PluginRepo",
+    "ServerDetails",
+    "UserVolumeBooster"
+  ],
+  "TuTAH1/BetterDiscordPlugins": [
+    "FolderBackgroundColors"
+  ],
+  "Tymon3310/BetterDiscordPlugins": [
+    "DiscordExperiments"
+  ],
+  "UwUdot/BetterDiscord": [
+    "BetterMorseCode"
+  ],
+  "Vencipher/vencord-customplugins": [
+    "EncryptedText",
+    "UserColor"
+  ],
+  "Vendicated/BetterDiscordPlugins": [
+    "InsertTimestamps"
+  ],
+  "VilariStorms/Vencord-Plugins": [
+    "Cumsay",
+    "HiddenLink"
+  ],
+  "VillainsRule/VencordPlugins": [
+    "AlwaysPing",
+    "HideMessage",
+    "NoFactorModeration"
+  ],
+  "VincentWangVW/vw-discord-plugins": [
+    "EditedGaslighter",
+    "FirstWordReactions",
+    "NameChangeTime"
+  ],
+  "VixWoah/BetterDiscordPlugins": [
+    "CreationDate",
+    "DoubleClickToEdit"
+  ],
+  "Woowz11/VencordPlugins": [
+    "name"
+  ],
+  "Xaenny/VencordPlugins": [
+    "CustomLoadingLogo",
+    "HideGiftButton",
+    "ModToolDiscord",
+    "SavedTexts"
+  ],
+  "XxUnkn0wnxX/BDPlugins": [
+    "EmbedCopy"
+  ],
+  "YabaDABonThem/betterdiscordplugins": [
+    "BadgesEverywhere",
+    "CopyRawMessage",
+    "HideIconBadge",
+    "HideMutedServers",
+    "ImageToClipboard",
+    "JoinedAtDate",
+    "MobileForAll",
+    "OwnerTag",
+    "SendLargeMessages"
+  ],
+  "YliasR/mystics-plugins": [
+    "Hideaway",
+    "ListenAlongFix",
+    "ReactionNotifier"
+  ],
+  "Zerthox/BetterDiscord-Plugins": [
+    "BetterVolume",
+    "CollapseEmbeds",
+    "OnlineFriendCount",
+    "VoiceEvents"
+  ],
+  "Zykoraa/vencord-plugins": [
+    "CallWrapped",
+    "CameraQualityLock",
+    "EveampPresence",
+    "ReplyGraph",
+    "ServerShapes",
+    "VoiceQualityHUD"
+  ],
+  "aaskjer/DPlugins": [
+    "ButtonFilter"
+  ],
+  "afhistos/RotatingBackground": [
+    "RotatingBackground"
+  ],
+  "aidank1888/BetterDiscordThemes-Plugins": [
+    "BetterRoleColors",
+    "CallTimeCounter",
+    "ServerDetails"
+  ],
+  "ak-tr/BetterDiscordPlugins": [
+    "PasteAndSend"
+  ],
+  "andresh3/HideOthersActivity-Plugin": [
+    "HideOthersActivity"
+  ],
+  "anezzzz/BetterDiscordPlugins": [
+    "CallTimeCounter"
+  ],
+  "anytarseir67/UsernameFontFix": [
+    "UsernameFontFix"
+  ],
+  "arkiental/ServerHiderWork": [
+    "ServerHiderWork"
+  ],
+  "arminmiau/BetterDiscordPlugins": [
+    "ShowRealLink"
+  ],
+  "asinRoz/vencord-plugins": [
+    "ClearDM"
+  ],
+  "auntrhody49/vencord-plugins": [
+    "EncryptedText",
+    "ExternalUpload",
+    "StartupIntro",
+    "VolumeBoosterV2"
+  ],
+  "bobiXL/BetterDiscordPlugins": [
+    "RoleInfo"
+  ],
+  "bottomtext228/BetterDiscord-Plugins": [
+    "BTPluginUpdater",
+    "CopyGIFLink",
+    "InputSwitcher",
+    "OCS",
+    "PigEmoji"
+  ],
+  "byter11/BetterDiscordPlugins": [
+    "SoundBoard"
+  ],
+  "c-marceau/BetterDiscord-css": [
+    "BadgesEverywhere",
+    "BetterRoleColors",
+    "CharCounter",
+    "CreationDate",
+    "DiscordCakeDay",
+    "FriendNotifications",
+    "HideChannels",
+    "ImageToClipboard",
+    "JoinedAtDate",
+    "LastMessageDate",
+    "LinkChannels",
+    "MessageUtilities",
+    "OwnerTag",
+    "QuickMuteChannels",
+    "SendLargeMessages",
+    "ServerCounter",
+    "ServerDetails",
+    "ShowAllActivities",
+    "StatusEverywhere",
+    "SteamProfileLink",
+    "VoiceUsersCounter"
+  ],
+  "ccccri/hideforme-vencord": [
+    "HideForMe"
+  ],
+  "chazzox/BetterDiscordPlugins": [
+    "groupdm",
+    "hide",
+    "volume-boost"
+  ],
+  "clem-pnt/vencord-connection-favicons": [
+    "ConnectionFavicons"
+  ],
+  "counter185/my-bd-plugins": [
+    "MagnetLinks"
+  ],
+  "cxrsten/bd-plugins": [
+    "HideGiftButton"
+  ],
+  "danielz1111/discord-plugins": [
+    "Hex",
+    "greentext",
+    "owo-ify"
+  ],
+  "dededed1024/BetterDiscordPlugins": [
+    "AlwaysTrustLinks",
+    "BlockLocally",
+    "CleanURLs",
+    "MuteLocally",
+    "NoMirrorWebcam",
+    "RemoveMetadata"
+  ],
+  "dequeues/BetterDiscordPlugins": [
+    "BetterRoleColors",
+    "Restart-No-More"
+  ],
+  "detoxqt/betterdiscordplugins": [
+    "JKGameActivityToggle",
+    "JKServerCounter"
+  ],
+  "devaleriofrancesco/BetterDiscordPlugins": [
+    "BetterCamera"
+  ],
+  "diamondbroplayz/plugins": [
+    "AMOLED",
+    "StaffExpirements"
+  ],
+  "docentYT/BetterDiscord": [
+    "HideDisabledEmojis",
+    "ImageToClipboard"
+  ],
+  "dxxxxy/BDPlugins": [
+    "hash"
+  ],
+  "dylan-dang/BetterDiscordPlugins": [
+    "LargerFileUploads",
+    "PreviewMessageLinks"
+  ],
+  "echo4eva/discord-plugins": [
+    "CategoryAlerts",
+    "ThreadNavigator"
+  ],
+  "eepyfemboi/custom-activity-types-vencord-plugin": [
+    "CustomActivityTypes"
+  ],
+  "emigrek/BetterDiscordPlugins": [
+    "ExtendedSpotifyPresence"
+  ],
+  "estroBiologist/DynaBackground": [
+    "DynaBackground"
+  ],
+  "exosZoldyck/RalseiSender-BetterDiscord": [
+    "RalseiSender"
+  ],
+  "faejr/userPlugins": [
+    "SpotifyToAppleMusic"
+  ],
+  "fmattery/BetterDiscordPlugins": [
+    "MultiUploads",
+    "UnreadBadgesRedux"
+  ],
+  "fowlis/bd-plugins": [
+    "BetterErrorMessages",
+    "RandomTheme",
+    "Reminders",
+    "UserBirthdays"
+  ],
+  "fsfxfc/Helpfull-Betterdiscord-plugins": [
+    "CallTimeCounter",
+    "Double",
+    "HideDisabledEmojis",
+    "ServerCounter"
+  ],
+  "goproslowyo/bd-plugins": [
+    "BetterCharCounter",
+    "BetterFileViewer",
+    "BetterFriendsSince",
+    "BetterMessageUtilities",
+    "BetterRelativeTimestamps",
+    "BetterServerDetails",
+    "BetterSplitLargeMessages",
+    "BetterTypingIndicator",
+    "BoosterContextMenu",
+    "QuickMessages-Reborn"
+  ],
+  "gruselhaus/bd-plugins": [
+    "BadgesEverywhere",
+    "BugReportHelper",
+    "HideChannels",
+    "JoinedAtDate",
+    "LastMessageDate",
+    "StatusEverywhere"
+  ],
+  "happybobtm/betterdiscord-plugins": [
+    "HideDisabledEmojis",
+    "ImageToClipboard",
+    "Open"
+  ],
+  "headxdev/better-discord-plugins-and-themes": [
+    "APlatformIndicators",
+    "AllCallTimeCounter",
+    "BetterChatNames",
+    "BetterVolume",
+    "CallTimeCounter",
+    "CharCounter",
+    "CustomStatusPresets",
+    "DisableDMCallIdle",
+    "Double",
+    "FriendNotifications",
+    "GalaxyBackground",
+    "InMyVoice",
+    "MentionFix",
+    "MoreRoleColors",
+    "NotifyWhenMuted",
+    "OpenSteamLinksInApp",
+    "PluginCompatHelper",
+    "PluginHealthCheck",
+    "SendStickersAsLinks",
+    "ServerDetails",
+    "ShowSpectators",
+    "StickerSnatcher",
+    "VoiceActivity"
+  ],
+  "henpett1/bd_plugin-themes": [
+    "AlwaysOnTop",
+    "BetterCodeblocks",
+    "BetterMessageLinks",
+    "CallTimeCounter",
+    "CharCounter",
+    "CompleteTimestamps",
+    "CreationDate",
+    "CustomStatusPresets",
+    "DoubleClickToEdit",
+    "LastMessageDate",
+    "PluginRepo",
+    "Relox"
+  ],
+  "httxSereti/pluneSpoiler": [
+    "PluneSpoiler"
+  ],
+  "hunt-g/vencord-plugins": [
+    "GitPreview"
+  ],
+  "hydraontopp/betterdiscord": [
+    "BetterRoleColors",
+    "HideDisabledEmojis"
+  ],
+  "ih8js-git/showMeYourTime": [
+    "ShowMeYourTime"
+  ],
+  "iiNothh/HideSoundboardMuteIcon": [
+    "HideSoundboardMuteIcon"
+  ],
+  "imaron85/BD-plugins": [
+    "chatClock"
+  ],
+  "itsmeares/vencord-userplugins": [
+    "CompactDMBar",
+    "EntranceSounds"
+  ],
+  "jebbert/userplugins": [
+    "GifNames",
+    "SaveMyOLED"
+  ],
+  "jordanw0204-rgb/vencord-smooth-server-list": [
+    "SmoothServerList"
+  ],
+  "justxaviix/BadgeStyler": [
+    "BadgeStyler"
+  ],
+  "k9ddo/MediaHider": [
+    "MediaHider"
+  ],
+  "killerfrienddk/BetterDiscordPlugins": [
+    "HideStreamPreview"
+  ],
+  "kurtzonaudio/kurtcord-theme": [
+    "KurtcordTheme"
+  ],
+  "lirenzzzin/BadgesPlus-BetterDiscord": [
+    "BadgesPlus"
+  ],
+  "lsscrnls/betterStreamZoom": [
+    "BetterStreamZoom"
+  ],
+  "lullaby6/RealFullScreenShare": [
+    "RealFullScreenShare"
+  ],
+  "m2rcy/Vencord-Plugins": [
+    "ClutchMode"
+  ],
+  "m5g555/ForumSignaturesPluginBetterDiscord": [
+    "ForumSignatures"
+  ],
+  "madness-613/VCHideDMs": [
+    "HideDMs"
+  ],
+  "masonc15/BetterDiscordPlugins": [
+    "MoveServerToTop"
+  ],
+  "myuwi/vencord-plugins": [
+    "AppTitle",
+    "SquareNotificationAvatars"
+  ],
+  "navy199/BetterDiscordPlugins": [
+    "MultiUploads",
+    "UnreadBadgesRedux"
+  ],
+  "naystie/vc-showAllBadges": [
+    "ShowAllBadges"
+  ],
+  "naystie/vc-streamZoomFill": [
+    "StreamZoomFill"
+  ],
+  "nicola02nb/voiceUserButtons": [
+    "VoiceUserButtons"
+  ],
+  "nik9play/BetterDiscordPlugins": [
+    "BetterPictureInPicture"
+  ],
+  "nmsturcke/Vencord-Plugins": [
+    "DMPresets"
+  ],
+  "noodlebox/betterdiscord-plugins": [
+    "PatchData"
+  ],
+  "noto-rious/BetterDiscord": [
+    "MemberCountEnhanced"
+  ],
+  "nyakowint/vencord-plugins": [
+    "Fart2",
+    "MessageNotes",
+    "ReactionNotifier",
+    "guinea"
+  ],
+  "oSumAtrIX/BetterDiscordPlugins": [
+    "VoiceMessage",
+    "YTSearch"
+  ],
+  "ochen1/BetterDiscordPlugins": [
+    "SurpressDOMToolsWarning",
+    "UseCustomEmoji"
+  ],
+  "ohitssombre/Profile-Backgrounds-for-BetterDiscord": [
+    "ProfileBackgrounds"
+  ],
+  "okdevme/DiscordPlugins": [
+    "BetterGuildTooltip",
+    "ChannelsPreview",
+    "InMyVoice"
+  ],
+  "omnifla/VencordPlugins": [
+    "LoveFemboys"
+  ],
+  "ontisme/vencord-userplugins": [
+    "FavoriteChannels",
+    "FavoriteServers",
+    "MessageBoard",
+    "StockPanel",
+    "VoiceSpeakerPopout",
+    "VrcxPanel"
+  ],
+  "onurcagan/BetterDiscordPlugins": [
+    "Easymotes"
+  ],
+  "onyankopon1602/Themevideobackground": [
+    "ThemeVideoBackground"
+  ],
+  "opbsd/VencordTheme": [
+    "ObsidianVideo"
+  ],
+  "owoyi/vencord-userplugins": [
+    "HideSidebarButton",
+    "SendButton"
+  ],
+  "p0rtL6/BetterDiscord-Plugins": [
+    "CsSwap",
+    "DevUtils",
+    "DisplayContent"
+  ],
+  "planetarian/BetterDiscordPlugins": [
+    "DefaultChannels",
+    "Texty",
+    "TwitFixer",
+    "WhoAreYou",
+    "Zalgo"
+  ],
+  "poff-null/discord-plugins": [
+    "Equius",
+    "EridanTypingQuirk",
+    "FeferiTypingQuirk",
+    "Gamzee",
+    "Nepeta",
+    "SolluxTypingQuirk",
+    "TereziTypingQuirk",
+    "Vriska"
+  ],
+  "ppougjYT/Spotify-Album-Art-Background-Vencord-Plugin": [
+    "Spotify"
+  ],
+  "pr1ncess-emily/BetterDiscord-Plugins": [
+    "StatusScheduler"
+  ],
+  "prevter/bd-plugins": [
+    "DeadRussians",
+    "PrevLib",
+    "TurboStream"
+  ],
+  "prodbystarz/hide-typing": [
+    "HideTyping"
+  ],
+  "programmer2514/BetterDiscord-FullscreenToggle": [
+    "FullscreenToggle"
+  ],
+  "programmer2514/BetterDiscord-HideSystemMessages": [
+    "HideSystemMessages"
+  ],
+  "prueba74848-wq/MyVencordPlugins": [
+    "DmViewThread",
+    "ForumArchiver",
+    "ForumMigrator",
+    "LeaveThreads",
+    "PS4SaveTool",
+    "PS4SaveToolCLI",
+    "PS4SaveToolPC",
+    "PSNIDLookup",
+    "SendGuide",
+    "ThreadFileReply",
+    "ViewThread",
+    "ViewThreadPing"
+  ],
+  "rapnz/ActivityStatisticsPlugin": [
+    "ActivityStatistics"
+  ],
+  "raritytiks/HideMutedDMsBD": [
+    "HideMutedDMs"
+  ],
+  "reqonpublishes/vencord-custom-plugins": [
+    "CallLength",
+    "CloudSync",
+    "HideCall",
+    "HideDMs",
+    "HideFriends",
+    "InspectMessages",
+    "InspectProfiles",
+    "Performance",
+    "PluginHub",
+    "QuickRestart",
+    "QuietDMs"
+  ],
+  "selxxet/selxxet-vencord-plugins": [
+    "DmLastSeen"
+  ],
+  "shawn2dev/betterdiscord-plugins": [
+    "AfkStatusToggle",
+    "XpUserMenu"
+  ],
+  "shio265/VencordPlugins": [
+    "EmbedFixer"
+  ],
+  "skrilax91/BetterDiscord-Plugins": [
+    "KRP"
+  ],
+  "snappycreeper/BetterDiscordPlugins": [
+    "CustomKaomojis",
+    "PreviewMessages"
+  ],
+  "spthiel/BetterDiscord": [
+    "VideoPlayer"
+  ],
+  "suvan1911/BDPlugins": [
+    "HideMessage"
+  ],
+  "sydits/dm-cleaner-vencord-plugin": [
+    "CleanDMs"
+  ],
+  "thenolle/vencord-plugins": [
+    "aghpb",
+    "nekord",
+    "neocord",
+    "patpat",
+    "quotes"
+  ],
+  "theokyr/vencord-plugins": [
+    "BSNoMore",
+    "BetterBlockIgnore",
+    "BetterRes",
+    "DiscordMCP",
+    "EmbedFix",
+    "MessageHeaderAvatar",
+    "MinimalCallBar",
+    "SettingsHub",
+    "VenpmGui",
+    "VipNotifications"
+  ],
+  "timer23/ReloadPlugins": [
+    "ReloadPlugins"
+  ],
+  "tonys183/betterdiscord-plugins": [
+    "Double"
+  ],
+  "v57q/custom-vencord-plugins": [
+    "BadgeLarper"
+  ],
+  "veronoicc/vencord-plugins": [
+    "BetterGifSearch"
+  ],
+  "vlibNull/simpleDiscordCryptRemastered": [
+    "SimpleDiscordCrypt"
+  ],
+  "votzybo/BetterDiscord-Plugins": [
+    "AtSomeoneRoullette",
+    "EditChatButtons",
+    "ShortcutScreenshareScreen",
+    "SpotifyLyrics",
+    "Toggle-Your-Stuff",
+    "WhosSpectating"
+  ],
+  "wacns/BetterDiscord-Plugins": [
+    "BulkVoiceManager",
+    "UsableEmojisOnly",
+    "WacnsLib",
+    "WhoCanAccess"
+  ],
+  "watchthelight/bash-plugins": [
+    "AudioSync",
+    "BashPlugins",
+    "MultiSend",
+    "ServerExitWizard",
+    "Turbo"
+  ],
+  "woody5123522/BetterDiscordPlugins": [
+    "BetterDoubleClickToEdit",
+    "DoubleClickToReply",
+    "DoubleClickVoiceChannel",
+    "MessageMenuCleaner"
+  ],
+  "xSylla/BetterDiscordPlugins": [
+    "MyTube"
+  ],
+  "xVanDat/alwaysShowHiddenSections": [
+    "AlwaysShowHiddenSections"
+  ],
+  "xanndevs/xanndevsDiscordPlugins": [
+    "EasySettingsPlugin"
+  ],
+  "xo-xo-xo-xo/vencord-plugins": [
+    "FixSocialMediaEmbeds"
+  ],
+  "ydrex/ydrex-vencord-plugins": [
+    "DmLastSeen",
+    "TypingFor"
+  ],
+  "yoraudev/customLayout": [
+    "CustomLayout"
+  ],
+  "yudachix/betterdiscord-plugins": [
+    "Unlink"
+  ],
+  "yuhckies/Vencord-Plugins": [
+    "AssignBadges"
+  ],
+  "zoowprime/betterdiscord": [
+    "ZowSpotifyControls"
+  ]
+}

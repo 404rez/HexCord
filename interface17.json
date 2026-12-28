@@ -1,0 +1,266 @@
+[
+  {
+    "name": "NoDMCloseButtons",
+    "description": "Hide close buttons on DM rows to prevent accidental clicks.",
+    "kind": "Interface",
+    "path": "AntoKek/Vencord-Plugins/7f68633e4261d0b72a865817d7651a317a82e767/NoDMCloseButtons/index.tsx",
+    "license": "GPL-3.0-only",
+    "sha": "8c75415c487107c2759db0bec29b5ee4273c6f4f64076a05d4848658fabe1e1d"
+  },
+  {
+    "name": "HideAkaBadge",
+    "description": "Hide the AKA label, aliases and separator in DM headers.",
+    "kind": "Interface",
+    "path": "fagnersales/vencord-plugins/4207b566fc984ff3ab5c0665f2e85ea40e3ad846/hideAkaBadge/index.tsx",
+    "license": "GPL-3.0-or-later",
+    "sha": "181d7fcfbb8795bd2e54755bb6b9d63cb676dd056077e202e0d663606b362691"
+  },
+  {
+    "name": "HideDMSidebar",
+    "description": "Toggle the private channel sidebar with Ctrl or Command + B outside text fields.",
+    "kind": "Interface",
+    "path": "fagnersales/vencord-plugins/4207b566fc984ff3ab5c0665f2e85ea40e3ad846/hideDmSidebar/index.tsx",
+    "license": "GPL-3.0-or-later",
+    "sha": "3ee048fb3147f11a830a8a68654ffce46acabe845ff3ec94697e38caf77dc332"
+  },
+  {
+    "name": "DisableMiddlePaste",
+    "description": "Prevent accidental middle-click paste in Linux text fields.",
+    "kind": "Interface",
+    "path": "kagutaba256/vencord-userplugins/29ecfcdb8d7ae5875427f32a7cb13d516f2d39ae/disableMiddlePaste/index.ts",
+    "license": "GPL-3.0-or-later",
+    "sha": "a37ffc4d94c4c3b7b009d83478df43478f1e6931c949d26d7475e72dc3443c95"
+  },
+  {
+    "name": "HideGroupDMs",
+    "description": "Right-click a group DM to hide its sidebar row until a message arrives or you disable the add-on.",
+    "kind": "Interface",
+    "path": "KoriKosmos/vc-hide-group-dms/60081336a715e968e65ebf4dcae91a53616e846e/index.tsx",
+    "license": "GPL-3.0-or-later",
+    "sha": "7a215421b3b7e5b89b32982c61adba4df19cf76d5e9e124312816c2c4613c26c"
+  },
+  {
+    "name": "QuietFolders",
+    "description": "Right-click a server folder to toggle the unread pill locally for this session.",
+    "kind": "Interface",
+    "path": "erikpennyton-cell/vencord-userplugins/1921045d88c93f0d2c3b5cbf7485ccc83f128438/quietFolders/index.tsx",
+    "license": "GPL-3.0-or-later",
+    "sha": "e99ea241457faa61273d26248432707a9b1798655d7016ad7cecf0a3186a045e"
+  },
+  {
+    "name": "ScrollToTop",
+    "description": "Add a chat toolbar shortcut to jump to the start of the current channel.",
+    "kind": "Interface",
+    "path": "dz114879/my-vencord-user-plugins/66b162f02e406be945fe86e09c1976c028691d98/scrollToTop/index.tsx",
+    "license": "GPL-3.0-or-later",
+    "sha": "f0fff1b8f078f855ab0f6af98faf959dea328cf2dda5a4cb5fd1146629ad460a"
+  },
+  {
+    "name": "ShowPing",
+    "description": "Display color-coded voice connection latency in the connected voice panel.",
+    "kind": "Interface",
+    "path": "gaprj/vencord-show-ping/8ebaf42c4febad6285ef7e3216b2aaf25f3daa5d/index.tsx",
+    "license": "GPL-3.0-only",
+    "sha": "9de4e9e8b31f2a9f5c96db9f3566b39a6567d1be6aec32332813f48d83a634de"
+  },
+  {
+    "name": "TypingDuration",
+    "description": "Show the longest current typing duration in the open chat. No typing history is saved.",
+    "kind": "Interface",
+    "path": "Koma4k0/vencord-plugins/2d952d5268c931a62d625c476f8c1369e6f098a0/typingDuration/index.tsx",
+    "license": "GPL-3.0-only",
+    "sha": "801de9c142d3b82fe79036651c2b7eaa5a1e569009b0b2515c9497f1fd73444a"
+  },
+  {
+    "name": "Expresso",
+    "description": "Apply the Expresso color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "Athanatsu/Enmity-Themes/859f5004536ccdd344f6adcc9b68d845978dbb3e/expresso.json",
+    "license": "Color data",
+    "sha": "d972da221f9e9561331becf6dad8f5bd1d944149eb38dbd75eb0af38883c475a"
+  },
+  {
+    "name": "BlacknRed",
+    "description": "Apply the BlacknRed color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "axxelet/DiscordThemes/e55c6eba84917127c70ef2884ffba104f035f33f/Mobile/BlacknRed.json",
+    "license": "Color data",
+    "sha": "4f6719066587f5ff6fce46055a603226fe61250e23760a66f1138b2a1af64fa8"
+  },
+  {
+    "name": "Kepuccin",
+    "description": "Apply the Kepuccin color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "axxelet/DiscordThemes/e55c6eba84917127c70ef2884ffba104f035f33f/Mobile/Kepuccin.json",
+    "license": "Color data",
+    "sha": "9f0e75f6e95872a16df199173f1966f7c7e3abf6d20108be0bff94090a66493f"
+  },
+  {
+    "name": "MaterialV2",
+    "description": "Apply the MaterialV2 color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "axxelet/DiscordThemes/e55c6eba84917127c70ef2884ffba104f035f33f/Mobile/MaterialV2.json",
+    "license": "Color data",
+    "sha": "55512a066ea552929a53e9a9cb3da38cd12d6b8b9cc85c8e70656461007ab406"
+  },
+  {
+    "name": "Pixel",
+    "description": "Apply the Pixel color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "axxelet/DiscordThemes/e55c6eba84917127c70ef2884ffba104f035f33f/Mobile/Pixel.json",
+    "license": "Color data",
+    "sha": "2b42e29000ce7cb5db47801b10a662c8d397669c30a966f43bc3bf967a37b85c"
+  },
+  {
+    "name": "VioletSkies",
+    "description": "Apply the VioletSkies color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "axxelet/DiscordThemes/e55c6eba84917127c70ef2884ffba104f035f33f/Mobile/VioletSkies.json",
+    "license": "Color data",
+    "sha": "e6862dac82e105de2d51dd92f537df239034eda7935728e6f9930eb18a5248d3"
+  },
+  {
+    "name": "atyanex",
+    "description": "Apply the atyanex color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "axxelet/DiscordThemes/e55c6eba84917127c70ef2884ffba104f035f33f/Mobile/atyanex.json",
+    "license": "Color data",
+    "sha": "41085dfc696b64d3c3ccbe4e51bfbd1b335dc249f8234ace16b75d879a97d826"
+  },
+  {
+    "name": "ukiyo",
+    "description": "Apply the ukiyo color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "axxelet/DiscordThemes/e55c6eba84917127c70ef2884ffba104f035f33f/Mobile/ukiyo.json",
+    "license": "Color data",
+    "sha": "b5d6ef50ae583ce53a524e95b1016dd239ea633580029f94148c67bd57a45d0f"
+  },
+  {
+    "name": "MyMemesEndedHere",
+    "description": "Apply the MyMemesEndedHere color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "IcyBear13/Discord-Enmity-Themes_/c539c5f25175f9c7a891110e2603054f901d964c/MyMemesEndedHere.json",
+    "license": "Color data",
+    "sha": "8aed064fa87b2f0a0bf95b90e7809713b2126ce8c6352dc52c35118d22bfe49a"
+  },
+  {
+    "name": "Steamed Milk",
+    "description": "Apply the Steamed Milk color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "inkacorn/enmity-themes/73d7935c006c67759cad4adfa92bb15747294506/steamed-milk.json",
+    "license": "Color data",
+    "sha": "a30474590c979151fe7fcf1834beab8fe1c8b768db7a0712b8b6052ef92a9c91"
+  },
+  {
+    "name": "Nightlight",
+    "description": "Apply the Nightlight color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "iTenerai/NightlightEnmityTheme/d22a32c276e088a85eb258ee977d596d12c955a0/Nightlight.json",
+    "license": "Color data",
+    "sha": "459b5d42740d3c4544f65568c82b1021fa9f37438e27d917f2c2fe3e76b527df"
+  },
+  {
+    "name": "system24 catppuccin mocha",
+    "description": "Apply the system24 catppuccin mocha color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "LukasDerBaum42/discord-theme/3238e3ef9b80e644775d31e4e0e29e92673bd9a1/themes/flavors/system24-catppuccin-mocha.json",
+    "license": "Color data",
+    "sha": "fb6855ad91d7e4e0fe3a664f179f7c8071c12e3c46021ef0f4a264bebf857600"
+  },
+  {
+    "name": "system24 everforest",
+    "description": "Apply the system24 everforest color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "LukasDerBaum42/discord-theme/3238e3ef9b80e644775d31e4e0e29e92673bd9a1/themes/flavors/system24-everforest.json",
+    "license": "Color data",
+    "sha": "1372d9535736a7e2cac2a5b4bd9ebec4d33d15a4312934a882b5765bf183d0ec"
+  },
+  {
+    "name": "system24 nord",
+    "description": "Apply the system24 nord color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "LukasDerBaum42/discord-theme/3238e3ef9b80e644775d31e4e0e29e92673bd9a1/themes/flavors/system24-nord.json",
+    "license": "Color data",
+    "sha": "c2c7a1f42713272c5175b415b1308bd1b8b5a468af1328b37027009fceb0325c"
+  },
+  {
+    "name": "system24 rose pine",
+    "description": "Apply the system24 rose pine color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "LukasDerBaum42/discord-theme/3238e3ef9b80e644775d31e4e0e29e92673bd9a1/themes/flavors/system24-rose-pine.json",
+    "license": "Color data",
+    "sha": "d85390c7422a999c69463b11c39732648ff45a0b67a4cac4a11ef6a459867175"
+  },
+  {
+    "name": "system24 tokyo night",
+    "description": "Apply the system24 tokyo night color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "LukasDerBaum42/discord-theme/3238e3ef9b80e644775d31e4e0e29e92673bd9a1/themes/flavors/system24-tokyo-night.json",
+    "license": "Color data",
+    "sha": "5f26461eb72e2b9af9836378837a91b6f84f0885f3e8d45d1c669dcedeea71a5"
+  },
+  {
+    "name": "system24 purple",
+    "description": "Apply the system24 purple color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "LukasDerBaum42/discord-theme/3238e3ef9b80e644775d31e4e0e29e92673bd9a1/themes/system24-purple.json",
+    "license": "Color data",
+    "sha": "8fd523ba2e8efc57dc70f375670cf5e33039a7eae4cdbbca507022b18ffb54c4"
+  },
+  {
+    "name": "NIGHT",
+    "description": "Apply the NIGHT color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "moyllo/Enmity-Themes/c829456b20b4645b92af3323a101d014b4d7c2da/NIGHT/V0.1.1.json",
+    "license": "Color data",
+    "sha": "e36a5aa16af9255c6d381a21bb97e1c20979e059bdb497ff113163e28906f013"
+  },
+  {
+    "name": "Bruh",
+    "description": "Apply the Bruh color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "NATTOnateo/Discord-themes-etc/ef9c6b3cc219c54d0b79690407a5c31d6af33cd2/Bruh.json",
+    "license": "Color data",
+    "sha": "768733d039a08c4aa5c88c4d73ec1f2aaebef2396e9f9e164a6d9711f1892141"
+  },
+  {
+    "name": "Space",
+    "description": "Apply the Space color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "NATTOnateo/Discord-themes-etc/ef9c6b3cc219c54d0b79690407a5c31d6af33cd2/Space.json",
+    "license": "Color data",
+    "sha": "d89fc6a0460f89c53ba17d4725f0d0e1c297698d5af2e7244ac0a5f7ed84fb88"
+  },
+  {
+    "name": "Horizon",
+    "description": "Apply the Horizon color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "pvxcooper/horizontheme/0cfee0af978da1aa9474c41b8c136603ecab0722/Horizon.json",
+    "license": "Color data",
+    "sha": "d7bd630f23d7c28d4293858dc40cb68e0fd6040788d92d6220e3b95d0a9f8831"
+  },
+  {
+    "name": "Ross theme",
+    "description": "Apply the Ross theme color palette to Discord dark mode. Colors only, without remote images or fonts.",
+    "kind": "Palette",
+    "path": "rdblaboritories/rossenmitytheme/505aa534cfb279147b1dd67fe44ee4e780d06fd0/Rosstheme.json",
+    "license": "Color data",
+    "sha": "2b6e0a2c33943636eb3b13eb5d682a69034a4d25684f651eb6c0199e2722b08e"
+  },
+  {
+    "name": "CapitalizeChannels",
+    "path": "GentlePuppet/BetterDiscordPlugins/e0ef5b6b674e9c56ca6ced5874f86056a40e1d14/CapitalizeChannels/CapitalizeChannels.plugin.js",
+    "description": "Show channel names in title case with spaces instead of dashes and underscores.",
+    "sha": "11dbc6413a495baf288044f2c0f654d85a0dd02c76fef8d74f0626848085e43f",
+    "kind": "Interface",
+    "license": "CC0-1.0"
+  },
+  {
+    "name": "LoopVideo",
+    "path": "GentlePuppet/BetterDiscordPlugins/e0ef5b6b674e9c56ca6ced5874f86056a40e1d14/Loop%20Videos/LoopVideo.plugin.js",
+    "description": "Hover over a video attachment to loop it. Live calls and existing loops are left alone.",
+    "sha": "8c3c54e3e4a3c7be0223904d76ea20f3e4a2248451432009582e04260371fc38",
+    "kind": "Interface",
+    "license": "CC0-1.0"
+  }
+]

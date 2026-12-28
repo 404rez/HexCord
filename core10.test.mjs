@@ -11,7 +11,7 @@ const { transformSync } = require("esbuild");
 const ts = require("typescript");
 const read = p => readFileSync(p, "utf8").replaceAll("\r\n", "\n");
 const staged = file => read(join(root,"src",file));
-const families = ["core10", "chat10", "paths10", "visuals10", "core11", "chat11", "paths11", "visuals11", "core12", "chat12", "visuals12", "paths12", "chat13", "paths13", "visuals13", "core13", "chat14", "media14", "visuals14", "core14", "chat15", "media15", "profile15", "core15", "safe16", "media16"];
+const families = ["core10", "chat10", "paths10", "visuals10", "core11", "chat11", "paths11", "visuals11", "core12", "chat12", "visuals12", "paths12", "chat13", "paths13", "visuals13", "core13", "chat14", "media14", "visuals14", "core14", "chat15", "media15", "profile15", "core15", "safe16", "media16", "catalog17"];
 const names = new Set();
 const host = JSON.parse(read(join(root,"dist/renderer.js.map")));
 const dependencies = new Set(host.sourcesContent.map(s => s?.match(/definePlugin\(\{[\s\S]*?\bname:\s*"(\w+)"/)?.[1]));
@@ -35,7 +35,7 @@ for (const family of families) {
             assert(dependencies.has(dep.text), name + " missing " + dep.text);
     }
 }
-assert.equal(names.size, 436);
+assert.equal(names.size, 438);
 let status = "online", account = "one";
 const filters = [], feedback = [];
 const common = {
@@ -105,7 +105,7 @@ const tidal = load("userplugins/TidalEmbeds/index.tsx").default;
 assert(tidal.isTidalEmbed({url:"https://tidal.com/browse/track/123"}));
 assert(!tidal.isTidalEmbed({url:"https://tidal.com.example.org/track/123"}));
 assert.equal(feedback.length,0);
-console.log("436 staged sources, defaults, dependencies, presence arbitration, mention filtering and media helpers passed");
+console.log("438 staged sources, defaults, dependencies, presence arbitration, mention filtering and media helpers passed");
 
 const downloads = [], fetched = [];
 Object.assign(imports,{

@@ -1,0 +1,66 @@
+[
+  {
+    "name": "TextToEmoji",
+    "description": "Copy message text as letter flags, number keycaps and punctuation emoji.",
+    "path": "Nimplex/text-to-emoji/27a97b9596b20e83f6a376098fe964e6fc9a82ee/index.js",
+    "kind": "Text",
+    "sha": "36b2b31fe610862541a31b9e8728f190825853def0082a5bd62f6578895ed9d8",
+    "license": "MIT"
+  },
+  {
+    "name": "ChemWords",
+    "description": "Copy message words as chemical element names using a local English dictionary.",
+    "path": "a55uka/Chem-Words/39e094622eea1ed874f85f66768ae1bf80f1993b/components/chemWords.js",
+    "kind": "Text",
+    "sha": "a32d3630296c5ace54ba62e00157b99b51332d103b7e8d6b75a3bf470d183329",
+    "license": "MIT"
+  },
+  {
+    "name": "TimestampSender",
+    "description": "Copy a message timestamp in any of seven Discord formats from the message menu.",
+    "path": "8mbe/Timestamp-Sender/590927511275bcb2925a0342f041a3f73392c1f6/index.js",
+    "kind": "Text",
+    "sha": "05a9f60b8ea490f1d9a96fdaeefdf635cb73641629fdf4e7fd439c0949adc9e7",
+    "license": "MIT"
+  },
+  {
+    "name": "ReplaceTimestamps",
+    "description": "Copy a message with 12-hour and 24-hour clock times converted to Discord timestamps for today.",
+    "path": "SpoonMcForky/replace-timestamps-pc/2e68872f9c9f34af4736c65a4e23bcd9b19e6856/index.js",
+    "kind": "Text",
+    "sha": "e52e0db23abe15c61de6ac1a4876d6afea5589480c8f23d725b439f63316364d",
+    "license": "GPL-3.0-only"
+  },
+  {
+    "name": "VideoLink",
+    "description": "Copy a direct Discord link to a voice or stage channel from its channel menu.",
+    "path": "MadamJazzy/VideoLink/309dc334a673540381ff67d420bb32c7fe97555b/index.js",
+    "kind": "Text",
+    "sha": "e6e1a8a7ccf96fd62053496653de2fe7072890211c96ba365941c416c92af234",
+    "license": "MIT"
+  },
+  {
+    "name": "CopyCommandFormat",
+    "description": "Copy a formatted slash command mention from its description bar in developer mode.",
+    "path": "AtomicTyler1/Copy-Command-Format/accdcfb01c0df0b79378fe8e18518dd856335a21/index.tsx",
+    "kind": "Text",
+    "sha": "60fca505174b28e4524f181227270a618c17d3e1c2cf98162c567e2190b6d85c",
+    "license": "MIT"
+  },
+  {
+    "name": "SpoilerRoulette",
+    "description": "Apply stronger blur and random hues to hidden spoiler images and video.",
+    "path": "SriganeshG/sris-spoiler-roulette/11c2cd45a84f23b47584ce9e26c14b8da61bb25f/spoilerRoulette/index.ts",
+    "kind": "Text",
+    "sha": "16b2054f7e3ddab2d9ff92d0e7cbecf3080d5c8b3800f49562d86c7739c014a5",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "WordleBlocker",
+    "description": "Hide Wordle and related puzzle results locally by matching score text and emoji in rendered messages.",
+    "path": "ThatJeffGuy/wordle-blocker/4e39426fa895badc26b0731f560159f416c58fc7/wordle_blocker.plugin.js",
+    "kind": "Text",
+    "sha": "e854a76d617f113138c8c7c02927c97aa4ab3db4d658057ebafcaff4ff55a396",
+    "license": "GPL-3.0-only"
+  }
+]
