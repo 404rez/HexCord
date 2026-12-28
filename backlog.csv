@@ -25,7 +25,7 @@ autoclaim,excluded,4,4,contextMenus flux patches sensitive,Automates ticket clai
 autodeco,excluded,1,1,contextMenus flux storage,Automatically removes other members from voice.
 autodeletedms,excluded,3,3,network,Performs unattended deletion across private conversations.
 autodeleter,excluded,3,3,network storage,Queues unattended message deletions across restarts.
-autodisconnectandautomute,excluded,1,1,contextMenus flux patches,"Continuously disconnects, mutes or deafens selected accounts."
+autodisconnectandautomute,excluded,1,1,contextMenus flux patches,"The Endcord controls repeatedly disconnect, mute or deafen a selected account. AutoDisconnect and AutoMute already cover local actions."
 autojoin,excluded,1,1,contextMenus flux,Answers calls automatically without consent at pickup time.
 automessagerepeater,bulk automation,2,2,dependencies storage,bulk automation
 automessagesender,bulk automation,2,2,contextMenus flux,bulk automation
@@ -60,7 +60,7 @@ contextlarp,excluded,1,1,contextMenus,Fabricates violent roleplay actions and mi
 copyprofileid,overlap,1,1,sensitive,CopyUserURLs and Discord's copy ID action cover lookup. An extra popout button needs a separate patch.
 createtheme,overlap,1,1,native network storage,Use ThemeCreator for this workflow. A second implementation would duplicate the existing control.
 customjs,code loading,1,1,,code loading
-customprofile,excluded,5,5,dependencies network patches sensitive storage,Replaces official identity and subscription attributes and can share them externally.
+customprofile,excluded,5,5,dependencies network patches sensitive storage,All variants intertwine identity or entitlement overrides with profile display. MyBadges covers personal artwork separately.
 customscreensharepreview,overlap,1,1,flux network patches sensitive,CustomStream provides reviewed local preview uploads. Added optional centered fill for new slides.
 customstreampreview,overlap,6,6,contextMenus dependencies flux network patches storage,"CustomStream includes manual, rotation and shuffle modes. Reorder slides without replacing images."
 customstreamtopq,overlap,3,3,contextMenus patches storage,"CustomStream now has slide ordering within each profile, preserving the selected image during moves."
@@ -80,7 +80,6 @@ doubleclickedit,overlap,1,1,,Pinned MessageClickActions already supports double-
 dxtokenimporter,credentials,1,1,commands contextMenus flux native sensitive storage,credentials
 e2eeprivatechat,deferred,1,1,commands contextMenus dependencies flux native network sensitive storage,SimpleX and Cwtch require separate backend processes and audited session management. QxChat only supports the QxChat web app.
 endcordtoolbox,overlap,1,1,network patches storage,Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry.
-equibopstreamfixes,excluded,11,7,patches storage,Targets Equibop encoder restrictions and gated quality options.
 equicordtoolbox,overlap,8,5,dependencies native,Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry.
 eval,code loading,2,2,commands dynamic native,code loading
 everytwo,bulk automation,1,1,commands patches,bulk automation
@@ -122,7 +121,6 @@ followme,excluded,5,5,contextMenus dependencies flux storage,Forces other caller
 followuser,overlap,9,9,contextMenus dependencies flux patches storage,Use FollowVoiceUser for this workflow. A second implementation would duplicate the existing control.
 followvoiceuserextand,overlap,2,2,contextMenus flux,Use FollowVoiceUser for this workflow. A second implementation would duplicate the existing control.
 forwardanywhere,excluded,2,1,patches,Bypasses restricted forwarding decisions and falls back to copying content.
-freefav,excluded,1,1,flux patches storage,Overrides platform limits or required consent.
 friendcodes,overlap,14,9,patches sensitive,"FriendInvites already creates, lists and revokes friend invite links using the host's commands."
 friendsremover,overlap,2,2,dependencies,RelationshipPruner covers safe individual removals without mass unfriending.
 friendsscrapper,bulk automation,1,1,,bulk automation
@@ -135,13 +133,12 @@ ghostselfbot,bulk automation,4,3,commands native sensitive,bulk automation
 ghosttyping,bulk automation,2,2,commands contextMenus dependencies flux native storage,bulk automation
 gifcaptioner,overlap,2,2,native network patches,Use GifMaker for this workflow. A second implementation would duplicate the existing control.
 gifspammer,bulk automation,2,2,commands,bulk automation
-giftransfer,excluded,2,2,patches,Overrides platform limits or required consent.
 gimmeallpermissions,access or entitlement,1,1,contextMenus,access or entitlement
 golivebypass,access or entitlement,1,1,commands flux native patches sensitive storage,access or entitlement
 grammar,overlap,2,2,dependencies,Merged additional English contractions and exception handling into GrammarFix.
 greedcmds,excluded,1,1,commands flux,Automates retaliatory bot commands and repeated enforcement actions.
 groupkicker,excluded,2,2,contextMenus dependencies,Performs one-click removal of all other group members.
-hideendcord,excluded,1,1,,Installs or conceals another modification.
+hideendcord,excluded,1,1,,Requires a fork-wide Endcord visibility API to conceal an active modification. PrivacyCurtain handles local privacy separately.
 hook,excluded,2,2,contextMenus flux,Prevents a selected caller from changing voice rooms freely.
 huskbot,bulk automation,2,2,flux network,bulk automation
 hypesquadchanger,overlap,2,2,network sensitive storage,"Same legacy membership request as HypeSquadSwitcher, so both remain unavailable."
@@ -175,7 +172,7 @@ mallcordtoolbox,overlap,1,1,dependencies native,Merged favorite filtering and se
 massdm,bulk automation,3,3,commands patches,bulk automation
 massmention,bulk automation,3,3,commands dependencies,bulk automation
 massmover,excluded,1,1,contextMenus,Bulk role-based pulls and channel swaps can disrupt live calls.
-mediadownloader,excluded,2,2,commands native patches storage,External media extraction or third-party client ID retrieval.
+mediadownloader,excluded,2,2,commands native patches storage,The archives run external media extractors with arbitrary flags. DownloadAllAttachments and HEVCFallback cover reviewed Discord attachments.
 messagebookmarks,overlap,2,2,contextMenus dependencies storage,Merged per-preview privacy controls into Bookmarks with an explicit reveal action.
 messagecleaner,excluded,5,5,contextMenus dependencies network storage,Scans channel history and automatically deletes messages in batches.
 messageclearer,excluded,1,1,dependencies,Composer action performs bulk removal of sent messages.
@@ -189,7 +186,6 @@ mullvaddns,deferred,2,2,native network,Merged additional Mullvad filtering profi
 mullvaddnslighterver,deferred,1,1,network,Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions.
 multiserverautoban,excluded,2,2,contextMenus,Executes unattended bans across several servers.
 muteallservers,overlap,3,3,dependencies,Use MuteUnmuteServers for this workflow. A second implementation would duplicate the existing control.
-mybadges,excluded,1,1,dependencies storage,Falsifies official badge ownership and account identity details.
 mytoken,credentials,1,1,commands dependencies network sensitive storage,credentials
 nightcordai,overlap,1,1,contextMenus network patches sensitive storage,The Shop replacement uses the same modal chat workflow as TestCordAI. Hosted credentials are unnecessary.
 nightcordupdater,overlap,1,1,native network,ArabicAutoUpdater checks HexCord releases. Nightcord binaries are incompatible.
@@ -203,19 +199,19 @@ openoptimizer,overlap,4,4,dependencies,Use Hisako for this workflow. A second im
 optimizerpremium,overlap,1,1,network patches,ResourceManager can expire generated caches. Perf and Hisako own rendering controls. Avoid competing global patches.
 osinttoolkit,excluded,4,4,commands contextMenus native network sensitive storage,External user profiling and private lookup integrations.
 osspoofer,excluded,2,2,commands patches,Misrepresents client identity to Discord.
-overlayfix,excluded,2,2,patches,Spoofs a process identity and forces installation of a native overlay module.
-owoself,excluded,1,1,commands dependencies flux native network sensitive storage,Runs a selfbot loop for automated game commands.
+overlayfix,excluded,2,2,patches,Both variants spoof the process name and force installation of a native module. No equivalent overlay repair path in the pinned host.
+owoself,excluded,1,1,commands dependencies flux native network sensitive storage,Both primary actions automate repeated game commands with a selfbot.
 passcodelock,overlap,4,4,network sensitive storage,Use DiscordLock for this workflow. A second implementation would duplicate the existing control.
 passwordmanager,excluded,3,3,sensitive storage,"Moves unrelated credentials, second factors or mail into the client."
 passwordprotect,overlap,2,2,contextMenus patches sensitive storage,Use DiscordLock for this workflow. A second implementation would duplicate the existing control.
 permanentunmute,excluded,1,1,contextMenus flux,Continuously reverses server mute and deafen actions.
-permanentvoicecontrols,excluded,1,1,contextMenus flux,Repeated server actions enforce persistent disconnects and mutes on other users.
+permanentvoicecontrols,excluded,1,1,contextMenus flux,"The persistent actions continually impose server mutes, deafening or disconnections on other users."
 philspluginlibrary,unsupported,8,8,native network patches storage,BetterMicrophone contains the applicable bitrate profiles. No bundled plugin consumes the remaining native patcher API.
 platformemulator,excluded,2,2,commands dynamic patches,Misrepresents client identity to Discord.
 platformspoofer,excluded,5,5,patches,Misrepresents client identity to Discord.
 pluginstars,overlap,3,3,storage,Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry.
 privatebrowser,overlap,1,1,dependencies native network storage,Merged the server rail shortcut and additional engines into PrivateSearchBrowser.
-profilecopybutton,excluded,2,2,network patches,Copies other users' identity fields and avatar into your account.
+profilecopybutton,excluded,2,2,network patches,Copies another person's identity and media into the active account. ProfileMedia already provides manual local previews.
 profilekeeper,access or entitlement,1,1,storage,access or entitlement
 pulluser,excluded,1,1,contextMenus flux,Automatically moves selected participants when changing rooms.
 pulluserintovoice,excluded,1,1,flux,Continuously forces a participant into the operator's call.
@@ -247,11 +243,9 @@ shareperms,excluded,4,4,dependencies,Delegates moderation operations through the
 silentdelete,excluded,5,5,commands contextMenus dependencies,Substitutes placeholder content to obscure message deletions.
 silentedit,excluded,7,7,contextMenus dependencies patches,Reposts edited content to conceal edit history.
 silentgroupcall,overlap,2,2,,SilentCall already provides separate direct and group outgoing ring controls.
-smartcleanupsuite,excluded,2,2,commands,Automatically removes ranges of messages and other users’ content.
+smartcleanupsuite,excluded,2,2,commands,"Unattended bulk deletion, including other users' content, is outside the supported controls."
 snipeattachments,excluded,1,1,flux native storage,Downloads other people’s attachments in the background for later recovery.
 socket,excluded,2,2,native sensitive,Exposes client actions to network or message-driven commands.
-soundcloudrichpresence,unsupported,4,4,network sensitive,SoundcloudRPC already mirrors named Windows sessions. The separate remote adapter requires a browser session secret and remains unavailable.
-soundcordplayer,excluded,1,1,native network sensitive storage,External media extraction or third-party client ID retrieval.
 spicetifyjam,unsupported,1,1,contextMenus native network,The player extension and authenticated group queue service remain unavailable. Local controls cannot reproduce multi-user synchronization.
 spoofsystemv2,excluded,2,2,commands dependencies,Constructs fake official system messages and embeds.
 spoofusername,excluded,1,1,,Replaces the active account's visible username with a fabricated one.
@@ -291,15 +285,15 @@ uioptimisations,overlap,1,1,patches,ResourceManager can expire generated caches.
 undiscord,excluded,1,1,dynamic network sensitive storage,Loads remote executable code and attempts to inject account authentication into requests.
 unifiedstereo,overlap,1,1,patches,"EnableStereo, StereoScreenshareAudio and BetterMicrophone already control their respective audio paths. Avoid competing patches."
 unlimitedaccounts,excluded,12,6,patches,Changes account limits or handles account session secrets.
-unlimitedfavoritegifs,excluded,3,3,dynamic patches sensitive storage,Overrides native favorites limits. HeartGifs provides a separate bounded local collection.
+unlimitedfavoritegifs,excluded,3,3,dynamic patches sensitive storage,Dynamic code replacement to override the native limit is excluded. HeartGifs and GifTransfer cover independent local storage and backups.
 userpfp,access or entitlement,12,7,contextMenus native network patches storage,access or entitlement
 userplugininstaller,code loading,14,10,native network sensitive storage,code loading
-usertools,excluded,3,3,contextMenus flux patches sensitive,Continuously disrupts other participants through voice moderation actions.
+usertools,excluded,3,3,contextMenus flux patches sensitive,"Continuous forced disconnect, mute and deafen loops are deliberately omitted."
 uwulock,excluded,1,1,commands contextMenus flux native network sensitive storage,Replaces another user’s messages through an impersonating webhook.
 vcgrape,excluded,2,2,contextMenus network storage,Automates harassment of selected call participants.
 viewrawvariant,overlap,4,2,contextMenus,Use ViewRaw for this workflow. A second implementation would duplicate the existing control.
-voicechannelblacklist,excluded,2,2,contextMenus flux,Repeatedly kicks a selected caller on re-entry.
-voiceguard,excluded,2,2,contextMenus flux storage,Restores server-muted audio and returns to a room after forced removal.
+voicechannelblacklist,excluded,2,2,contextMenus flux,Both implementations continually kick or server-mute selected callers. A local mute would duplicate GlobalVoiceMute.
+voiceguard,excluded,2,2,contextMenus flux storage,Enforces re-entry and reverses server moderation. VoiceRejoin already supports user-initiated reconnection.
 voiceisolator,overlap,1,1,contextMenus flux,Merged optional selected-speaker boost into SoloAudio with volume restoration. Multiple targets remain supported.
 voicesettings,overlap,6,4,patches,Merged opt-in automatic gain control override into MicPro when transport settings can be restored.
 watchusers,overlap,1,1,contextMenus flux,"Merged individual voice join, leave and move switches into NotifyUserChanges. Only selected friends in visible channels are monitored."

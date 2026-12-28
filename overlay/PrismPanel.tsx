@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 import "./PrismPanel.css";
+import { Community } from "../../../../prismdock/community";
 
 import { React } from "@webpack/common";
 import type { ReactNode } from "react";
@@ -168,6 +169,7 @@ export function PrismPanel(p: Props) {
         observer.observe(column);
         return () => observer.disconnect();
     }, []);
+    const [community,openCommunity]=React.useState(false);
     const [browse,setBrowse]=React.useState(false);
     const count=p.cards.length+p.locked.length;
     const searchBox = React.useRef<HTMLInputElement>(null);
@@ -175,10 +177,11 @@ export function PrismPanel(p: Props) {
         <header className="pd-top">
             <img alt="" width="44" height="44" src="data:image/png;base64,PD_ICON" />
             <div><h2>HexCord</h2><span>{p.enabled} enabled out of {p.total} plugins</span>
-                <button type="button" className="pd-catalog-link" onClick={()=>setBrowse(!browse)}>{browse?"Back to plugins":"Source catalog ("+catalog.length+")"}</button></div>
+                <button type="button" className="pd-catalog-link" onClick={()=>{openCommunity(false);setBrowse(!browse);}}>{browse?"Back to plugins":"Source catalog ("+catalog.length+")"}</button></div>
+            <button type="button" className="pd-store" onClick={()=>{setBrowse(false);openCommunity(!community);}}>{community?"Back to library":"Community plugins"}</button>
         </header>
         {p.changes}
-        {browse?<Catalog find={target=>{p.onClear();p.onSearch(target);setBrowse(false);requestAnimationFrame(()=>searchBox.current?.focus());}}/>:<>
+        {community?<Community/>:browse?<Catalog find={target=>{p.onClear();p.onSearch(target);setBrowse(false);requestAnimationFrame(()=>searchBox.current?.focus());}}/>:<>
         <div className="pd-tools">
             <label>
                 <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>

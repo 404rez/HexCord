@@ -2,13 +2,13 @@
 
 # HexCord
 
-An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 690 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
+An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 696 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
 
 **Try it offline** — download the source, extract it, and open [index.html](index.html) in a recent Chromium browser. Toggle styles, export CSS, or search the source catalog. No account or package installation is required for the studio.
 
-## Windows installer (1.5)
+## Windows installer (1.6)
 
-Run HexCordInstaller-1.5.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install HexCord**. Reopen Discord and look for **HexCord → Plugins** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
+Run HexCordInstaller-1.6.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install HexCord**. Reopen Discord and look for **HexCord → Plugins** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
 
 Run the same executable again for **Repair** or **Uninstall**. Repair restores the bundled files shared by all selected clients. Uninstall restores the selected client and leaves the shared files, themes and settings in `%APPDATA%\PrismDock`. Updates are manual. The Windows build uses the [Vencord installer](https://github.com/Vencord/Installer/tree/v1.6.1) under GPL-3.0 with a custom interface and embedded desktop files. This is an independent, unsigned experimental build.
 
@@ -20,9 +20,16 @@ Go to **Settings → HexCord → Plugins**. Search by name or command, select a 
 
 The screenshot uses the real panel with sample switches and data. Live cards and toggles come from Vencord. The standalone studio remains a preview of six styles.
 
-### What's in 1.5
+### What's in 1.6
 
-The [complete plugin list](PLUGINS.md) covers 690 optional additions, including 18 new ones in 1.5. The library expands into the available settings area up to 1,280 pixels. It keeps three desktop columns, with larger text and spacing on wide screens.
+The [complete plugin list](PLUGINS.md) covers 696 optional additions, including six new ones in 1.6. The library expands into the available settings area up to 1,280 pixels. It keeps three desktop columns, with larger text and spacing on wide screens.
+
+Open **HexCord → Plugins → Community plugins** for [bulk installation](COMMUNITY.md). Select individual items or all matching results, check the authors and source links, then review the batch. Newly installed add-ons stay off. The separate directory searches 2,898 public repository names. Those links are unverified and cannot install code.
+
+- [Media and organization](media16.md) covers FreeFav, GifTransfer and MyBadges.
+- [Streaming and SoundCloud](safe16.md) covers EquibopStreamFixes, SoundCordPlayer and SoundcloudRichPresence.
+
+### Previous additions in 1.5
 
 The gear entry in the HexCord sidebar now reads **HexCord**. The plugin library uses Discord's theme colors, a transparent outer panel and a separate search area above scrolling tag options.
 
@@ -40,11 +47,11 @@ Search for an old plugin name such as MullvadDNS or use **Find CustomDNS** in th
 - [Media and activity](media14.md) covers nine additions, including MusicControls, RichPresence and SteamStatusSync.
 - [Desktop and community tools](core14.md) covers 16 additions, including MultiInstance, CustomDNS and RamOptimizer.
 
-The [review log](backlog.csv) accounts for all 309 remaining groups. See also the 1.3 guides for [chat](chat13.md), [voice](visuals13.md), [server controls](paths13.md) and [utilities](core13.md). The [1.2 chat](chat12.md), [voice](visuals12.md), [server](paths12.md) and [utility](core12.md) guides remain available.
+The [review log](backlog.csv) accounts for all 303 remaining groups. See also the 1.3 guides for [chat](chat13.md), [voice](visuals13.md), [server controls](paths13.md) and [utilities](core13.md). The [1.2 chat](chat12.md), [voice](visuals12.md), [server](paths12.md) and [utility](core12.md) guides remain available.
 
 Some ports support a narrower set of features. Six AI tools require a local Ollama model. VoiceMessageTranscriber uses a separately running local Whisper server. The installer does not install these services. Review external service requirements and browser-only capture limits in the guides.
 
-The 858 groups in source include platform-specific upstream plugins. The visible count varies by client. Live Canary verification is pending.
+The 864 groups in source include platform-specific upstream plugins. The visible count varies by client. Live Canary verification is pending.
 
 All additions default to off on a fresh profile. [Review notes](REVIEW.md) describe scope, source choices and pending live checks.
 
@@ -70,7 +77,7 @@ Upgrading from PrismDock? Choose **Repair HexCord** on your existing client. The
 
 The two formatting commands above produce message content. Use them only for text you intend to send. Unicode styling can be difficult to read with assistive technology. GlassPanels uses GPU blur and may reduce frame rates.
 
-Use **Source catalog** beneath the plugin count to search all groups by name or project. The [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 690 HexCord additions and 309 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
+Use **Source catalog** beneath the plugin count to search all groups by name or project. The [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 696 HexCord additions and 303 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
 
 ## Before using a mod
 
@@ -107,7 +114,7 @@ To package the desktop modules on Windows with Go 1.27.5 on PATH, run the follow
 
 ```powershell
 Invoke-WebRequest https://codeload.github.com/Vencord/Installer/zip/refs/tags/v1.6.1 -OutFile ../installer-source.zip
-python windows/package.py ../installer-source.zip ../prism-base/dist ../HexCordInstaller-1.5.exe
+python windows/package.py ../installer-source.zip ../prism-base/dist ../HexCordInstaller-1.6.exe
 ```
 
 For an optional offline smoke test, install Python Playwright and its Chromium browser, then run `python smoke.py ../prism-base`. The test uses a disposable browser profile. It checks extension registration, studio controls, catalog filtering and mobile layout. The plugin tests stub host APIs. For the panel fixture, create an empty sibling directory named prism-qa and install React and React DOM 19.2.3 inside it. Then run `node preview.mjs ../prism-base ../prism-qa` and `python test_panel.py ../prism-qa` from this repository. Open the generated prism-qa/index.html to try the sample switches. These checks do not establish live Discord compatibility.

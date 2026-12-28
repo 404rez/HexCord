@@ -1,0 +1,30 @@
+{
+  "mediadownloader": [
+    "excluded",
+    "The archives run external media extractors with arbitrary flags. DownloadAllAttachments and HEVCFallback cover reviewed Discord attachments."
+  ],
+  "unlimitedfavoritegifs": [
+    "excluded",
+    "Dynamic code replacement to override the native limit is excluded. HeartGifs and GifTransfer cover independent local storage and backups."
+  ],
+  "owoself": [
+    "excluded",
+    "Both primary actions automate repeated game commands with a selfbot."
+  ],
+  "smartcleanupsuite": [
+    "excluded",
+    "Unattended bulk deletion, including other users' content, is outside the supported controls."
+  ],
+  "profilecopybutton": [
+    "excluded",
+    "Copies another person's identity and media into the active account. ProfileMedia already provides manual local previews."
+  ],
+  "usertools": [
+    "excluded",
+    "Continuous forced disconnect, mute and deafen loops are deliberately omitted."
+  ],
+  "customprofile": [
+    "excluded",
+    "All variants intertwine identity or entitlement overrides with profile display. MyBadges covers personal artwork separately."
+  ]
+}

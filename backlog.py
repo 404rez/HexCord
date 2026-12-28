@@ -83,6 +83,23 @@ def main(cache):
             notes[key] = detail
     if candidates:
         raise ValueError(f"Missing 1.5 reviews: {candidates}")
+    reassessed = set()
+    for family in ("safe16", "media16"):
+        ports = json.loads((ROOT / f"{family}.json").read_text(encoding="utf8"))
+        reviews = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
+        for key, value in [*((n.lower(), None) for n in ports), *reviews.items()]:
+            category = "unsupported" if key == "soundcloudrichpresence" else "excluded"
+            if key in reassessed or decisions.get(key) != category:
+                raise ValueError(f"Invalid 1.6 target: {key}")
+            reassessed.add(key)
+            if value is None:
+                if coverage.get(key) != "HexCord":
+                    raise ValueError(f"Unregistered port: {key}")
+                del decisions[key]
+            else:
+                if value[0] != decisions[key] or not value[1].strip():
+                    raise ValueError(f"Missing exclusion reason: {key}")
+                notes[key] = value[1]
     groups = defaultdict(list)
     for name, items in inventory["plugins"].items():
         key = aliases.get(name, name)

@@ -1,0 +1,9 @@
+// Browser fixture only. Store test data under the preview origin.
+export async function get(key:string){return JSON.parse(localStorage.getItem(key)??"null");}
+export async function set(key:string,data:unknown){localStorage.setItem(key,JSON.stringify(data));}
+export async function del(key:string){localStorage.removeItem(key);}
+const menus=new Map<string,unknown>();
+Object.assign(window,{previewMenus:menus});
+export function addContextMenuPatch(id:string,fn:unknown){menus.set(id,fn);}
+export function removeContextMenuPatch(id:string){menus.delete(id);}
+export const copyWithToast=(value:string)=>navigator.clipboard.writeText(value);

@@ -123,9 +123,11 @@ def stage(base):
         files[path] = files[path].replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "HexCord"')
                        .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
-                       .replace('Vencord $', 'HexCord 1.5 $')
+                       .replace('Vencord $', 'HexCord 1.6 $')
                        .replace('the Vencord settings', 'the HexCord settings')
                        .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
+        files[path] = ('import { startCommunity, stopCommunity } from "../../prismdock/community";\n' +
+                       files[path].replace("    required: true,", "    required: true,\n    start() { void startCommunity(); },\n    stop: stopCommunity,"))
         tabdir = "src/components/settings/tabs/vencord/"
         path = tabdir+"index.tsx"
         body = files[path]

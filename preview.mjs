@@ -23,10 +23,10 @@ writeFileSync(join(qa,"items.json"),JSON.stringify(data));
 await esbuild.build({
     entryPoints:[resolve("preview.tsx")],bundle:true,outfile:join(qa,"preview.js"),
     nodePaths:[join(qa,"node_modules")],
-    alias:{"@webpack/common":join(qa,"react.cjs"),"@panel":tab,"@data":join(qa,"items.json")},
+    alias:{'@community':join(host,'src/prismdock/community.tsx'),"@api/DataStore":resolve("preview-store.ts"),"@api/ContextMenu":resolve("preview-store.ts"),"@utils/discord":resolve("preview-store.ts"),"@webpack/common":join(qa,"react.cjs"),"@panel":tab,"@data":join(qa,"items.json")},
     define:{HOST_TAGS:JSON.stringify([...readFileSync(join(host,"src/utils/types.ts"),"utf8").split("const PluginTags = [")[1].split("]")[0].matchAll(/"([^"]+)"/g)].map(m=>m[1])),"process.env.NODE_ENV":'"production"'},
     plugins:[{name:"offline-react",setup(build){
-        build.onStart(()=>{writeFileSync(join(qa,"react.cjs"),'exports.React=require("react");');});
+        build.onStart(()=>{writeFileSync(join(qa,"react.cjs"),'exports.React=require("react");exports.Menu={MenuItem:()=>null};');});
     }}]
 });
 writeFileSync(join(qa,"index.html"),`<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>HexCord • UI test</title><link rel="stylesheet" href="preview.css"><body><div id="root"></div><script src="preview.js"></script></body></html>`);

@@ -1,0 +1,8 @@
+{
+  "autodisconnectandautomute": ["excluded", "The Endcord controls repeatedly disconnect, mute or deafen a selected account. AutoDisconnect and AutoMute already cover local actions."],
+  "overlayfix": ["excluded", "Both variants spoof the process name and force installation of a native module. No equivalent overlay repair path in the pinned host."],
+  "voicechannelblacklist": ["excluded", "Both implementations continually kick or server-mute selected callers. A local mute would duplicate GlobalVoiceMute."],
+  "voiceguard": ["excluded", "Enforces re-entry and reverses server moderation. VoiceRejoin already supports user-initiated reconnection."],
+  "permanentvoicecontrols": ["excluded", "The persistent actions continually impose server mutes, deafening or disconnections on other users."],
+  "hideendcord": ["excluded", "Requires a fork-wide Endcord visibility API to conceal an active modification. PrivacyCurtain handles local privacy separately."]
+}

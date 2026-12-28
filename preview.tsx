@@ -1,6 +1,8 @@
 // Offline host fixture for the actual staged panel. No Discord settings are changed.
 import React,{useState} from "react";
 import {createRoot} from "react-dom/client";
+import {startCommunity} from "@community";
+void startCommunity();
 import {PrismPanel,matchesRelated,matchesSource,entry} from "@panel";
 import data from "@data";
 import "./preview.css";

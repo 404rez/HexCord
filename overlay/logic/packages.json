@@ -1,0 +1,86 @@
+[
+  {
+    "name": "CopyFolderId",
+    "description": "Copy a server folder ID from its context menu. Writes to the clipboard only on click.",
+    "path": "sadan4/vc-copyFolderId/8d91018ac89e2b7fbd60e078fd22f3c4745c4b33/index.tsx",
+    "kind": "Menu",
+    "sha": "5d4eab9f3d92a2df93805d691791f77bfc81f26924053b7398e57c5432c990c6"
+  },
+  {
+    "name": "GamingBlue",
+    "description": "Highlight the word gaming in visible messages. Reads rendered text on this device.",
+    "path": "ih8js-git/gaming/9c9a06fa3c2a14e65744da3257d0eb6ef1d04db0/index.ts",
+    "kind": "Highlight",
+    "sha": "f9fd03955a8090dd51abbbe6cfa93c6e17a13b97af5c07e24c9363f17a43b092"
+  },
+  {
+    "name": "DiscordTeal",
+    "description": "Switch brand accents to Discord\u2019s teal palette.",
+    "path": "DaBluLite/css-snippets/6576a2ba9f3ad75920eb43ae1aba63b6a8f31213/DiscordTeal/import.css",
+    "kind": "Style",
+    "sha": "f979c57e999f1c07014632c540d7328646fe090ba9e638ae76b1d92b8441cf2a"
+  },
+  {
+    "name": "TogglesV2",
+    "description": "Use a compact slider design for switches.",
+    "path": "DaBluLite/css-snippets/6576a2ba9f3ad75920eb43ae1aba63b6a8f31213/TogglesV2/import.css",
+    "kind": "Style",
+    "sha": "eeddbac5dc377679d2a5e60b26f5844d99c24c77f76b0d1c95138e84e3c32575"
+  },
+  {
+    "name": "PrettyFolderIcons",
+    "description": "Redesign collapsed and expanded server folders.",
+    "path": "DaBluLite/css-snippets/6576a2ba9f3ad75920eb43ae1aba63b6a8f31213/PrettyFolderIcons/import.css",
+    "kind": "Style",
+    "sha": "7adfc7f2686a7bdd1ff632df5db0a0546601c13abe0e24607693ebe3708881f4"
+  },
+  {
+    "name": "ConsistentChatbar",
+    "description": "Align composer controls and the typing area.",
+    "path": "DaBluLite/css-snippets/6576a2ba9f3ad75920eb43ae1aba63b6a8f31213/ConsistentChatbar/import.css",
+    "kind": "Style",
+    "sha": "a8bdbff5f9eca5dd5346425087829d078ac7dabbe1f8bd16d000bbba5e0f2490"
+  },
+  {
+    "name": "DisablePIP",
+    "description": "Hide the floating picture-in-picture overlay outside video.",
+    "path": "DaBluLite/css-snippets/6576a2ba9f3ad75920eb43ae1aba63b6a8f31213/DisablePIP/import.css",
+    "kind": "Style",
+    "sha": "987985c31c89a3f877ff6d93f648736e2d1c00b6bc5a7bc9de2b09397cb203bb"
+  },
+  {
+    "name": "QuickSwitchV2",
+    "description": "Move Quick Switcher to the top with a more compact list.",
+    "path": "DaBluLite/css-snippets/6576a2ba9f3ad75920eb43ae1aba63b6a8f31213/QuickSwitchV2/import.css",
+    "kind": "Style",
+    "sha": "4658927ccf1b643da1dc0d304d09bdef23b2ab605a48fb5789c7afda6e3c3795"
+  },
+  {
+    "name": "HideGifCategories",
+    "description": "Show only Favorites in the English GIF picker. Reads category labels locally.",
+    "path": "kikkudayo/hideGifCategories/6a7951240c9137871f9397722123e2f1dfc079a5/index.ts",
+    "kind": "Picker",
+    "sha": "6acf922cde50f37d1705da1bc5e30c869cae175d9737d6e80fb70eb89832a03b"
+  },
+  {
+    "name": "HideMicMutedNotice",
+    "description": "Hide the English hardware mute switch reminder. Reads notice text locally.",
+    "path": "broroeror/hide-mic-muted-notice/a6b5f5f4d76d8df50d75540d65ac114fe3f2fa6a/index.ts",
+    "kind": "Notice",
+    "sha": "c80b39ccd505b84ce5716e12f95ffb47bd312984cf19d7661b087bffc101dab6"
+  },
+  {
+    "name": "AccountDetailsGrid",
+    "description": "Arrange account settings fields in a two-column grid.",
+    "path": "DaBluLite/css-snippets/6576a2ba9f3ad75920eb43ae1aba63b6a8f31213/AccountDetailsGrid/import.css",
+    "kind": "Style",
+    "sha": "3a1586b709682254466f63392d1dd3717b11931cde88c32c221c013e005ac4b6"
+  },
+  {
+    "name": "BetterAuthApps",
+    "description": "Show an app counter and more distinct permission rows in Authorized Apps.",
+    "path": "DaBluLite/css-snippets/6576a2ba9f3ad75920eb43ae1aba63b6a8f31213/BetterAuthApps/import.css",
+    "kind": "Style",
+    "sha": "fadf1b20fce94cf583663aedfc2b0f501ee3b5b9bc7aa4d60784cabf18f6eb1a"
+  }
+]

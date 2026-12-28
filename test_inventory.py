@@ -39,11 +39,16 @@ class InventoryTests(unittest.TestCase):
                 targets.remove(key)
                 decisions[key] = value
         self.assertFalse(targets)
+        for family in ("safe16", "media16"):
+            ports = json.loads((ROOT / f"{family}.json").read_text(encoding="utf8"))
+            reviews = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
+            decisions.update({n.lower(): None for n in ports})
+            decisions.update(reviews)
         with (ROOT / "backlog.csv").open(encoding="utf8") as stream:
             rows = list(csv.DictReader(stream))
         remaining = {row["catalog_key"]: [row["review"], row["reason"]] for row in rows}
         self.assertEqual(len(rows), len(remaining))
-        self.assertEqual(len(remaining), 309)
+        self.assertEqual(len(remaining), 303)
         related = json.loads((ROOT / "combined15.json").read_text())
         self.assertTrue(related.keys() <= remaining.keys())
         self.assertTrue(all(remaining[k][0] in ("overlap", "deferred") for k in related))
@@ -52,6 +57,22 @@ class InventoryTests(unittest.TestCase):
         for category, reason in remaining.values():
             self.assertNotEqual(category, "unassessed")
             self.assertTrue(reason.strip())
+
+    def test_community(self):
+        directory = json.loads((ROOT / "overlay/logic/directory.json").read_text())
+        self.assertEqual(len(directory), len({repo.lower() for repo,_ in directory}))
+        for repo, platform in directory:
+            self.assertRegex(repo, r"^[\w-]+/[A-Za-z0-9_.-]+$")
+            self.assertNotIn(repo.split("/")[1], (".", ".."))
+            self.assertTrue(platform)
+        packs = json.loads((ROOT / "overlay/logic/packages.json").read_text())
+        self.assertEqual(len(packs), len({p["name"].lower() for p in packs}))
+        self.assertEqual(len(packs), len({p["sha"] for p in packs}))
+        for p in packs:
+            self.assertRegex(p["sha"], "^[a-f0-9]{64}$")
+            self.assertRegex(p["path"], r"^[\w-]+/[\w.-]+/[a-f0-9]{40}/[\w./-]+\.(?:tsx?|css)$")
+            self.assertNotIn("..", p["path"].split("/"))
+            self.assertIn(p["kind"], ("Menu","Style","Highlight","Picker","Notice"))
 
     def test_collisions(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -75,8 +96,8 @@ class InventoryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             groups=generate(Path(work))
             plugins=check_plugins([Path(work)/"userplugins"])
-        self.assertEqual(len(groups),690)
-        self.assertEqual(len(plugins),690)
+        self.assertEqual(len(groups),696)
+        self.assertEqual(len(plugins),696)
         inventory = json.loads((ROOT / "inventory.json").read_text())["plugins"]
         upstream = {k for k,v in inventory.items() if any(i["repo"]=="Vencord" for i in v)}
         self.assertEqual(set(plugins) & upstream, set())

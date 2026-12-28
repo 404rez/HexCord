@@ -1,0 +1,17 @@
+{
+  "EquibopStreamFixes": [
+    "Patch",
+    "Tune Go Live bitrate targets, keyframe timing and idle frame reduction within the current stream limits.",
+    "Equicord"
+  ],
+  "SoundCordPlayer": [
+    "Local",
+    "Queue public SoundCloud tracks and sets in a floating desktop player with local favorites.",
+    "nightcord"
+  ],
+  "SoundcloudRichPresence": [
+    "Local",
+    "Share the audible SoundCord track or playlist publicly as Discord activity after confirming for this session.",
+    "TestCord"
+  ]
+}

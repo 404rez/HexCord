@@ -1,6 +1,6 @@
 # Plugin selection
 
-690 HexCord additions and 168 upstream groups are present in source. 309 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+696 HexCord additions and 168 upstream groups are present in source. 303 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
 The original nine additions are described in the README. Patch entries adapt upstream code with attribution in the sources, family review notes and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
@@ -133,6 +133,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | FolderNotificationSettings | Review and apply notification settings across a server folder from its context menu. | Equicord |
 | FollowMajority | Offer to move with your call when a majority changes rooms in the same server. Optional automatic joining. | Kittycord |
 | FollowVoiceUser | Follow a selected friend between accessible voice channels in the same server for one move. | Equicord |
+| FreeFav | Keep a personal, ordered list of channel and DM shortcuts with nicknames and searchable folders on this device. | TestCord |
 | FrequentQuickSwitcher | Alt+Shift+F searches channels ranked by Discord’s recorded usage count. | Equicord |
 | FriendOnlineNotify | Show local alerts when friends come online or go offline. | OpenCord |
 | FriendTags | Assign custom groups from user menus and find tagged friends or DM contacts by name and &tag. | Equicord |
@@ -144,6 +145,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | GifConvertor | Convert a local video segment into a silent GIF with adjustable trim and frame rate. | Esharq |
 | GifMaker | Caption an attached GIF or still image and save a looping GIF at up to 360 pixels. | OpenCord |
 | GifSources | Search Discord GIFs with /gifsearch and insert a selected result into your draft. | Argon |
+| GifTransfer | Review, import and verify public GIF backups in HeartGifs. Export local links and folders as JSON. | TestCord |
 | GitHubRepos | Load recent public repositories from GitHub on demand from a linked user profile menu. | Endcord |
 | GlobalBadges | Show community profile labels from the Equicord badge directory, with optional Argon labels. No per-profile requests. | Argon |
 | GlobalVoiceMute | Locally mute new and current callers except your allowlist. Enable from the toolbox or settings for one call. | nightcord |
@@ -212,6 +214,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | MuteUnmuteServers | Review server mute states and mute or unmute selected servers together. | TestCord |
 | MutualScanner | Find cached members with mutual friends in the selected server and open their profiles. | Kernixcord |
 | MutualServerMembers | `/sharedmembers` · Count cached members shared with another server by ID. | Endcord |
+| MyBadges | Add personal image badges from your device to your own profile, with local labels, size and placement. | Esharq |
 | NameStyleChanger | Style your own chat and member display name locally with typefaces, colors and effects. | TestCord |
 | NavidromeRPC | Publish recent playback from a local Navidrome server with OpenSubsonic API keys until disconnected. | OpenCord |
 | NewPluginsManager | See newly installed plugins and settings since the last acknowledged snapshot. | evencord |
@@ -313,11 +316,13 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | Soggy | Open a hand-drawn cat from the toolbox and tap its nose to play a soft boop. | nightcord |
 | SoloAudio | Right-click call participants to keep selected people audible and lower the rest locally. | TestCord |
 | SongSpotlight | Spotlight track links in Discord profile bios. Prepare a shareable bio and inspect featured tracks from profile menus. | Equicord |
+| SoundCordPlayer | Queue public SoundCloud tracks and sets in a floating desktop player with local favorites. | nightcord |
 | SoundPad | Load local audio clips and play them to a selected audio output, including an installed virtual cable. | Illegalcord |
 | SoundStudio | Set individual message cues for people, channels and servers through context menus. Honors mute and DND. | Kittycord |
 | SoundTriggers | Play a local sound for words and emoji in your active chat. Configure separate low and high cue lists. | TestCord |
 | SoundboardPro | Play one-shot synthesized effects from settings or the toolbox. Route to headphones or an installed virtual cable. | TestCord |
 | SoundcloudRPC | Share playing SoundCloud titles as Discord activity from a named Windows app session. | Illegalcord |
+| SoundcloudRichPresence | Share the audible SoundCord track or playlist publicly as Discord activity after confirming for this session. | TestCord |
 | SplitLargeMessages | `/splittext` · Preview chunks of up to 500 code points. Never sends automatically. | Equicord |
 | SpotifyAddToQueue | Queue a Spotify track from a linked message on your active Spotify device. | OpenCord |
 | SpotifyStatus | Show the current non-local Spotify track as a configurable listening activity while playing. | Kittycord |
@@ -683,6 +688,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | EmojiOnMouseUp | Sends the emoji you are hovering when you take your mouse button up. | OpenCord |
 | EnableStereo | Request two-channel Opus in the voice codec list. Requires a stereo input and host support. | OpenCord |
 | EquiTweaks | Choose camera mirroring, compact role icons, file download buttons and classic notification sounds independently. | Equicord |
+| EquibopStreamFixes | Tune Go Live bitrate targets, keyframe timing and idle frame reduction within the current stream limits. | Equicord |
 | EquicordHelper | Keep the stream settings panel usable with nonstandard resolutions or frame rates and pass complete GIF context to menus. | Equicord |
 | ExpandedWidgets | Enables setting multiple of the same tags for a game in your profile | Illegalcord |
 | FastGifPicker | Load picker images lazily, pause animated media previews until hover and retry failed images once. | OpenCord |
