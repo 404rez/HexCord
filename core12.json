@@ -1,0 +1,262 @@
+{
+  "IdleAutoRestart": [
+    "Local",
+    "Automatically restarts the client after being idle for a configurable amount of time, but avoids restarting while you are in VC.",
+    "Endcord"
+  ],
+  "StagingBuild": [
+    "Local",
+    "Use the staging release-channel label locally and restore it when disabled.",
+    "TestCord"
+  ],
+  "FreezePresence": [
+    "Patch",
+    "Reduce status-driven reordering in the member list while keeping row and channel changes.",
+    "OpenCord"
+  ],
+  "MallGreeting": [
+    "Local",
+    "Show a customizable greeting when the client starts.",
+    "OpenCord"
+  ],
+  "RecRoomTribute": [
+    "Local",
+    "A memorial to Rec Room (2016–2026), the VR social platform that brought millions together before closing on June 1, 2026.",
+    "OpenCord"
+  ],
+  "TestFetch": [
+    "Local",
+    "Preview and copy a diagnostic summary without account data or message contents.",
+    "TestCord"
+  ],
+  "SafetyDashboard": [
+    "Local",
+    "Review account safeguards, privacy tools and your own persistent safety checklist.",
+    "Kittycord"
+  ],
+  "FastRender": [
+    "Local",
+    "Merges stylesheets for faster rendering. May use more RAM, check Renderer RAM in Task Manager.",
+    "TestCord"
+  ],
+  "ArgonTag": [
+    "Chat",
+    "Shows a purple Argon tag next to the dev's name.",
+    "Argon"
+  ],
+  "SpotifyAddToQueue": [
+    "Local",
+    "Queue a Spotify track from a linked message on your active Spotify device.",
+    "OpenCord"
+  ],
+  "StatusCycler": [
+    "Local",
+    "Rotate custom status phrases on a timer and restore your previous status when stopped.",
+    "OpenCord"
+  ],
+  "CustomBadges": [
+    "Local",
+    "Create a personal profile badge with an emoji and a tooltip, visible locally.",
+    "Kittycord"
+  ],
+  "WebRTCLeakPrevent": [
+    "Local",
+    "Require relay candidates for new browser WebRTC connections. Calls without TURN may fail.",
+    "OpenCord"
+  ],
+  "PrivacySecurity": [
+    "Local",
+    "Inspect enabled plugin access to chat events, outgoing text, native helpers and local settings.",
+    "Kittycord"
+  ],
+  "DiscordHardened": [
+    "Local",
+    "Flag risky attachments and collapse previews from untrusted sites until requested.",
+    "Illegalcord"
+  ],
+  "FavoriteAnything": [
+    "Local",
+    "Star files in message menus and search your local index by filename or file type.",
+    "Argon"
+  ],
+  "SideBrowser": [
+    "Local",
+    "Open a linked HTTPS page in a resizable, script-free side panel from a message menu.",
+    "TestCord"
+  ],
+  "PreviewWebsite": [
+    "Local",
+    "Expand HTTPS links below a message in a script-free frame. Sites may refuse embedding.",
+    "nightcord"
+  ],
+  "FileViewer": [
+    "Local",
+    "Preview text in Word, PowerPoint or OpenDocument attachments locally without sending files to a viewer.",
+    "OpenCord"
+  ],
+  "RemixRevived": [
+    "Local",
+    "Draw on an image attachment with adjustable pen size, color and undo. Save your remix as PNG.",
+    "Argon"
+  ],
+  "PandaVisits": [
+    "Local",
+    "Catch visiting pandas along the bottom of the window and track rare golden catches.",
+    "Endcord"
+  ],
+  "PresenceLab": [
+    "Local",
+    "Record and compare manual presence test sessions locally with operator, target and duration.",
+    "OpenCord"
+  ],
+  "LastFMRichPresence": [
+    "Local",
+    "Publish the currently scrobbling Last.fm track using your own API key for this session.",
+    "OpenCord"
+  ],
+  "SevenTVEmotes": [
+    "Local",
+    "Browse and filter the 7TV global emote set and copy an emote link for your draft.",
+    "TestCord"
+  ],
+  "SecureCord": [
+    "Local",
+    "Encrypt a short message locally for copying, or open a HexCord envelope using a shared passphrase.",
+    "OpenCord"
+  ],
+  "DiscordLock": [
+    "Local",
+    "Cover the client with a local session PIN on idle, shortcut or entering selected channels.",
+    "OpenCord"
+  ],
+  "WebpackTarball": [
+    "Local",
+    "Export loaded module factories to a local TAR without executing or loading additional modules.",
+    "OpenCord"
+  ],
+  "ConfigEditor": [
+    "Local",
+    "Search boolean plugin preferences, edit switches and save named local snapshots.",
+    "Illegalcord"
+  ],
+  "WebCordHardened": [
+    "Local",
+    "Restrict browser media device enumeration and notification permission prompts until disabled.",
+    "OpenCord"
+  ],
+  "CrashHandlerEnhanced": [
+    "Local",
+    "Track renderer failures in memory and offer recovery after repeated errors without saving error messages.",
+    "OpenCord"
+  ],
+  "GifMaker": [
+    "Local",
+    "Caption an attached GIF or still image and save a looping GIF at up to 360 pixels.",
+    "OpenCord"
+  ],
+  "GifConvertor": [
+    "Local",
+    "Convert a local video segment into a silent GIF with adjustable trim and frame rate.",
+    "Esharq"
+  ],
+  "AntiUser": [
+    "Local",
+    "Switch to a chosen fallback voice room when a listed user joins your call. No automatic disconnects.",
+    "Illegalcord"
+  ],
+  "FastGifPicker": [
+    "Patch",
+    "Load picker images lazily, pause animated media previews until hover and retry failed images once.",
+    "OpenCord"
+  ],
+  "Irritably": [
+    "Local",
+    "Measure synchronous command and toolbox callback time per plugin, without recording arguments.",
+    "OpenCord"
+  ],
+  "IllegalcordEasterEgg": [
+    "Patch",
+    "Rotate custom loading screen jokes with optional additions of your own.",
+    "Illegalcord"
+  ],
+  "NightcordPort": [
+    "Local",
+    "Show source project labels on plugin cards for Nightcord and TestCord or all mapped ports.",
+    "Illegalcord"
+  ],
+  "LegalWarnings": [
+    "Local",
+    "Display usage reminders on patch and outgoing-message cards, with optional confirmation on enable.",
+    "Illegalcord"
+  ],
+  "VAnalyzer": [
+    "Local",
+    "Inspect attachment fingerprints locally and open a VirusTotal lookup by SHA-256 without uploading the file.",
+    "OpenCord"
+  ],
+  "SaveVideos": [
+    "Local",
+    "Review and save selected image and video attachments by one sender in the loaded channel history.",
+    "nightcord"
+  ],
+  "QuickSnippet": [
+    "Local",
+    "Review and append simple CSS snippets from fenced chat blocks to QuickCSS with a one-step undo.",
+    "OpenCord"
+  ],
+  "OBSRemoteControl": [
+    "Local",
+    "Control the OBS replay buffer on this computer through an explicit local WebSocket connection.",
+    "TestCord"
+  ],
+  "FastDiscord": [
+    "Local",
+    "Reduce background work by suspending muted looping chat previews and deferring offscreen media rendering.",
+    "nightcord"
+  ],
+  "VoiceMessagesInBackground": [
+    "Local",
+    "Play a voice note across channels from its message menu with a floating seekable player.",
+    "Equicord"
+  ],
+  "SettingsShortcuts": [
+    "Local",
+    "Open the microphone and screen sharing preferences directly from the plugin library.",
+    "TestCord"
+  ],
+  "Jumpscare": [
+    "Local",
+    "Occasionally show a surprise image after changing channels. Respects reduced motion.",
+    "nightcord"
+  ],
+  "VoiceStatus": [
+    "Local",
+    "Set, rotate or clear public room status phrases while connected to a voice channel you can manage.",
+    "TestCord"
+  ],
+  "VoiceMessageTranscriber": [
+    "Local",
+    "Transcribe short audio attachments using a local whisper.cpp server on port 8080.",
+    "Endcord"
+  ],
+  "MoreStickers": [
+    "Local",
+    "Import local image packs and choose a sticker to attach through Discord’s upload preview.",
+    "OpenCord"
+  ],
+  "SetupImport": [
+    "Local",
+    "Review a local Vencord settings backup and selectively import compatible switches and favorites.",
+    "Kittycord"
+  ],
+  "ShareSetup": [
+    "Local",
+    "Share an enabled-plugin list as JSON. Preview a received list and favorite individual entries.",
+    "Kittycord"
+  ],
+  "MediaStatus": [
+    "Local",
+    "Publish playback from your local Jellyfin session as a Discord activity until disconnected.",
+    "OpenCord"
+  ]
+}

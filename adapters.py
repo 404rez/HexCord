@@ -80,7 +80,7 @@ def family_plugins():
     plugins = {}
     for family in ("nav", "appearance", "messaging", "utilities", "media", "productivity",
                    "alerts09", "people09", "paths09", "work09", "visuals09", "audio09", "chat09", "text09",
-                   "local09", "extras09", "tools09", "messages09", "chat10", "visuals10", "paths10", "core10", "chat11", "visuals11", "paths11", "core11"):
+                   "local09", "extras09", "tools09", "messages09", "chat10", "visuals10", "paths10", "core10", "chat11", "visuals11", "paths11", "core11", "core12", "chat12", "visuals12", "paths12"):
         for name, metadata in json.loads((HERE / (family + ".json")).read_text(encoding="utf-8")).items():
             if name in plugins or metadata[0] not in {"Local", "Chat", "Style", "Sends", "Copy", "Patch"}:
                 raise ValueError(f"Invalid or duplicate family plugin {name}")

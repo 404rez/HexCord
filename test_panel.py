@@ -12,9 +12,19 @@ with sync_playwright() as pw:
     page.on("pageerror",lambda e: errors.append(str(e)))
     page.goto((qa/"index.html").as_uri())
     page.wait_for_selector(".pd-entry")
-    assert page.locator(".pd-entry").count()==455
+    assert page.locator(".pd-entry").count()==585
     # Reproduce the upstream hover rule even when its stylesheet loads last.
     page.add_style_tag(content=".vc-addon-card:hover{transform:translateY(-1px);box-shadow:0 10px 20px black}")
+    assert not page.locator(".pd-origin:visible, .pd-shortcuts:visible, .pd-disclosure:visible").count()
+    page.evaluate("""() => {
+        Object.assign(document.documentElement.dataset, {hcOrigins:"two", hcShortcuts:"true", hcWarnings:"true"});
+        document.addEventListener("hc-mic-prefs",()=>window.openedMic=true,{once:true});
+    }""")
+    assert page.locator(".pd-origin:visible").count()>0 and page.locator(".pd-disclosure:visible").count()>0
+    assert set(page.locator(".pd-origin:visible").all_text_contents())=={"Source · TestCord","Source · nightcord"}
+    page.get_by_role("button",name="Microphone settings").press("Enter")
+    assert page.evaluate("window.openedMic")
+    page.evaluate("['hcOrigins','hcShortcuts','hcWarnings'].forEach(k=>delete document.documentElement.dataset[k])")
     card=page.locator(".vc-addon-card").first
     card.hover()
     assert card.evaluate("el=>getComputedStyle(el).boxShadow==='none' && getComputedStyle(el).transform==='none'")
@@ -48,14 +58,14 @@ with sync_playwright() as pw:
     page.keyboard.press("Enter")
     assert page.locator(".vc-addon-title").all_text_contents()==["Calendar"]
     choose("Filter by status","Show disabled")
-    assert page.locator(".pd-entry").count()==451
+    assert page.locator(".pd-entry").count()==581
     choose("Filter by status","Show enabled")
     assert page.locator(".pd-entry").count()==4
     page.get_by_role("button",name="Reset filters").click()
     page.get_by_role("button",name="Source catalog (1167)").click()
     page.get_by_role("button",name="Next",exact=True).click()
     page.get_by_label("Search catalog").fill("Catalog only")
-    assert page.get_by_role("status").inner_text()=="544 matches"
+    assert page.get_by_role("status").inner_text()=="414 matches"
     assert not page.locator(".pd-entry").count()
     page.get_by_role("button",name="Back to plugins").click()
     choose(source,"All types")
@@ -70,10 +80,10 @@ with sync_playwright() as pw:
     page.get_by_label("Search tags").fill("Comm")
     page.keyboard.press("Enter")
     command_cards = page.locator(".pd-entry .vc-addon-title").all_text_contents()
-    assert 5 < len(command_cards) < 457 and "CommandStudio" in command_cards
+    assert 5 < len(command_cards) < 587 and "CommandStudio" in command_cards
     page.get_by_label("Search tags").fill("")
     page.get_by_role("checkbox",name="Chat",exact=True).click()
-    assert page.locator(".pd-entry .vc-addon-title").all_text_contents()==["BoldText","CommandStudio","NewlinesInCommands","Nyaaa","SedEnhanced"]
+    assert page.locator(".pd-entry .vc-addon-title").all_text_contents()==["BoldText","CommandStudio","MessageScheduler","NewlinesInCommands","Nyaaa","SedEnhanced"]
     page.get_by_role("checkbox",name="Chat",exact=True).click()
     page.locator(".pd-top h2").click()
     assert not page.locator(".pd-popup").count()
@@ -105,7 +115,7 @@ with sync_playwright() as pw:
     page.get_by_label("Search types",exact=True).fill("pat")
     page.keyboard.press("Enter")
     assert page.get_by_role("button",name=source).inner_text()=="Patch"
-    for name,count in [("Sends",34),("Style",88),("Patch",67),("Chat",75),("Local",184),("Built-in",2),("Copy",7),("All",457)]:
+    for name,count in [('Sends', 38), ('Style', 96), ('Patch', 72), ('Chat', 84), ('Local', 288), ('Built-in', 2), ('Copy', 7), ('All', 587)]:
         choose(source,"All types" if name=="All" else name)
         assert page.locator(".pd-entry").count()==count,name
     page.get_by_role("searchbox").fill("calculator")
@@ -117,7 +127,7 @@ with sync_playwright() as pw:
     choose("Filter by status","Show enabled")
     assert page.get_by_text("No matches").is_visible()
     page.get_by_role("button",name="Reset filters").click()
-    assert page.locator(".pd-entry").count()==457
+    assert page.locator(".pd-entry").count()==587
     assert page.get_by_label("CommandsAPI").is_disabled()
     page.get_by_role("button",name="Compact view").click()
     assert page.locator(".vc-addon-note").first.is_hidden()

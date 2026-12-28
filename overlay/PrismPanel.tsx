@@ -5,6 +5,7 @@ import { React } from "@webpack/common";
 import type { ReactNode } from "react";
 
 export const groups: Record<string,string> = /* PD_GROUPS */ {};
+const origins: Record<string,string> = /* PD_ORIGINS */ {};
 export const sources = ["All", "HexCord", "Built-in", "Local", "Sends", "Style", "Chat", "Copy", "Patch"];
 export function matchesSource(name:string, filter:string) {
     const group = groups[name];
@@ -31,6 +32,9 @@ export function entry(name:string, card:ReactNode, enabled:boolean) {
             <span>{kind}</span>
         </div>
         {card}
+        {origins[name] && <small className="pd-origin" data-origin={origins[name]}>Source · {origins[name]}</small>}
+        {kind === "Sends" && <small className="pd-disclosure">Check outgoing text before sending.</small>}
+        {kind === "Patch" && <small className="pd-disclosure">Changes client code. A restart may be needed.</small>}
     </div>;
 }
 
@@ -190,6 +194,10 @@ export function PrismPanel(p: Props) {
             <span role="status">Plugins · {count}</span>
             <button type="button" onClick={()=>{p.onClear();searchBox.current?.focus();}}>Reset filters</button>
             <button type="button" aria-pressed={p.compact} onClick={()=>p.setCompact(!p.compact)}>Compact view</button>
+        </div>
+        <div className="pd-shortcuts" role="group" aria-label="Voice and screen sharing preferences">
+            <button type="button" onClick={()=>document.dispatchEvent(new Event("hc-mic-prefs"))}>Microphone settings</button>
+            <button type="button" onClick={()=>document.dispatchEvent(new Event("hc-stream-prefs"))}>Screen sharing settings</button>
         </div>
         {p.source==="Sends" && <p className="pd-hint">These plugins prepare or check outgoing messages. Review their settings before sending.</p>}
         {p.source==="Patch" && <p className="pd-hint">These plugins change client behavior and may require a restart. Discord updates can break them.</p>}

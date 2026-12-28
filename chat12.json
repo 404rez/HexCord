@@ -1,0 +1,112 @@
+{
+  "ExportMessages": [
+    "Local",
+    "Save an individual message with its timestamp, attachment names and embed text from the message menu.",
+    "Argon"
+  ],
+  "ExporterEnhanced": [
+    "Local",
+    "Select loaded messages individually and save the selection as text, CSV or Markdown.",
+    "TestCord"
+  ],
+  "QuickDelete": [
+    "Chat",
+    "Review and delete your latest loaded message with Alt+Delete or Ctrl+Shift+Delete.",
+    "Endcord"
+  ],
+  "SendTrail": [
+    "Chat",
+    "Search your own new messages from this session with Alt+Shift+T and jump back to them.",
+    "Illegalcord"
+  ],
+  "KittySearch": [
+    "Local",
+    "Find individual plugin options by name and help text with Alt+Shift+K.",
+    "Kittycord"
+  ],
+  "Husk": [
+    "Chat",
+    "React from the hover bar with a matching server emoji by name or a configured fallback ID.",
+    "Argon"
+  ],
+  "OpSec": [
+    "Sends",
+    "Correct common English and Italian spelling, contractions and accents before chat sends.",
+    "Illegalcord"
+  ],
+  "AntiBadWords": [
+    "Chat",
+    "Mask selected words inside incoming plain-text messages or redact the whole text locally.",
+    "Argon"
+  ],
+  "WordBomb": [
+    "Local",
+    "Track used letters and search a word bank by syllable for WordBomb practice.",
+    "Kernixcord"
+  ],
+  "TestCordAI": [
+    "Local",
+    "Open a local Ollama conversation from the toolbox or a message. Requires a running local model.",
+    "OpenCord"
+  ],
+  "AISummarizer": [
+    "Local",
+    "Preview summaries of a message or the recent loaded conversation using local Ollama.",
+    "nightcord"
+  ],
+  "TriviaAI": [
+    "Local",
+    "Review a trivia question and its embed choices with a local Ollama model.",
+    "Argon"
+  ],
+  "Personify": [
+    "Chat",
+    "Preview a draft in a chosen writing style using a local Ollama model.",
+    "TestCord"
+  ],
+  "AITranslate": [
+    "Chat",
+    "Translate a draft into your target language using a local Ollama model before sending.",
+    "OpenCord"
+  ],
+  "MessageTranslate": [
+    "Chat",
+    "Show local Ollama translations of new messages from a chosen channel or author while you read.",
+    "Argon"
+  ],
+  "DiscordArabicizer": [
+    "Local",
+    "Measure Arabic translation coverage of loaded Discord locale keys against the archived Esharq index.",
+    "Esharq"
+  ],
+  "AutoTranslateTC": [
+    "Style",
+    "Translate HexCord library controls and search labels into Spanish, Russian or Chinese.",
+    "Kernixcord"
+  ],
+  "SentFromMyUname": [
+    "Sends",
+    "Append a platform signature in selected channels. Use nouname to skip one message.",
+    "TestCord"
+  ],
+  "SillyKitten": [
+    "Sends",
+    "Toggle playful kitten vocabulary and random faces for the current conversation only.",
+    "TestCord"
+  ],
+  "JSTextReplace": [
+    "Sends",
+    "Use a restricted set of JavaScript string expressions in conditional outgoing text rules.",
+    "OpenCord"
+  ],
+  "QuickMessages": [
+    "Chat",
+    "Capture draft snippets for this conversation and reuse them from the attachment menu this session.",
+    "nightcord"
+  ],
+  "MessageScheduler": [
+    "Local",
+    "Schedule a channel draft with /scheduledraft and review it from the composer menu. Never posts automatically.",
+    "OpenCord"
+  ]
+}

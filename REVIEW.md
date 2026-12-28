@@ -77,8 +77,18 @@ The batch checks compare all 80 new entry points to staging, check declarations 
 
 ## 1.1 review
 
-The [four guides](README.md#whats-in-11) describe 115 additions to the previous 508 groups. BetterBackreading and CtrlEnterSave now have implementations. RecentDMSwitcher offers directional navigation. SavedMessages uses a self chat, distinct from local bookmarks.
+The [four guides](https://github.com/404rez/PrismDock/blob/093dfdc/README.md#whats-in-11) describe 115 additions to the previous 508 groups. BetterBackreading and CtrlEnterSave now have implementations. RecentDMSwitcher offers directional navigation. SavedMessages uses a self chat, distinct from local bookmarks.
 
-The [544 remaining groups](backlog.csv) include 478 awaiting assessment, 24 overlaps, and two pending host integration (VoiceMessagesInBackground and SettingsShortcuts). The other 40 were excluded for credential handling (10), bulk automation (12), access or entitlement bypass (10) and code loading (8). Each row links a decision to an archive path. Unassessed entries carry no compatibility guarantee.
+The 544 remaining groups at 1.1 include 478 awaiting assessment, 24 overlaps, and two pending host integration (VoiceMessagesInBackground and SettingsShortcuts). The other 40 were excluded for credential handling (10), bulk automation (12), access or entitlement bypass (10) and code loading (8). Each row links a decision to an archive path. Unassessed entries carry no compatibility guarantee.
 
 Checks cover the entry points, default state and dependencies of the 1.0 and 1.1 batches, registration in three bundles and selected behaviors with offline fixtures. Discord selectors, patches, permissions, live voice, external endpoints and account changes still require Canary testing.
+
+## 1.2 review
+
+The 130 optional additions bring the source count to 753. Each of the [four guides](README.md#whats-in-12) covers a separate manifest. Upstream remains pinned. Source choices include direct ports such as TestCord's FastRender and independent implementations using supported host APIs. The earlier deferred voice player and settings shortcuts now use a message menu and the plugin library respectively.
+
+The [414 remaining groups](backlog.csv) include 295 awaiting further assessment, 45 overlaps, 15 unsupported host or service dependencies, one empty scaffold and 58 exclusions. The latter include credential handling (10), bulk automation (19), access or entitlement bypasses (21) and code loading (8). Each decision is tracked in backlog.py. An unassessed group has no presumption of compatibility.
+
+Examples of overlap include ChromeTabs with ChannelTabs, ExpressionCloner with ExpressionManager, FavouriteAnything with FavoriteAnything and StatusWatch with NotifyUserChanges. The separate GifCaptioner entry overlaps GifMaker. FakeIndicators has no implementation. Browser-only device and capture controls cannot guarantee equivalent behavior on the native Discord audio engine. The reviewed metadata and the installer are independent of Discord account data.
+
+The automated tests use offline Chromium, local loopback services and synthetic stores. They exercise selected operations and lifecycle behavior and check all 585 additions in three bundles. Discord patch matching, live permission handling, remote service responses, local AI model output and device behavior still need Canary verification.

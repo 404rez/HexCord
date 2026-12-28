@@ -13,16 +13,25 @@ ROOT = Path(__file__).resolve().parent
 REASONS = {
     "overlap": """spotifyactivitytoggle donotleak serverfoldericons followuser followvoiceuserextand voiceisolator
                   kittytweaks deraculpanellayout webcamstartnotifier reactionlogger idlepage timelessclips repeatmessages friendcodes morereact doubleclickedit copyprofileid talkinreverse autovaporwave
-                  imagesearch messagebookmarks nonitroupsell pluginstars fulluserinchatbox""",
+                  imagesearch messagebookmarks nonitroupsell pluginstars fulluserinchatbox
+        expressioncloner chrometabs antinickname lastonlinetracker muteallservers favouriteanything
+        animatedstatus gifcaptioner passcodelock passwordprotect viewrawvariant betterdownload
+        chatsscrapper summarizeai watchusers openoptimizer createtheme statuswatch testcordcosmetics kittycordcosmetics exporter""",
     "credentials": """apisniper getmytoken mytoken tokendisplay loginwithtoken loginwithqr tokenimporter
                       tokenloginmanager importmultitokens dxtokenimporter""",
     "bulk automation": """everytwo floodpanel massdm dmbomb massmention messagesscrapper friendsscrapper gifspammer
-                          screensharespammer sendtoalldms automessagesender automessagerepeater""",
+                          screensharespammer sendtoalldms automessagesender automessagerepeater
+        autobump autochannelreact ghosttyping huskbot ghostselfbot autoreact dontlimitme""",
     "access or entitlement": """directmessagebypass bigfileupload ageverificationbypass nsfwgatebypass nopushtotalk automodbypass
-                               bypassblockedorignored nitrosniper nitrosnipernightyver golivebypass""",
+                               bypassblockedorignored nitrosniper nitrosnipernightyver golivebypass
+        bypasspinprompt filesplitter bettergodmoderisky bigfileuploadenhanced gimmeallpermissions
+        noonboarding trustmebro userpfp profilekeeper savegroups fixyoutubeembeds""",
     "code loading": """kernixcordremoteloader userplugininstaller customjs eval runinconsole
                        stereoinstaller stereoloader betterdiscordplugins""",
-    "deferred host integration": """voicemessagesinbackground settingsshortcuts""",
+    "unsupported host or service": """tiktoktts taskbarstatus steamstatussync amrpcstatusdisplaytype
+        applemusicrichpresence orbolaybridge dsawarnings goofcordsettings goofcordsecurity discordcleaner
+        gpubinder powersync openinmpv externalplayer themestore""",
+    "no implementation": """fakeindicators""",
 }
 
 

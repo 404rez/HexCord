@@ -1,0 +1,142 @@
+{
+  "ForceRoleColor": [
+    "Patch",
+    "Override your own local chat name colors with up to three shades. Optionally limit to direct messages.",
+    "TestCord"
+  ],
+  "CursorMacOS": [
+    "Style",
+    "Use a macOS-style pointer within Discord. Pick a light or dark fill and customize its size.",
+    "TestCord"
+  ],
+  "Equissant": [
+    "Local",
+    "Play a spoken croissant cue and show a small pastry every chosen number of clicks.",
+    "Equicord"
+  ],
+  "KittyPet": [
+    "Style",
+    "Adopt a wandering desktop companion inside Discord. Pet it to level up and unlock accessories.",
+    "Kittycord"
+  ],
+  "VoiceFakeDetector": [
+    "Local",
+    "Report potential mismatches between speaking events and self-mute or self-deafen in your call.",
+    "Kittycord"
+  ],
+  "SilentCall": [
+    "Local",
+    "Suppress outgoing call rings for selected DM types on clients exposing Discord\u2019s ring action.",
+    "TestCord"
+  ],
+  "ScreenFreeze": [
+    "Local",
+    "Toggle black video frames on new browser shares with Ctrl+Alt+J. Does not pause shared audio or native captures.",
+    "nightcord"
+  ],
+  "CustomStreamQuality": [
+    "Local",
+    "Limit the height and frame rate of new browser screen captures to conserve bandwidth.",
+    "TestCord"
+  ],
+  "CustomMicQuality": [
+    "Local",
+    "Choose audio processing and channel preferences for new browser microphone sessions.",
+    "TestCord"
+  ],
+  "VoiceDictation": [
+    "Local",
+    "Dictate one draft from the toolbox with your browser\u2019s speech recognizer. Browser speech services may process audio online.",
+    "TestCord"
+  ],
+  "ExitSounds": [
+    "Local",
+    "Set an exit cue from a server sound\u2019s context menu, then use Leave with sound in the toolbox to play it and disconnect.",
+    "Equicord"
+  ],
+  "EnhancedRandomVoice": [
+    "Local",
+    "Cycle through active calls without repeats from the toolbox. Skip full, AFK and silent rooms and optionally avoid blocked users.",
+    "nightcord"
+  ],
+  "AntiStereo": [
+    "Local",
+    "Downmix Discord\u2019s Web Audio outputs to mono. Applies to newly connected browser output nodes, leaving microphone inputs untouched.",
+    "TestCord"
+  ],
+  "AudioLimiter": [
+    "Local",
+    "Apply a configurable peak compressor to browser call outputs routed directly through Web Audio gain nodes.",
+    "evencord"
+  ],
+  "MicSpamGuard": [
+    "Local",
+    "Balance sustained speech against a target level and silence persistent overload. Defers to manual changes and other volume plugins.",
+    "TestCord"
+  ],
+  "StereoGuard": [
+    "Local",
+    "Temporarily silence sustained off-center stereo in browser voice calls. Skips mono and restores previous volume during quiet.",
+    "TestCord"
+  ],
+  "AudioCenter": [
+    "Local",
+    "Mix two chosen input devices with independent gain and a peak compressor to a selected audio output. Start explicitly in settings.",
+    "TestCord"
+  ],
+  "SoundboardPro": [
+    "Local",
+    "Play one-shot synthesized effects from settings or the toolbox. Route to headphones or an installed virtual cable.",
+    "TestCord"
+  ],
+  "ClientIcon": [
+    "Style",
+    "Use a local PNG for Discord\u2019s browser tab icon. Leaves native launchers and the in-app Home logo alone.",
+    "Illegalcord"
+  ],
+  "Maxwell3": [
+    "Style",
+    "Scatter spinning, dancing cats across the Discord window. Choose their number, size and speed. Respects reduced motion.",
+    "TestCord"
+  ],
+  "AppleEmojis": [
+    "Style",
+    "Render Unicode emoji in chat using an installed Apple Color Emoji font. Optionally use the local system emoji font as a fallback.",
+    "evencord"
+  ],
+  "HyprTiles": [
+    "Local",
+    "Pin up to four accessible chat tiles per workspace from channel menus. Read recent cached messages and jump to a conversation.",
+    "TestCord"
+  ],
+  "KittycordStudio": [
+    "Style",
+    "Create and share color palettes as validated JSON. Adjust roundness, add sparkles and save a gallery of presets.",
+    "Kittycord"
+  ],
+  "StereoScreenshareAudio": [
+    "Local",
+    "Request stereo Opus playback on new browser video sessions that offer two-channel audio. Defers to AntiStereo.",
+    "Illegalcord"
+  ],
+  "VoiceCrashPreventer": [
+    "Local",
+    "Handle missing or disconnected audio output devices during browser calls. Pause affected playback instead of switching speakers.",
+    "Kernixcord"
+  ],
+  "CustomStream": [
+    "Patch",
+    "Use local image slides as public stream previews. Pick a collection and choose a single image, rotation or shuffle.",
+    "nightcord"
+  ],
+  "MusicalThemes": [
+    "Style",
+    "Tint Discord with the dominant color of your current Spotify or YouTube Music cover. Fetches artwork only from the provider.",
+    "Argon"
+  ],
+  "VcNarratorCustom": [
+    "Local",
+    "Assign local voice aliases and custom arrival or departure clips to callers. Reads their names with installed voices only.",
+    "TestCord"
+  ]
+}

@@ -1,6 +1,6 @@
 # Plugin selection
 
-455 HexCord additions and 168 upstream groups are present in source. 544 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+585 HexCord additions and 168 upstream groups are present in source. 414 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
 The original nine additions are described in the README. Patch entries adapt upstream code with attribution in the sources, family review notes and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
@@ -18,10 +18,17 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
+| AISummarizer | Preview summaries of a message or the recent loaded conversation using local Ollama. | nightcord |
 | AddNickname | Assign persistent local names from user menus and show them beside messages and members. | nightcord |
 | Animalese | Turn short chat messages into local speech-like chirps with adjustable pitch and pacing. | Equicord |
 | AntiDMAll | Flag links from unfamiliar DM senders, silence local alerts and review recent matches. | nightcord |
+| AntiGroup | Review unexpected new group DMs from a local notification. Keep or explicitly confirm leaving the group. | Kernixcord |
 | AntiPing | Filter incoming server mentions locally with user, friend and server exceptions and timed snoozing. | Kittycord |
+| AntiSnitch | Choose friends for typing alerts in your current channel, with optional sound and a per-person cooldown. | Endcord |
+| AntiStereo | Downmix Discord’s Web Audio outputs to mono. Applies to newly connected browser output nodes, leaving microphone inputs untouched. | TestCord |
+| AntiUser | Switch to a chosen fallback voice room when a listed user joins your call. No automatic disconnects. | Illegalcord |
+| AudioCenter | Mix two chosen input devices with independent gain and a peak compressor to a selected audio output. Start explicitly in settings. | TestCord |
+| AudioLimiter | Apply a configurable peak compressor to browser call outputs routed directly through Web Audio gain nodes. | evencord |
 | AuditLogChannel | Open a searchable audit log with older entries directly from a server menu. | Kernixcord |
 | AutoAFK | Switch to invisible after inactivity outside calls. Restore presence on return. | nightcord |
 | AutoDisconnect | Right-click a user to leave your current call automatically if they join. Resets on leaving. | TestCord |
@@ -45,20 +52,32 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | ChannelTabs | Right-click a channel to open a session tab. Switch, reorder and close tabs from the floating strip. | Equicord |
 | ChineseWhispers | Run /whisperchain through several Google Translate languages and see the result locally. | OpenCord |
 | CleanChannelName | `/channelname` · Preview a lowercase channel slug. | Equicord |
+| ClearActivityHistory | Load your activity history on demand and confirm removal of individual activity entries. | nightcord |
 | ClickToUnmute | Quickly unmute locally muted callers from their member list or DM row. | TestCord |
 | ClientDiagnostics | Measure renderer stalls, JavaScript heap and frame timing over a rolling one-minute window. | nightcord |
+| ClientSideBlock | Hide selected accounts in chat, member rows and the DM sidebar on this client. Manage the list in settings. | Equicord |
 | CloseAllDMs | Review private DMs and close selected conversations without leaving group chats or deleting messages. | Kernixcord |
 | Comfort | Switch between calm and focus presets for animations, blur, profile effects, avatar frames and nameplates. | Kittycord |
 | CommandPalette | Alt+Shift+P searches plugin settings and active toolbox actions. Recently used actions appear first. | Equicord |
 | CommandStudio | Expand personal command templates with /studio and arguments into local previews. | Kittycord |
+| CommunityHub | Browse HexCord project updates on request, save favorites and explore featured theme tools. | Kittycord |
+| ConfigEditor | Search boolean plugin preferences, edit switches and save named local snapshots. | Illegalcord |
 | ConsoleWatcher | Review local console warning and error frequencies by source without keeping message text. | OpenCord |
 | ContextMenuSelectFix | Releasing right click when hovering over a context menu entry selects it, bringing the behaviour in line with other apps | OpenCord |
+| CrashHandlerEnhanced | Track renderer failures in memory and offer recovery after repeated errors without saving error messages. | OpenCord |
+| CustomBadges | Create a personal profile badge with an emoji and a tooltip, visible locally. | Kittycord |
+| CustomMicQuality | Choose audio processing and channel preferences for new browser microphone sessions. | TestCord |
+| CustomStreamQuality | Limit the height and frame rate of new browser screen captures to conserve bandwidth. | TestCord |
 | DecibelLimiter | Temporarily lower loud participants when Discord reports voice levels above a threshold. | TestCord |
 | DecodeBase64 | `/unpack64` · Decode UTF-8 base64 as inert text. Local result. | Equicord |
 | DeepLinks | `/deeplink` · Turn a Discord channel URL into a desktop link. | Kittycord |
 | DeepSearch | Alt+Shift+S searches loaded messages with text, author, channel, date and media filters. | Esharq |
 | Define | Look up one English word with /define using dictionaryapi.dev. Results appear locally. | evencord |
 | DirectMessageOpener | Open a conversation by Discord user ID from the composer, without sending a message. | TestCord |
+| DiscordArabicizer | Measure Arabic translation coverage of loaded Discord locale keys against the archived Esharq index. | Esharq |
+| DiscordHardened | Flag risky attachments and collapse previews from untrusted sites until requested. | Illegalcord |
+| DiscordLock | Cover the client with a local session PIN on idle, shortcut or entering selected channels. | OpenCord |
+| DmReadReceipt | Mark your DMs when the recipient types or posts later. These are activity hints, never proof of a read. | Kernixcord |
 | DownloadAllAttachments | Adds a popover button to download all attachments in a message at once. | Equicord |
 | DraftList | `/drafts` · List visible server channels with drafts. | Endcord |
 | DraftNavigator | Search and preview unsent drafts from the composer and jump to their channels. | Equicord |
@@ -68,10 +87,21 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | EditChannels | Give channels and group DMs local display names from their context menus. | TestCord |
 | EditRoles | Give roles local names and colors from the role context menu or by ID in settings. | TestCord |
 | EmbedBuilder | Create local embed JSON with /embedbuild or /embedfield for use with a bot. | Esharq |
+| EnhancedRandomVoice | Cycle through active calls without repeats from the toolbox. Skip full, AFK and silent rooms and optionally avoid blocked users. | nightcord |
+| Equissant | Play a spoken croissant cue and show a small pastry every chosen number of clicks. | Equicord |
 | EsharqDiagnostics | Inspect enabled plugins, their declared integrations and renderer heap from plugin settings or the toolbox. | OpenCord |
+| EventLogs | Review a searchable session log of your friend, server, voice and own message changes without saving message content. | TestCord |
+| ExitSounds | Set an exit cue from a server sound’s context menu, then use Leave with sound in the toolbox to play it and disconnect. | Equicord |
+| ExportDM | Filter loaded direct messages by sender or text and save an offline transcript as plain text, HTML or CSV. | OpenCord |
+| ExportMessages | Save an individual message with its timestamp, attachment names and embed text from the message menu. | Argon |
+| ExporterEnhanced | Select loaded messages individually and save the selection as text, CSV or Markdown. | TestCord |
+| FastDiscord | Reduce background work by suspending muted looping chat previews and deferring offscreen media rendering. | nightcord |
+| FastRender | Merges stylesheets for faster rendering. May use more RAM, check Renderer RAM in Task Manager. | TestCord |
+| FavoriteAnything | Star files in message menus and search your local index by filename or file type. | Argon |
 | FavoriteGifSearch | Press Alt+Shift+G to search favorite GIF links and copy a result. | OpenCord |
 | FavoriteMedia | Favorite individual media attachments from the message menu. Open your local collection from the same menu. | TestCord |
 | FileConverter | `/filesize` · Display a byte count in KiB and MiB. | TestCord |
+| FileViewer | Preview text in Word, PowerPoint or OpenDocument attachments locally without sending files to a viewer. | OpenCord |
 | FindReply | `/findreply` · Link to the first cached reply to a message ID in this channel. | Equicord |
 | FloatingNotes | Open a draggable scratchpad from channel menus. Keep a note visible while reading, with optional per-server notes. | TestCord |
 | FolderNotificationSettings | Review and apply notification settings across a server folder from its context menu. | Equicord |
@@ -83,73 +113,118 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | FriendsInVoice | Browse friends in accessible voice channels and join them from the toolbox or settings. | evencord |
 | FriendshipRanks | Show friendship milestones on profiles and optionally beside message authors. | Equicord |
 | GhostPingAlert | Show a toast when a message mentioning you is deleted. Message text is never saved. | TestCord |
+| Ghosted | See a ghost counter for unanswered DMs in the server rail. Open a conversation or dismiss reminders individually. | Equicord |
 | GifCollections | Organize GIF attachments into named local collections and return to the original message. | OpenCord |
+| GifConvertor | Convert a local video segment into a silent GIF with adjustable trim and frame rate. | Esharq |
+| GifMaker | Caption an attached GIF or still image and save a looping GIF at up to 360 pixels. | OpenCord |
 | GitHubRepos | Load recent public repositories from GitHub on demand from a linked user profile menu. | Endcord |
 | GlobalVoiceMute | Locally mute new and current callers except your allowlist. Enable from the toolbox or settings for one call. | nightcord |
 | GoogleThat | `/googlethat` · Prepare a Google search URL without making a request. Local result. | Equicord |
 | GuildPickerDumper | Export server emoji or sticker images to a ZIP from the server menu. | Equicord |
 | HideServers | Hide individual server icons from the server rail and restore them from server menus or settings. | Equicord |
+| HopOn | Offer a configured HTTPS link when a friend sends a matching phrase in your current channel. | Equicord |
 | HotkeyNav | Use Alt+Shift+1–9 for DMs, Ctrl+Alt+1–9 for servers or Ctrl+Shift+1–9 for mention channels. | TestCord |
+| HyprTiles | Pin up to four accessible chat tiles per workspace from channel menus. Read recent cached messages and jump to a conversation. | TestCord |
 | IRememberYou | Keep a searchable local history of contacts and servers you send messages to, without storing message text. | Equicord |
 | IconViewer | Search the bundled Vencord icon library in settings and select a preview to copy its export name. | Equicord |
+| IdleAutoRestart | Automatically restarts the client after being idle for a configurable amount of time, but avoids restarting while you are in VC. | Endcord |
 | IgnoreCalls | Silence incoming DM and group call rings locally for the session or until restored. | Equicord |
+| IllegalcordTutorial | Take a guided HexCord tour on first enable. Reopen or reset the guide from the toolbox. | Illegalcord |
 | InRole | `/inrole` · List cached members of a selected role. | Equicord |
+| InviteFriend | Create a personalized HexCord invitation card and open Discord's upload preview in your current DM. | Kittycord |
+| Irritably | Measure synchronous command and toolbox callback time per plugin, without recording arguments. | OpenCord |
+| Jumpscare | Occasionally show a surprise image after changing channels. Respects reduced motion. | nightcord |
 | KeyboardSounds | Play short synthesized key clicks while typing in chat. | Equicord |
 | KeywordNotify | Receive alerts for matching words or phrases and revisit recent hits from the toolbox. | Equicord |
+| KittySearch | Find individual plugin options by name and help text with Alt+Shift+K. | Kittycord |
 | KittycordDoctor | Check for inactive plugins, missing dependencies and restarts. Retry individual failed starts. | Kittycord |
+| KittycordMenu | Open HexCord settings, favorite plugin panels and active toolbox actions directly from the chat bar. | Kittycord |
 | KittycordWrapped | Build an annual activity card from your own local message counts and save a PNG. | Kittycord |
 | LastActive | A plugin to jump to last active message from yourself or another user in a channel/server. | Argon |
+| LastFMRichPresence | Publish the currently scrobbling Last.fm track using your own API key for this session. | OpenCord |
 | LastOnline | Show when a friend went offline in member rows, based on changes observed this session. | Kernixcord |
+| LastSeen | Show the latest interaction observed from a friend this session in their context menu. | nightcord |
 | LeaveAllGroups | Review group chats, participants and owners in one place. Confirm each departure separately. | Kernixcord |
+| LegalWarnings | Display usage reminders on patch and outgoing-message cards, with optional confirmation on enable. | Illegalcord |
 | LoadedMessageExporter | Save currently loaded messages to a local JSON file from the channel menu or /exportloadedmessages. | OpenCord |
+| MallGreeting | Show a customizable greeting when the client starts. | OpenCord |
 | MediaPlaybackSpeed | Alt + scroll on a video to change playback speed. Excludes live streams. | Equicord |
+| MediaStatus | Publish playback from your local Jellyfin session as a Discord activity until disconnected. | OpenCord |
 | MessageNotifier | Get a notification for messages from selected user IDs outside the current channel. | Equicord |
 | MessagePeek | Preview the most recent cached DM and timestamp beside a conversation. Optionally skip muted chats. | Equicord |
 | MessageReminders | Set, review and cancel message reminders from the right-click menu. Click a notification to return. | TestCord |
+| MessageScheduler | Schedule a channel draft with /scheduledraft and review it from the composer menu. Never posts automatically. | OpenCord |
 | MessageStatistics | `/mystats` · Count your cached messages in this channel, including today's. | evencord |
 | MessageVault | Browse a session timeline of loaded messages across channels. Search by date, author or text. DMs are opt-in. | Endcord |
 | MicLoopbackTester | Test microphone playback from plugin settings outside calls. Use headphones to prevent feedback. | Equicord |
+| MicSpamGuard | Balance sustained speech against a target level and silence persistent overload. Defers to manual changes and other volume plugins. | TestCord |
 | MiddleClickTweaks | Prevent middle-click pasting or opening links and media with separate controls. | Equicord |
 | MoreCommands | Use /choose, /rolldice, /flipcoin, /ask and /randomnumber for local results. | Equicord |
+| MoreStickers | Import local image packs and choose a sticker to attach through Discord’s upload preview. | OpenCord |
+| MoveToMe | Move a member to your current voice channel after confirmation and permission checks. | Kittycord |
 | MuteAlert | Show a reminder and optional tone when Discord detects speech while muted. | TestCord |
+| MuteUnmuteServers | Review server mute states and mute or unmute selected servers together. | TestCord |
 | MutualScanner | Find cached members with mutual friends in the selected server and open their profiles. | Kernixcord |
 | MutualServerMembers | `/sharedmembers` · Count cached members shared with another server by ID. | Endcord |
+| NameStyleChanger | Style your own chat and member display name locally with typefaces, colors and effects. | TestCord |
 | NewPluginsManager | See newly installed plugins and settings since the last acknowledged snapshot. | evencord |
+| NightcordPort | Show source project labels on plugin cards for Nightcord and TestCord or all mapped ports. | Illegalcord |
 | NormalizeMessageLinks | `/fixlinks` · Convert PTB and Canary message links to standard URLs. Local result. | Equicord |
 | NotificationSounds | Add local sound cues for messages, replies and mentions with per-category controls. | TestCord |
+| NotifyUserChanges | Choose friends to receive local alerts for status changes and moves between visible voice rooms this session. | evencord |
+| OBSRemoteControl | Control the OBS replay buffer on this computer through an explicit local WebSocket connection. | TestCord |
+| Onboarding | Choose a starter pack and review each plugin before enabling selected features. | Kittycord |
+| PandaVisits | Catch visiting pandas along the bottom of the window and track rare golden catches. | Endcord |
 | PersonalAnalytics | View local message, reaction and voice totals for the last 30 active days in plugin settings. | Esharq |
+| PinToVoiceChannel | Pin a voice channel and get a return shortcut on a move or disconnect. Joining requires a click. | TestCord |
 | PingNotifications | Choose notifications for direct mentions, DMs and friends, with optional text previews. | Equicord |
 | PluginsShortcutButton | Open HexCord plugin settings directly from the chat composer. | TestCord |
+| PresenceLab | Record and compare manual presence test sessions locally with operator, target and duration. | OpenCord |
 | PresetReplies | Create searchable reply templates with categories, favorites and fill-in fields. Insert from the composer without sending. | Kittycord |
+| PrevNames | Review previous usernames and display names observed for friends during this session. | nightcord |
+| PreviewWebsite | Expand HTTPS links below a message in a script-free frame. Sites may refuse embedding. | nightcord |
+| PrivacySecurity | Inspect enabled plugin access to chat events, outgoing text, native helpers and local settings. | Kittycord |
 | ProfileCommand | `/profile` · Open your profile or another user's profile. | Kernixcord |
+| ProfileDrawing | Sketch on a local card of your profile using adjustable brushes. Undo, clear or save a PNG. | nightcord |
 | ProfileMedia | View or save full-resolution avatars and cached banners from user menus. | Kittycord |
+| ProfileSets | Create named bio and pronoun presets, edit them locally and confirm a combined profile update. | Equicord |
 | ProfileVisibility | Review and change profile visibility between friends only and friends plus servers. | TestCord |
+| PunishmentCommands | Prepare a moderation bot command with a member, duration and reason in your current channel draft. | TestCord |
 | QuickChannDelete | Alt-click a manageable server channel to open a deletion review. Type its ID to confirm. | Argon |
 | QuickDM | Open a direct conversation with a message author from the message hover toolbar. | nightcord |
+| QuickSnippet | Review and append simple CSS snippets from fenced chat blocks to QuickCSS with a one-step undo. | OpenCord |
 | QuickThemeSwitcher | Cycle installed local CSS themes with Ctrl+Shift+Left or Right. Restore your original selection on disable. | Equicord |
 | QuietHours | Automatically set your status (e.g. Do Not Disturb) during a daily time window, then restore it afterwards. | Kittycord |
 | Quoter | Preview and export a local PNG quote card from a message menu. | Equicord |
 | RPCEditor | Customize the name, details and state of local activities by application ID. | Endcord |
 | RPCStats | Publish your sent message count as Discord activity with a custom title and daily or session totals. | nightcord |
+| RandomNick | Preview and apply a random nickname on a selected server. Choose a length and alphabet. | TestCord |
 | RandomVoice | Join a random accessible voice channel from a server context menu. Filter by size, stream activity and friends. | Equicord |
+| RecRoomTribute | A memorial to Rec Room (2016–2026), the VR social platform that brought millions together before closing on June 1, 2026. | OpenCord |
 | RecentChannelSwitcher | Browse session history from the composer or press Alt+Shift+J. Filter DMs, pin or remove entries. | Endcord |
 | RecentDMSwitcher | Hold Ctrl and press Tab or Shift+Tab to cycle recent DMs. Release Ctrl to jump. | Equicord |
 | RecordUrMic | Record your microphone locally from the toolbox or settings. Stop with the on-screen button to save. | Endcord |
 | RelationshipIndicators | Show friend, pending and blocked indicators on messages, member rows and profiles. | TestCord |
 | RelationshipPruner | Review friendships by age and shared servers, then individually confirm removals. | TestCord |
 | RemindMe | /remindme creates a personal text notification after a delay in minutes, hours or days. | Endcord |
+| RemixRevived | Draw on an image attachment with adjustable pen size, color and undo. Save your remix as PNG. | Argon |
 | RoleDuplication | Create an unassigned copy of a manageable role from the server role menu. Review permissions before creating. | Kernixcord |
 | RolesNahuy | Choose a role to inspect allow and deny overrides across visible channels and their categories. | TestCord |
 | SafeNumbers | `/digits` · Group long digit strings without losing precision. | TestCord |
+| SafetyDashboard | Review account safeguards, privacy tools and your own persistent safety checklist. | Kittycord |
 | SaveFavoriteGIFs | Export your cached favorite GIF links as a local text or JSON file from plugin settings. | Equicord |
 | SaveProfile | Save local display name and bio snapshots and confirm individual field restores. | nightcord |
+| SaveThem | Save a reason and a local snapshot of a contact's cached profile from the user menu. Browse or remove saved contacts in settings. | nightcord |
+| SaveVideos | Review and save selected image and video attachments by one sender in the loaded channel history. | nightcord |
 | SavedHub | Search bookmarks and tagged messages together and organize them in local collections. | Kittycord |
 | SavedMessages | Keep a local self-chat with typed notes and forwarded message text. Search, jump and remove entries. | nightcord |
+| ScreenFreeze | Toggle black video frames on new browser shares with Ctrl+Alt+J. Does not pause shared audio or native captures. | nightcord |
 | ScreenRecorder | Record your screen locally from the toolbox or settings. Stop with the on-screen button to save. | Equicord |
 | ScreenShareAlert | Get notifications for new screen shares and optionally cameras, with a configurable cooldown. | Illegalcord |
 | ScreenshareKeybind | Open the screen picker during a call with Ctrl+Alt+S or another selected letter. | TestCord |
 | SearchUtility | Open web searches from selected message text or /websearch with a choice of engines. | OpenCord |
 | SecureBookmarks | Save bookmarks encrypted with a passphrase. Unlock locally to search, jump or remove entries. | nightcord |
+| SecureCord | Encrypt a short message locally for copying, or open a HexCord envelope using a shared passphrase. | OpenCord |
 | SedEnhanced | Preview substitutions in your latest editable message with /substitute or target a reply. | Argon |
 | ServerBackup | Export visible server structure, roles and permission overrides to a JSON backup. | TestCord |
 | ServerDiff | Save a local server snapshot and compare visible channels, role permissions and positions. | TestCord |
@@ -158,33 +233,52 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | ServerPruner | Review joined servers by membership date and size, then confirm individual departures. | TestCord |
 | ServerSearch | Open quick switcher from the server list. | Equicord |
 | ServerToolkit | Inspect visible server channels, roles, emoji, stickers and capabilities in a searchable local panel. | TestCord |
+| SettingsShortcuts | Open the microphone and screen sharing preferences directly from the plugin library. | TestCord |
+| SetupImport | Review a local Vencord settings backup and selectively import compatible switches and favorites. | Kittycord |
+| SevenTVEmotes | Browse and filter the 7TV global emote set and copy an emote link for your draft. | TestCord |
 | ShareClientConfig | Export a JSON snapshot of cosmetic controls and preview individual changes before importing. | Illegalcord |
+| ShareSetup | Share an enabled-plugin list as JSON. Preview a received list and favorite individual entries. | Kittycord |
 | ShipCalc | `/ship` · Enter two names separated by \| for a playful local score. | evencord |
+| ShowOff | Preview and export a PNG of your own avatar, styled display name and local badge. | Kittycord |
+| SideBrowser | Open a linked HTTPS page in a resizable, script-free side panel from a message menu. | TestCord |
 | SidebarChat | Read cached messages from a second channel or DM alongside the current chat. | Equicord |
 | SilenceUsers | Suppress incoming server mentions from selected users locally, leaving direct messages untouched. | Equicord |
+| SilentCall | Suppress outgoing call rings for selected DM types on clients exposing Discord’s ring action. | TestCord |
 | SmartPingFilters | Smartly filter pings by keywords or users. | nightcord |
 | SnippetVault | Save code or text from a message, edit and organize snippets by language, category and tags, then copy them. | Argon |
 | SoloAudio | Right-click call participants to keep selected people audible and lower the rest locally. | TestCord |
 | SoundPad | Load local audio clips and play them to a selected audio output, including an installed virtual cable. | Illegalcord |
 | SoundStudio | Set individual message cues for people, channels and servers through context menus. Honors mute and DND. | Kittycord |
 | SoundTriggers | Play a local sound for words and emoji in your active chat. Configure separate low and high cue lists. | TestCord |
+| SoundboardPro | Play one-shot synthesized effects from settings or the toolbox. Route to headphones or an installed virtual cable. | TestCord |
 | SplitLargeMessages | `/splittext` · Preview chunks of up to 500 code points. Never sends automatically. | Equicord |
+| SpotifyAddToQueue | Queue a Spotify track from a linked message on your active Spotify device. | OpenCord |
 | SpotifyStatus | Show the current non-local Spotify track as a configurable listening activity while playing. | Kittycord |
+| StaffDetector | Announce server owners, administrators and moderators entering or leaving your active call. | evencord |
 | StaffScanner | Find cached server members with a public Discord staff badge. No remote member requests. | TestCord |
+| StagingBuild | Use the staging release-channel label locally and restore it when disabled. | TestCord |
 | StatusCommand | Set a temporary status with /status for up to seven days during this session. | OpenCord |
+| StatusCycler | Rotate custom status phrases on a timer and restore your previous status when stopped. | OpenCord |
 | StatusPresets | Save up to 40 custom statuses per account and reapply them in plugin settings. | Equicord |
 | StatusWhileActive | Automatically updates your online status when in a voice channel. | Endcord |
+| StereoGuard | Temporarily silence sustained off-center stereo in browser voice calls. Skips mono and restores previous volume during quiet. | TestCord |
+| StereoScreenshareAudio | Request stereo Opus playback on new browser video sessions that offer two-channel audio. Defers to AntiStereo. | Illegalcord |
 | StreamingStatus | Shows a Streaming activity while you share your screen or a game in a voice call. | TestCord |
+| TestCordAI | Open a local Ollama conversation from the toolbox or a message. Requires a running local model. | OpenCord |
+| TestFetch | Preview and copy a diagnostic summary without account data or message contents. | TestCord |
 | TextScreenshot | Render text with your display name and avatar as a PNG card and open the upload preview with /txtss. | OpenCord |
 | TimestampMaker | `/timestamp` · Build a relative Discord timestamp from Unix seconds. | OpenCord |
 | Timezones | `/pdtime` · Look up the current time in a zone such as Asia/Tokyo. Local result. | Equicord |
 | ToastNotifications | Display a stack of clickable alerts for selected channels, mentions, friends and direct messages. | Equicord |
 | ToggleVideoBind | Toggle your camera during a call with a configurable shortcut. Defaults to Ctrl+Alt+V outside text inputs. | Equicord |
+| TriviaAI | Review a trivia question and its embed choices with a local Ollama model. | Argon |
 | UnitConverter | `/convert` · Convert distance, mass, time or temperature. Try 5 mi to km. Local result. | Equicord |
 | UniversalVolume | Set a shared local voice level for other participants and restore their previous levels on exit. | Endcord |
 | UserNotes | Write, search, edit and delete account-specific local notes from a user menu. | TestCord |
+| VAnalyzer | Inspect attachment fingerprints locally and open a VirusTotal lookup by SHA-256 without uploading the file. | OpenCord |
 | VCOwnerDetector | Inspect explicit member permission grants on visible voice channels to identify possible room managers. | TestCord |
 | ValidSearch | Alt+Shift+Y searches cached users by username, nickname or ID and opens their profiles. | nightcord |
+| VcNarratorCustom | Assign local voice aliases and custom arrival or departure clips to callers. Reads their names with installed voices only. | TestCord |
 | VenFetch | Run /venfetch for a local build, platform, plugin, uptime and renderer memory report. | OpenCord |
 | Versions | `/versions` · Show HexCord and host versions and platform. | TestCord |
 | VibeCheck | `/vibe` · Suggest a random vaporwave mood for a topic locally. | evencord |
@@ -193,14 +287,24 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | VoiceChannelLog | Review joins, departures, camera, mute, deafen and screen share changes during your current call. | Equicord |
 | VoiceChannelSearch | `/voicefind` · Find visible voice channels across your servers by name. | Kittycord |
 | VoiceCount | `/voicecount` · Count listeners by visible voice and stage channel. | Kittycord |
+| VoiceCrashPreventer | Handle missing or disconnected audio output devices during browser calls. Pause affected playback instead of switching speakers. | Kernixcord |
+| VoiceDictation | Dictate one draft from the toolbox with your browser’s speech recognizer. Browser speech services may process audio online. | TestCord |
+| VoiceFakeDetector | Report potential mismatches between speaking events and self-mute or self-deafen in your call. | Kittycord |
 | VoiceJoinMessages | Show local notices in existing DMs when friends join visible voice channels. | Equicord |
+| VoiceMessageTranscriber | Transcribe short audio attachments using a local whisper.cpp server on port 8080. | Endcord |
+| VoiceMessagesInBackground | Play a voice note across channels from its message menu with a floating seekable player. | Equicord |
 | VoiceRejoin | Offer to resume a recent active call after a Discord reload, with optional automatic reconnection. | Equicord |
 | VoiceServerInfo | Inspect current relay hostname, ping history, connection quality and packet loss from settings or the toolbox. | Illegalcord |
 | VoiceStats | Show total time spent in the same voice channel from a user’s context menu. | Equicord |
+| VoiceStatus | Set, rotate or clear public room status phrases while connected to a voice channel you can manage. | TestCord |
 | VoiceVUMeters | Open live participant voice levels from the toolbox or settings in an active call. Uses Discord’s available dB readings. | Endcord |
 | WaitForSlot | Right-click a full voice channel to wait for an opening. Click its notification to join or opt into automatic joining. | Equicord |
+| WebCordHardened | Restrict browser media device enumeration and notification permission prompts until disabled. | OpenCord |
+| WebRTCLeakPrevent | Require relay candidates for new browser WebRTC connections. Calls without TURN may fail. | OpenCord |
+| WebpackTarball | Export loaded module factories to a local TAR without executing or loading additional modules. | OpenCord |
 | Wellbeing | Review daily focused minutes and sent message counts, set break prompts and clear local statistics. | Kittycord |
 | WikiLookup | `/wiki` · Make a Wikipedia search link without contacting the site. | evencord |
+| WordBomb | Track used letters and search a word bank by syllable for WordBomb practice. | Kernixcord |
 | ZeroWidthSanitizer | `/cleantext` · Remove zero-width spaces, word joiners and BOM. Local result. | evencord |
 
 ## Sends
@@ -224,16 +328,20 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | GoodPerson | Turn selected English insults and slang into playful alternatives with a composer toggle. | OpenCord |
 | GrammarFix | Correct common contractions, capitalize sentences and optionally add punctuation. | TestCord |
 | Ingtoninator | Add an ington ending to one random eligible word with a composer toggle. | Equicord |
+| JSTextReplace | Use a restricted set of JavaScript string expressions in conditional outgoing text rules. | OpenCord |
 | LeetText | `/leet` · Convert letters to leetspeak. | evencord |
 | NoCaps | `/lower` · Send a lowercase version of your message. | nightcord |
 | Nyaaa | Transform /nyaaa text with playful spelling, optional faces, stutters and tildes. | TestCord |
+| OpSec | Correct common English and Italian spelling, contractions and accents before chat sends. | Illegalcord |
 | PollMaker | `/polltext` · Send a numbered text poll. Use Question \| Yes \| No. | evencord |
 | ProfanityFilter | Remove specified whole words or phrases from outgoing messages. | evencord |
 | QuoteMessage | `/pdquote` · Send pasted lines as a block quote. | Endcord |
 | ReverseText | `/reverse` · Send text reversed by grapheme, preserving joined emoji. | Endcord |
 | RichFormatting | `/checklist` · Turn semicolon-separated tasks into a checklist. | Argon |
 | SecretGuard | Block likely secrets in outgoing messages and edits without storing matched text. | Endcord |
+| SentFromMyUname | Append a platform signature in selected channels. Use nouname to skip one message. | TestCord |
 | Signature | Append a custom signature to outgoing text with a quick composer toggle. | Equicord |
+| SillyKitten | Toggle playful kitten vocabulary and random faces for the current conversation only. | TestCord |
 | SmallCaps | `/smallcaps` · Send small-cap Unicode text where equivalents exist. | evencord |
 | SpaceOut | `/spaceout` · Send text with spaces between characters. | evencord |
 | SpacedOut | `/tidyspace` · Collapse extra spaces and blank lines. | Argon |
@@ -246,8 +354,11 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
+| AITranslate | Translate a draft into your target language using a local Ollama model before sending. | OpenCord |
+| AntiBadWords | Mask selected words inside incoming plain-text messages or redact the whole text locally. | Argon |
 | AntiHackSpam | Hide local rows combining mass mentions with suspicious links or attachment bursts. | TestCord |
 | AntiRickRoll | Flag links to the original Rick Astley music video. | TestCord |
+| ArgonTag | Shows a purple Argon tag next to the dev's name. | Argon |
 | AtSomeone | Insert one random recent participant as a draft mention from the composer. | Equicord |
 | AutoCorrect | Request platform autocorrection, completion and capitalization in message editors. | TestCord |
 | AutoLanguageBlock | Hide messages locally by a language keyword threshold without blocking accounts. | OpenCord |
@@ -272,6 +383,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | FriendsSince | Show the friendship date on messages from friends. | nightcord |
 | HideMessages | Temporarily hide individual messages or DM list entries from their menus. | Equicord |
 | HtmlViewer | Read formatted HTML attachments without scripts, external resources or active links. | TestCord |
+| Husk | React from the hover bar with a matching server emoji by name or a configured fallback ID. | Argon |
 | IDTranslater | Label bare channel IDs that match visible channels in this server. | Kernixcord |
 | InviteSizeFilter | Collapse messages linking to large servers using cached invite member counts. Click to reveal. | TestCord |
 | JumpTo | Jump to the first or latest message via channel menus, or search for a server author’s first or latest message here. | Equicord |
@@ -284,6 +396,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | MessageFetchTimer | See the time from channel selection to message load in the composer. | Equicord |
 | MessageListeningCover | Show cover art and track details beside authors with listening activity. | TestCord |
 | MessageTags | Right-click messages to add private labels. Search tagged items and jump to their messages. | Kittycord |
+| MessageTranslate | Show local Ollama translations of new messages from a chosen channel or author while you read. | Argon |
 | MetadataScanner | Inspect JPEG, WebP and PNG metadata markers locally and export a flattened PNG copy. | OpenCord |
 | MiniGames | Start a turn-based tic-tac-toe game in a DM from the composer menu. Moves create drafts. | Kittycord |
 | MoreUserTags | Identify webhooks, owners and members with server-wide admin or moderation permissions. | Equicord |
@@ -291,8 +404,11 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | NativeTranslate | Copy a casual translation of a message through your configured Translate provider. | OpenCord |
 | NewUserIndicator | Label authors whose account was created in the past seven days. | TestCord |
 | PdfViewer | Open PDF attachments up to 16 MiB inline with the built-in viewer where supported. | OpenCord |
+| Personify | Preview a draft in a chosen writing style using a local Ollama model. | TestCord |
 | PinIcon | Mark pinned messages below their text. | Equicord |
 | PolishWording | Expand English contractions and polish selected draft text from the composer menu. | Argon |
+| QuickDelete | Review and delete your latest loaded message with Alt+Delete or Ctrl+Shift+Delete. | Endcord |
+| QuickMessages | Capture draft snippets for this conversation and reuse them from the attachment menu this session. | nightcord |
 | ReactionTracker | Track reactions on your messages this session and optionally batch alerts. | TestCord |
 | RealtimeTimestamps | Show exact local send times including seconds. | evencord |
 | ReorderAttachments | Move pending attachments earlier or later from the composer menu. | Endcord |
@@ -301,6 +417,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | RichMagnetLinks | Show a magnet link’s file name as text without opening it. | Equicord |
 | RobloxFilter | Check sends and edits for threats, phishing phrases and personal contact details. | OpenCord |
 | ScamLinkDetector | Flag suspect links locally using the Discord AntiScam domain list downloaded on enable. | Esharq |
+| SendTrail | Search your own new messages from this session with Alt+Shift+T and jump back to them. | Illegalcord |
 | ShowBadgesInChat | Show public Discord profile badges next to message authors. | Equicord |
 | ShowID | Show the author's numeric ID below messages. | evencord |
 | ShowMessageEmbeds | Preview a link locally from its message menu using Discord’s embed lookup. | Equicord |
@@ -339,7 +456,9 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | Plugin | Behavior | Catalog source |
 | --- | --- | --- |
 | AlwaysRight | Align the message composer text to the right. | nightcord |
+| AppleEmojis | Render Unicode emoji in chat using an installed Apple Color Emoji font. Optionally use the local system emoji font as a fallback. | evencord |
 | AutoThemeSwitcher | Schedule two enabled local CSS themes by time or system appearance. Enter the filenames in settings. | TestCord |
+| AutoTranslateTC | Translate HexCord library controls and search labels into Spanish, Russian or Chinese. | Kernixcord |
 | BannersEverywhere | Show a banner thumbnail beside members with cached profile data. | Equicord |
 | BetterActivities | Show activity icons and details in member rows with a configurable display limit. | TestCord |
 | BetterBios | Preserve line breaks and wrap long words in profile bios. | TestCord |
@@ -349,10 +468,12 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | Classify | Expose stable CSS module names through data-hc-class for themes, e.g. [data-hc-class~=messageContent]. | TestCord |
 | CleanerDiscord | Hide Active Now, Quests and server boost prompts independently. | Endcord |
 | ClickSparkles | Show a brief burst on clicks unless reduced motion is enabled. | Endcord |
+| ClientIcon | Use a local PNG for Discord’s browser tab icon. Leaves native launchers and the in-app Home logo alone. | Illegalcord |
 | CollapsibleUI | Collapse side panels until hover or keyboard focus. Alt+Shift+U temporarily expands all panels. | Equicord |
 | CompactCompose | Keep the composer small and fade accessory buttons until focus. | OpenCord |
 | CompactMode | Tighten spacing between chat messages. | nightcord |
 | CursorBuddy | Follow the pointer with a small animal companion. Choose its size, speed and character. | Equicord |
+| CursorMacOS | Use a macOS-style pointer within Discord. Pick a light or dark fill and customize its size. | TestCord |
 | CustomCursor | Use a crosshair over media previews. | Endcord |
 | CustomTimestamps | Customize visible chat timestamp formats in compact and cozy layouts using Moment patterns. | Equicord |
 | CustomUserColors | Assign a local name color from the user menu for chat headers, members and direct messages. | Equicord |
@@ -378,16 +499,20 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | HideSuggestedChannels | Hide the suggested channels section in English clients. | Endcord |
 | KeyboardNavigation | Make keyboard focus easier to follow throughout the app. | Equicord |
 | KittyMotion | Configure transitions for channels, sidebars, settings, modals and popouts with reduced-motion support. | Kittycord |
+| KittyPet | Adopt a wandering desktop companion inside Discord. Pet it to level up and unlock accessories. | Kittycord |
+| KittycordStudio | Create and share color palettes as validated JSON. Adjust roundness, add sparkles and save a gallery of presets. | Kittycord |
 | LazyMessageRender | Keep message actions above neighboring chat rows on hover and focus. | TestCord |
 | Lightcord | Simplify the friends view, member activities, reaction effects, soundboard animation and discovery controls. | nightcord |
 | LiveWallpaper | Use a local photo or muted looping video as a translucent wallpaper. Select a file in settings. | evencord |
 | LivingAccent | Match the HexCord panel accent to playing Spotify album art from Spotify’s image CDN. | TestCord |
 | MacOsButtons | Restyle existing Windows title bar controls as colored circles without replacing the native actions. | TestCord |
+| Maxwell3 | Scatter spinning, dancing cats across the Discord window. Choose their number, size and speed. Respects reduced motion. | TestCord |
 | MentionColors | Distinguish role, user and channel mentions with different accents. | Endcord |
 | ModalFade | Apply a soft blur to the backdrop behind dialogs. | TestCord |
 | Modes | Save named combinations of installed themes and optional appearance plugins, then recall them from the toolbox. | Kittycord |
 | MoreJumboEmoji | Enlarge standalone emoji in chat. | Endcord |
 | MotionBlur | Apply adjustable motion blur while scrolling and switching channels. Respects reduced motion. | Endcord |
+| MusicalThemes | Tint Discord with the dominant color of your current Spotify or YouTube Music cover. Fetches artwork only from the provider. | Argon |
 | NeonGlow | Light up links and avatars on hover. | OpenCord |
 | NoButtons | Individually hide popout, help, boost, apps, emoji, gift, sticker and GIF controls. | TestCord |
 | NoDMWhileStreaming | Hide direct conversations in the sidebar while sharing your screen. Optionally hide group conversations. | evencord |
@@ -453,6 +578,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | CustomFolderIcons | Choose a local PNG for a server folder from its right-click menu. | Equicord |
 | CustomSounds | Replace six classic voice cues with local MP3, WAV or Ogg files. Reset each sound separately. | OpenCord |
 | CustomStatusTimeouts | Adds configurable timeout presets to the status (presence) menu. | Equicord |
+| CustomStream | Use local image slides as public stream previews. Pick a collection and choose a single image, rotation or shuffle. | nightcord |
 | DefaultStatusForever | Make statuses default to last forever | Endcord |
 | DisableCameras | Default your camera to off when joining a call. Check the preview before joining. | Equicord |
 | DisableCompression | Skip automatic WebP conversion for uploaded images. | TestCord |
@@ -460,11 +586,15 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | EmojiOnMouseUp | Sends the emoji you are hovering when you take your mouse button up. | OpenCord |
 | EquiTweaks | Choose camera mirroring, compact role icons, file download buttons and classic notification sounds independently. | Equicord |
 | ExpandedWidgets | Enables setting multiple of the same tags for a game in your profile | Illegalcord |
+| FastGifPicker | Load picker images lazily, pause animated media previews until hover and retry failed images once. | OpenCord |
 | FixFileExtensions | Normalize equivalent JPEG, Ogg and QuickTime filename extensions on upload. | Equicord |
 | FlattenCopyServerInfo | Moves the Copy Server Info submenu items back into the server context menu. | Equicord |
+| ForceRoleColor | Override your own local chat name colors with up to three shades. Optionally limit to direct messages. | TestCord |
+| FreezePresence | Reduce status-driven reordering in the member list while keeping row and channel changes. | OpenCord |
 | GatewayLogger | Batch gateway dispatch names and counts in the developer console without recording payloads. | Illegalcord |
 | HideMutedCategories | Hide muted categories when Hide Muted Channels is active, keeping selections and mentions visible. | TestCord |
 | HomeTyping | Show a typing indicator on Home when someone types in a direct message. | Equicord |
+| IllegalcordEasterEgg | Rotate custom loading screen jokes with optional additions of your own. | Illegalcord |
 | InviteDefaults | Allows you to edit the default values when creating server invites. | Equicord |
 | MessageLinkTooltip | Preview cached message links, replies and forwards on hover. | Equicord |
 | MoreGuildDiscoveryCategories | Show all available server discovery categories in Discord’s sidebar. | TestCord |

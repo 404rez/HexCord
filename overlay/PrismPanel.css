@@ -129,3 +129,11 @@
 .pd-preferences{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:6px 0 12px}
 .pd-preferences .pd-picker{width:min(180px,100%)}
 .pd-preferences .pd-trigger{width:100%}
+.pd-origin,.pd-disclosure{display:none;font:500 12px/1.5 system-ui;color:var(--pd-soft);margin-top:8px}
+[data-hc-origins="all"] .pd-origin,
+[data-hc-origins="two"] .pd-origin:is([data-origin="TestCord"],[data-origin="nightcord"]),
+[data-hc-warnings] .pd-disclosure{display:block}
+.pd-shortcuts{display:none;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+[data-hc-shortcuts] .pd-shortcuts{display:flex}
+.pd-shortcuts button{background:var(--pd-panel);color:var(--pd-soft);padding:8px 12px;border:1px solid var(--pd-border);border-radius:8px;cursor:pointer}
+.pd-shortcuts button:hover,.pd-shortcuts button:focus-visible{background:var(--pd-hover);color:var(--pd-accent)}

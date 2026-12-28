@@ -8,7 +8,7 @@ import shutil
 import sys
 import tempfile
 
-from adapters import generate, HERE, OVERLAY
+from adapters import generate, HERE, OVERLAY, family_plugins
 
 PINS = json.loads((OVERLAY / "host.json").read_text())
 NAMES = re.compile(r"""definePlugin\(\s*\{\s*["']?name["']?\s*:\s*["'`]([^"'`]+)["'`]""")
@@ -97,6 +97,7 @@ def stage(base):
     with tempfile.TemporaryDirectory() as work:
         staging = Path(work)
         groups = generate(staging)
+        origins = {name: repo for name, (_, _, repo) in family_plugins().items()}
         stock = check_plugins([src/"plugins"])
         combined = check_plugins([src/"plugins",staging/"userplugins"])
         if len(stock)!=189 or len(combined)-len(stock)!=len(groups):
@@ -112,12 +113,12 @@ def stage(base):
             file = "PrismPanel."+ext
             if (base/tab/file).exists():
                 raise FileExistsError(file)
-            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("/* PD_CATALOG */ []",json.dumps(catalog)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
+            files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_ORIGINS */ {}",json.dumps(origins)).replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("/* PD_CATALOG */ []",json.dumps(catalog)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
         path = "src/plugins/_core/settings.tsx"
         files[path] = files[path].replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "HexCord"')
                        .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
-                       .replace('Vencord $', 'HexCord 1.1 $')
+                       .replace('Vencord $', 'HexCord 1.2 $')
                        .replace('the Vencord settings', 'the HexCord settings')
                        .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
         tabdir = "src/components/settings/tabs/vencord/"

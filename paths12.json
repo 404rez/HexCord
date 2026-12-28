@@ -1,0 +1,142 @@
+{
+  "MoveToMe": [
+    "Local",
+    "Move a member to your current voice channel after confirmation and permission checks.",
+    "Kittycord"
+  ],
+  "RandomNick": [
+    "Local",
+    "Preview and apply a random nickname on a selected server. Choose a length and alphabet.",
+    "TestCord"
+  ],
+  "PunishmentCommands": [
+    "Local",
+    "Prepare a moderation bot command with a member, duration and reason in your current channel draft.",
+    "TestCord"
+  ],
+  "MuteUnmuteServers": [
+    "Local",
+    "Review server mute states and mute or unmute selected servers together.",
+    "TestCord"
+  ],
+  "PinToVoiceChannel": [
+    "Local",
+    "Pin a voice channel and get a return shortcut on a move or disconnect. Joining requires a click.",
+    "TestCord"
+  ],
+  "StaffDetector": [
+    "Local",
+    "Announce server owners, administrators and moderators entering or leaving your active call.",
+    "evencord"
+  ],
+  "NotifyUserChanges": [
+    "Local",
+    "Choose friends to receive local alerts for status changes and moves between visible voice rooms this session.",
+    "evencord"
+  ],
+  "ClientSideBlock": [
+    "Local",
+    "Hide selected accounts in chat, member rows and the DM sidebar on this client. Manage the list in settings.",
+    "Equicord"
+  ],
+  "LastSeen": [
+    "Local",
+    "Show the latest interaction observed from a friend this session in their context menu.",
+    "nightcord"
+  ],
+  "PrevNames": [
+    "Local",
+    "Review previous usernames and display names observed for friends during this session.",
+    "nightcord"
+  ],
+  "SaveThem": [
+    "Local",
+    "Save a reason and a local snapshot of a contact's cached profile from the user menu. Browse or remove saved contacts in settings.",
+    "nightcord"
+  ],
+  "NameStyleChanger": [
+    "Local",
+    "Style your own chat and member display name locally with typefaces, colors and effects.",
+    "TestCord"
+  ],
+  "ProfileSets": [
+    "Local",
+    "Create named bio and pronoun presets, edit them locally and confirm a combined profile update.",
+    "Equicord"
+  ],
+  "ClearActivityHistory": [
+    "Local",
+    "Load your activity history on demand and confirm removal of individual activity entries.",
+    "nightcord"
+  ],
+  "HopOn": [
+    "Local",
+    "Offer a configured HTTPS link when a friend sends a matching phrase in your current channel.",
+    "Equicord"
+  ],
+  "Onboarding": [
+    "Local",
+    "Choose a starter pack and review each plugin before enabling selected features.",
+    "Kittycord"
+  ],
+  "KittycordMenu": [
+    "Local",
+    "Open HexCord settings, favorite plugin panels and active toolbox actions directly from the chat bar.",
+    "Kittycord"
+  ],
+  "ProfileDrawing": [
+    "Local",
+    "Sketch on a local card of your profile using adjustable brushes. Undo, clear or save a PNG.",
+    "nightcord"
+  ],
+  "InviteFriend": [
+    "Local",
+    "Create a personalized HexCord invitation card and open Discord's upload preview in your current DM.",
+    "Kittycord"
+  ],
+  "ExportDM": [
+    "Local",
+    "Filter loaded direct messages by sender or text and save an offline transcript as plain text, HTML or CSV.",
+    "OpenCord"
+  ],
+  "Ghosted": [
+    "Local",
+    "See a ghost counter for unanswered DMs in the server rail. Open a conversation or dismiss reminders individually.",
+    "Equicord"
+  ],
+  "AntiSnitch": [
+    "Local",
+    "Choose friends for typing alerts in your current channel, with optional sound and a per-person cooldown.",
+    "Endcord"
+  ],
+  "IllegalcordTutorial": [
+    "Local",
+    "Take a guided HexCord tour on first enable. Reopen or reset the guide from the toolbox.",
+    "Illegalcord"
+  ],
+  "EventLogs": [
+    "Local",
+    "Review a searchable session log of your friend, server, voice and own message changes without saving message content.",
+    "TestCord"
+  ],
+  "DmReadReceipt": [
+    "Local",
+    "Mark your DMs when the recipient types or posts later. These are activity hints, never proof of a read.",
+    "Kernixcord"
+  ],
+  "AntiGroup": [
+    "Local",
+    "Review unexpected new group DMs from a local notification. Keep or explicitly confirm leaving the group.",
+    "Kernixcord"
+  ],
+  "ShowOff": [
+    "Local",
+    "Preview and export a PNG of your own avatar, styled display name and local badge.",
+    "Kittycord"
+  ],
+  "CommunityHub": [
+    "Local",
+    "Browse HexCord project updates on request, save favorites and explore featured theme tools.",
+    "Kittycord"
+  ]
+}

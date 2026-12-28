@@ -1,0 +1,2 @@
+[id^="chat-messages-"]:has(.hc-masked-text) [id^="message-content-"] { display: none !important; }
+.hc-masked-text { white-space: pre-wrap; overflow-wrap: anywhere; color: var(--text-normal); }
