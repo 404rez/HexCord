@@ -1,8 +1,10 @@
 # Community plugins
 
-Open HexCord → Plugins → Community plugins. The installable list contains 52 adapted plugins, eight styles and 22 dark-mode color palettes by independent authors. The underlying third-party files are downloaded only when requested. Community packages are separate from the built-in plugin count.
+Open HexCord → Plugins → Community plugins. The installable list contains 83 adapted plugins, eight styles and 22 dark-mode color palettes by independent authors. The underlying third-party files are downloaded only when requested. Community packages are separate from the built-in plugin count.
 
 ![Selecting a batch in the offline preview](community.png)
+
+Filter by **New in 1.9** to review [ten menu actions](action19.md), [nine text tools](text19.md) and [twelve interface utilities](interface19.md) together. Wikipedia and Urban Dictionary receive selected text only when you request a lookup. UploadFromLinks opens Discord’s review prompt for compatible Discord media links.
 
 Use **New in 1.8** for [five menu actions](action18.md), [twelve text tools](text18.md) and [five interface tools](interface18.md). All 22 are optional. No new palettes were added.
 
@@ -32,7 +34,7 @@ See the [adapter license notices](COMMUNITY-LICENSES.md). The original repositor
 
 ## Directory
 
-The [directory snapshot](overlay/logic/directory.json) contains 3,136 separate public GitHub repository paths. Searches included Vencord, Equicord, BetterDiscord, Powercord, Replugged, Aliucord and mobile plugin ecosystems. Results are filtered by public visibility, repository name and known catalog names. Labels reflect discovery queries. Searches run locally. For 299 projects, the [index](overlay/logic/members17.json) also includes 684 distinct case-insensitive names extracted from plugin declarations and metadata. They are search terms, not additional packages. Opening a link visits GitHub.
+The [directory snapshot](overlay/logic/directory.json) contains 3,105 separate public GitHub repository paths. Searches included Vencord, Equicord, BetterDiscord, Powercord, Replugged, Aliucord and mobile plugin ecosystems. Results are filtered by public visibility, repository name and known catalog names. Labels reflect discovery queries. Searches run locally. For 294 projects, the [index](overlay/logic/members17.json) also includes 674 distinct case-insensitive names extracted from plugin declarations and metadata. They are search terms, not additional packages. Opening a link visits GitHub.
 
 The directory includes collections and potentially unrelated, overlapping, unsafe or obsolete projects. It is not a count of compatible packages. The requested 4,000 distinct additional plugins have not been established. Directory links cannot be bulk installed. New installable packages require a reviewed source revision, compatibility adapter and tests.
 

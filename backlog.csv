@@ -56,7 +56,6 @@ clearmymessages,excluded,1,1,contextMenus network,User-menu shortcut triggers bu
 clientsidebadges,overlap,3,3,,Merged extra local badge slots into CustomBadges. Official account credential and staff insignia simulations are omitted.
 closegroup,excluded,1,1,contextMenus dependencies,Expels every other participant in an owned group.
 contextlarp,excluded,1,1,contextMenus,Fabricates violent roleplay actions and misleading system reports.
-copyprofileid,overlap,1,1,sensitive,CopyUserURLs and Discord's copy ID action cover lookup. An extra popout button needs a separate patch.
 createtheme,overlap,1,1,native network storage,Use ThemeCreator for this workflow. A second implementation would duplicate the existing control.
 customjs,code loading,1,1,,code loading
 customprofile,excluded,5,5,dependencies network patches sensitive storage,All variants intertwine identity or entitlement overrides with profile display. MyBadges covers personal artwork separately.
@@ -75,7 +74,7 @@ donotleak,overlap,1,1,,Merged automatic local concealment during your own stream
 dontcontrolme,excluded,1,1,contextMenus flux,Pins the caller by reversing transfers and can undo server mutes.
 dontlimitme,bulk automation,6,4,patches,bulk automation
 doublecall,unsupported,1,1,native sensitive,The archived second gateway session reads account credentials. Neither the pinned voice engine nor isolated web windows support concurrent voice channels.
-doubleclickedit,overlap,1,1,,Pinned MessageClickActions already supports double-click editing. A second listener would trigger duplicate edits.
+doubleclickedit,overlap,1,1,,OpenCord installs a second double-click handler for editing your own message. Enable the double-click edit option in MessageClickActions instead.
 dxtokenimporter,credentials,1,1,commands contextMenus flux native sensitive storage,credentials
 e2eeprivatechat,deferred,1,1,commands contextMenus dependencies flux native network sensitive storage,SimpleX and Cwtch require separate backend processes and audited session management. QxChat only supports the QxChat web app.
 endcordtoolbox,overlap,1,1,network patches storage,Merged favorite filtering and searchable toolbox actions into PluginManager. Shares the existing action registry.
@@ -129,7 +128,6 @@ ghostclient,excluded,4,4,commands dependencies flux native network patches sensi
 ghostinstaller,excluded,1,1,native network,Installs or conceals another modification.
 ghostselfbot,bulk automation,4,3,commands native sensitive,bulk automation
 ghosttyping,bulk automation,2,2,commands contextMenus dependencies flux native storage,bulk automation
-gifcaptioner,overlap,2,2,native network patches,Use GifMaker for this workflow. A second implementation would duplicate the existing control.
 gifspammer,bulk automation,2,2,commands,bulk automation
 gimmeallpermissions,access or entitlement,1,1,contextMenus,access or entitlement
 golivebypass,access or entitlement,1,1,commands flux native patches sensitive storage,access or entitlement
@@ -147,7 +145,7 @@ idlepage,overlap,2,2,commands flux patches,Merged solid color and custom caption
 ignoreterms,excluded,3,3,patches,Overrides platform limits or required consent.
 illegalcorddynamicisland,overlap,2,2,dependencies native network sensitive,DynamicIslande covers the floating call and stream panel. External music bridges are deferred.
 illegalmessagelogger,excluded,1,1,commands contextMenus dependencies flux patches,Persists deleted messages and searchable edit history outside normal retention.
-imagesearch,overlap,1,1,contextMenus,Use ReverseImageSearch for this workflow. A second implementation would duplicate the existing control.
+imagesearch,overlap,1,1,contextMenus,"OpenCord adds four reverse image engines to context menus. ReverseImageSearch already supplies the workflow, including Yandex, SauceNAO and TinEye."
 impersonate,excluded,2,2,commands dependencies,Attributes fabricated messages to another person.
 importmultitokens,credentials,2,2,,credentials
 infinitering,excluded,1,1,contextMenus dependencies,Repeats outgoing call rings until stopped.
@@ -179,7 +177,7 @@ messagepurger,excluded,1,1,dependencies,Runs unattended multi-message deletion e
 messagesscrapper,bulk automation,2,2,dependencies network,bulk automation
 mimictroll,excluded,2,2,,Copies and posts another user’s messages without individual review.
 morealts,excluded,3,3,patches,Changes account limits or handles account session secrets.
-morereact,overlap,2,2,patches,Use MoreQuickReactions for this workflow. A second implementation would duplicate the existing control.
+morereact,overlap,2,2,patches,"Both archived implementations patch the number of suggested hover reactions. MoreQuickReactions already sets this limit, avoiding two competing patches."
 mullvaddns,deferred,2,2,native network,Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions.
 mullvaddnslighterver,deferred,1,1,network,Merged additional Mullvad filtering profiles in CustomDNS. One system resolver applies to the app without per-domain exceptions.
 multiserverautoban,excluded,2,2,contextMenus,Executes unattended bans across several servers.
@@ -258,7 +256,6 @@ streampreviewcapture,excluded,1,1,contextMenus flux native network sensitive sto
 summarizeai,overlap,3,3,commands dependencies network sensitive,Use AISummarizer for this workflow. A second implementation would duplicate the existing control.
 surveillance,excluded,6,6,contextMenus dependencies flux sensitive storage,Aggregates targeted user and server activity into persistent monitoring logs.
 systemmessagespoofer,excluded,2,2,commands dependencies,"Forges Discord system, gift and verified account messages."
-talkinreverse,overlap,11,4,dependencies,ReverseText already reverses graphemes on request. Automatic reversal conflicts with existing composer transforms.
 tempmail,excluded,4,4,dependencies native network sensitive storage,"Moves unrelated credentials, second factors or mail into the client."
 tenorgifsearch,unsupported,2,1,network patches,The two matching versions rely on another client’s Tenor credential. Tenor stopped accepting new API clients in January 2026. GifSources searches Discord’s own provider.
 testcordcosmetics,overlap,1,1,patches,Merged the second color setting into CustomUserColors for local gradients. No TestCord profile service required.

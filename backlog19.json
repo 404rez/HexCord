@@ -1,0 +1,17 @@
+{
+  "CopyProfileId": [
+    "Local",
+    "Copy a numeric user ID with the ID button in the profile badge row.",
+    "nightcord"
+  ],
+  "TalkInReverse": [
+    "Chat",
+    "Toggle automatic grapheme reversal for plain messages in this channel from the composer. Changing channels resets it.",
+    "Equicord"
+  ],
+  "GifCaptioner": [
+    "Patch",
+    "Open CC in the GIF picker to caption and save up to 90 frames of a compatible image or video preview locally.",
+    "TestCord"
+  ]
+}

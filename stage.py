@@ -30,8 +30,7 @@ def check_plugins(folders):
                 key = normalized(name)
                 key = aliases.get(key,key)
                 # Same action, different names in separate forks.
-                key = {"copyprofileid":"copyuserurls", "talkinreverse":"reversetext",
-                       "doubleclickedit":"messageclickactions"}.get(key,key)
+                key = {"doubleclickedit":"messageclickactions"}.get(key,key)
                 if not key or key in seen:
                     raise ValueError(f"Duplicate or invalid ID {name} in {path} and {seen.get(key)}")
                 seen[key] = path
@@ -123,7 +122,7 @@ def stage(base):
         files[path] = files[path].replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "HexCord"')
                        .replace('panelTitle: "Vencord ', 'panelTitle: "HexCord ')
-                       .replace('Vencord $', 'HexCord 1.8 $')
+                       .replace('Vencord $', 'HexCord 1.9 $')
                        .replace('the Vencord settings', 'the HexCord settings')
                        .replace('Vencord info (Vencord,', 'HexCord info (HexCord,'))
         files[path] = ('import { startCommunity, stopCommunity } from "../../prismdock/community";\n' +

@@ -133,6 +133,12 @@ Of the previous 2,898 source repositories, 34 now supply 48 additional installab
 
 ## 1.8 compatibility review
 
-Three [local adaptations](backlog18.md) bring coverage to 869 groups. Of the [298 remaining groups](backlog.csv), 195 are excluded, 91 overlap, five are deferred, six are unsupported and one lacks an implementation. The [reassessment](backlog18.review.json) documents four exclusions.
+Three [local adaptations](backlog18.md) bring coverage to 869 groups. Of the [298 remaining groups](https://github.com/404rez/PrismDock/blob/d259ed8/backlog.csv), 195 are excluded, 91 overlap, five are deferred, six are unsupported and one lacks an implementation. The [reassessment](backlog18.review.json) documents four exclusions.
 
 Fifteen repositories from the previous directory now supply 22 optional downloads with pinned revisions. The 3,136 remaining repositories are search leads. A repository can contain multiple plugins. Community downloads do not count towards built-in coverage.
+
+## 1.9 compatibility review
+
+[Three ports](backlog19.md) add separate controls missing from overlapping implementations. [Three further reviews](backlog19.review.json) confirm existing functionality. Of [295 remaining groups](backlog.csv), 195 are excluded, 88 overlap, five are deferred, six are unsupported and one lacks an implementation. The 872 groups in source include 168 upstream and 704 HexCord additions.
+
+31 repositories moved from Directory into Browse as optional community packages. Of the 3,105 remaining repository leads, 294 also have searchable member names. They cannot be assumed compatible. HideVoiceVibes depends on an experimental hangout module with no verified match in the pinned host. UnmirrorSelfVideo and WordCount duplicate functionality already in EquiTweaks and WordCount.

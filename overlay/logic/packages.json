@@ -664,5 +664,284 @@
     "sha": "c775f884a228f51c5c8f75edac5ea78b55b0c342e921f0ac75385bc1e62e411f",
     "license": "GPL-3.0-or-later",
     "generation": 18
+  },
+  {
+    "name": "ShowMyTime",
+    "description": "Copy a timestamp in any of seven formats from a selected local date or the current time.",
+    "kind": "Action",
+    "path": "Arthurdevon/showMyTime-vencord-plugin/85d4546f86d4edf4b20f840f562ab6eaf925aafd/src/plugins/showMyTime/index.tsx",
+    "sha": "689fc4b61ba92480bfd29e22adf87ab85d91995f431dbb7915538d04ee035a74",
+    "license": "GPL-3.0-only",
+    "generation": 19
+  },
+  {
+    "name": "Pyramid",
+    "description": "Preview or copy an ASCII pyramid. Select a height between 1 and 40 or use the default.",
+    "kind": "Action",
+    "path": "kevinle3212/powercord-pyramid/7dfbbbaee822366a09a83bebe3afd27b84bd48fc/index.js",
+    "sha": "24c233e136e3628d11b847a69cb2b79fe16927d94354ff7b17c156e33fec9cd1",
+    "license": "MIT",
+    "generation": 19
+  },
+  {
+    "name": "XkcdFetcher",
+    "description": "Open the latest, random or selected numbered comic on xkcd.com.",
+    "kind": "Action",
+    "path": "InfectedGriffon/vencord-xkcd-fetcher/af8d856545b58bdc4082ab86be1d35511cb2d906/index.ts",
+    "sha": "49d146b9f15dd63798a4f83661cb7d349ff67728c558afb9ce21b4524574d9b8",
+    "license": "MIT",
+    "generation": 19
+  },
+  {
+    "name": "UrbanDictionary",
+    "description": "Send selected text to Urban Dictionary on request for an inline slang definition and example.",
+    "kind": "Action",
+    "path": "YliasR/mystics-plugins/9d0ee76b518df803aecf9bf58c3f8e2bc27bc528/plugins/urbanDictionary/sunbird/urban-dictionary.js",
+    "sha": "afedcc32dcc4c7e7101eb859dab7afe9ffc0a28585ffc902d9439f038d8d019a",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "WikiSearch",
+    "description": "Look up selected text on English Wikipedia and preview article summaries locally.",
+    "kind": "Action",
+    "path": "KrstlSkll69/wikiSearch/457762d5ced4fd58cd145a1e3b38dc70cec35460/index.tsx",
+    "sha": "0b7804f606de5700cf04a3660895251dc0d0ee098ae7a89bcae13fb63f7125d4",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "SharePlugins",
+    "description": "Select all or part of a community package name and copy its source link for sharing.",
+    "kind": "Action",
+    "path": "qwerty-mods/share-plugins/39b4a8f78db2a59c9dc2de2372b44c5b86f78795/index.js",
+    "sha": "9d6914a8ac82012bc766d3cb6b18133d8ba4d92112b010f21bbee2e8905f58f3",
+    "license": "MIT",
+    "generation": 19
+  },
+  {
+    "name": "YoutubeDescription",
+    "description": "Preview the first 50 characters or full cached YouTube descriptions under a message.",
+    "kind": "Action",
+    "path": "KeiraOMG0/youtubeDescription/230c4e38b99d142d06798355b753771b118bee05/index.tsx",
+    "sha": "6c476bc9600de56055b3111ac892416c6057969ddcdd9fe50688588c2c99cd6e",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "SaveEmojiSource",
+    "description": "Save custom emoji from a message as PNG or animated GIF from Discord's CDN.",
+    "kind": "Action",
+    "path": "ia74/save-emoji-source/0a8aedfae97269b8ba7ccddd1e52968b60f076ea/src/index.tsx",
+    "sha": "2e61bdd54fb1e26453ff4c4dd843a3d13fd89f4db1e3f5488260befe9f937b65",
+    "license": "GPL-3.0-only",
+    "generation": 19
+  },
+  {
+    "name": "UploadFromLinks",
+    "description": "Stage a Discord CDN media link in the current channel's upload prompt for review.",
+    "kind": "Action",
+    "path": "Juby210/upload-from-links/bf98dc42511a0e053037acc23a9a938273137cc1/index.js",
+    "sha": "7d553aa1f56dbdc5ae078d9d51a9b1a4eff9a508a3515d42c9723d7105a6bffb",
+    "license": "MIT",
+    "generation": 19
+  },
+  {
+    "name": "SocialEmbedFixer",
+    "description": "Convert existing X and Instagram mirror links back to originals or switch providers in the clipboard.",
+    "kind": "Action",
+    "path": "brainage04/SocialEmbedFixer/90d31be0af42e3ae497771308c9ef35d9e03cb9c/common/embedUrls.ts",
+    "sha": "a49faf0d31303620279e5f81872da7f04475d321b3e8b390463737bb4b47aeb3",
+    "license": "MIT",
+    "generation": 19
+  },
+  {
+    "name": "FlipText",
+    "description": "Turn text upside down with bidirectional glyphs, preserving links and mentions.",
+    "kind": "Text",
+    "path": "ProbablyComputingSquid/reverse-text-vencord-plugin/b07633409465ba96a4c8a65483f4610f8456f4fe/flipText.tsx",
+    "sha": "a901f25a8c01eaf2d735b74ee4d8ffc9e250d827bb9a55aa87bf5971c96dae0a",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "WrittenNumbers",
+    "description": "Spell out numbers and decimals in English locally. Supports n42;; and N42;;.",
+    "kind": "Text",
+    "path": "Kyza/vendetta-plugins/22f165eb53eec1bb90dc5d5261bf1cb28557adca/plugins/written-numbers/src/patches/sendMessage.ts",
+    "sha": "c7011e8d1a5eacb90861b7f12c3d77d6549bfba67b3a79e71acfa4c2a662a297",
+    "license": "Unlicense",
+    "generation": 19
+  },
+  {
+    "name": "StupidText",
+    "description": "Add playful stutters, trailing pauses and escaped tildes to a message.",
+    "kind": "Text",
+    "path": "Jiuuc/VC-StupidText/a358157bc0257c50d03fda10448718304e64e6d3/index.ts",
+    "sha": "194b54ece7e7e443669a17f867eb7ae0ecca096d48a0952e61060d77321b87e0",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "SpeakSoftly",
+    "description": "Apply Discord subtext to nonempty lines while preserving fenced code.",
+    "kind": "Text",
+    "path": "LaykaKiro/SpeakSoftly/480c5a9df335750a3542a8f7aee5e75d3c54ad80/src/userplugins/SpeakSoftly/index.tsx",
+    "sha": "55c5ed686d556628643d895a71240fe1458cc7e214b56fe9e63c02f7c9bf3be3",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "Decap",
+    "description": "Lowercase title-case words while preserving acronyms, URLs and inline code.",
+    "kind": "Text",
+    "path": "Vendicated/its-called-vendetta-cause-its-owned-by-ven-plugins/33fea50e0bbb17a5120cea7ee206a02bc9378b49/plugins/Decap/src/decap.ts",
+    "sha": "1194271718500c2e8b5b9a193785405833cff4d0cd7f014c96c52fe43faf4883",
+    "license": "BSD-3-Clause",
+    "generation": 19
+  },
+  {
+    "name": "AttributedQuoter",
+    "description": "Copy a multiline Discord block quote with author attribution.",
+    "kind": "Text",
+    "path": "zerobun0/sunbird-plugins/909fccabb3d89a53799a85c6590b5dcef2c806d2/plugins/quoter.js",
+    "sha": "eb5186bb40f574d29b6987475869d0c46d201fedf19d7f44a565693df9f6adb7",
+    "license": "GPL-3.0-only",
+    "generation": 19
+  },
+  {
+    "name": "ChangeDiscordLink",
+    "description": "Convert Discord channel and message links to Canary or PTB URLs.",
+    "kind": "Text",
+    "path": "jqms/enmity-plugins/28d2b1cbba1478f237d10a0d7d7360cbfd89d5c1/ChangeDiscordLink/src/index.tsx",
+    "sha": "1011edda2d3db060900360edbf02101e8e109367afde117c9406529aaca234d9",
+    "license": "GPL-3.0-only",
+    "generation": 19
+  },
+  {
+    "name": "Meow",
+    "description": "Choose a random cat or dog sound for a response and copy it locally.",
+    "kind": "Text",
+    "path": "lare354/moonlight-plugins/c73e7b07f9670e11c944d399ec59fb9aa891cb8f/src/meow/webpackModules/entrypoint.tsx",
+    "sha": "f9062471694b03d403dbfdee5fdad86b81c1e9a272524f259a41b09c5273d01f",
+    "license": "GPL-3.0-only",
+    "generation": 19
+  },
+  {
+    "name": "SmartCapitalization",
+    "description": "Capitalize sentences and lines with optional line-ending periods, preserving code, commands and web links.",
+    "kind": "Text",
+    "path": "dimabreus/SmartCapitalization/431b5911b20256440411c5b48647712a0488f020/index.ts",
+    "sha": "4c32f74447b1198d4fb1b74115e338189e57bad3eafa1d6f798d38642e3e15c7",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "ShowMeYourTime",
+    "description": "Set a UTC offset from the user menu to see that person's local time under messages. Hidden in streamer mode.",
+    "kind": "Interface",
+    "path": "ih8js-git/showMeYourTime/7d5b742b6eab4aa72bfa2874f758e6d77704fe4e/index.tsx",
+    "sha": "226b3c5e7f6feb75a391acf0b741fe029eace8915bec7c426d8cfd704e75d195",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "HideFriendActivity",
+    "description": "Hide or restore a selected person's game activity through the user menu on this device.",
+    "kind": "Interface",
+    "path": "Lamanitos01/vc-hideFriendActivity/38c2de60e469cc5f51888368d2c110a8420be066/index.tsx",
+    "sha": "9f838051d50467535072f2a5be4c9fb7d803e5a74b57545ead9554e28c80d3c5",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "CallTimeRange",
+    "description": "Show exact local start and end times on completed calls.",
+    "kind": "Interface",
+    "path": "agustinfuentes1/CallTimeRange/4cba36f02b34ca53b8b03232da09e179b2bc7dc5/index.ts",
+    "sha": "6b1f866cfc3e6c326652a6070ae8e0d97b932c9876a2910d6bad45682890765e",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "SingleTitleBar",
+    "description": "Hide the redundant application bar when using a system title bar. Keeps Windows window controls visible.",
+    "kind": "Interface",
+    "path": "ccccri/single-title-bar/e01899689a077443556cf45cc25c67daa184c579/index.ts",
+    "sha": "b248e3bc6caa03cd1877e5294368fd3baba7ac0a987b677598c8a10c35b19247",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "QuoteOnStartup",
+    "description": "Show one random quotation when this package starts.",
+    "kind": "Interface",
+    "path": "lumauser/QuoteonStartup/a5663803183f6cf9996ea07a4e009c044b54dc03/QuoteonStartup.plugin.js",
+    "sha": "f14017604b24d0146e4e80467a9de2072f5a0c67164985c9fa8f2fbb3b6dc103",
+    "license": "Apache-2.0",
+    "generation": 19
+  },
+  {
+    "name": "NotificationPrompter",
+    "description": "Warn on entering a server with all-message notifications enabled.",
+    "kind": "Interface",
+    "path": "onesketchyguy/NotificationPrompter/b51b693c889de37391072c20393a5f8a9636ed4f/NotificationPrompt.plugin.js",
+    "sha": "dd78f238085192ddbf8175e2d8cea673402c05397819edb1315cd1cb17c7bede",
+    "license": "Unlicense",
+    "generation": 19
+  },
+  {
+    "name": "RemoveEvents",
+    "description": "Hide the Events shortcut in server channel lists.",
+    "kind": "Interface",
+    "path": "Ruil21/RemoveEventsButtonDiscord/37427cf4b4018c4473a95da25f6807e4b37e3d9b/RemoveEvents.plugin.js",
+    "sha": "4b3d20853f2f6d8606aa0000f514b547b9c7962b4769046e64f56a8ef9621dac",
+    "license": "GPL-3.0",
+    "generation": 19
+  },
+  {
+    "name": "MinimizeServerSidebar",
+    "description": "Collapse the server rail until hovered or keyboard focused.",
+    "kind": "Interface",
+    "path": "Tegze/MinimizeServerSidebar/160142dcd3b4959e7adba818c43b810e603d409a/MinimizeServerSidebar.plugin.js",
+    "sha": "d468aeaac3da14039d67ade829dd781c6bfa11408c6d26ea796d63032a2498bc",
+    "license": "MIT",
+    "generation": 19
+  },
+  {
+    "name": "EasierSilentMessages",
+    "description": "Continue a silent conversation by putting @silent into the next empty composer in this channel.",
+    "kind": "Interface",
+    "path": "FireySnowman/easierSilentMessages/3f6745c347744e7387a44e38e2521ecf6eb4547a/index.ts",
+    "sha": "63a98dfb8fc2519f9ee8333385afc6310245aa43821588a119d70736b9e8b490",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "SaySomethingCute",
+    "description": "Change the empty chat prompt to Send something cute while preserving its accessible label.",
+    "kind": "Interface",
+    "path": "ih8js-git/sendSomethingCute/ebcd8326a18057f818a805a98212e2513793472e/index.ts",
+    "sha": "5f6550db179c4b06bcd49a501d0465bf32a28a4a420a9d00a00311236f67ff76",
+    "license": "GPL-3.0-or-later",
+    "generation": 19
+  },
+  {
+    "name": "BetterPictureInPicture",
+    "description": "Resize Discord's floating call video with the wheel. Double-click while holding Alt to reset.",
+    "kind": "Interface",
+    "path": "nik9play/BetterDiscordPlugins/c4fe59d88d319caa43fcaf0bd12b170788463220/Plugins/BetterPictureInPicture/index.js",
+    "sha": "6aea2ae6e93b0aa5e81da8fdb0c49012f463e905e653971f29301ce0fa3cf4bd",
+    "license": "MIT",
+    "generation": 19
+  },
+  {
+    "name": "MuteLocally",
+    "description": "Toggle a local server mute through its menu. Only affects consumers of the client mute store.",
+    "kind": "Interface",
+    "path": "dededed1024/BetterDiscordPlugins/8642effbe5d349d24356f3a670f03f6ba9a891cd/Plugins/MuteLocally/MuteLocally.plugin.js",
+    "sha": "20bb48e275e80b35fd98167f998b35294acbce0185e6b59d9160e409d0075449",
+    "license": "MIT",
+    "generation": 19
   }
 ]

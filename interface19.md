@@ -1,0 +1,22 @@
+# Interface utilities for 1.9
+
+[Local handlers](overlay/logic/interface19.tsx) take specific labels, settings and numeric constants from verified files. No downloaded code executes. Disable each tool to release its handlers. Three per-account settings (time offsets, local mutes and hidden activities) persist locally across disable and re-enable.
+
+- [ShowMeYourTime](https://github.com/ih8js-git/showMeYourTime/blob/7d5b742b6eab4aa72bfa2874f758e6d77704fe4e/index.tsx) by ih8js-git (GPL-3.0-or-later) — Set a UTC offset from the user menu to see that person's local time under messages. Hidden in streamer mode.
+- [HideFriendActivity](https://github.com/Lamanitos01/vc-hideFriendActivity/blob/38c2de60e469cc5f51888368d2c110a8420be066/index.tsx) by Lamanitos01 (GPL-3.0-or-later) — Hide or restore a selected person's game activity through the user menu on this device.
+- [CallTimeRange](https://github.com/agustinfuentes1/CallTimeRange/blob/4cba36f02b34ca53b8b03232da09e179b2bc7dc5/index.ts) by agustinfuentes1 (GPL-3.0-or-later) — Show exact local start and end times on completed calls.
+- [SingleTitleBar](https://github.com/ccccri/single-title-bar/blob/e01899689a077443556cf45cc25c67daa184c579/index.ts) by ccccri (GPL-3.0-or-later) — Hide the redundant application bar when using a system title bar. Keeps Windows window controls visible.
+- [QuoteOnStartup](https://github.com/lumauser/QuoteonStartup/blob/a5663803183f6cf9996ea07a4e009c044b54dc03/QuoteonStartup.plugin.js) by lumauser (Apache-2.0) — Show one random quotation when this package starts.
+- [NotificationPrompter](https://github.com/onesketchyguy/NotificationPrompter/blob/b51b693c889de37391072c20393a5f8a9636ed4f/NotificationPrompt.plugin.js) by onesketchyguy (Unlicense) — Warn on entering a server with all-message notifications enabled.
+- [RemoveEvents](https://github.com/Ruil21/RemoveEventsButtonDiscord/blob/37427cf4b4018c4473a95da25f6807e4b37e3d9b/RemoveEvents.plugin.js) by Ruil21 (GPL-3.0) — Hide the Events shortcut in server channel lists.
+- [MinimizeServerSidebar](https://github.com/Tegze/MinimizeServerSidebar/blob/160142dcd3b4959e7adba818c43b810e603d409a/MinimizeServerSidebar.plugin.js) by Tegze (MIT) — Collapse the server rail until hovered or keyboard focused.
+- [EasierSilentMessages](https://github.com/FireySnowman/easierSilentMessages/blob/3f6745c347744e7387a44e38e2521ecf6eb4547a/index.ts) by FireySnowman (GPL-3.0-or-later) — Continue a silent conversation by putting @silent into the next empty composer in this channel.
+- [SaySomethingCute](https://github.com/ih8js-git/sendSomethingCute/blob/ebcd8326a18057f818a805a98212e2513793472e/index.ts) by ih8js-git (GPL-3.0-or-later) — Change the empty chat prompt to Send something cute while preserving its accessible label.
+- [BetterPictureInPicture](https://github.com/nik9play/BetterDiscordPlugins/blob/c4fe59d88d319caa43fcaf0bd12b170788463220/Plugins/BetterPictureInPicture/index.js) by nik9play (MIT) — Resize Discord's floating call video with the wheel. Double-click while holding Alt to reset.
+- [MuteLocally](https://github.com/dededed1024/BetterDiscordPlugins/blob/8642effbe5d349d24356f3a670f03f6ba9a891cd/Plugins/MuteLocally/MuteLocally.plugin.js) by dededed1024 (MIT) — Toggle a local server mute through its menu. Only affects consumers of the client mute store.
+
+ShowMeYourTime uses fixed UTC offsets and a 24-hour clock updated once a minute. Choose the hour and minute offset from a user menu. Existing messages may need to remount after enabling either inline utility. CallTimeRange includes short calls and seconds. Neither tool edits messages. Local mutes do not change server settings or guarantee suppression on other notification paths.
+
+BetterPictureInPicture scales from 50 to 300 percent in the current session. SingleTitleBar is intended for users with native window controls. MinimizeServerSidebar keeps an eight-pixel hover target and stays expanded during keyboard focus. These tools depend on Discord selectors. QuoteOnStartup uses a toast. NotificationPrompter also uses a toast for newly joined servers. EasierSilentMessages only inserts the prefix into a blank draft in the same channel.
+
+ShowMeYourTime copyright (c) 2025 Vendicated and contributors. CallTimeRange and EasierSilentMessages copyright (c) 2026 Vendicated and contributors. HideFriendActivity copyright (c) 2026 lamanitos. See the [third-party notices](COMMUNITY-LICENSES.md) and linked sources for credits and licenses.

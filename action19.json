@@ -1,0 +1,82 @@
+[
+  {
+    "name": "ShowMyTime",
+    "description": "Copy a timestamp in any of seven formats from a selected local date or the current time.",
+    "kind": "Action",
+    "path": "Arthurdevon/showMyTime-vencord-plugin/85d4546f86d4edf4b20f840f562ab6eaf925aafd/src/plugins/showMyTime/index.tsx",
+    "sha": "689fc4b61ba92480bfd29e22adf87ab85d91995f431dbb7915538d04ee035a74",
+    "license": "GPL-3.0-only"
+  },
+  {
+    "name": "Pyramid",
+    "description": "Preview or copy an ASCII pyramid. Select a height between 1 and 40 or use the default.",
+    "kind": "Action",
+    "path": "kevinle3212/powercord-pyramid/7dfbbbaee822366a09a83bebe3afd27b84bd48fc/index.js",
+    "sha": "24c233e136e3628d11b847a69cb2b79fe16927d94354ff7b17c156e33fec9cd1",
+    "license": "MIT"
+  },
+  {
+    "name": "XkcdFetcher",
+    "description": "Open the latest, random or selected numbered comic on xkcd.com.",
+    "kind": "Action",
+    "path": "InfectedGriffon/vencord-xkcd-fetcher/af8d856545b58bdc4082ab86be1d35511cb2d906/index.ts",
+    "sha": "49d146b9f15dd63798a4f83661cb7d349ff67728c558afb9ce21b4524574d9b8",
+    "license": "MIT"
+  },
+  {
+    "name": "UrbanDictionary",
+    "description": "Send selected text to Urban Dictionary on request for an inline slang definition and example.",
+    "kind": "Action",
+    "path": "YliasR/mystics-plugins/9d0ee76b518df803aecf9bf58c3f8e2bc27bc528/plugins/urbanDictionary/sunbird/urban-dictionary.js",
+    "sha": "afedcc32dcc4c7e7101eb859dab7afe9ffc0a28585ffc902d9439f038d8d019a",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "WikiSearch",
+    "description": "Look up selected text on English Wikipedia and preview article summaries locally.",
+    "kind": "Action",
+    "path": "KrstlSkll69/wikiSearch/457762d5ced4fd58cd145a1e3b38dc70cec35460/index.tsx",
+    "sha": "0b7804f606de5700cf04a3660895251dc0d0ee098ae7a89bcae13fb63f7125d4",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "SharePlugins",
+    "description": "Select all or part of a community package name and copy its source link for sharing.",
+    "kind": "Action",
+    "path": "qwerty-mods/share-plugins/39b4a8f78db2a59c9dc2de2372b44c5b86f78795/index.js",
+    "sha": "9d6914a8ac82012bc766d3cb6b18133d8ba4d92112b010f21bbee2e8905f58f3",
+    "license": "MIT"
+  },
+  {
+    "name": "YoutubeDescription",
+    "description": "Preview the first 50 characters or full cached YouTube descriptions under a message.",
+    "kind": "Action",
+    "path": "KeiraOMG0/youtubeDescription/230c4e38b99d142d06798355b753771b118bee05/index.tsx",
+    "sha": "6c476bc9600de56055b3111ac892416c6057969ddcdd9fe50688588c2c99cd6e",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "SaveEmojiSource",
+    "description": "Save custom emoji from a message as PNG or animated GIF from Discord's CDN.",
+    "kind": "Action",
+    "path": "ia74/save-emoji-source/0a8aedfae97269b8ba7ccddd1e52968b60f076ea/src/index.tsx",
+    "sha": "2e61bdd54fb1e26453ff4c4dd843a3d13fd89f4db1e3f5488260befe9f937b65",
+    "license": "GPL-3.0-only"
+  },
+  {
+    "name": "UploadFromLinks",
+    "description": "Stage a Discord CDN media link in the current channel's upload prompt for review.",
+    "kind": "Action",
+    "path": "Juby210/upload-from-links/bf98dc42511a0e053037acc23a9a938273137cc1/index.js",
+    "sha": "7d553aa1f56dbdc5ae078d9d51a9b1a4eff9a508a3515d42c9723d7105a6bffb",
+    "license": "MIT"
+  },
+  {
+    "name": "SocialEmbedFixer",
+    "description": "Convert existing X and Instagram mirror links back to originals or switch providers in the clipboard.",
+    "kind": "Action",
+    "path": "brainage04/SocialEmbedFixer/90d31be0af42e3ae497771308c9ef35d9e03cb9c/common/embedUrls.ts",
+    "sha": "a49faf0d31303620279e5f81872da7f04475d321b3e8b390463737bb4b47aeb3",
+    "license": "MIT"
+  }
+]

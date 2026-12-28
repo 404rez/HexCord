@@ -491,9 +491,6 @@
     "ShowAllIDsAdvanced",
     "VoiceLock"
   ],
-  "Lamanitos01/vc-hideFriendActivity": [
-    "HideFriendActivity"
-  ],
   "Lonk12/BetterDiscordPlugins": [
     "MemeSounds"
   ],
@@ -956,11 +953,6 @@
     "OwnerTag",
     "SendLargeMessages"
   ],
-  "YliasR/mystics-plugins": [
-    "Hideaway",
-    "ListenAlongFix",
-    "ReactionNotifier"
-  ],
   "Zerthox/BetterDiscord-Plugins": [
     "BetterVolume",
     "CollapseEmbeds",
@@ -1070,14 +1062,6 @@
     "Hex",
     "greentext",
     "owo-ify"
-  ],
-  "dededed1024/BetterDiscordPlugins": [
-    "AlwaysTrustLinks",
-    "BlockLocally",
-    "CleanURLs",
-    "MuteLocally",
-    "NoMirrorWebcam",
-    "RemoveMetadata"
   ],
   "dequeues/BetterDiscordPlugins": [
     "BetterRoleColors",
@@ -1214,9 +1198,6 @@
     "BetterRoleColors",
     "HideDisabledEmojis"
   ],
-  "ih8js-git/showMeYourTime": [
-    "ShowMeYourTime"
-  ],
   "iiNothh/HideSoundboardMuteIcon": [
     "HideSoundboardMuteIcon"
   ],
@@ -1283,9 +1264,6 @@
   ],
   "nicola02nb/voiceUserButtons": [
     "VoiceUserButtons"
-  ],
-  "nik9play/BetterDiscordPlugins": [
-    "BetterPictureInPicture"
   ],
   "nmsturcke/Vencord-Plugins": [
     "DMPresets"

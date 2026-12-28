@@ -11,6 +11,9 @@ import { activateInterface } from "./interface17";
 import { activateInterface18 } from "./interface18";
 import { activateAction18 } from "./action18";
 import { activateText18 } from "./text18";
+import { activateInterface19 } from "./interface19";
+import { activateAction19 } from "./action19";
+import { activateText19 } from "./text19";
 import packages from "./packages.json";
 import directory from "./directory.json";
 import extracted from "./members17.json";
@@ -119,6 +122,12 @@ function filterElements(p:Pack,source:string){
     return ()=>{watcher.disconnect();style.remove();document.querySelectorAll("["+attr+"]").forEach(el=>el.removeAttribute(attr));};
 }
 function activate(p:Pack,source:string){
+    if(p.generation===19){
+        if(p.kind==="Action")return activateAction19(p.name,source);
+        if(p.kind==="Text")return activateText19(p.name,source);
+        if(p.kind==="Interface")return activateInterface19(p.name,source);
+        throw Error("Unsupported package type");
+    }
     if(p.generation===18){
         if(p.kind==="Action")return activateAction18(p.name,source);
         if(p.kind==="Text")return activateText18(p.name,source);
@@ -274,10 +283,12 @@ export function Community(){
     React.useEffect(()=>{heading.current?.focus();},[review]);
     const words=query.trim().toLowerCase().split(/\s+/);
     const matches=(s:string)=>words.every(w=>s.toLowerCase().includes(w));
-    const cards=packages.filter(p=>(kind==="All"||kind===p.kind||(kind==="New in 1.8"&&p.generation===18))&&matches([p.name,p.description,p.kind,p.path.split("/")[0]].join(" "))&&
+    const cards=packages.filter(p=>(kind==="All"||kind===p.kind||(kind==="New in 1.9"&&p.generation===19)||(kind==="New in 1.8"&&p.generation===18))&&matches([p.name,p.description,p.kind,p.path.split("/")[0]].join(" "))&&
         (tab==="Installed"?installed.has(p.name):!installed.has(p.name)));
-    const batch=packages.filter(p=>selected.includes(p.name)&&!installed.has(p.name));
-    const offscreen=batch.filter(p=>!cards.includes(p)).length;
+    const checked=new Set(selected);
+    const batch=packages.filter(p=>checked.has(p.name)&&!installed.has(p.name));
+    const visible=new Set(cards);
+    const offscreen=batch.filter(p=>!visible.has(p)).length;
     const sources=tab==="Directory"?leads.filter(item=>words.every(w=>item.terms.includes(w))):[];
     function reset(){agree(false);show(null);}
     async function install(){
@@ -303,7 +314,7 @@ export function Community(){
             {t} ({t==="Installed"?installed.size:t==="Directory"?directory.length:packages.length-installed.size})</button>)}</div>
         <div className="pd-tools"><label><input type="search" value={query} aria-label="Search community" placeholder={tab==="Directory"?"Search projects or indexed plugin names":"Search name or author"} onChange={e=>{search(e.currentTarget.value);move(0);}}/></label></div>
         {tab!=="Directory"&&<div className="pd-choices" role="group" aria-label="Filter by add-on type">
-            {["All","New in 1.8",...new Set(packages.map(p=>p.kind))].map(k=><button key={k} aria-pressed={kind===k} onClick={()=>filterKind(k)}>{k}</button>)}
+            {["All","New in 1.9","New in 1.8",...new Set(packages.map(p=>p.kind))].map(k=><button key={k} aria-pressed={kind===k} onClick={()=>filterKind(k)}>{k}</button>)}
             <span>{cards.length} matching</span>
         </div>}
         {tab==="Directory"?<>
@@ -324,7 +335,7 @@ export function Community(){
         {!cards.length&&<p>{query?"No matches. Try another search.":tab==="Installed"?"No community add-ons installed.":"All available add-ons installed."}</p>}
         {cards.map(p=>{
             const local=installed.get(p.name);
-            return <article key={p.name}><div><label>{!local&&<input type="checkbox" checked={selected.includes(p.name)} disabled={!!busy}
+            return <article key={p.name}><div><label>{!local&&<input type="checkbox" checked={checked.has(p.name)} disabled={!!busy}
                 onChange={e=>select(e.currentTarget.checked?[...selected,p.name]:selected.filter(n=>n!==p.name))}/>} <strong>{p.name}</strong></label> · {p.kind}
                 <p>{p.description}</p><Source p={p}/></div>
                 {local?<div className="pd-choices"><button aria-label={(local.enabled?"Disable ":"Enable ")+p.name} disabled={!!busy} onClick={()=>change([p],local.enabled?"Disable":"Enable")}>{local.enabled?"Disable":"Enable"}</button>

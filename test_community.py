@@ -45,7 +45,9 @@ with sync_playwright() as pw:
     assert not attempts
     search = page.get_by_label("Search community")
     click("New in 1.8")
-    assert page.locator(".pd-community article").count()==len(assets)-60
+    assert page.locator(".pd-community article").count()==22
+    click("New in 1.9")
+    assert page.locator(".pd-community article").count()==len(assets)-82
     click("Palette")
     assert page.locator(".pd-community article").count()==22
     click("All")
@@ -234,6 +236,80 @@ with sync_playwright() as pw:
         if name!="UnicodeFractions":click("Disable "+name)
     assert page.evaluate("!window.previewRender && !previewMenus.has('message')")
     page.evaluate("unmount()")
+    click("New in 1.9")
+    page.evaluate("""() => {
+        const fixture=document.createElement('section');
+        fixture.id="new-package-test";
+        fixture.innerHTML='<div class="pictureInPictureVideo_test"></div><div class="sidebarList_a"><li><a href="/channels/123/events">Events</a></li></div><nav class="guilds_test">servers</nav><div class="bar_a"><div class="leadingGrow_x">bar</div></div><div class="channelTextArea_a"><div class="placeholder_abc">Message channel</div></div><section id="inline"></section>';
+        document.body.append(fixture);
+        window.renderTest=message=>window.unmountRow=mountAccessory(document.getElementById("inline"),message);
+        window.openMenu=(key,props)=>{const children=[];previewMenus.get(key)(children,props);return children[0].props;};
+        previewHost.SelectedGuildStore.getGuildId=()=>"670";
+    }""")
+    for record in json.loads(Path("interface19.json").read_text()):
+        name=record["name"]
+        click("Enable "+name)
+        expect(button("Disable "+name)).to_be_enabled()
+        if name=="CallTimeRange":
+            page.evaluate("() => {renderTest({call:{endedTimestamp:123456},timestamp:1000});}")
+            expect(page.locator("#inline")).to_contain_text("Call ran from")
+        if name=="ShowMeYourTime":
+            page.evaluate("""() => {
+                const {children}=openMenu("user-context",{user:{id:"481"}});
+                children.find(x=>x.props.label==="UTC+5").props.children[2].props.action();
+                renderTest({author:{id:"481"}});
+            }""")
+            expect(page.locator("#inline")).to_contain_text("Local time")
+        if name=="HideFriendActivity":
+            page.evaluate('openMenu("user-context",{user:{id:"84"}}).action()')
+            assert page.evaluate('previewHost.PresenceStore.getActivities("84").length===0 && previewHost.PresenceStore.getPrimaryActivity("85")===1')
+        if name=="MuteLocally":
+            page.evaluate('openMenu("guild-context",{guild:{id:"673"}}).action()')
+            assert page.evaluate('previewHost.UserGuildSettingsStore.isMuted("673") && !previewHost.UserGuildSettingsStore.isMuted("674")')
+        if name=="EasierSilentMessages":
+            page.evaluate("""() => {
+                const event=new Event('MESSAGE_CREATE');
+                event.message={flags:4096,state:'SENDING',channel_id:'123',author:{id:'17'}};
+                document.dispatchEvent(event);
+            }""")
+            page.wait_for_function('window.draftInsertion==="@silent "')
+        if name=="QuoteOnStartup":
+            assert " – " in page.evaluate("lastToast")
+        if name=="NotificationPrompter":
+            assert "all message notifications" in page.evaluate("lastToast")
+        if name=="BetterPictureInPicture":
+            assert page.locator(".pictureInPictureVideo_test").evaluate("""el=>{
+                el.dispatchEvent(new WheelEvent("wheel",{deltaY:-100,bubbles:true}));
+                const width=el.offsetWidth;
+                el.dispatchEvent(new MouseEvent("dblclick",{altKey:true,bubbles:true}));
+                return width===352 && el.offsetWidth===320;
+            }""")
+        if name=="RemoveEvents":
+            expect(page.locator("#new-package-test li")).to_be_hidden()
+        if name=="SingleTitleBar":
+            expect(page.locator("#new-package-test .bar_a")).to_be_hidden()
+        if name=="MinimizeServerSidebar":
+            page.mouse.move(1000,1)
+            assert page.locator(".guilds_test").evaluate("el=>el.offsetWidth===8")
+        if name=="SaySomethingCute":
+            assert page.locator(".placeholder_abc").evaluate("el=>getComputedStyle(el,'::before').content.includes('cute')")
+        click("Disable "+name)
+        if name in ("ShowMeYourTime","CallTimeRange"):
+            expect(page.locator("#inline")).to_be_empty()
+            page.evaluate("unmountRow()")
+        assert not page.locator("style[data-hc-utility]").count()
+        assert page.evaluate('!previewHost.UserGuildSettingsStore.isMuted("673") && previewHost.PresenceStore.getActivities("84").length===1')
+    latest=[r["name"] for f in ("text19","action19") for r in json.loads(Path(f+".json").read_text())]
+    for name in latest:
+        click("Enable "+name)
+    assert page.evaluate("""() => {
+        const menu=openMenu("message",{message:{content:'Example text',id:'75',author:{username:'tester'}}});
+        return menu.children.some(item=>item.props.id==='hc-text-FlipText');
+    }""")
+    for name in reversed(latest):
+        click("Disable "+name)
+    assert page.evaluate("!window.previewRender && !previewMenus.has('message')")
+    click("All")
     click("Enable DiscordTeal")
     assert page.locator('style[data-hc-community="DiscordTeal"]').count()==1
     page.reload()

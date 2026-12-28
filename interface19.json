@@ -1,0 +1,98 @@
+[
+  {
+    "name": "ShowMeYourTime",
+    "description": "Set a UTC offset from the user menu to see that person's local time under messages. Hidden in streamer mode.",
+    "kind": "Interface",
+    "path": "ih8js-git/showMeYourTime/7d5b742b6eab4aa72bfa2874f758e6d77704fe4e/index.tsx",
+    "sha": "226b3c5e7f6feb75a391acf0b741fe029eace8915bec7c426d8cfd704e75d195",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "HideFriendActivity",
+    "description": "Hide or restore a selected person's game activity through the user menu on this device.",
+    "kind": "Interface",
+    "path": "Lamanitos01/vc-hideFriendActivity/38c2de60e469cc5f51888368d2c110a8420be066/index.tsx",
+    "sha": "9f838051d50467535072f2a5be4c9fb7d803e5a74b57545ead9554e28c80d3c5",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "CallTimeRange",
+    "description": "Show exact local start and end times on completed calls.",
+    "kind": "Interface",
+    "path": "agustinfuentes1/CallTimeRange/4cba36f02b34ca53b8b03232da09e179b2bc7dc5/index.ts",
+    "sha": "6b1f866cfc3e6c326652a6070ae8e0d97b932c9876a2910d6bad45682890765e",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "SingleTitleBar",
+    "description": "Hide the redundant application bar when using a system title bar. Keeps Windows window controls visible.",
+    "kind": "Interface",
+    "path": "ccccri/single-title-bar/e01899689a077443556cf45cc25c67daa184c579/index.ts",
+    "sha": "b248e3bc6caa03cd1877e5294368fd3baba7ac0a987b677598c8a10c35b19247",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "QuoteOnStartup",
+    "description": "Show one random quotation when this package starts.",
+    "kind": "Interface",
+    "path": "lumauser/QuoteonStartup/a5663803183f6cf9996ea07a4e009c044b54dc03/QuoteonStartup.plugin.js",
+    "sha": "f14017604b24d0146e4e80467a9de2072f5a0c67164985c9fa8f2fbb3b6dc103",
+    "license": "Apache-2.0"
+  },
+  {
+    "name": "NotificationPrompter",
+    "description": "Warn on entering a server with all-message notifications enabled.",
+    "kind": "Interface",
+    "path": "onesketchyguy/NotificationPrompter/b51b693c889de37391072c20393a5f8a9636ed4f/NotificationPrompt.plugin.js",
+    "sha": "dd78f238085192ddbf8175e2d8cea673402c05397819edb1315cd1cb17c7bede",
+    "license": "Unlicense"
+  },
+  {
+    "name": "RemoveEvents",
+    "description": "Hide the Events shortcut in server channel lists.",
+    "kind": "Interface",
+    "path": "Ruil21/RemoveEventsButtonDiscord/37427cf4b4018c4473a95da25f6807e4b37e3d9b/RemoveEvents.plugin.js",
+    "sha": "4b3d20853f2f6d8606aa0000f514b547b9c7962b4769046e64f56a8ef9621dac",
+    "license": "GPL-3.0"
+  },
+  {
+    "name": "MinimizeServerSidebar",
+    "description": "Collapse the server rail until hovered or keyboard focused.",
+    "kind": "Interface",
+    "path": "Tegze/MinimizeServerSidebar/160142dcd3b4959e7adba818c43b810e603d409a/MinimizeServerSidebar.plugin.js",
+    "sha": "d468aeaac3da14039d67ade829dd781c6bfa11408c6d26ea796d63032a2498bc",
+    "license": "MIT"
+  },
+  {
+    "name": "EasierSilentMessages",
+    "description": "Continue a silent conversation by putting @silent into the next empty composer in this channel.",
+    "kind": "Interface",
+    "path": "FireySnowman/easierSilentMessages/3f6745c347744e7387a44e38e2521ecf6eb4547a/index.ts",
+    "sha": "63a98dfb8fc2519f9ee8333385afc6310245aa43821588a119d70736b9e8b490",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "SaySomethingCute",
+    "description": "Change the empty chat prompt to Send something cute while preserving its accessible label.",
+    "kind": "Interface",
+    "path": "ih8js-git/sendSomethingCute/ebcd8326a18057f818a805a98212e2513793472e/index.ts",
+    "sha": "5f6550db179c4b06bcd49a501d0465bf32a28a4a420a9d00a00311236f67ff76",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "BetterPictureInPicture",
+    "description": "Resize Discord's floating call video with the wheel. Double-click while holding Alt to reset.",
+    "kind": "Interface",
+    "path": "nik9play/BetterDiscordPlugins/c4fe59d88d319caa43fcaf0bd12b170788463220/Plugins/BetterPictureInPicture/index.js",
+    "sha": "6aea2ae6e93b0aa5e81da8fdb0c49012f463e905e653971f29301ce0fa3cf4bd",
+    "license": "MIT"
+  },
+  {
+    "name": "MuteLocally",
+    "description": "Toggle a local server mute through its menu. Only affects consumers of the client mute store.",
+    "kind": "Interface",
+    "path": "dededed1024/BetterDiscordPlugins/8642effbe5d349d24356f3a670f03f6ba9a891cd/Plugins/MuteLocally/MuteLocally.plugin.js",
+    "sha": "20bb48e275e80b35fd98167f998b35294acbce0185e6b59d9160e409d0075449",
+    "license": "MIT"
+  }
+]

@@ -4,6 +4,7 @@ export function removeMessageAccessory(id:string){Object.assign(window,{previewR
 export function updateMessage(channel:string,id:string){
     window.dispatchEvent(new CustomEvent("preview-refresh",{detail:[channel,id]}));
 }
+export function insertTextIntoChatInputBox(value:string){Object.assign(window,{draftInsertion:value});}
 // Browser fixture only. Store test data under the preview origin.
 export async function get(key:string){return JSON.parse(localStorage.getItem(key)??"null");}
 export async function getMany(keys:string[]){return Promise.all(keys.map(get));}

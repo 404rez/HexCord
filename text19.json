@@ -1,0 +1,74 @@
+[
+  {
+    "name": "FlipText",
+    "description": "Turn text upside down with bidirectional glyphs, preserving links and mentions.",
+    "kind": "Text",
+    "path": "ProbablyComputingSquid/reverse-text-vencord-plugin/b07633409465ba96a4c8a65483f4610f8456f4fe/flipText.tsx",
+    "sha": "a901f25a8c01eaf2d735b74ee4d8ffc9e250d827bb9a55aa87bf5971c96dae0a",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "WrittenNumbers",
+    "description": "Spell out numbers and decimals in English locally. Supports n42;; and N42;;.",
+    "kind": "Text",
+    "path": "Kyza/vendetta-plugins/22f165eb53eec1bb90dc5d5261bf1cb28557adca/plugins/written-numbers/src/patches/sendMessage.ts",
+    "sha": "c7011e8d1a5eacb90861b7f12c3d77d6549bfba67b3a79e71acfa4c2a662a297",
+    "license": "Unlicense"
+  },
+  {
+    "name": "StupidText",
+    "description": "Add playful stutters, trailing pauses and escaped tildes to a message.",
+    "kind": "Text",
+    "path": "Jiuuc/VC-StupidText/a358157bc0257c50d03fda10448718304e64e6d3/index.ts",
+    "sha": "194b54ece7e7e443669a17f867eb7ae0ecca096d48a0952e61060d77321b87e0",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "SpeakSoftly",
+    "description": "Apply Discord subtext to nonempty lines while preserving fenced code.",
+    "kind": "Text",
+    "path": "LaykaKiro/SpeakSoftly/480c5a9df335750a3542a8f7aee5e75d3c54ad80/src/userplugins/SpeakSoftly/index.tsx",
+    "sha": "55c5ed686d556628643d895a71240fe1458cc7e214b56fe9e63c02f7c9bf3be3",
+    "license": "GPL-3.0-or-later"
+  },
+  {
+    "name": "Decap",
+    "description": "Lowercase title-case words while preserving acronyms, URLs and inline code.",
+    "kind": "Text",
+    "path": "Vendicated/its-called-vendetta-cause-its-owned-by-ven-plugins/33fea50e0bbb17a5120cea7ee206a02bc9378b49/plugins/Decap/src/decap.ts",
+    "sha": "1194271718500c2e8b5b9a193785405833cff4d0cd7f014c96c52fe43faf4883",
+    "license": "BSD-3-Clause"
+  },
+  {
+    "name": "AttributedQuoter",
+    "description": "Copy a multiline Discord block quote with author attribution.",
+    "kind": "Text",
+    "path": "zerobun0/sunbird-plugins/909fccabb3d89a53799a85c6590b5dcef2c806d2/plugins/quoter.js",
+    "sha": "eb5186bb40f574d29b6987475869d0c46d201fedf19d7f44a565693df9f6adb7",
+    "license": "GPL-3.0-only"
+  },
+  {
+    "name": "ChangeDiscordLink",
+    "description": "Convert Discord channel and message links to Canary or PTB URLs.",
+    "kind": "Text",
+    "path": "jqms/enmity-plugins/28d2b1cbba1478f237d10a0d7d7360cbfd89d5c1/ChangeDiscordLink/src/index.tsx",
+    "sha": "1011edda2d3db060900360edbf02101e8e109367afde117c9406529aaca234d9",
+    "license": "GPL-3.0-only"
+  },
+  {
+    "name": "Meow",
+    "description": "Choose a random cat or dog sound for a response and copy it locally.",
+    "kind": "Text",
+    "path": "lare354/moonlight-plugins/c73e7b07f9670e11c944d399ec59fb9aa891cb8f/src/meow/webpackModules/entrypoint.tsx",
+    "sha": "f9062471694b03d403dbfdee5fdad86b81c1e9a272524f259a41b09c5273d01f",
+    "license": "GPL-3.0-only"
+  },
+  {
+    "name": "SmartCapitalization",
+    "description": "Capitalize sentences and lines with optional line-ending periods, preserving code, commands and web links.",
+    "kind": "Text",
+    "path": "dimabreus/SmartCapitalization/431b5911b20256440411c5b48647712a0488f020/index.ts",
+    "sha": "4c32f74447b1198d4fb1b74115e338189e57bad3eafa1d6f798d38642e3e15c7",
+    "license": "GPL-3.0-or-later"
+  }
+]

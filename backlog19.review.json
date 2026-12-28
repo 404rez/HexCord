@@ -1,0 +1,14 @@
+{
+  "doubleclickedit": [
+    "overlap",
+    "OpenCord installs a second double-click handler for editing your own message. Enable the double-click edit option in MessageClickActions instead."
+  ],
+  "imagesearch": [
+    "overlap",
+    "OpenCord adds four reverse image engines to context menus. ReverseImageSearch already supplies the workflow, including Yandex, SauceNAO and TinEye."
+  ],
+  "morereact": [
+    "overlap",
+    "Both archived implementations patch the number of suggested hover reactions. MoreQuickReactions already sets this limit, avoiding two competing patches."
+  ]
+}

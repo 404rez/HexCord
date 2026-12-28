@@ -84,8 +84,8 @@ def main(cache):
     if candidates:
         raise ValueError(f"Missing 1.5 reviews: {candidates}")
     reassessed = set()
-    for family in ("safe16", "media16", "catalog17", "backlog18"):
-        if family == "backlog18":
+    for family in ("safe16", "media16", "catalog17", "backlog18", "backlog19"):
+        if family in ("backlog18","backlog19"):
             reassessed.clear()
         ports = json.loads((ROOT / f"{family}.json").read_text(encoding="utf8"))
         reviews = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
@@ -95,7 +95,7 @@ def main(cache):
                 category = "unsupported"
             if key in ("filesplitter","profilekeeper","userpfp"):
                 category = "access or entitlement"
-            if family == "backlog18":
+            if family in ("backlog18","backlog19"):
                 category = decisions[key]
             if key in reassessed or decisions.get(key) != category:
                 raise ValueError(f"Invalid reassessment target: {key}")

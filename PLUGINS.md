@@ -1,6 +1,6 @@
 # Plugin selection
 
-701 HexCord additions and 168 upstream groups are present in source. 298 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
+704 HexCord additions and 168 upstream groups are present in source. 295 groups remain catalog-only. Some upstream plugins are specific to a platform or developer build. Required internal modules are excluded from these counts.
 
 The original nine additions are described in the README. Patch entries adapt upstream code with attribution in the sources, family review notes and overlay/ports.json. Other adapters implement selected behaviors independently. Source project links in [the review](REVIEW.md) identify where each idea was found. An entry here does not imply the original fork or its dependencies passed a security audit.
 
@@ -80,6 +80,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | ConfigEditor | Search boolean plugin preferences, edit switches and save named local snapshots. | Illegalcord |
 | ConsoleWatcher | Review local console warning and error frequencies by source without keeping message text. | OpenCord |
 | ContextMenuSelectFix | Releasing right click when hovering over a context menu entry selects it, bringing the behaviour in line with other apps | OpenCord |
+| CopyProfileId | Copy a numeric user ID with the ID button in the profile badge row. | nightcord |
 | CrashHandlerEnhanced | Track renderer failures in memory and offer recovery after repeated errors without saving error messages. | OpenCord |
 | CrossPlatform | Check a linked Steam or Hypixel friend's current game privately in Discord with a session API key. | Esharq |
 | CustomBadges | Create a personal profile badge with an emoji and a tooltip, visible locally. | Kittycord |
@@ -531,6 +532,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | Summaries | Browse recent Discord channel summaries or group loaded messages by conversation with local topic extraction. | nightcord |
 | SurfaceTranslate | Translate a channel name and topic on demand using the configured Translate provider. | Endcord |
 | SuspiciousLinks | Flag Markdown links where a displayed domain and destination differ. | Endcord |
+| TalkInReverse | Toggle automatic grapheme reversal for plain messages in this channel from the composer. Changing channels resets it. | Equicord |
 | TeX | Typeset common TeX expressions from inline code in a local math preview. | TestCord |
 | TiktokTTS | Review a message and read it aloud through a TikTok TTS compatible service you configure. Supports chunking and playback volume. | TestCord |
 | TypingFriends | See friends currently typing in channels on a composer indicator. | Illegalcord |
@@ -702,6 +704,7 @@ All additions start off on a fresh profile. All enabled extensions share the hos
 | ForceRoleColor | Override your own local chat name colors with up to three shades. Optionally limit to direct messages. | TestCord |
 | FreezePresence | Reduce status-driven reordering in the member list while keeping row and channel changes. | OpenCord |
 | GatewayLogger | Batch gateway dispatch names and counts in the developer console without recording payloads. | Illegalcord |
+| GifCaptioner | Open CC in the GIF picker to caption and save up to 90 frames of a compatible image or video preview locally. | TestCord |
 | HideMutedCategories | Hide muted categories when Hide Muted Channels is active, keeping selections and mentions visible. | TestCord |
 | HomeTyping | Show a typing indicator on Home when someone types in a direct message. | Equicord |
 | IllegalcordEasterEgg | Rotate custom loading screen jokes with optional additions of your own. | Illegalcord |
