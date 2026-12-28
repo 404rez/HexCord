@@ -1,0 +1,87 @@
+{
+  "Define": [
+    "Local",
+    "Look up one English word with /define using dictionaryapi.dev. Results appear locally.",
+    "evencord"
+  ],
+  "AtSomeone": [
+    "Chat",
+    "Insert one random recent participant as a draft mention from the composer.",
+    "Equicord"
+  ],
+  "Freaky": [
+    "Sends",
+    "Use /freakytransform to send bold script text with an optional emoji.",
+    "TestCord"
+  ],
+  "Ingtoninator": [
+    "Sends",
+    "Add an ington ending to one random eligible word with a composer toggle.",
+    "Equicord"
+  ],
+  "MessageListeningCover": [
+    "Chat",
+    "Show cover art and track details beside authors with listening activity.",
+    "TestCord"
+  ],
+  "MoreCommands": [
+    "Local",
+    "Use /choose, /rolldice, /flipcoin, /ask and /randomnumber for local results.",
+    "Equicord"
+  ],
+  "ReactionTracker": [
+    "Chat",
+    "Track reactions on your messages this session and optionally batch alerts.",
+    "TestCord"
+  ],
+  "ShowBadgesInChat": [
+    "Chat",
+    "Show public Discord profile badges next to message authors.",
+    "Equicord"
+  ],
+  "Streaks": [
+    "Chat",
+    "Show consecutive days of two-way messages in loaded direct message history.",
+    "Equicord"
+  ],
+  "BetterPlusReacts": [
+    "Chat",
+    "Use /plus with ++ and an emoji to react to the second most recent message.",
+    "Equicord"
+  ],
+  "TeX": [
+    "Chat",
+    "Typeset common TeX expressions from inline code in a local math preview.",
+    "TestCord"
+  ],
+  "Moyai": [
+    "Chat",
+    "Play a short synthesized impact on 🗿 messages and reactions in the selected channel.",
+    "Equicord"
+  ],
+  "ChatButtonsPlus": [
+    "Chat",
+    "Add up to five labeled composer buttons that insert your own text as drafts.",
+    "TestCord"
+  ],
+  "SelfForward": [
+    "Patch",
+    "Include the current channel in the normal forwarding picker.",
+    "TestCord"
+  ],
+  "ShowMessageEmbeds": [
+    "Chat",
+    "Preview a link locally from its message menu using Discord’s embed lookup.",
+    "Equicord"
+  ],
+  "SpellCheck": [
+    "Chat",
+    "Check draft spelling with a downloadable dictionary, suggestions and personal words.",
+    "TestCord"
+  ],
+  "LongMsgTxt": [
+    "Chat",
+    "Attach the current channel draft as a UTF-8 text file from the composer menu.",
+    "TestCord"
+  ]
+}

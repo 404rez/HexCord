@@ -1,0 +1,87 @@
+{
+  "BetterInvites": [
+    "Chat",
+    "Show cached invite expiry, member counts and an inviter profile action under messages.",
+    "Equicord"
+  ],
+  "BetterBanReasons": [
+    "Patch",
+    "Add custom choices to the ban reason list and optionally start with free text.",
+    "Equicord"
+  ],
+  "MoreGuildDiscoveryCategories": [
+    "Patch",
+    "Show all available server discovery categories in Discord’s sidebar.",
+    "TestCord"
+  ],
+  "DeadMembers": [
+    "Chat",
+    "Mark earlier messages by members observed leaving the current server during this session.",
+    "TestCord"
+  ],
+  "Backpack": [
+    "Local",
+    "Collapse and restore chat-bar plugin buttons with a single composer control.",
+    "Kittycord"
+  ],
+  "CustomFolderIcons": [
+    "Patch",
+    "Choose a local PNG for a server folder from its right-click menu.",
+    "Equicord"
+  ],
+  "InviteSizeFilter": [
+    "Chat",
+    "Collapse messages linking to large servers using cached invite member counts. Click to reveal.",
+    "TestCord"
+  ],
+  "SavedHub": [
+    "Local",
+    "Search bookmarks and tagged messages together and organize them in local collections.",
+    "Kittycord"
+  ],
+  "EditChannels": [
+    "Local",
+    "Give channels and group DMs local display names from their context menus.",
+    "TestCord"
+  ],
+  "EditRoles": [
+    "Local",
+    "Give roles local names and colors from the role context menu or by ID in settings.",
+    "TestCord"
+  ],
+  "HideMutedCategories": [
+    "Patch",
+    "Hide muted categories when Hide Muted Channels is active, keeping selections and mentions visible.",
+    "TestCord"
+  ],
+  "GuildPickerDumper": [
+    "Local",
+    "Export server emoji or sticker images to a ZIP from the server menu.",
+    "Equicord"
+  ],
+  "DuplicateCategory": [
+    "Local",
+    "Create a server category with optional copies of its permission overrides. Review and confirm before creating.",
+    "Equicord"
+  ],
+  "RoleDuplication": [
+    "Local",
+    "Create an unassigned copy of a manageable role from the server role menu. Review permissions before creating.",
+    "Kernixcord"
+  ],
+  "FolderNotificationSettings": [
+    "Local",
+    "Review and apply notification settings across a server folder from its context menu.",
+    "Equicord"
+  ],
+  "ServerToolkit": [
+    "Local",
+    "Inspect visible server channels, roles, emoji, stickers and capabilities in a searchable local panel.",
+    "TestCord"
+  ],
+  "SidebarChat": [
+    "Local",
+    "Read cached messages from a second channel or DM alongside the current chat.",
+    "Equicord"
+  ]
+}

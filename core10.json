@@ -1,0 +1,132 @@
+{
+  "CancelFriendRequest": [
+    "Patch",
+    "Adds a way to cancel outgoing friend requests from profiles.",
+    "Equicord"
+  ],
+  "SortFriends": [
+    "Patch",
+    "Sorts friend requests by date of receipt",
+    "Equicord"
+  ],
+  "SimplifiedProfileNotes": [
+    "Patch",
+    "Show the notes text box in the new simplified profile popouts",
+    "TestCord"
+  ],
+  "LastActive": [
+    "Local",
+    "A plugin to jump to last active message from yourself or another user in a channel/server.",
+    "Argon"
+  ],
+  "ClipsEnhancements": [
+    "Patch",
+    "Add more Clip FPS and duration options, custom clip length, RPC tagging and more",
+    "Endcord"
+  ],
+  "NoSystemHelper": [
+    "Patch",
+    "Stops Discord from asking for administrator permission to install Discord System Helper.",
+    "Endcord"
+  ],
+  "NoTelemetry": [
+    "Patch",
+    "Suppress experiment override reports, call diagnostics and remote debug submissions where supported.",
+    "Esharq"
+  ],
+  "TidalEmbeds": [
+    "Patch",
+    "Embeds TIDAL songs to make them playable in Discord.",
+    "Argon"
+  ],
+  "ContextMenuSelectFix": [
+    "Local",
+    "Releasing right click when hovering over a context menu entry selects it, bringing the behaviour in line with other apps",
+    "OpenCord"
+  ],
+  "DiscordDevBanner": [
+    "Patch",
+    "Enables Discord's developer banner, which shows the build ID",
+    "Endcord"
+  ],
+  "StreamingStatus": [
+    "Local",
+    "Shows a Streaming activity while you share your screen or a game in a voice call.",
+    "TestCord"
+  ],
+  "StatusWhileActive": [
+    "Local",
+    "Automatically updates your online status when in a voice channel.",
+    "Endcord"
+  ],
+  "QuietHours": [
+    "Local",
+    "Automatically set your status (e.g. Do Not Disturb) during a daily time window, then restore it afterwards.",
+    "Kittycord"
+  ],
+  "StatusCommand": [
+    "Local",
+    "Set a temporary status with /status for up to seven days during this session.",
+    "OpenCord"
+  ],
+  "ConsoleCleaner": [
+    "Patch",
+    "Filters noisy Discord logs and deduplicates repeated messages without replacing console methods.",
+    "Illegalcord"
+  ],
+  "DownloadAllAttachments": [
+    "Local",
+    "Adds a popover button to download all attachments in a message at once.",
+    "Equicord"
+  ],
+  "EmojiOnMouseUp": [
+    "Patch",
+    "Sends the emoji you are hovering when you take your mouse button up.",
+    "OpenCord"
+  ],
+  "AntiNameChange": [
+    "Sends",
+    "Use a mention alias or /aliasprofile for the most recently active account of one contact.",
+    "OpenCord"
+  ],
+  "AntiPing": [
+    "Local",
+    "Filter incoming server mentions locally with user, friend and server exceptions and timed snoozing.",
+    "Kittycord"
+  ],
+  "SmartPingFilters": [
+    "Local",
+    "Smartly filter pings by keywords or users.",
+    "nightcord"
+  ],
+  "LastOnline": [
+    "Local",
+    "Show when a friend went offline in member rows, based on changes observed this session.",
+    "Kernixcord"
+  ],
+  "VenFetch": [
+    "Local",
+    "Run /venfetch for a local build, platform, plugin, uptime and renderer memory report.",
+    "OpenCord"
+  ],
+  "StatusPresets": [
+    "Local",
+    "Save up to 40 custom statuses per account and reapply them in plugin settings.",
+    "Equicord"
+  ],
+  "IconViewer": [
+    "Local",
+    "Search the bundled Vencord icon library in settings and select a preview to copy its export name.",
+    "Equicord"
+  ],
+  "GitHubRepos": [
+    "Local",
+    "Load recent public repositories from GitHub on demand from a linked user profile menu.",
+    "Endcord"
+  ],
+  "PersonalAnalytics": [
+    "Local",
+    "View local message, reaction and voice totals for the last 30 active days in plugin settings.",
+    "Esharq"
+  ]
+}

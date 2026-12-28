@@ -58,7 +58,7 @@ All tests use offline samples, temporary installer fixtures or mocked host APIs.
 
 The 339 groups in 0.8 grew to 428 with 89 additions. The [backlog](backlog.csv) tracks 739 other groups. Of these, 685 await compatibility assessment, 14 overlap existing behavior and five need additional host integration. We excluded 35 candidates involving credentials, bulk automation, access restrictions or code loading. A wider search for declarations outside the inventory found framework code, examples and nested variants. The archives do not establish 2,000 distinct usable plugins.
 
-See the [release overview](README.md#whats-in-09) for nine family guides. The following entries cover the other 23 ports. Each manifest identifies the selected project. The implementation files retain attribution.
+The nine 0.9 family guides are [chat](chat09.md), [text](text09.md), [messages](messages09.md), [visuals](visuals09.md), [audio](audio09.md), [extras](extras09.md), [navigation](paths09.md), [productivity](work09.md) and [tools](tools09.md). The following entries cover the other 23 ports. Each manifest identifies the selected project. The implementation files retain attribution.
 
 - [Notifications](alerts09.json) use Equicord's message, ping and keyword concepts, OpenCord's friend status events and TestCord's deleted mention detection. KeywordNotify matches up to 50 literal phrases with session history. It avoids regular expressions and patching the inbox. Notification previews can expose text on screen.
 - [Contacts and servers](people09.json) include TestCord's UserNotes, UserFlags, BetterFriendList and RelationshipIndicators. Notes are local plaintext by account. The friend directory is separate from the native page. Equicord's FriendshipRanks and MoreUserTags use cached data. Kittycord's ProfileMedia limits downloads to explicit actions on supported CDN URLs. ServerDiff compares manual local snapshots without rolling changes back. Kernixcord's ServerPinner uses a context menu.
@@ -66,3 +66,11 @@ See the [release overview](README.md#whats-in-09) for nine family guides. The fo
 - [Patch sources](overlay/ports.json) include InviteDefaults, CustomStatusTimeouts and NotificationTitle from Equicord. The adaptations default to seven-day invites, deduplicate timeout choices and respect notification redaction.
 
 The registration test checks the generated plugin imports, registry bindings and source maps across three renderers. Tests use synthetic patch inputs, mock stores and disposable browser profiles. Actual Discord module matches, voice controls and interaction between enabled plugins still require Canary testing.
+
+## 1.0 review
+
+Version 1.0 adds 80 optional plugins to the previous 428 groups. The [release guide](README.md#whats-in-10) links implementation notes for each family. Pinned upstream remains unchanged. The gear entry uses the HexCord name and keeps the existing settings route.
+
+Of the [659 remaining candidates](backlog.csv), 602 await compatibility assessment, 18 overlap existing implementations and four need further host integration. The 35 exclusions for credentials, bulk automation, access restrictions and code loading remain. HideMutedCategories is now integrated. WebcamStartNotifier overlaps VideoStartNotifier, ReactionLogger overlaps ReactionTracker, IdlePage overlaps PrivacyCurtain and TimelessClips targets the same length choices as ClipsEnhancements.
+
+The batch checks compare all 80 new entry points to staging, check declarations and dependency names, check the plugin registry in three bundles and exercise selected behaviors in mock stores and offline Chromium. A source declaration does not prove that the patch still matches Discord or that a third-party endpoint is available. Canary validation is pending.

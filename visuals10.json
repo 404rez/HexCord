@@ -1,0 +1,102 @@
+{
+  "KittyMotion": [
+    "Style",
+    "Configure transitions for channels, sidebars, settings, modals and popouts with reduced-motion support.",
+    "Kittycord"
+  ],
+  "ScreenShareAlert": [
+    "Local",
+    "Get notifications for new screen shares and optionally cameras, with a configurable cooldown.",
+    "Illegalcord"
+  ],
+  "VideoStartNotifier": [
+    "Local",
+    "Play short high and low tones when cameras turn on and off in calls.",
+    "OpenCord"
+  ],
+  "MacOsButtons": [
+    "Style",
+    "Restyle existing Windows title bar controls as colored circles without replacing the native actions.",
+    "TestCord"
+  ],
+  "CursorBuddy": [
+    "Style",
+    "Follow the pointer with a small animal companion. Choose its size, speed and character.",
+    "Equicord"
+  ],
+  "ScreenshareKeybind": [
+    "Local",
+    "Open the screen picker during a call with Ctrl+Alt+S or another selected letter.",
+    "TestCord"
+  ],
+  "AutoDisconnect": [
+    "Local",
+    "Right-click a user to leave your current call automatically if they join. Resets on leaving.",
+    "TestCord"
+  ],
+  "WaitForSlot": [
+    "Local",
+    "Right-click a full voice channel to wait for an opening. Click its notification to join or opt into automatic joining.",
+    "Equicord"
+  ],
+  "AutoMute": [
+    "Local",
+    "Mute your microphone after silence or when someone outside your friends list joins your call.",
+    "TestCord"
+  ],
+  "FriendsInVoice": [
+    "Local",
+    "Browse friends in accessible voice channels and join them from the toolbox or settings.",
+    "evencord"
+  ],
+  "VoiceChannelLog": [
+    "Local",
+    "Review joins, departures, camera, mute, deafen and screen share changes during your current call.",
+    "Equicord"
+  ],
+  "PartyMode": [
+    "Style",
+    "Celebrate typing streaks with small confetti bursts. Choose the intensity. Respects reduced motion.",
+    "Equicord"
+  ],
+  "CustomUserColors": [
+    "Style",
+    "Assign a local name color from the user menu for chat headers, members and direct messages.",
+    "Equicord"
+  ],
+  "AltKrispSwitch": [
+    "Patch",
+    "Switch between Krisp and no noise suppression in the voice popout.",
+    "Equicord"
+  ],
+  "NoButtons": [
+    "Style",
+    "Individually hide popout, help, boost, apps, emoji, gift, sticker and GIF controls.",
+    "TestCord"
+  ],
+  "RandomVoice": [
+    "Local",
+    "Join a random accessible voice channel from a server context menu. Filter by size, stream activity and friends.",
+    "Equicord"
+  ],
+  "VoiceRejoin": [
+    "Local",
+    "Offer to resume a recent active call after a Discord reload, with optional automatic reconnection.",
+    "Equicord"
+  ],
+  "VoiceVUMeters": [
+    "Local",
+    "Open live participant voice levels from the toolbox or settings in an active call. Uses Discord\u2019s available dB readings.",
+    "Endcord"
+  ],
+  "VCPanelSettings": [
+    "Patch",
+    "Adjust input and output volume and switch audio or video devices in the voice panel.",
+    "Equicord"
+  ],
+  "WhosWatching": [
+    "Patch",
+    "See who is watching your current screen share below the sharing controls and in plugin settings.",
+    "Equicord"
+  ]
+}

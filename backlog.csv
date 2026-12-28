@@ -6,7 +6,6 @@ ageverificationbypass,access or entitlement,1,1,patches
 aisummarizer,unassessed,1,1,contextMenus network sensitive
 aitranslate,unassessed,2,2,native network
 allconnectionsenabled,unassessed,4,4,patches
-altkrispswitch,unassessed,12,5,patches
 amrpcstatusdisplaytype,unassessed,2,2,flux
 animalese,unassessed,13,8,flux network
 animatedstatus,unassessed,2,2,dependencies
@@ -24,9 +23,7 @@ antilogpremium,unassessed,2,2,commands dependencies storage
 antimod,unassessed,2,2,
 antimove,unassessed,1,1,flux
 antimovedeco,unassessed,2,2,dependencies
-antinamechange,unassessed,2,2,commands flux
 antinickname,unassessed,5,5,contextMenus flux
-antiping,unassessed,2,2,contextMenus dependencies
 antisnitch,unassessed,3,3,
 antisoaphidesoap,unassessed,3,3,flux patches
 antistereo,unassessed,3,3,contextMenus flux patches storage
@@ -39,7 +36,6 @@ argonbadges,unassessed,1,1,network
 argoncoreapi,unassessed,1,1,dependencies sensitive storage
 argontag,unassessed,1,1,dependencies
 askmetomute,unassessed,3,3,flux
-atsomeone,unassessed,12,5,patches
 audiocenter,unassessed,2,2,patches
 audiolimiter,unassessed,5,5,flux patches
 auditlogchannel,unassessed,3,3,patches
@@ -53,14 +49,12 @@ autoclaim,unassessed,4,4,contextMenus flux patches sensitive
 autodeco,unassessed,1,1,contextMenus flux storage
 autodeletedms,unassessed,3,3,network
 autodeleter,unassessed,3,3,network storage
-autodisconnect,unassessed,2,2,contextMenus flux
 autodisconnectandautomute,unassessed,1,1,contextMenus flux patches
 autojoin,unassessed,1,1,contextMenus flux
 autolanguageblock,unassessed,2,2,
 automessagerepeater,bulk automation,2,2,dependencies storage
 automessagesender,bulk automation,2,2,contextMenus flux
 automodbypass,access or entitlement,3,3,
-automute,unassessed,3,3,contextMenus flux storage
 autonickname,unassessed,4,4,contextMenus flux storage
 autoquests,unassessed,1,1,
 autoreact,unassessed,4,4,
@@ -73,21 +67,17 @@ autotranslatetc,unassessed,4,4,flux network sensitive storage
 autounmute,unassessed,5,5,flux
 autovaporwave,overlap,5,5,
 autozipper,unassessed,11,5,
-backpack,unassessed,4,4,dependencies patches storage
 badgeselector,unassessed,4,4,contextMenus storage
 badgespoofer,unassessed,1,1,commands native network sensitive storage
 balldex,unassessed,1,1,dependencies flux native network sensitive storage
 betteractivities,unassessed,14,11,network patches
 betterbackreading,deferred host integration,8,6,dependencies flux network patches storage
-betterbanreasons,unassessed,12,7,patches
 betterdiscordplugins,code loading,1,1,
 betterdownload,unassessed,1,1,contextMenus native sensitive
 betterforwards,unassessed,11,7,dependencies patches
 bettergodmoderisky,unassessed,2,2,contextMenus
 betterimageeditor,unassessed,10,7,flux network patches storage
-betterinvites,unassessed,12,8,patches
 bettermicrophone,unassessed,7,7,dependencies native patches
-betterplusreacts,unassessed,14,10,patches
 betterscreenshare,unassessed,8,8,contextMenus dependencies patches
 betterusertools,unassessed,2,2,dependencies storage
 bigfileupload,unassessed,7,7,commands contextMenus dependencies dynamic native network patches sensitive storage
@@ -99,8 +89,6 @@ bypassblockedorignored,access or entitlement,2,2,patches
 bypasspinprompt,unassessed,12,6,patches
 bypassstatus,unassessed,12,6,contextMenus dependencies flux
 cacheresetbutton,unassessed,2,2,dependencies
-cancelfriendrequest,unassessed,15,10,contextMenus patches
-chatbuttonsplus,unassessed,2,2,dependencies storage
 chatgpt,unassessed,4,4,commands dependencies network sensitive
 chatgptwriting,unassessed,3,3,dependencies
 chatsscrapper,unassessed,3,3,dependencies
@@ -116,7 +104,6 @@ clientdiagnostics,unassessed,3,3,native
 clienticon,unassessed,1,1,native
 clientsidebadges,unassessed,3,3,
 clientsideblock,unassessed,12,8,patches
-clipsenhancements,unassessed,12,8,patches
 clipupload,unassessed,11,8,contextMenus native network patches storage
 closealldms,unassessed,3,3,contextMenus
 closegroup,unassessed,1,1,contextMenus dependencies
@@ -124,21 +111,17 @@ comfort,unassessed,1,1,
 commandstudio,unassessed,1,1,commands contextMenus dependencies native network sensitive storage
 communityhub,unassessed,1,1,native network storage
 configeditor,unassessed,1,1,native storage
-consolecleaner,unassessed,1,1,patches
 consolewatcher,unassessed,1,1,dependencies
 contextlarp,unassessed,1,1,contextMenus
-contextmenuselectfix,unassessed,2,2,
 copyprofileid,overlap,1,1,sensitive
 crashhandlerenhanced,unassessed,4,4,native network patches sensitive storage
 createtheme,unassessed,1,1,native network storage
 crossplatform,unassessed,1,1,native network sensitive storage
 ctrlentersave,deferred host integration,3,3,patches
-cursorbuddy,unassessed,12,9,storage
 cursormacos,unassessed,2,2,native
 customappicons,unassessed,4,4,patches storage
 custombadges,unassessed,1,1,dependencies native network
 customdns,unassessed,4,4,native network
-customfoldericons,unassessed,13,9,contextMenus patches
 customjs,code loading,1,1,
 custommicquality,unassessed,2,2,contextMenus patches
 customprofile,unassessed,5,5,dependencies network patches sensitive storage
@@ -148,10 +131,7 @@ customstream,unassessed,1,1,contextMenus patches storage
 customstreampreview,unassessed,6,6,contextMenus dependencies flux network patches storage
 customstreamquality,unassessed,2,2,patches
 customstreamtopq,unassessed,3,3,contextMenus patches storage
-customusercolors,unassessed,12,7,contextMenus patches storage
-deadmembers,unassessed,2,2,patches
 decibellimiter,unassessed,2,2,
-define,unassessed,5,5,commands dependencies network
 deraculfollouser,unassessed,1,1,contextMenus dependencies flux
 deraculpanellayout,unassessed,1,1,dependencies
 detectblock,unassessed,6,6,flux
@@ -160,7 +140,6 @@ disableclicktraps,unassessed,1,1,patches
 disconnectuser,unassessed,2,2,contextMenus flux network patches sensitive
 discordarabicizer,unassessed,2,2,network sensitive
 discordcleaner,unassessed,1,1,native
-discorddevbanner,unassessed,12,10,patches
 discordhardened,unassessed,1,1,dependencies flux native network patches sensitive
 discordlock,unassessed,5,5,sensitive
 disguise,unassessed,2,2,contextMenus patches
@@ -173,19 +152,14 @@ dontcontrolme,unassessed,1,1,contextMenus flux
 dontlimitme,unassessed,6,4,patches
 doublecall,unassessed,1,1,native sensitive
 doubleclickedit,overlap,1,1,
-downloadallattachments,unassessed,12,7,dependencies network
 dragfavoriteemotes,unassessed,12,9,patches
 dragify,unassessed,12,9,patches
 dsawarnings,unassessed,2,2,commands dependencies native network
-duplicatecategory,unassessed,7,2,contextMenus
 dxtokenimporter,credentials,1,1,commands contextMenus flux native sensitive storage
 dynamicislande,unassessed,3,3,dependencies native sensitive
 e2eeprivatechat,unassessed,1,1,commands contextMenus dependencies flux native network sensitive storage
 easymusic,unassessed,1,1,native
-editchannels,unassessed,1,1,contextMenus
-editroles,unassessed,1,1,contextMenus
 embedbuilder,unassessed,2,2,commands sensitive
-emojionmouseup,unassessed,2,2,patches
 enablestereo,unassessed,3,3,patches
 encryptedmessage,unassessed,4,4,dependencies sensitive
 endcordtoolbox,unassessed,1,1,network patches storage
@@ -253,7 +227,6 @@ fixscreenshare,unassessed,4,4,patches storage
 fixyoutubeembeds,unassessed,7,5,patches
 floep2pservice,unassessed,3,3,commands contextMenus dependencies native storage
 floodpanel,unassessed,3,3,dependencies
-foldernotificationsettings,unassessed,2,1,contextMenus
 followmajority,unassessed,2,2,flux
 followme,unassessed,5,5,contextMenus dependencies flux storage
 followuser,unassessed,9,9,contextMenus dependencies flux patches storage
@@ -261,11 +234,9 @@ followvoiceuser,unassessed,10,5,contextMenus flux
 followvoiceuserextand,unassessed,2,2,contextMenus flux
 forcerolecolor,unassessed,2,2,patches
 forwardanywhere,unassessed,2,1,patches
-freaky,unassessed,2,2,commands
 freefav,unassessed,1,1,flux patches storage
 freezepresence,unassessed,2,2,patches
 friendcodes,overlap,14,9,patches sensitive
-friendsinvoice,unassessed,3,3,contextMenus dependencies storage
 friendsremover,unassessed,2,2,dependencies
 friendsscrapper,bulk automation,1,1,
 fulluserinchatbox,overlap,4,4,patches
@@ -284,7 +255,6 @@ gifsources,unassessed,1,1,commands dependencies native network
 gifspammer,bulk automation,2,2,commands
 giftransfer,unassessed,2,2,patches
 gimmeallpermissions,unassessed,1,1,contextMenus
-githubrepos,unassessed,12,9,dependencies network patches
 globalbadges,unassessed,12,8,network
 globalvoicemute,unassessed,1,1,contextMenus dependencies flux storage
 golivebypass,access or entitlement,1,1,commands flux native patches sensitive storage
@@ -296,13 +266,11 @@ grammar,unassessed,2,2,dependencies
 greedcmds,unassessed,1,1,commands flux
 groupkicker,unassessed,2,2,contextMenus dependencies
 guildcopier,unassessed,4,4,contextMenus dependencies network
-guildpickerdumper,unassessed,12,7,contextMenus network
 guildpluginsframework,unassessed,1,1,
 hasstrip,unassessed,1,1,
 heartgifs,unassessed,2,2,commands contextMenus network sensitive storage
 hevcfallback,unassessed,1,1,native network
 hideendcord,unassessed,1,1,
-hidemutedcategories,deferred host integration,1,1,patches
 hisako,unassessed,3,2,patches
 hook,unassessed,2,2,contextMenus flux
 hopon,unassessed,12,5,flux native network
@@ -313,10 +281,9 @@ hypesquadchanger,unassessed,2,2,network sensitive storage
 hypesquadswitcher,unassessed,4,3,commands
 hyprtiles,unassessed,2,2,commands contextMenus dependencies native patches storage
 hyprtilespremium,unassessed,2,2,commands contextMenus dependencies native patches storage
-iconviewer,unassessed,12,9,dependencies
 identity,unassessed,2,2,native network patches storage
 idleautorestart,unassessed,12,6,
-idlepage,unassessed,2,2,commands flux patches
+idlepage,overlap,2,2,commands flux patches
 ignoreterms,unassessed,3,3,patches
 igp,unassessed,4,4,commands dependencies network sensitive storage
 illegalcordannouncements,unassessed,2,2,flux native network
@@ -328,11 +295,9 @@ imagesearch,overlap,1,1,contextMenus
 impersonate,unassessed,2,2,commands dependencies
 importmultitokens,credentials,2,2,
 infinitering,unassessed,1,1,contextMenus dependencies
-ingtoninator,unassessed,11,6,dependencies
 instantscreenshare,unassessed,12,8,dependencies flux patches
 invisiblechat,unassessed,12,8,dependencies network patches sensitive
 invitefriend,unassessed,1,1,contextMenus dependencies
-invitesizefilter,unassessed,1,1,patches
 irememberyou,unassessed,12,7,dependencies patches sensitive storage
 irritably,unassessed,1,1,
 jstextreplace,unassessed,2,2,dynamic native network sensitive storage
@@ -349,14 +314,11 @@ kittycordwrapped,unassessed,1,1,commands dependencies sensitive storage
 kittydeko,unassessed,1,1,native network patches
 kittyinvites,unassessed,1,1,flux native network
 kittylogo,unassessed,1,1,native patches
-kittymotion,unassessed,1,1,
 kittypet,unassessed,1,1,flux storage
 kittysearch,unassessed,1,1,
 kittytweaks,unassessed,1,1,commands contextMenus dependencies patches
 larpcord,unassessed,2,2,contextMenus dependencies flux network patches storage
-lastactive,unassessed,12,7,contextMenus dependencies
 lastfmrichpresence,unassessed,5,5,network
-lastonline,unassessed,4,4,dependencies flux storage
 lastonlinetracker,unassessed,2,2,dependencies flux storage
 lastseen,unassessed,1,1,network patches storage
 lazymessagerender,unassessed,3,3,
@@ -371,11 +333,9 @@ localmessageeditor,unassessed,2,2,contextMenus patches
 lockgroup,unassessed,4,4,contextMenus dependencies flux sensitive
 loginwithqr,credentials,12,7,dynamic native patches sensitive storage
 loginwithtoken,credentials,2,2,sensitive storage
-longmsgtxt,unassessed,2,2,dependencies patches
 looks,unassessed,1,1,native storage
 lyricsstatus,unassessed,4,4,dependencies network storage
 lyricstats,unassessed,1,1,network patches
-macosbuttons,unassessed,3,3,native patches
 mallcordhelper,unassessed,1,1,commands dependencies flux patches
 mallcordserveruserpuller,unassessed,1,1,
 mallcordtoolbox,unassessed,1,1,dependencies native
@@ -390,7 +350,6 @@ messagebookmarks,overlap,2,2,contextMenus dependencies storage
 messageburst,unassessed,12,6,dependencies
 messagecleaner,unassessed,5,5,contextMenus dependencies network storage
 messageclearer,unassessed,1,1,dependencies
-messagelisteningcover,unassessed,2,2,dependencies
 messageloggerenhanced,unassessed,12,10,dependencies flux native network patches sensitive storage
 messageloggertestcord,unassessed,1,1,commands dependencies flux native network patches sensitive storage
 messagenitrobadge,unassessed,3,3,dependencies
@@ -406,12 +365,9 @@ mimictroll,unassessed,2,2,
 minigames,unassessed,2,2,contextMenus dependencies flux storage
 modes,unassessed,2,2,dependencies native network storage
 morealts,unassessed,3,3,patches
-morecommands,unassessed,12,7,commands dependencies network patches
-moreguilddiscoverycategories,unassessed,2,2,patches
 morereact,overlap,2,2,patches
 morestickers,unassessed,13,11,native network patches storage
 movetome,unassessed,1,1,contextMenus
-moyai,unassessed,12,6,flux
 mullvaddns,unassessed,2,2,native network
 mullvaddnslighterver,unassessed,1,1,network
 multiinstance,unassessed,7,7,dependencies flux native network sensitive storage
@@ -434,13 +390,10 @@ nightcordport,unassessed,1,1,
 nightcordupdater,unassessed,1,1,native network
 nitrosniper,access or entitlement,7,7,flux native network patches sensitive
 nitrosnipernightyver,access or entitlement,1,1,flux native network sensitive storage
-nobuttons,unassessed,2,2,patches
 nodmwhilestreaming,unassessed,5,5,flux patches
 nonitroupsell,overlap,12,5,flux patches
 noonboarding,unassessed,3,3,patches
 nopushtotalk,access or entitlement,12,6,patches
-nosystemhelper,unassessed,1,1,patches
-notelemetry,unassessed,5,3,patches
 notificationsounds,unassessed,1,1,dependencies storage
 notifyuserchanges,unassessed,8,8,contextMenus flux
 nsfwgatebypass,access or entitlement,3,3,patches
@@ -459,7 +412,6 @@ overlayfix,unassessed,2,2,patches
 owoself,unassessed,1,1,commands dependencies flux native network sensitive storage
 pandavisits,unassessed,1,1,storage
 panellayout,unassessed,1,1,dependencies dynamic native network patches sensitive storage
-partymode,unassessed,12,5,
 passcodelock,unassessed,4,4,network sensitive storage
 passwordmanager,unassessed,3,3,sensitive storage
 passwordprotect,unassessed,2,2,contextMenus patches sensitive storage
@@ -468,7 +420,6 @@ perf,unassessed,2,2,patches
 performanceboost,unassessed,4,4,dependencies flux native storage
 permanentunmute,unassessed,1,1,contextMenus flux
 permanentvoicecontrols,unassessed,1,1,contextMenus flux
-personalanalytics,unassessed,2,1,flux storage
 personify,unassessed,1,1,dependencies
 philspluginlibrary,unassessed,8,8,native network patches storage
 pinterestsearch,unassessed,2,2,native network patches sensitive
@@ -505,14 +456,11 @@ quickdelete,unassessed,3,3,
 quickmessages,unassessed,1,1,contextMenus storage
 quickmsg,unassessed,2,2,dependencies
 quicksnippet,unassessed,2,2,native patches
-quiethours,unassessed,6,5,
 quoterenhanced,unassessed,1,1,contextMenus native network sensitive
 qxchat,unassessed,1,1,dependencies native network sensitive
 ramoptimizer,unassessed,1,1,commands native
 randomnick,unassessed,1,1,contextMenus
-randomvoice,unassessed,12,7,dependencies flux
-reactionlogger,unassessed,1,1,flux
-reactiontracker,unassessed,2,2,flux storage
+reactionlogger,overlap,1,1,flux
 recentban,unassessed,2,2,
 recentdmswitcher,overlap,11,6,flux storage
 reclip,unassessed,1,1,dependencies native
@@ -527,7 +475,6 @@ retardexterminator,unassessed,2,2,flux
 richpresence,unassessed,12,9,native network sensitive
 ripcordstereofixed,unassessed,1,1,patches
 robloxfilter,unassessed,2,2,sensitive
-roleduplication,unassessed,3,3,contextMenus network
 rolesnahuy,unassessed,1,1,contextMenus
 rotatorsuite,unassessed,2,2,dependencies network sensitive storage
 rpceditor,unassessed,12,7,patches storage
@@ -536,7 +483,6 @@ rpcstats,unassessed,3,2,flux native network storage
 runinconsole,code loading,2,2,patches
 rzstudioaudio,unassessed,3,2,patches
 safetydashboard,unassessed,1,1,native network sensitive storage
-savedhub,unassessed,1,1,storage
 savedmessages,overlap,1,1,dependencies flux native patches storage
 savegroups,unassessed,1,1,contextMenus dependencies flux storage
 saveprofile,unassessed,1,1,network storage
@@ -547,8 +493,6 @@ scamlinkdetector,unassessed,4,4,flux network sensitive
 scheduledmessages,unassessed,12,9,dependencies flux patches storage
 screenfreeze,unassessed,1,1,
 screenrecorder,unassessed,11,4,contextMenus
-screensharealert,unassessed,2,2,flux
-screensharekeybind,unassessed,2,2,patches
 screensharespammer,bulk automation,1,1,contextMenus
 searchutility,unassessed,2,2,commands dependencies network patches sensitive storage
 securebookmarks,unassessed,3,3,contextMenus dependencies sensitive storage
@@ -559,7 +503,6 @@ securezipper,unassessed,2,2,native sensitive storage
 sedenhanced,unassessed,11,5,patches
 sekaistickers,unassessed,12,6,dependencies network
 selfdestruct,unassessed,3,3,dependencies flux patches storage
-selfforward,unassessed,3,3,patches
 selfreactcommand,unassessed,1,1,commands dependencies
 sendtoalldms,bulk automation,3,3,commands
 sendtrail,unassessed,2,2,dependencies flux storage
@@ -571,7 +514,6 @@ serverfoldericons,unassessed,1,1,contextMenus patches storage
 serverkits,unassessed,1,1,contextMenus flux native network storage
 serverprofilestoolbox,unassessed,2,2,patches sensitive
 serverpruner,unassessed,2,2,patches
-servertoolkit,unassessed,2,2,contextMenus flux native network sensitive storage
 setage,unassessed,1,1,flux network
 settingsshortcuts,deferred host integration,3,3,
 setupimport,unassessed,1,1,native
@@ -580,27 +522,21 @@ sharebanperm,unassessed,2,2,contextMenus sensitive
 shareclientconfig,unassessed,1,1,commands dependencies native network sensitive
 shareperms,unassessed,4,4,dependencies
 sharesetup,unassessed,1,1,contextMenus dependencies native network
-showbadgesinchat,unassessed,12,8,dependencies
-showmessageembeds,unassessed,14,9,contextMenus patches
 showoff,unassessed,2,2,sensitive
-sidebarchat,unassessed,10,7,contextMenus dependencies patches
 sidebrowser,unassessed,1,1,native network patches sensitive
 silentcall,unassessed,1,1,commands contextMenus dependencies
 silentdelete,unassessed,5,5,commands contextMenus dependencies
 silentedit,unassessed,7,7,contextMenus dependencies patches
 silentgroupcall,unassessed,2,2,
 sillykitten,unassessed,2,2,dependencies
-simplifiedprofilenotes,unassessed,2,2,patches
 slowmodequeue,unassessed,1,1,
 smartcleanupsuite,unassessed,2,2,commands
-smartpingfilters,unassessed,1,1,flux
 snipeattachments,unassessed,1,1,flux native storage
 socket,unassessed,2,2,native sensitive
 soggy,unassessed,3,2,dependencies
 soloaudio,unassessed,2,2,dependencies
 songlink,unassessed,12,7,commands dependencies native network
 songspotlight,unassessed,12,9,dependencies flux native network patches sensitive storage
-sortfriends,unassessed,10,7,patches
 soundboardpro,unassessed,2,2,network patches
 soundcloudrichpresence,unassessed,4,4,network sensitive
 soundcloudrpc,unassessed,1,1,
@@ -608,7 +544,6 @@ soundcordplayer,unassessed,1,1,native network sensitive storage
 soundpad,unassessed,1,1,dependencies
 soundstudio,unassessed,1,1,contextMenus dependencies flux storage
 soundtriggers,unassessed,2,2,flux sensitive
-spellcheck,unassessed,1,1,contextMenus dependencies network storage
 spicetifyjam,unassessed,1,1,contextMenus native network
 spoofsystemv2,unassessed,2,2,commands dependencies
 spoofusername,unassessed,1,1,
@@ -622,11 +557,8 @@ stafftag,unassessed,1,1,dependencies patches
 stagingbuild,unassessed,1,1,patches
 stalker,unassessed,7,7,contextMenus dependencies flux native storage
 stalkerplus,unassessed,1,1,contextMenus flux
-statuscommand,unassessed,2,2,commands dependencies storage
 statuscycler,unassessed,4,4,dependencies flux native network
-statuspresets,unassessed,12,9,dependencies patches
 statuswatch,unassessed,1,1,contextMenus flux storage
-statuswhileactive,unassessed,12,6,flux
 stealthmode,unassessed,1,1,
 steamstatussync,unassessed,12,7,flux
 stereoguard,unassessed,1,1,storage
@@ -635,10 +567,8 @@ stereoloader,code loading,1,1,native network
 stereoscreenshareaudio,unassessed,5,4,
 stereosound,unassessed,1,1,patches
 stickymessages,unassessed,2,2,commands dependencies flux storage
-streaks,unassessed,12,9,dependencies flux network sensitive storage
 streamenhancer,unassessed,1,1,contextMenus dependencies native network patches storage
 streamingcodecdisabler,unassessed,12,7,patches
-streamingstatus,unassessed,1,1,flux sensitive
 streampreviewcapture,unassessed,1,1,contextMenus flux native network sensitive storage
 summaries,unassessed,4,3,flux patches storage
 summarizeai,unassessed,3,3,commands dependencies network sensitive
@@ -659,16 +589,14 @@ testcordosinttoolkit,unassessed,1,1,commands contextMenus dependencies native ne
 testcordtoolbox,unassessed,2,2,dependencies native
 testcordwatch,unassessed,1,1,flux storage
 testfetch,unassessed,1,1,commands native
-tex,unassessed,2,2,patches
 textscreenshot,unassessed,5,5,commands dependencies network
 themecreator,unassessed,1,1,
 themelibrary,unassessed,12,8,native network sensitive storage
 themestore,unassessed,1,1,native network patches
-tidalembeds,unassessed,12,6,dependencies patches
 tiktoktts,unassessed,4,3,contextMenus dependencies network
 timealog,unassessed,1,1,dependencies
 timedelete,unassessed,1,1,dependencies
-timelessclips,unassessed,2,2,patches
+timelessclips,overlap,2,2,patches
 toastnotifications,unassessed,12,8,flux
 tokendisplay,credentials,2,2,commands dependencies network sensitive storage
 tokenimporter,credentials,3,3,dependencies native sensitive storage
@@ -699,13 +627,9 @@ vanalyzer,unassessed,2,2,contextMenus flux native network sensitive storage
 vcgrape,unassessed,2,2,contextMenus network storage
 vcnarratorcustom,unassessed,4,3,contextMenus flux network storage
 vcownerdetector,unassessed,2,2,contextMenus patches
-vcpanelsettings,unassessed,14,9,native patches
-venfetch,unassessed,1,1,commands native
-videostartnotifier,unassessed,1,1,flux
 viewrawvariant,unassessed,4,2,contextMenus
 voicebuttons,unassessed,12,8,patches
 voicechannelblacklist,unassessed,2,2,contextMenus flux
-voicechannellog,unassessed,12,9,contextMenus dependencies flux network storage
 voicechatutilities,unassessed,14,8,contextMenus
 voicecrashpreventer,unassessed,1,1,
 voicedictation,unassessed,3,3,dependencies native network sensitive
@@ -714,22 +638,18 @@ voiceguard,unassessed,2,2,contextMenus flux storage
 voiceisolator,unassessed,1,1,contextMenus flux
 voicemessagesinbackground,deferred host integration,10,7,dependencies flux patches
 voicemessagetranscriber,unassessed,12,9,native network patches sensitive storage
-voicerejoin,unassessed,12,6,flux storage
 voiceserverinfo,unassessed,4,4,commands dependencies flux native network
 voicesettings,unassessed,6,4,patches
 voicestatus,unassessed,1,1,contextMenus storage
-voicevumeters,unassessed,2,2,flux patches
-waitforslot,unassessed,14,8,contextMenus flux patches
 wakatime,unassessed,1,1,native network sensitive
 watchusers,unassessed,1,1,contextMenus flux
 waveforge,unassessed,1,1,contextMenus native patches storage
-webcamstartnotifier,unassessed,3,3,flux
+webcamstartnotifier,overlap,3,3,flux
 webcordhardened,unassessed,4,4,network sensitive storage
 webhooksend,unassessed,2,2,dependencies native network sensitive storage
 webpacktarball,unassessed,12,7,
 webrtcleakprevent,unassessed,5,5,
 whitelistedemojis,unassessed,12,8,dependencies patches storage
-whoswatching,unassessed,12,7,patches
 wordbomb,unassessed,4,4,dependencies native network sensitive storage
 yaoi,unassessed,1,1,commands network
 ymusicsync,unassessed,2,2,native network patches sensitive

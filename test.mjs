@@ -13,7 +13,7 @@ let serverButton;
 const events=[];
 const channel={id:"example",type:11,guild_id:"g",name:"general"};
 const interactions=Object.fromEntries(["ClickSparkles","ElementHighlighter","MediaPlaybackSpeed"].map(n=>[n,{start(){},stop(){}}]));
-const separateSuites = ["appearance","media","paths09","work09","chat09","text09","audio09","visuals09","people09","alerts09","extras09","local09","tools09","messages09"].flatMap(family=>Object.keys(JSON.parse(readFileSync(family+".json","utf8"))));
+const separateSuites = ["appearance","media","paths09","work09","chat09","text09","audio09","visuals09","people09","alerts09","extras09","local09","tools09","messages09", "chat10", "visuals10", "paths10", "core10"].flatMap(family=>Object.keys(JSON.parse(readFileSync(family+".json","utf8"))));
 const diagnosticHost={plugins:{},isPluginEnabled:name=>name!=="Inactive"};
 let focused = true, muted = false, typists = { self: 1 };
 const stubs = {
@@ -135,7 +135,7 @@ for (const name of readdirSync(join(base,"src/userplugins"))) {
         commands.set(cmd.name,cmd);
     }
 }
-assert.equal(registry.size+separateSuites.length,260);
+assert.equal(registry.size+separateSuites.length,340);
 assert.equal(commands.size,50);
 for (const [plugin, id] of [["Annoiler","annoil"],["Nyaaa","nyaaa"],["BetterCommands","refreshcommands"],["RemindMe","remindme"]]) {
     const dir=join(base,"src/userplugins",plugin);
@@ -354,4 +354,20 @@ for(const path of ["renderer.js","extension.js","vencordDesktopRenderer.js"]){
     for(const id of [...registry.keys(),...separateSuites])assert(bundle.includes(id),id+" missing from "+path);
     assert(bundle.includes("Filter by source or behavior") && bundle.includes("pd-shell"));
 }
-console.log("260 bundle entries · 54 commands across suites, 19 annotations, 47 managed styles, 3 interactions, server search, 6 clipboard actions, 37 patch definitions including family suites · 3 bundles checked");
+const sidebar = read(join(base, "src/plugins/_core/settings.tsx"));
+assert.match(sidebar, /key: "vencord_main",\s*title: "HexCord",\s*panelTitle: "HexCord Settings"/);
+const commandNames = new Set(commands.keys());
+for (const name of separateSuites) {
+    const dir = join(base, "src/userplugins", name);
+    const code = read(join(dir, readdirSync(dir).find(f => /^index\.tsx?$/.test(f))));
+    assert(!/\b(?:enabledByDefault|required|hidden): true,\s*\n\s*(?:authors|description|tags|settings|patches):/.test(code), name);
+    if (!code.includes("commands: [")) continue;
+    const block = code.split("commands: [").at(-1);
+    for (const match of block.matchAll(/^        (?:    )?(?:name: |local\()"([a-z0-9_-]+)"/gm)) {
+        const id = match[1];
+        assert(!commandNames.has(id), "duplicate command /" + id);
+        commandNames.add(id);
+    }
+}
+assert.equal(commandNames.size, 66);
+console.log("340 plugin entries in three bundles, 66 command names and HexCord sidebar checked");

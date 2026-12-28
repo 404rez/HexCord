@@ -2,13 +2,13 @@
 
 # HexCord
 
-An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 260 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
+An experimental Discord mod built on a pinned Vencord revision, with a custom plugin library, 340 optional additions and an offline style studio. This repository contains the overlay and build tools. It does not redistribute the upstream Discord client.
 
 **Try it offline** — download the source, extract it, and open [index.html](index.html) in a recent Chromium browser. Toggle styles, export CSS, or search the source catalog. No account or package installation is required for the studio.
 
-## Windows installer (0.9)
+## Windows installer (1.0)
 
-Run HexCordInstaller-0.9.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install HexCord**. Reopen Discord and look for **HexCord → Plugins** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
+Run HexCordInstaller-1.0.exe as a regular user. Save your work and close Discord first. Choose a client and select **Install HexCord**. Reopen Discord and look for **HexCord → Plugins** in User Settings. The installer may restart a running client and switch Phoenix to the classic app. If you already have another mod, remove it with its own installer first. Conflict detection covers common layouts and cannot identify every modification.
 
 Run the same executable again for **Repair** or **Uninstall**. Repair restores the bundled files shared by all selected clients. Uninstall restores the selected client and leaves the shared files, themes and settings in `%APPDATA%\PrismDock`. Updates are manual. The Windows build uses the [Vencord installer](https://github.com/Vencord/Installer/tree/v1.6.1) under GPL-3.0 with a custom interface and embedded desktop files. This is an independent, unsigned experimental build.
 
@@ -20,18 +20,18 @@ Go to **Settings → HexCord → Plugins**. Search by name or command, select a 
 
 The screenshot uses the real panel with sample switches and data. Live cards and toggles come from Vencord. The standalone studio remains a preview of six styles.
 
-### What's in 0.9
+### What's in 1.0
 
-The [complete plugin list](PLUGINS.md) covers 260 optional additions, including 89 new ones in 0.9. The library expands into the available settings area up to 1,280 pixels. It keeps three desktop columns, with larger text and spacing on wide screens.
+The [complete plugin list](PLUGINS.md) covers 340 optional additions, including 80 new ones in 1.0. The library expands into the available settings area up to 1,280 pixels. It keeps three desktop columns, with larger text and spacing on wide screens.
 
-The library now uses Discord's theme colors and a transparent outer panel. Cards keep their position on hover. Only the tag options scroll, keeping search on an opaque surface.
+The gear entry in the HexCord sidebar now reads **HexCord**. The plugin library uses Discord's theme colors, a transparent outer panel and a separate search area above scrolling tag options.
 
-- [Chat](chat09.md), [text](text09.md) and [messages](messages09.md) cover 22 additions.
-- [Visuals](visuals09.md), [audio](audio09.md) and [additional controls](extras09.md) cover 22 additions.
-- [Navigation](paths09.md), [productivity](work09.md) and [tools](tools09.md) cover 22 additions.
-- [Notifications, contacts, local filters and patches](REVIEW.md#09-review) cover the remaining 23.
+- [Chat and commands](chat10.md) adds 17 plugins including SpellCheck and nine slash commands.
+- [Voice and appearance](visuals10.md) adds 20 plugins including VoiceVUMeters, KittyMotion and AutoMute.
+- [Servers and navigation](paths10.md) adds 17 plugins including SidebarChat, CustomFolderIcons and RoleDuplication.
+- [Profiles, media, status and tools](core10.md) adds 26 plugins including StatusPresets, DownloadAllAttachments and ConsoleCleaner.
 
-The 428 groups in source include platform-specific upstream plugins. The visible count varies by client. Live Canary verification is pending.
+The 508 groups in source include platform-specific upstream plugins. The visible count varies by client. Live Canary verification is pending.
 
 All additions default to off on a fresh profile. [Review notes](REVIEW.md) describe scope, source choices and pending live checks.
 
@@ -57,7 +57,7 @@ Upgrading from PrismDock? Choose **Repair HexCord** on your existing client. The
 
 The two formatting commands above produce message content. Use them only for text you intend to send. Unicode styling can be difficult to read with assistive technology. GlassPanels uses GPU blur and may reduce frame rates.
 
-Use **Source catalog** beneath the plugin count to search all groups by name or project. The [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 260 HexCord additions and 739 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
+Use **Source catalog** beneath the plugin count to search all groups by name or project. The [source catalog](REVIEW.md) groups 6,180 entries from 12 projects into 1,167 comparison groups. It shows which repositories carry each entry and where the source differs. Filter by build inclusion to see 168 upstream groups, 340 HexCord additions and 659 catalog-only groups. The catalog cannot install or execute entries. The build rejects duplicate normalized plugin names. Similar behavior under unrelated names still requires human review.
 
 ## Before using a mod
 
@@ -94,7 +94,7 @@ To package the desktop modules on Windows with Go 1.27.5 on PATH, run the follow
 
 ```powershell
 Invoke-WebRequest https://codeload.github.com/Vencord/Installer/zip/refs/tags/v1.6.1 -OutFile ../installer-source.zip
-python windows/package.py ../installer-source.zip ../prism-base/dist ../HexCordInstaller-0.9.exe
+python windows/package.py ../installer-source.zip ../prism-base/dist ../HexCordInstaller-1.0.exe
 ```
 
 For an optional offline smoke test, install Python Playwright and its Chromium browser, then run `python smoke.py ../prism-base`. The test uses a disposable browser profile. It checks extension registration, studio controls, catalog filtering and mobile layout. The plugin tests stub host APIs. For the panel fixture, create an empty sibling directory named prism-qa and install React and React DOM 19.2.3 inside it. Then run `node preview.mjs ../prism-base ../prism-qa` and `python test_panel.py ../prism-qa` from this repository. Open the generated prism-qa/index.html to try the sample switches. These checks do not establish live Discord compatibility.
