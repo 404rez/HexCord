@@ -1,0 +1,52 @@
+{
+  "ClanSwitcher": [
+    "Local",
+    "Switch your visible server tag from a list of joined servers. Preview each choice before applying.",
+    "Endcord"
+  ],
+  "Looks": [
+    "Local",
+    "Save, preview and restore named combinations of your local name style and custom badge.",
+    "Kittycord"
+  ],
+  "BadgeSelector": [
+    "Local",
+    "Choose individual badge designs to hide locally across profiles from any cached user menu.",
+    "OpenCord"
+  ],
+  "Balldex": [
+    "Local",
+    "Get manual spawn alerts, review recent catches and prepare Ballsdex command drafts.",
+    "TestCord"
+  ],
+  "LockGroup": [
+    "Local",
+    "Guard groups you own this session. Review unexpected member additions and confirm each removal individually.",
+    "nightcord"
+  ],
+  "RecentBan": [
+    "Local",
+    "Review recent voice arrivals in your own server and prepare a voice bot kick or ban draft for one participant.",
+    "TestCord"
+  ],
+  "AutoBanMenu": [
+    "Local",
+    "Browse server bans, export a private reason list and compare imported lists without applying bans.",
+    "TestCord"
+  ],
+  "GuildCopier": [
+    "Local",
+    "Preview and copy a server you own into a new server with supported channels, categories and roles.",
+    "TestCord"
+  ],
+  "EventPinner": [
+    "Local",
+    "Pin upcoming server events, review edits and restore details or recreate missing events after confirmation.",
+    "TestCord"
+  ],
+  "MessageNitroBadge": [
+    "Local",
+    "Show your current subscriber badge locally beside your own server messages, optionally yielding to role icons.",
+    "Kernixcord"
+  ]
+}

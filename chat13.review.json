@@ -1,0 +1,218 @@
+{
+  "afkmode": [
+    "overlap",
+    "DMAway covers the manual away session and prepared DM response without unsolicited sends."
+  ],
+  "antiantilog": [
+    "excluded",
+    "Restores deleted content and removed media that the author intended to withdraw."
+  ],
+  "antideletemessage": [
+    "excluded",
+    "Reposts deleted messages automatically from a persistent cache."
+  ],
+  "antifilter": [
+    "excluded",
+    "Rewrites text to circumvent server moderation filters."
+  ],
+  "antilog": [
+    "excluded",
+    "Uses a deletion glitch to disguise changes from other clients."
+  ],
+  "antilogpremium": [
+    "excluded",
+    "Combines logger evasion with multi-message deletion."
+  ],
+  "antisoaphidesoap": [
+    "excluded",
+    "Targets a protected group with a discriminatory filter. Neutral keyword filters already exist."
+  ],
+  "autoreply": [
+    "overlap",
+    "AutoReplyContent and DMAway cover reply suggestions. Automatic replies and simulated typing delays are omitted."
+  ],
+  "chatgpt": [
+    "deferred",
+    "The hosted slash command requires provider credential handling. The local chat tool cannot claim ChatGPT compatibility."
+  ],
+  "clearmymessages": [
+    "excluded",
+    "User-menu shortcut triggers bulk deletion of message history."
+  ],
+  "contextlarp": [
+    "excluded",
+    "Fabricates violent roleplay actions and misleading system reports."
+  ],
+  "e2eeprivatechat": [
+    "deferred",
+    "Requires external SimpleX or Cwtch processes, private invitation state and a separate backend lifecycle."
+  ],
+  "encryptedmessage": [
+    "unsupported",
+    "The fork-specific text scrambling format lacks an independently validated interoperability target."
+  ],
+  "fakedeletemessage": [
+    "overlap",
+    "HideMessages already hides individual rows locally for the session."
+  ],
+  "fakemessage": [
+    "excluded",
+    "Simulates other users’ messages and fake gift offers."
+  ],
+  "fakeurl": [
+    "excluded",
+    "Misrepresents a link’s destination."
+  ],
+  "femboycommand": [
+    "excluded",
+    "Random images from unverified feeds can be posted without reliable age or content checks."
+  ],
+  "forwardanywhere": [
+    "excluded",
+    "Bypasses restricted forwarding decisions and falls back to copying content."
+  ],
+  "grammar": [
+    "overlap",
+    "GrammarFix already handles sentence capitalization, punctuation and apostrophe repairs."
+  ],
+  "greedcmds": [
+    "excluded",
+    "Automates retaliatory bot commands and repeated enforcement actions."
+  ],
+  "igp": [
+    "deferred",
+    "Requires a reviewed packaged OpenPGP implementation and secure key management before integration."
+  ],
+  "illegalmessagelogger": [
+    "excluded",
+    "Persists deleted messages and searchable edit history outside normal retention."
+  ],
+  "invisiblechat": [
+    "deferred",
+    "Hidden-message transport includes saved passwords and remote embed handling. Requires separate privacy review."
+  ],
+  "kernixcordai": [
+    "overlap",
+    "TestCordAI already supplies the shared chat window and message prompt action with a local provider."
+  ],
+  "messagecleaner": [
+    "excluded",
+    "Scans channel history and automatically deletes messages in batches."
+  ],
+  "messageclearer": [
+    "excluded",
+    "Composer action performs bulk removal of sent messages."
+  ],
+  "messageloggertestcord": [
+    "excluded",
+    "Retrieves, persists and reinserts deleted-message records."
+  ],
+  "messagepurger": [
+    "excluded",
+    "Runs unattended multi-message deletion even when rate limited."
+  ],
+  "mimictroll": [
+    "excluded",
+    "Copies and posts another user’s messages without individual review."
+  ],
+  "nightcordai": [
+    "overlap",
+    "The Shop replacement uses the same modal chat workflow as TestCordAI. Hosted credentials are unnecessary."
+  ],
+  "owoself": [
+    "excluded",
+    "Runs a selfbot loop for automated game commands."
+  ],
+  "purgemessages": [
+    "excluded",
+    "Slash command deletes a configurable batch of messages."
+  ],
+  "quickmsg": [
+    "excluded",
+    "Posts and immediately deletes text to evade ordinary message visibility."
+  ],
+  "qxchat": [
+    "deferred",
+    "Separate encrypted chat application requires independent service, session and key-management review."
+  ],
+  "scheduledmessages": [
+    "overlap",
+    "MessageScheduler already provides scheduled draft review. Repeated background sending is omitted."
+  ],
+  "securecordopossum": [
+    "unsupported",
+    "Custom BlazingOpossum cipher integration lacks a reviewed maintained provider for this host."
+  ],
+  "selfreactcommand": [
+    "overlap",
+    "UserReact already provides own-message emoji suggestions. Automatic reactions to every message are omitted."
+  ],
+  "silentdelete": [
+    "excluded",
+    "Substitutes placeholder content to obscure message deletions."
+  ],
+  "silentedit": [
+    "excluded",
+    "Reposts edited content to conceal edit history."
+  ],
+  "smartcleanupsuite": [
+    "excluded",
+    "Automatically removes ranges of messages and other users’ content."
+  ],
+  "snipeattachments": [
+    "excluded",
+    "Downloads other people’s attachments in the background for later recovery."
+  ],
+  "stickymessages": [
+    "excluded",
+    "Repeatedly deletes and reposts messages to keep them at the bottom of a channel."
+  ],
+  "summaries": [
+    "unsupported",
+    "Depends on experimental server summaries. The upstream patch forces the eligibility check."
+  ],
+  "tenorgifsearch": [
+    "unsupported",
+    "Relies on a legacy Tenor endpoint and provider key. GifSources instead uses Discord GIF search."
+  ],
+  "timealog": [
+    "excluded",
+    "Combines timed deletion with attempts to evade message loggers."
+  ],
+  "timedelete": [
+    "excluded",
+    "Automatically deletes sent messages without individual review. SelfDestruct provides confirmed timers."
+  ],
+  "translatepremium": [
+    "overlap",
+    "MessageTranslate includes per-author translation for a selected conversation."
+  ],
+  "tsunderetalk": [
+    "overlap",
+    "Personify exposes this writing style as a dedicated preset with adjustable intensity."
+  ],
+  "undiscord": [
+    "excluded",
+    "Loads remote executable code and attempts to inject account authentication into requests."
+  ],
+  "unlimitedfavoritegifs": [
+    "excluded",
+    "Overrides native favorites limits. HeartGifs provides a separate bounded local collection."
+  ],
+  "uwulock": [
+    "excluded",
+    "Replaces another user’s messages through an impersonating webhook."
+  ],
+  "webhooksend": [
+    "deferred",
+    "A webhook destination embeds sensitive authorization. Saved webhook history requires a protected storage design."
+  ],
+  "yaoi": [
+    "excluded",
+    "Posts random explicit imagery from unverified sources."
+  ],
+  "yuri": [
+    "excluded",
+    "Retrieves and posts uncontrolled random images from third-party feeds."
+  ]
+}

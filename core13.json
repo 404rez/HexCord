@@ -1,0 +1,62 @@
+{
+  "BypassStatus": [
+    "Local",
+    "Allow specific DMs or direct mentions through Do Not Disturb. Muted conversations and silent messages stay quiet.",
+    "OpenCord"
+  ],
+  "Perf": [
+    "Patch",
+    "Avoid synchronous tooltip flushes by tracking pending visibility across state updates.",
+    "TestCord"
+  ],
+  "ArabicAutoUpdater": [
+    "Local",
+    "Check for newer HexCord source releases on startup and show an English or Arabic update reminder.",
+    "OpenCord"
+  ],
+  "PluginManager": [
+    "Local",
+    "Inspect plugin dependencies, compare active and configured states and manage optional plugins from a shortcut.",
+    "TestCord"
+  ],
+  "PrivateSearchBrowser": [
+    "Local",
+    "Search in a temporary desktop window without sharing Discord cookies. Close it to discard its session.",
+    "TestCord"
+  ],
+  "CacheResetButton": [
+    "Local",
+    "Measure the desktop HTTP cache and clear it on demand without removing drafts, cookies or settings.",
+    "TestCord"
+  ],
+  "Wakatime": [
+    "Local",
+    "Log active Discord time as WakaTime app activity. Requires an explicit connection for this desktop session.",
+    "TestCord"
+  ],
+  "Hisako": [
+    "Local",
+    "Skip Discord spring animations independently of CSS transitions and restore each prior motion preference on disable.",
+    "OpenCord"
+  ],
+  "Questify": [
+    "Patch",
+    "Choose which quest promotions to hide on members, friends, profiles and Discovery. Display only.",
+    "OpenCord"
+  ],
+  "GlobalBadges": [
+    "Local",
+    "Show community profile labels from the Equicord badge directory, with optional Argon labels. No per-profile requests.",
+    "Argon"
+  ],
+  "NavidromeRPC": [
+    "Local",
+    "Publish recent playback from a local Navidrome server with OpenSubsonic API keys until disconnected.",
+    "OpenCord"
+  ],
+  "FileUpload": [
+    "Local",
+    "Upload a chosen file to your own HTTPS WebDAV folder without overwriting existing files. Requires browser PUT and CORS support.",
+    "Endcord"
+  ]
+}

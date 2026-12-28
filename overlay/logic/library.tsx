@@ -49,7 +49,7 @@ export function makeTool(name:string, description:string):VencordCommand {
             }
             const query=String(findOption(args,"query","")).trim().toLowerCase();
             if(name==="versions"){
-                show("HexCord 1.2 \u00b7 Host "+VERSION+" \u00b7 "+(IS_WEB?"Web":"Desktop"));
+                show("HexCord 1.3 \u00b7 Host "+VERSION+" \u00b7 "+(IS_WEB?"Web":"Desktop"));
                 return;
             }
             if(name==="mystats" || name==="findreply" || name==="gallery"){

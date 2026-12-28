@@ -1,0 +1,57 @@
+{
+  "FakeLag": [
+    "Local",
+    "Toggle a local connecting overlay with F7. Does not change network or call state.",
+    "Endcord"
+  ],
+  "AskMeToMute": [
+    "Local",
+    "Stay locally muted after a moderator mutes you. Your microphone stays off until you unmute it yourself.",
+    "Kernixcord"
+  ],
+  "JunkCleanup": [
+    "Patch",
+    "Trim optional social links, merchandise, app download prompts, console transfers and activity headings.",
+    "TestCord"
+  ],
+  "StreamEnhancer": [
+    "Style",
+    "Adjust how live streams and cameras look on your screen. Change fit, crop, brightness, contrast and color locally.",
+    "TestCord"
+  ],
+  "InstantScreenshare": [
+    "Local",
+    "Press Ctrl+Alt+W or use the toolbox to pick and share a desktop window during a call. Optionally prompt on joining.",
+    "Equicord"
+  ],
+  "EnhancedScreenshare": [
+    "Local",
+    "Choose running application audio sources for your current desktop share on clients with soundshare source controls.",
+    "nightcord"
+  ],
+  "MicPro": [
+    "Local",
+    "Tune echo suppression, voice activation sensitivity and noise processing for a live desktop call. Restore Discord settings at any time.",
+    "Esharq"
+  ],
+  "Reclip": [
+    "Local",
+    "Keep a short replay buffer for a screen or window you pick. Save recent footage with Ctrl+Alt+R while capture is visible.",
+    "evencord"
+  ],
+  "ClipUpload": [
+    "Local",
+    "Preview and send compatible local MP4 clips from the attachment menu. Set a clip title and spoiler flag.",
+    "Equicord"
+  ],
+  "WaveForge": [
+    "Local",
+    "Edit an audio file into an Opus voice message. Trim, preview, adjust gain and design a waveform before sending from the attachment menu.",
+    "TestCord"
+  ],
+  "VoiceChatUtilities": [
+    "Local",
+    "Open a caller checklist from your current voice channel menu. Mute selected people locally, undo those mutes or draft a small group mention.",
+    "Equicord"
+  ]
+}

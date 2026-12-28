@@ -1,0 +1,62 @@
+{
+  "HeartGifs": [
+    "Chat",
+    "Save public GIF links to local folders, search them and insert favorites into drafts.",
+    "OpenCord"
+  ],
+  "SaveUserGifs": [
+    "Chat",
+    "Review a user’s public GIF links from loaded channel messages and save them in HeartGifs.",
+    "TestCord"
+  ],
+  "GifSources": [
+    "Local",
+    "Search Discord GIFs with /gifsearch and insert a selected result into your draft.",
+    "Argon"
+  ],
+  "EvenClean": [
+    "Chat",
+    "Review your loaded messages by date or phrase and confirm individual deletions.",
+    "evencord"
+  ],
+  "AutoResponder": [
+    "Chat",
+    "Draft a reply to a direct message in your writing style using local Ollama. Review and copy it manually.",
+    "nightcord"
+  ],
+  "DMAway": [
+    "Chat",
+    "Mark yourself away locally and prepare a one-click draft for DMs received while away.",
+    "TestCord"
+  ],
+  "Soggy": [
+    "Local",
+    "Open a hand-drawn cat from the toolbox and tap its nose to play a soft boop.",
+    "nightcord"
+  ],
+  "SekaiStickers": [
+    "Chat",
+    "Design a transparent caption sticker from your own artwork with rotation, size, position and outline controls.",
+    "Argon"
+  ],
+  "QuoterEnhanced": [
+    "Chat",
+    "Make a portrait quote with the author’s avatar, right-to-left layout and optional grayscale.",
+    "evencord"
+  ],
+  "PreviewHTML": [
+    "Chat",
+    "Inspect HTML attachment layouts with CSS, zoom and viewport controls in a script-free sandbox.",
+    "nightcord"
+  ],
+  "MessageLoggerEnhanced": [
+    "Chat",
+    "Compare revisions of a loaded message with highlighted edits. Requires existing MessageLogger history.",
+    "Argon"
+  ],
+  "SelfDestruct": [
+    "Chat",
+    "Set a timer on one of your loaded messages and review its deletion when the timer expires.",
+    "nightcord"
+  ]
+}

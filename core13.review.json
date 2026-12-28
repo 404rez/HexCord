@@ -1,0 +1,318 @@
+{
+  "anonli": [
+    "deferred",
+    "Needs a reviewed encrypted file format and sharing flow for the external service."
+  ],
+  "argonbadges": [
+    "overlap",
+    "Argon labels are included as an optional directory in GlobalBadges."
+  ],
+  "argoncoreapi": [
+    "unsupported",
+    "Internal helper for a different plugin runtime with no standalone controls required here."
+  ],
+  "autodeco": [
+    "excluded",
+    "Automatically removes other members from voice."
+  ],
+  "autoquests": [
+    "excluded",
+    "Automates rewards or circumvents regional restrictions."
+  ],
+  "autoredeem": [
+    "excluded",
+    "Automates rewards or circumvents regional restrictions."
+  ],
+  "bypassaccounts": [
+    "excluded",
+    "Changes account limits or handles account session secrets."
+  ],
+  "crossplatform": [
+    "deferred",
+    "Needs user-managed service keys and per-friend privacy controls."
+  ],
+  "customdns": [
+    "deferred",
+    "Process-wide DNS changes need independent rollback and isolation from other Electron sessions."
+  ],
+  "disableclicktraps": [
+    "deferred",
+    "Removing global modal focus guards breaks keyboard navigation."
+  ],
+  "endcordtoolbox": [
+    "overlap",
+    "Quick actions already have a host in VencordToolbox."
+  ],
+  "equicordhelper": [
+    "unsupported",
+    "Support and crash diagnostics assume the originating client and its support servers."
+  ],
+  "equicordtoolbox": [
+    "overlap",
+    "Quick actions already have a host in VencordToolbox."
+  ],
+  "floep2pservice": [
+    "unsupported",
+    "Requires an unbundled local CLI and native file paths."
+  ],
+  "freefav": [
+    "excluded",
+    "Overrides platform limits or required consent."
+  ],
+  "ghostclient": [
+    "excluded",
+    "Installs or conceals another modification."
+  ],
+  "ghostinstaller": [
+    "excluded",
+    "Installs or conceals another modification."
+  ],
+  "giftransfer": [
+    "excluded",
+    "Overrides platform limits or required consent."
+  ],
+  "hideendcord": [
+    "excluded",
+    "Installs or conceals another modification."
+  ],
+  "ignoreterms": [
+    "excluded",
+    "Overrides platform limits or required consent."
+  ],
+  "illegalcordannouncements": [
+    "unsupported",
+    "News feed and service identity belong to a different project."
+  ],
+  "kittycordbadges": [
+    "unsupported",
+    "Requires Kittycord install, supporter or telemetry infrastructure."
+  ],
+  "lyricsstatus": [
+    "excluded",
+    "Retrieves and republishes song lyrics in activity or status."
+  ],
+  "lyricstats": [
+    "excluded",
+    "Retrieves and republishes song lyrics in activity or status."
+  ],
+  "mallcordhelper": [
+    "unsupported",
+    "Support and crash diagnostics assume the originating client and its support servers."
+  ],
+  "mallcordtoolbox": [
+    "overlap",
+    "Quick actions already have a host in VencordToolbox."
+  ],
+  "mediadownloader": [
+    "excluded",
+    "External media extraction or third-party client ID retrieval."
+  ],
+  "morealts": [
+    "excluded",
+    "Changes account limits or handles account session secrets."
+  ],
+  "mullvaddns": [
+    "deferred",
+    "Process-wide DNS changes need independent rollback and isolation from other Electron sessions."
+  ],
+  "mullvaddnslighterver": [
+    "deferred",
+    "Process-wide DNS changes need independent rollback and isolation from other Electron sessions."
+  ],
+  "multiinstance": [
+    "deferred",
+    "Needs isolated per-account desktop profiles and lifecycle tests across processes."
+  ],
+  "musiccontrols": [
+    "deferred",
+    "Multiple player adapters need independent authentication and presence ownership."
+  ],
+  "nightcordhelper": [
+    "unsupported",
+    "Support and crash diagnostics assume the originating client and its support servers."
+  ],
+  "nightcordofficialdm": [
+    "unsupported",
+    "News feed and service identity belong to a different project."
+  ],
+  "nightcordupdater": [
+    "overlap",
+    "ArabicAutoUpdater checks HexCord releases. Nightcord binaries are incompatible."
+  ],
+  "optimizerpremium": [
+    "overlap",
+    "Overlaps Perf, Hisako and existing animation controls. Combining global patches risks duplicate interception."
+  ],
+  "orchestratorapi": [
+    "unsupported",
+    "Internal helper for a different plugin runtime with no standalone controls required here."
+  ],
+  "osinttoolkit": [
+    "excluded",
+    "External user profiling and private lookup integrations."
+  ],
+  "osspoofer": [
+    "excluded",
+    "Misrepresents client identity to Discord."
+  ],
+  "passwordmanager": [
+    "excluded",
+    "Moves unrelated credentials, second factors or mail into the client."
+  ],
+  "philspluginlibrary": [
+    "unsupported",
+    "Internal helper for a different plugin runtime with no standalone controls required here."
+  ],
+  "pinterestsearch": [
+    "deferred",
+    "Requires a supported image search endpoint and image editing workflow."
+  ],
+  "pinteresttool": [
+    "deferred",
+    "Requires a supported image search endpoint and image editing workflow."
+  ],
+  "platformemulator": [
+    "excluded",
+    "Misrepresents client identity to Discord."
+  ],
+  "platformspoofer": [
+    "excluded",
+    "Misrepresents client identity to Discord."
+  ],
+  "prettynotifications": [
+    "deferred",
+    "Interactive replies need native desktop notification routing and channel checks."
+  ],
+  "privatebrowser": [
+    "overlap",
+    "PrivateSearchBrowser covers isolated temporary browsing."
+  ],
+  "questregions": [
+    "excluded",
+    "Automates rewards or circumvents regional restrictions."
+  ],
+  "ramoptimizer": [
+    "deferred",
+    "Trimming Electron working sets needs foreground, call and screen-share protection."
+  ],
+  "remotecontrol": [
+    "excluded",
+    "Exposes client actions to network or message-driven commands."
+  ],
+  "resourcemanager": [
+    "unsupported",
+    "Prunes fork-specific cache keys that do not exist on the pinned base."
+  ],
+  "richpresence": [
+    "deferred",
+    "Multiple player adapters need independent authentication and presence ownership."
+  ],
+  "rotatorsuite": [
+    "excluded",
+    "Automates recurring account and profile changes."
+  ],
+  "rpcmirror": [
+    "deferred",
+    "Needs isolated per-account desktop profiles and lifecycle tests across processes."
+  ],
+  "securedns": [
+    "deferred",
+    "Process-wide DNS changes need independent rollback and isolation from other Electron sessions."
+  ],
+  "securezipper": [
+    "unsupported",
+    "Requires an unbundled local CLI and native file paths."
+  ],
+  "socket": [
+    "excluded",
+    "Exposes client actions to network or message-driven commands."
+  ],
+  "songspotlight": [
+    "deferred",
+    "Requires verified profile playback and song selection APIs."
+  ],
+  "soundcloudrichpresence": [
+    "unsupported",
+    "Needs an external playback bridge or authenticated player session absent from this build."
+  ],
+  "soundcloudrpc": [
+    "unsupported",
+    "Needs an external playback bridge or authenticated player session absent from this build."
+  ],
+  "soundcordplayer": [
+    "excluded",
+    "External media extraction or third-party client ID retrieval."
+  ],
+  "spicetifyjam": [
+    "unsupported",
+    "Needs an external playback bridge or authenticated player session absent from this build."
+  ],
+  "spotifylyricsstatus": [
+    "excluded",
+    "Retrieves and republishes song lyrics in activity or status."
+  ],
+  "supportkittycord": [
+    "unsupported",
+    "Requires Kittycord install, supporter or telemetry infrastructure."
+  ],
+  "tempmail": [
+    "excluded",
+    "Moves unrelated credentials, second factors or mail into the client."
+  ],
+  "testcordhelper": [
+    "unsupported",
+    "Support and crash diagnostics assume the originating client and its support servers."
+  ],
+  "testcordoptimizer": [
+    "overlap",
+    "Overlaps Perf, Hisako and existing animation controls. Combining global patches risks duplicate interception."
+  ],
+  "testcordosint": [
+    "excluded",
+    "External user profiling and private lookup integrations."
+  ],
+  "testcordosinttoolkit": [
+    "excluded",
+    "External user profiling and private lookup integrations."
+  ],
+  "testcordtoolbox": [
+    "overlap",
+    "Quick actions already have a host in VencordToolbox."
+  ],
+  "totpmanager": [
+    "excluded",
+    "Moves unrelated credentials, second factors or mail into the client."
+  ],
+  "uioptimisations": [
+    "overlap",
+    "Overlaps Perf, Hisako and existing animation controls. Combining global patches risks duplicate interception."
+  ],
+  "unlimitedaccounts": [
+    "excluded",
+    "Changes account limits or handles account session secrets."
+  ],
+  "usagestats": [
+    "unsupported",
+    "Requires Kittycord install, supporter or telemetry infrastructure."
+  ],
+  "useskittycord": [
+    "unsupported",
+    "Requires Kittycord install, supporter or telemetry infrastructure."
+  ],
+  "ymusicsync": [
+    "unsupported",
+    "Needs an external playback bridge or authenticated player session absent from this build."
+  ],
+  "youtubeadblock": [
+    "excluded",
+    "Changes third-party ad delivery through request interception."
+  ],
+  "youtubeplayer": [
+    "deferred",
+    "Embedded player permissions and frame restrictions need validation in Canary."
+  ],
+  "ytdownloader": [
+    "excluded",
+    "External media extraction or third-party client ID retrieval."
+  ]
+}

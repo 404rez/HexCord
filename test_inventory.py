@@ -1,4 +1,5 @@
 from pathlib import Path
+import csv
 import tempfile
 import unittest
 import json
@@ -8,6 +9,26 @@ from adapters import generate, family_plugins, read
 ROOT = Path(__file__).parent
 
 class InventoryTests(unittest.TestCase):
+    def test_backlog(self):
+        decisions = {}
+        for family in ("chat13", "paths13", "core13", "visuals13"):
+            new = json.loads((ROOT / f"{family}.json").read_text(encoding="utf8"))
+            reviews = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
+            for key, value in [*((n.lower(), None) for n in new), *reviews.items()]:
+                self.assertNotIn(key, decisions)
+                decisions[key] = value
+        self.assertEqual(len(decisions), 295)
+        with (ROOT / "backlog.csv").open(encoding="utf8") as stream:
+            rows = list(csv.DictReader(stream))
+        remaining = {row["catalog_key"]: [row["review"], row["reason"]] for row in rows}
+        self.assertEqual(len(rows), len(remaining))
+        self.assertEqual(len(remaining), 369)
+        for key, decision in decisions.items():
+            self.assertEqual(remaining.get(key), decision, key)
+        for category, reason in remaining.values():
+            self.assertNotEqual(category, "unassessed")
+            self.assertTrue(reason.strip())
+
     def test_collisions(self):
         with tempfile.TemporaryDirectory() as tmp:
             for i, key in enumerate(("Foo-Bar","foo_bar")):
@@ -30,8 +51,8 @@ class InventoryTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as work:
             groups=generate(Path(work))
             plugins=check_plugins([Path(work)/"userplugins"])
-        self.assertEqual(len(groups),585)
-        self.assertEqual(len(plugins),585)
+        self.assertEqual(len(groups),630)
+        self.assertEqual(len(plugins),630)
         inventory = json.loads((ROOT / "inventory.json").read_text())["plugins"]
         upstream = {k for k,v in inventory.items() if any(i["repo"]=="Vencord" for i in v)}
         self.assertEqual(set(plugins) & upstream, set())

@@ -85,10 +85,18 @@ Checks cover the entry points, default state and dependencies of the 1.0 and 1.1
 
 ## 1.2 review
 
-The 130 optional additions bring the source count to 753. Each of the [four guides](README.md#whats-in-12) covers a separate manifest. Upstream remains pinned. Source choices include direct ports such as TestCord's FastRender and independent implementations using supported host APIs. The earlier deferred voice player and settings shortcuts now use a message menu and the plugin library respectively.
+The 130 optional additions bring the source count to 753. Each of the [four guides](https://github.com/404rez/PrismDock/blob/21445a175cbb6cbe4797af02f01f1f8901fea9d1/README.md#whats-in-12) covers a separate manifest. Upstream remains pinned. Source choices include direct ports such as TestCord's FastRender and independent implementations using supported host APIs. The earlier deferred voice player and settings shortcuts now use a message menu and the plugin library respectively.
 
-The [414 remaining groups](backlog.csv) include 295 awaiting further assessment, 45 overlaps, 15 unsupported host or service dependencies, one empty scaffold and 58 exclusions. The latter include credential handling (10), bulk automation (19), access or entitlement bypasses (21) and code loading (8). Each decision is tracked in backlog.py. An unassessed group has no presumption of compatibility.
+The [414 remaining groups](https://github.com/404rez/PrismDock/blob/21445a175cbb6cbe4797af02f01f1f8901fea9d1/backlog.csv) include 295 awaiting further assessment, 45 overlaps, 15 unsupported host or service dependencies, one empty scaffold and 58 exclusions. The latter include credential handling (10), bulk automation (19), access or entitlement bypasses (21) and code loading (8). Each decision is tracked in backlog.py. An unassessed group has no presumption of compatibility.
 
 Examples of overlap include ChromeTabs with ChannelTabs, ExpressionCloner with ExpressionManager, FavouriteAnything with FavoriteAnything and StatusWatch with NotifyUserChanges. The separate GifCaptioner entry overlaps GifMaker. FakeIndicators has no implementation. Browser-only device and capture controls cannot guarantee equivalent behavior on the native Discord audio engine. The reviewed metadata and the installer are independent of Discord account data.
 
 The automated tests use offline Chromium, local loopback services and synthetic stores. They exercise selected operations and lifecycle behavior and check all 585 additions in three bundles. Discord patch matching, live permission handling, remote service responses, local AI model output and device behavior still need Canary verification.
+
+## 1.3 review
+
+We compared the 295 previously unassessed keys against the four new manifests and their matching review files. The sets match exactly. Of these, 45 have optional implementations, 46 duplicate functionality, 32 lack compatible host or service support, 25 need more work and 147 were excluded. The [four guides](README.md#whats-in-13) explain implementation limits. For example, Questify filters promotions only and FileUpload supports WebDAV only.
+
+The [369 remaining groups](backlog.csv) include the 119 decisions from 1.2. In total there are 91 overlaps, 47 unsupported groups, 25 deferred ports, one empty scaffold and 205 exclusions. These are source assessments. A deferred group may still prove incompatible. Run `python coverage_report.py` then `python backlog.py ../cord-review` to reproduce coverage and check all 12 archive hashes. Stale or conflicting decisions fail generation.
+
+The combined build has 168 upstream groups and 630 HexCord additions. Registration and default-state checks are separate from behavior fixtures. Live Canary patch matching, account changes, service connectivity, device permissions and capture remain unverified.

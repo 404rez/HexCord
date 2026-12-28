@@ -1,0 +1,206 @@
+{
+  "antidisconnect": [
+    "excluded",
+    "Automatically reverses forced disconnects. VoiceRejoin already provides a user-controlled return."
+  ],
+  "antimove": [
+    "excluded",
+    "Repeatedly moves the client back after a moderator transfers it."
+  ],
+  "antimovedeco": [
+    "excluded",
+    "Combines forced-disconnect recovery and automatic reversal of voice moves."
+  ],
+  "autocallrecorder": [
+    "excluded",
+    "Captures other participants as soon as a call starts without an explicit recording action."
+  ],
+  "autodisconnectandautomute": [
+    "excluded",
+    "Continuously disconnects, mutes or deafens selected accounts."
+  ],
+  "autounmute": [
+    "excluded",
+    "Automatically reverses moderator mute and deafen decisions."
+  ],
+  "bettermicrophone": [
+    "unsupported",
+    "Requires a native voice module patcher or unsupported PhilsPluginLibrary integration."
+  ],
+  "betterscreenshare": [
+    "overlap",
+    "CustomStreamQuality covers capture limits. Native codec overrides and quality unlocks are omitted."
+  ],
+  "customscreensharepreview": [
+    "overlap",
+    "CustomStream already replaces the preview with a local image."
+  ],
+  "customstreampreview": [
+    "overlap",
+    "CustomStream provides picture selection and slides. Additional image filters are deferred."
+  ],
+  "customstreamtopq": [
+    "overlap",
+    "The TopQ slideshow and profile system is already represented by CustomStream."
+  ],
+  "deraculfollouser": [
+    "overlap",
+    "FollowVoiceUser covers following a friend. Persistent tracking and leave loops are omitted."
+  ],
+  "disconnectuser": [
+    "excluded",
+    "Automatically disconnects a selected person each time they join voice."
+  ],
+  "dontcontrolme": [
+    "excluded",
+    "Pins the caller by reversing transfers and can undo server mutes."
+  ],
+  "doublecall": [
+    "unsupported",
+    "Parallel voice sessions require a second unsupported account gateway connection."
+  ],
+  "enablestereo": [
+    "unsupported",
+    "The codec patch writes a misspelled field and a fractional channel count."
+  ],
+  "equibopstreamfixes": [
+    "excluded",
+    "Targets Equibop encoder restrictions and gated quality options."
+  ],
+  "fakedeafen": [
+    "excluded",
+    "Advertises deafen while continuing to receive audio."
+  ],
+  "fakemute": [
+    "excluded",
+    "Reports mute while leaving microphone transmission active."
+  ],
+  "fakemuteanddeafen": [
+    "excluded",
+    "Reports false mute and deafen state while retaining audio."
+  ],
+  "fakemutedeafen": [
+    "excluded",
+    "Sends voice state inconsistent with the local microphone and output."
+  ],
+  "fakemutedeafencamera": [
+    "excluded",
+    "Simulates camera as well as microphone and deafen states."
+  ],
+  "fakevoice": [
+    "excluded",
+    "Changes the voice indicators seen by other callers independently of real controls."
+  ],
+  "fakevoicepremium": [
+    "excluded",
+    "Presets falsify voice, camera and streaming activity."
+  ],
+  "fixscreenshare": [
+    "deferred",
+    "Globally suppresses media errors and reloads. A scoped fix requires a reproducible failure."
+  ],
+  "followme": [
+    "excluded",
+    "Forces other callers into the local user's next room."
+  ],
+  "hevcfallback": [
+    "unsupported",
+    "Needs an audited native FFmpeg and FFprobe bridge. Neither tool is available in this build."
+  ],
+  "hook": [
+    "excluded",
+    "Prevents a selected caller from changing voice rooms freely."
+  ],
+  "hyprtilespremium": [
+    "overlap",
+    "The base entry migrates old HyprTiles settings. The other fork repeats tiled workspaces."
+  ],
+  "illegalcorddynamicisland": [
+    "overlap",
+    "DynamicIslande covers the floating call and stream panel. External music bridges are deferred."
+  ],
+  "infinitering": [
+    "excluded",
+    "Repeats outgoing call rings until stopped."
+  ],
+  "kittydeko": [
+    "unsupported",
+    "Decorations depend on Kittycord authentication, licensed assets and a remote equipment service."
+  ],
+  "kittylogo": [
+    "overlap",
+    "CustomAppIcons already supports a local Home logo without replacing HexCord branding."
+  ],
+  "leash": [
+    "excluded",
+    "Automatically drags another participant when the operator changes rooms."
+  ],
+  "limitlessscreenshare": [
+    "overlap",
+    "CustomStreamQuality supplies capture controls. Entitlement overrides and fake quality badges are excluded."
+  ],
+  "massmover": [
+    "excluded",
+    "Bulk role-based pulls and channel swaps can disrupt live calls."
+  ],
+  "overlayfix": [
+    "excluded",
+    "Spoofs a process identity and forces installation of a native overlay module."
+  ],
+  "permanentunmute": [
+    "excluded",
+    "Continuously reverses server mute and deafen actions."
+  ],
+  "permanentvoicecontrols": [
+    "excluded",
+    "Repeated server actions enforce persistent disconnects and mutes on other users."
+  ],
+  "pulluser": [
+    "excluded",
+    "Automatically moves selected participants when changing rooms."
+  ],
+  "pulluserintovoice": [
+    "excluded",
+    "Continuously forces a participant into the operator's call."
+  ],
+  "ripcordstereofixed": [
+    "overlap",
+    "CustomMicQuality and MicPro cover processing. Forced voice bitrate changes are omitted."
+  ],
+  "rzstudioaudio": [
+    "overlap",
+    "MicPro and CustomMicQuality cover the safe processing options. Global encoder overrides are omitted."
+  ],
+  "silentgroupcall": [
+    "overlap",
+    "SilentCall already provides separate direct and group outgoing ring controls."
+  ],
+  "stereosound": [
+    "overlap",
+    "CustomMicQuality already requests stereo from supported microphones."
+  ],
+  "streampreviewcapture": [
+    "excluded",
+    "Archives other people's previews across servers and private chats in the background."
+  ],
+  "unifiedstereo": [
+    "overlap",
+    "StereoScreenshareAudio and CustomMicQuality already handle supported stereo negotiation."
+  ],
+  "vcgrape": [
+    "excluded",
+    "Automates harassment of selected call participants."
+  ],
+  "voicechannelblacklist": [
+    "excluded",
+    "Repeatedly kicks a selected caller on re-entry."
+  ],
+  "voiceguard": [
+    "excluded",
+    "Restores server-muted audio and returns to a room after forced removal."
+  ],
+  "voicesettings": [
+    "overlap",
+    "MicPro and CustomMicQuality cover input processing. The other fork removes voice parameter caps."
+  ]
+}

@@ -1,0 +1,266 @@
+{
+  "1fa": [
+    "excluded",
+    "Suppresses Discord's two-factor moderation warning."
+  ],
+  "allconnectionsenabled": [
+    "excluded",
+    "Forces disabled connection providers to appear enabled."
+  ],
+  "antimod": [
+    "overlap",
+    "StaffDetector already notifies you when moderators join your call."
+  ],
+  "autoban": [
+    "excluded",
+    "Bans voice participants automatically without individual review."
+  ],
+  "autoclaim": [
+    "excluded",
+    "Automates ticket claim button clicks on other bots."
+  ],
+  "autodeletedms": [
+    "excluded",
+    "Performs unattended deletion across private conversations."
+  ],
+  "autodeleter": [
+    "excluded",
+    "Queues unattended message deletions across restarts."
+  ],
+  "autojoin": [
+    "excluded",
+    "Answers calls automatically without consent at pickup time."
+  ],
+  "autoservers": [
+    "excluded",
+    "Joins hard-coded servers automatically."
+  ],
+  "badgespoofer": [
+    "excluded",
+    "Simulates game and streaming activity for badge progress."
+  ],
+  "betterusertools": [
+    "overlap",
+    "MicLoopbackTester, GameActivityToggle and existing status tools cover the underlying controls."
+  ],
+  "bulkfriendremove": [
+    "overlap",
+    "RelationshipPruner already offers reviewed friend removal. Bulk deletion is omitted."
+  ],
+  "cleardms": [
+    "overlap",
+    "CloseAllDMs already reviews and closes private conversations."
+  ],
+  "cleargroups": [
+    "overlap",
+    "LeaveAllGroups already supports individually reviewed group departures."
+  ],
+  "clientsidebadges": [
+    "overlap",
+    "CustomBadges already supports personal local badges. False official badges are excluded."
+  ],
+  "closegroup": [
+    "excluded",
+    "Expels every other participant in an owned group."
+  ],
+  "customprofile": [
+    "excluded",
+    "Replaces official identity and subscription attributes and can share them externally."
+  ],
+  "detectblock": [
+    "excluded",
+    "Attempts to infer private block relationships outside supported indicators."
+  ],
+  "disguise": [
+    "excluded",
+    "Substitutes another account's identity in local profile displays."
+  ],
+  "dmpurger": [
+    "excluded",
+    "Accesses account export and email workflows to automate private message purges."
+  ],
+  "fakeaccount": [
+    "excluded",
+    "Simulates logging into another user's identity."
+  ],
+  "fakeaccounts": [
+    "excluded",
+    "Creates impersonated identities in account switching."
+  ],
+  "fakeadmin": [
+    "excluded",
+    "Displays administrator privileges not held by the account."
+  ],
+  "fakeconnections": [
+    "excluded",
+    "Invents linked services and profile connections."
+  ],
+  "fakedm": [
+    "excluded",
+    "Injects fabricated conversation history attributed to other users."
+  ],
+  "fakefriends": [
+    "excluded",
+    "Fabricates friendships and pending requests."
+  ],
+  "fakenitroage": [
+    "excluded",
+    "Falsifies the displayed subscription tenure."
+  ],
+  "fakeperm": [
+    "excluded",
+    "Presents unavailable moderation permissions as active."
+  ],
+  "fakeprofile": [
+    "excluded",
+    "Simulates paid profile attributes without entitlement."
+  ],
+  "fakerequestcount": [
+    "excluded",
+    "Displays fabricated friend and message request counts."
+  ],
+  "fakeserver": [
+    "excluded",
+    "Misrepresents server verification and member counts."
+  ],
+  "fakeswitcher": [
+    "excluded",
+    "Applies other users' identities through a simulated account switcher."
+  ],
+  "faketag": [
+    "excluded",
+    "Falsifies clan membership and badge affiliation."
+  ],
+  "fakeuserprofile": [
+    "excluded",
+    "Spoofs another user's profile and activity."
+  ],
+  "fakeuserswitcher": [
+    "excluded",
+    "Replaces the active user's profile with simulated identities."
+  ],
+  "fastdeletechannels": [
+    "overlap",
+    "QuickChannDelete already supports fast channel deletion with a review prompt."
+  ],
+  "friendsremover": [
+    "overlap",
+    "RelationshipPruner covers safe individual removals without mass unfriending."
+  ],
+  "gctrap": [
+    "excluded",
+    "Creates groups in waves and automatically enforces membership."
+  ],
+  "groupkicker": [
+    "excluded",
+    "Performs one-click removal of all other group members."
+  ],
+  "guildpluginsframework": [
+    "unsupported",
+    "Requires Argon's guild-specific plugin manager and gated module manifests absent from the pinned host."
+  ],
+  "hypesquadchanger": [
+    "overlap",
+    "HypeSquadSwitcher uses the same legacy house membership operation."
+  ],
+  "hypesquadswitcher": [
+    "deferred",
+    "Current availability of Discord's legacy HypeSquad house changes is unverified."
+  ],
+  "identity": [
+    "excluded",
+    "Replaces public profile fields with a generated fake identity."
+  ],
+  "impersonate": [
+    "excluded",
+    "Attributes fabricated messages to another person."
+  ],
+  "kittyinvites": [
+    "unsupported",
+    "Requires Kittycord's referral backend, creator codes and authenticated leaderboard."
+  ],
+  "larpcord": [
+    "excluded",
+    "Simulates arbitrary account identities and unearned profile effects."
+  ],
+  "leaveallservers": [
+    "overlap",
+    "ServerPruner provides per-server review and confirmed departures."
+  ],
+  "mallcordserveruserpuller": [
+    "excluded",
+    "Automatically redirects membership to a replacement server."
+  ],
+  "multiserverautoban": [
+    "excluded",
+    "Executes unattended bans across several servers."
+  ],
+  "mybadges": [
+    "excluded",
+    "Falsifies official badge ownership and account identity details."
+  ],
+  "profilecopybutton": [
+    "excluded",
+    "Copies other users' identity fields and avatar into your account."
+  ],
+  "purgedms": [
+    "excluded",
+    "Automatically deletes all outgoing messages to a selected account."
+  ],
+  "retardexterminator": [
+    "excluded",
+    "Automatically bans users based on voice rejoin counts."
+  ],
+  "serverbadges": [
+    "excluded",
+    "Falsifies partner and verified server labels."
+  ],
+  "servercloner": [
+    "overlap",
+    "GuildCopier covers creating a new copy. Existing-server deletion and token handling are omitted."
+  ],
+  "setage": [
+    "excluded",
+    "Circumvents age restrictions on gated content."
+  ],
+  "sharebanperm": [
+    "excluded",
+    "Allows remote messages to trigger moderation commands through your account."
+  ],
+  "shareperms": [
+    "excluded",
+    "Delegates moderation operations through the user's session."
+  ],
+  "spoofsystemv2": [
+    "excluded",
+    "Constructs fake official system messages and embeds."
+  ],
+  "spoofusername": [
+    "excluded",
+    "Replaces the active account's visible username with a fabricated one."
+  ],
+  "stalker": [
+    "excluded",
+    "Persists targeted activity and message tracking to external files."
+  ],
+  "stalkerplus": [
+    "excluded",
+    "Monitors selected users across messages, voice and profile changes."
+  ],
+  "surveillance": [
+    "excluded",
+    "Aggregates targeted user and server activity into persistent monitoring logs."
+  ],
+  "systemmessagespoofer": [
+    "excluded",
+    "Forges Discord system, gift and verified account messages."
+  ],
+  "testcordwatch": [
+    "unsupported",
+    "Requires TestCord's badge service and monitors other users' badge acquisition."
+  ],
+  "usertools": [
+    "excluded",
+    "Continuously disrupts other participants through voice moderation actions."
+  ]
+}

@@ -40,13 +40,21 @@ def main(cache):
     aliases = json.loads((ROOT / "aliases.json").read_text())
     coverage = json.loads((ROOT / "coverage.js").read_text().split(" = ", 1)[1].strip().rstrip(";"))
     decisions = {key: reason for reason, keys in REASONS.items() for key in keys.split()}
+    notes = {}
+    for family in ("chat13", "paths13", "visuals13", "core13"):
+        entries = json.loads((ROOT / f"{family}.review.json").read_text(encoding="utf8"))
+        for key, (category, detail) in entries.items():
+            if key in decisions or category not in {"excluded", "overlap", "unsupported", "deferred"} or not detail.strip():
+                raise ValueError(f"Conflicting or incomplete review for {key}")
+            decisions[key] = category
+            notes[key] = detail
     groups = defaultdict(list)
     for name, items in inventory["plugins"].items():
         key = aliases.get(name, name)
         if key not in coverage:
             groups[key].extend(items)
-    if decisions.keys() - groups.keys():
-        raise ValueError(f"Stale review decisions: {decisions.keys() - groups.keys()}")
+    if decisions.keys() != groups.keys():
+        raise ValueError(f"Unmatched review decisions: {decisions.keys() ^ groups.keys()}")
     rows = []
     with ExitStack() as stack:
         archives = {}
@@ -67,11 +75,11 @@ def main(cache):
                 for feature in ("patches", "commands", "contextMenus", "flux", "dependencies"):
                     if re.search(r"\b" + feature + r"\s*:", body):
                         signals.add(feature)
-            rows.append((key, decisions.get(key, "unassessed"), len(items),
-                         len({i["hash"] for i in items}), " ".join(sorted(signals))))
+            rows.append((key, decisions[key], len(items),
+                         len({i["hash"] for i in items}), " ".join(sorted(signals)), notes.get(key, decisions[key])))
     with (ROOT / "backlog.csv").open("w", encoding="utf8", newline="") as out:
         writer = csv.writer(out, lineterminator="\n")
-        writer.writerow(("catalog_key", "review", "entries", "source_variants", "static_signals"))
+        writer.writerow(("catalog_key", "review", "entries", "source_variants", "static_signals", "reason"))
         writer.writerows(rows)
     print(len(rows), Counter(row[1] for row in rows))
 

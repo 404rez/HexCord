@@ -36,7 +36,7 @@ with sync_playwright() as pw, tempfile.TemporaryDirectory() as profile:
         assert tab.locator("details").count()==40
         tab.click("#more")
         assert tab.locator("details").count()==80
-        for option,n in [("HexCord",585),("Vencord",168),("Catalog only",414)]:
+        for option,n in [("HexCord",630),("Vencord",168),("Catalog only",369)]:
             tab.select_option("#coverage",option)
             assert tab.locator("#count").inner_text().startswith(str(n)+" groups")
         tab.select_option("#coverage","HexCord")
