@@ -10,7 +10,7 @@
 
 ## Development
 
-- [Build and test](BUILD.md) and [2.2.2 verification](../STATE.md)
+- [Build and test](BUILD.md) and [2.2.3 verification](../STATE.md)
 - [Source catalog and review limits](REVIEW.md)
 - [Repository processing in 2.1](AUTOMATION21.md) and [feature mapping in 2.2](AUTOMATION22.md)
 - [Plugin port notes](ports/) and [earlier releases](HISTORY.md)

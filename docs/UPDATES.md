@@ -7,7 +7,7 @@ The Windows installer is the entry point for the update system. Versions through
 1. Set the new three-part version in `overlay/logic/release.json` and the installer label in `windows/package.py`. Follow [the build instructions](BUILD.md) using a fresh pinned host.
 2. Run `node tests/releases.test.mjs ../hexcord-host`.
 3. On the signing machine, run `node scripts/sign-update.mjs ../hexcord-host/dist ..`. This requires the matching Ed25519 private key in `~/.hexcord-release/signing.pem`. Keep the key private and backed up outside the repository. The public key is embedded in prior clients.
-4. Upload the installer, checksum file and generated `.hcu` as assets of the matching GitHub release, e.g. `v2.2.2` with `HexCord-2.2.2.hcu`. Publishing a newer stable release makes it discoverable. Never attach the signing key.
+4. Upload the installer, checksum file and generated `.hcu` as assets of the matching GitHub release, e.g. `v2.2.3` with `HexCord-2.2.3.hcu`. Publishing a newer stable release makes it discoverable. Never attach the signing key.
 5. If the installation has changed on disk, restart all clients before retrying. The updater keeps the old desktop files in `%APPDATA%\HexCord\before-<version>`. Repair with the current installer if needed.
 
 ## Activity

@@ -1,3 +1,12 @@
+# HexCord 2.2.3 · Windows release verification
+
+- AMD64 installer, 21,800,448 bytes, PE TimeDateStamp 0. SHA-256 `19d1c912c33c10018c0c66323e85ff57c9e688af22fd21d081a14e57a5d182d4`.
+- Ed25519 signed update, 1,348,546 bytes. SHA-256 `30e2b08eeb08740ccf0dc1b46f90d6ab561dd7a812beecde2657dfb60ea5e1be`.
+- The 2.2.2 updater verified and installed the release package in a temporary copy. The backup matched the previous payload. All six updated files matched the desktop build and the embedded installer files.
+- Desktop and web builds, TypeScript, 57 JavaScript suites, nine inventory checks and the standard Windows installer and migration tests passed.
+- All six Larp sections and 178 sidebar choices were checked on Stable 1.0.9275 before the version bump. Sharing was tested with mocked requests.
+- [Build instructions](docs/BUILD.md) · [Signing and publishing](docs/UPDATES.md)
+
 # HexCord 2.2.2 · Windows release verification
 
 - AMD64 installer, 21,794,816 bytes, PE TimeDateStamp 0. SHA-256 `bc20b3710ee1a4321d87380d9304c5e19b6cb6b0acf83432fa57d17d511e1881`.
