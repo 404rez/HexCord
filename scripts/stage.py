@@ -86,7 +86,7 @@ def panel(body):
 
 def stage(base):
     src = base / "src"
-    for dest in [src/"userplugins",src/"hexcord"]:
+    for dest in [src/"userplugins",src/"hexcord",src/"plugins"/"larp"]:
         if dest.exists() or dest.is_symlink():
             raise FileExistsError("Use a fresh build tree without "+str(dest))
     files = {}
@@ -123,23 +123,6 @@ def stage(base):
             if (base/tab/file).exists():
                 raise FileExistsError(file)
             files[tab+file] = (OVERLAY/file).read_text(encoding="utf-8").replace("/* PD_ORIGINS */ {}",json.dumps(origins)).replace("/* PD_GROUPS */ {}",json.dumps(groups)).replace("/* PD_CATALOG */ []",json.dumps(catalog)).replace("/* PD_RELATED */ {}",json.dumps(related)).replace("PD_ICON", base64.b64encode((OVERLAY/"icon.png").read_bytes()).decode())
-        path = "src/plugins/_api/badges/index.tsx"
-        files[path] = files[path].replace(
-            'replace: "?[...$1,...$self.getDirectoryBadges($2)]"',
-            'replace: "?$self.displayDirectory($1,$2)"'
-        ).replace(
-            r'match: /getBadges\(\)\{.{0,100}?return\[/,',
-            r'match: /(getBadges\(\)\{)(.{0,100}?return\[)/,'
-        ).replace(
-            'replace: "$&...$self.getBadges(this),"',
-            'replace: "$1const hcAdded=$self.getBadges(this),hcOwn=hcAdded.filter(b=>b.id?.startsWith?.(\'hexcord-larp-\'));if(hcOwn.length)return hcOwn;$2...hcAdded,"'
-        ).replace("return DirectoryBadges[id] ??= {", "return DirectoryBadges[id] = {").replace("    getDirectoryBadges(userId: string) {", """    displayDirectory(native: unknown[], userId: string) {
-        const added = this.getDirectoryBadges(userId);
-        const local = added.filter(b => b.badge_id.startsWith("vc-" + userId + "-hexcord-larp-"));
-        return local.length ? local : [...native, ...added];
-    },
-
-    getDirectoryBadges(userId: string) {""")
         path = "src/plugins/_core/settings.tsx"
         files[path] = files[path].replace('useTitle: () => "Vencord Settings"', 'useTitle: () => "HexCord"')
         files[path] = (files[path].replace('title: "Vencord"', 'title: "HexCord"')
@@ -159,43 +142,18 @@ def stage(base):
             }),""")
         files[path] = ('import { startReleases, stopReleases } from "../../hexcord/releases";\n'
                        'import { startCommunity, stopCommunity } from "../../hexcord/community";\n'
-                       'import { larpTitle, LarpIcon, LarpTab, startLarp, stopLarp, larpProfile, larpUser, useLarpRow, useLarpName } from "../../hexcord/larp";\n' +
+                       'import { larpTitle, LarpIcon, LarpTab, larpProfile } from "../../hexcord/larp";\n' +
                        files[path].replace("    required: true,", """    required: true,
     dependencies: ["MessageAccessoriesAPI", "MessageUpdaterAPI", "BadgeAPI", "NoticesAPI"],
-    start() { void startCommunity(); startLarp(); startReleases(); },
-    stop() { stopReleases(); stopLarp(); stopCommunity(); },"""))
+    start() { void startCommunity(); startReleases(); },
+    stop() { stopReleases(); stopCommunity(); },"""))
         for field in ("title", "panelTitle"):
             files[path] = files[path].replace(f"useTitle: () => {field},",
                 f'useTitle: key === "hexcord_larp" ? larpTitle : () => {field},')
         files[path] = files[path].replace("useSearchTerms: () => [title]",
             'useSearchTerms: () => key === "hexcord_larp" ? [title, larpTitle()] : [title]')
-        files[path] = files[path].replace("    patches: [", r"""    useLarpName,
-    larpProfile,
-    larpUser,
-    useLarpRow,
+        files[path] = files[path].replace("    patches: [", r"""    larpProfile,
     patches: [
-        {
-            find: "#{intl::USER_PROFILE_PRONOUNS}",
-            replacement: {
-                // Canary renders the display name and forced username in separate components.
-                match: /(?<=user:)\i(?=,(?:guildId:\i,displayName:\i,.{0,100}onClickDisplayName:\i,trailing:|usernameIcon:\i,forceUsername:!0,))/g,
-                replace: "$self.larpUser($&)"
-            }
-        },
-        {
-            find: '"BadgeMiniTooltip"',
-            replacement: {
-                match: /(?=if\(0===\i\.length&&!\i\)return null;let \i=\i\?0:Math\.max\(\i\.length-6,0\))/,
-                replace: "const hcRow=$self.useLarpRow(arguments[0]);if(hcRow)return hcRow;"
-            }
-        },
-        {
-            find: '"data-username-has-gradient"',
-            replacement: {
-                match: /(?<=function \i\((\i)\)\{)(?=let\{author:\i,message:\i,channel:\i,userOverride:)/,
-                replace: "$1=$self.useLarpName($1);"
-            }
-        },
         {
             find: "this.isUsingGuildMemberBanner()",
             replacement: {
@@ -289,6 +247,7 @@ def stage(base):
             (base/name).write_text(text,encoding="utf-8")
         for folder in ["hexcord","userplugins"]:
             shutil.copytree(staging/folder,src/folder)
+        shutil.copytree(OVERLAY / "larp", src / "plugins" / "larp")
         print(f"{len(stock)} base declarations including internal modules + {len(groups)} additions.")
 
 if __name__ == "__main__":

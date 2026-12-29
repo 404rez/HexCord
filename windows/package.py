@@ -67,7 +67,7 @@ func (di *DiscordInstall) finishPatch(settingsPath string, settings []byte) erro
             if d.HasStereoVoice() {
                 ui.Text("Install / Repair replaces Stable 1.0.9275 voice with x2. Signature mismatch. OpenH264 2.2 bundled, manifest lists 2.6.").Style(small, s.TextColor(yellow))
             } else {
-                ui.Text("EnableStereo requests two-channel Opus. Native voice files stay unchanged.").Style(small)
+                ui.Text("Native voice files stay unchanged. EnableStereo is off by default.").Style(small)
             }
             ''' + src[pos:]
             src = src.replace("work = target.Unpatch", "work = target.UninstallBundle")

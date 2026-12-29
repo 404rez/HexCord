@@ -29,13 +29,7 @@ for (const family of families) {
         const plugin = ast.statements.find(ts.isExportAssignment).expression.arguments[0];
         const fields = Object.fromEntries(plugin.properties.map(p => [p.name?.text, p.initializer]));
         assert.equal(fields.name.text, name);
-        if (name === "EnableStereo")
-            for (const desktop of [true, false])
-                for (const hostname of ["canary.discord.com", "discord.com", "ptb.discord.com"])
-                    assert.equal(runInNewContext(fields.enabledByDefault.getText(ast), {
-                        IS_DISCORD_DESKTOP: desktop, location: { hostname }
-                    }), desktop);
-        for (const key of name === "EnableStereo" ? ["required", "hidden"] : ["enabledByDefault", "required", "hidden"])
+        for (const key of ["enabledByDefault", "required", "hidden"])
             assert(!fields[key] || fields[key].kind === ts.SyntaxKind.FalseKeyword, name + " " + key);
         for (const dep of fields.dependencies?.elements ?? [])
             assert(dependencies.has(dep.text), name + " missing " + dep.text);

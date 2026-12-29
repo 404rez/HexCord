@@ -93,7 +93,7 @@ assert.equal("pacsize:960,channels:1,rate:64e3".replace(patch.match,patch.replac
 assert.equal("channels:1,rate:48000".replace(patch.match,patch.replace),"channels:1,rate:48000");
 for (const hostname of ["canary.discord.com","discord.com","ptb.discord.com"]) {
     const p=load("EnableStereo","index.tsx",{IS_DISCORD_DESKTOP:true,location:{hostname}}).default;
-    assert.equal(p.enabledByDefault,true);
+    assert.equal(p.enabledByDefault,false);
     const browser=load("EnableStereo","index.tsx",{IS_DISCORD_DESKTOP:false,location:{hostname}}).default;
     assert.equal(browser.enabledByDefault,false);
 }

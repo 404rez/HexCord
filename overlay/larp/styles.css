@@ -1,0 +1,276 @@
+.vc-larp-editor,
+.vc-larp-editor section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vc-larp-editor {
+    gap: 20px;
+}
+
+.vc-larp-editor > button {
+    align-self: start;
+}
+
+.vc-larp-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.vc-larp-badge {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    background: var(--background-mod-subtle);
+    cursor: pointer;
+    transition: scale 0.15s, border-color 0.15s;
+}
+
+.vc-larp-badge:hover {
+    background: var(--background-mod-normal);
+    scale: 1.08;
+}
+
+.vc-larp-badge[aria-pressed="true"] {
+    border-color: var(--brand-500, #887ff0);
+    background: rgba(125, 116, 240, .15);
+}
+
+.vc-larp-badge img {
+    object-fit: contain;
+}
+
+.vc-larp-date {
+    height: 40px;
+    padding: 0 12px;
+    border: 1px solid var(--border-normal, var(--border-subtle));
+    border-radius: 8px;
+    background: var(--background-base-lowest);
+    color: var(--text-default);
+    color-scheme: dark light;
+    font: inherit;
+}
+
+/* Connections */
+.vc-larp-connections {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.vc-larp-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 0;
+    background: none;
+    color: var(--text-default);
+    font: inherit;
+    font-size: 12px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.vc-larp-chip {
+    min-height: 32px;
+    padding: 0 10px;
+    border-radius: 8px;
+    background: var(--background-mod-subtle);
+}
+
+.vc-larp-chip span:first-of-type {
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.vc-larp-chip:hover {
+    background: var(--background-mod-normal);
+}
+
+.vc-larp-add-connection {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.vc-larp-add-connection > :not(button) {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Groups that are scrolled out of view cost nothing */
+.vc-larp-editor > section:has(.vc-larp-badges) {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 90px;
+    padding: 3px;
+}
+
+/* Accounts */
+.vc-larp-accounts {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.vc-larp-accounts > button {
+    align-self: start;
+}
+
+.vc-larp-account {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) minmax(0, 1fr) 32px 32px;
+    align-items: center;
+    gap: 8px;
+}
+
+.vc-larp-avatar,
+.vc-larp-warning,
+.vc-larp-remove {
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: none;
+    color: var(--text-muted);
+    cursor: pointer;
+}
+
+.vc-larp-avatar img {
+    display: block;
+    border-radius: 50%;
+    object-fit: cover;
+    transition: opacity 0.15s;
+}
+
+.vc-larp-avatar:hover img {
+    opacity: 0.6;
+}
+
+.vc-larp-warning,
+.vc-larp-remove {
+    display: grid;
+    place-items: center;
+    height: 32px;
+}
+
+.vc-larp-warning {
+    opacity: 0.5;
+    transition: opacity 0.15s;
+}
+
+.vc-larp-warning:hover {
+    opacity: 1;
+}
+
+.vc-larp-warning[aria-pressed="true"] {
+    color: #da373c;
+    opacity: 1;
+}
+
+.vc-larp-remove:hover {
+    background: var(--background-mod-subtle);
+    color: var(--text-feedback-critical, var(--status-danger));
+}
+
+.vc-larp-account input {
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.vc-larp-badge-text {
+    display: grid;
+    grid-template-columns: 24px minmax(0, 1fr);
+    align-items: center;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+.vc-larp-badge-text img {
+    object-fit: contain;
+}
+
+.vc-larp-share {
+    padding: 16px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 12px;
+    background: var(--background-mod-subtle);
+}
+
+.vc-larp-share-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+/* The Discord settings column centers its children at their intrinsic width. */
+.hc-larp-frame {
+    width: 100%;
+    min-width: 0;
+    align-self: stretch;
+    box-sizing: border-box;
+}
+
+.hc-larp {
+    width: calc(100% + 2 * var(--hc-larp-extra, 0px));
+    margin-inline: calc(-1 * var(--hc-larp-extra, 0px));
+    min-width: 0;
+    box-sizing: border-box;
+    container-type: inline-size;
+    color: var(--text-default);
+}
+
+.hc-larp .hl-root .hl-segments {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+}
+
+@container (max-width: 580px) {
+    .hc-larp .hl-root .hl-segments {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@container (max-width: 300px) {
+    .hc-larp .hl-root .hl-segments {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.hc-larp .vc-larp-editor :is(h2, h3, p) { margin: 0; }
+.hc-larp .vc-larp-editor :is(input, textarea) { box-sizing: border-box; max-width: 100%; }
+.hc-larp .vc-larp-editor > section > input { width: 100%; }
+
+.hc-larp-tools, .hc-larp-reset { display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+.hc-larp-tools > :first-child { flex: 1 1 160px; min-width: 0; }
+.hc-larp textarea, .hc-larp label input {
+    width: 100%; border-radius: 8px; border: 1px solid var(--border-normal);
+    background: var(--background-base-lowest); font: inherit; padding: 10px;
+    color: var(--text-default); resize: vertical; box-sizing: border-box;
+}
+.hc-larp-reset { border-top: 1px solid var(--border-normal); margin-top: 24px; padding-top: 16px; }
+.hc-larp-name { display: flex; align-items: flex-end; gap: 12px; }
+.hc-larp-name label { flex: 1; min-width: 0; }
+.hc-larp .hl-root .hl-icon-grid { max-height: clamp(180px, 32vh, 420px); }
+.hc-larp .hl-root:has(.hl-icon-grid) { padding-block: 0; }
+@container (max-width: 480px) {
+    .hc-larp .vc-larp-add-connection { flex-direction: column; align-items: stretch; }
+    .hc-larp .vc-larp-account { grid-template-columns: 40px minmax(0, 1fr) 32px 32px; }
+    .hc-larp .vc-larp-account > :nth-child(3) { grid-column: 2; grid-row: 2; }
+    .hc-larp .vc-larp-account > button { grid-row: 1 / span 2; }
+}
+
+.hc-larp .hl-root:has(.hl-icon-grid) { display:flex; flex-direction:column; gap:16px; }
+.hc-larp .hl-root .hl-icon-search { margin-top:0; }
+.hc-larp :is(input,textarea,button):focus-visible { outline:none; box-shadow:inset 0 0 0 2px #887ff0; }
+.hc-larp .vc-larp-badge:not([aria-pressed=true]):not(:hover) { background: var(--background-mod-subtle, #ffffff09); }
+@media (prefers-reduced-motion: reduce) {
+    .hc-larp .vc-larp-badge { transition:none; scale:1; }
+}

@@ -366,13 +366,6 @@ for (const name of separateSuites) {
     const plugin = ast.statements.find(ts.isExportAssignment).expression.arguments[0];
     const fields = Object.fromEntries(plugin.properties.map(p => [p.name?.text, p.initializer]));
     for (const key of ["enabledByDefault", "required", "hidden"]) {
-        if (name === "EnableStereo" && key === "enabledByDefault") {
-            const expression = fields[key].getText(ast);
-            assert.equal(runInNewContext(expression, {}), false);
-            for (const desktop of [true, false])
-                assert.equal(runInNewContext(expression, { IS_DISCORD_DESKTOP: desktop }), desktop);
-            continue;
-        }
         assert(!fields[key] || fields[key].kind === ts.SyntaxKind.FalseKeyword, name + " " + key);
     }
     if (!fields.commands) continue;
